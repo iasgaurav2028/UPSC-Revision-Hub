@@ -95,18 +95,31 @@ const DATA_ch5_keywords = {
     traps: [
       {
         label: "Sources of Ideals",
-        lines: ["Justice: Russian Revolution", "Liberty, Equality, Fraternity: French Revolution", "Preamble idea: American Constitution first"],
+        lines: [
+          "Justice: Russian Revolution",
+          "Liberty, Equality, Fraternity: French Revolution",
+          "Preamble idea: American Constitution first",
+        ],
       },
       {
         label: "Easy to Confuse",
-        lines: ["Recall removes a person", "Referendum decides a law", "Initiative starts a law", "Plebiscite decides an issue"],
+        lines: [
+          "Recall removes a person",
+          "Referendum decides a law",
+          "Initiative starts a law",
+          "Plebiscite decides an issue",
+        ],
       },
       {
         label: "Added in 1976",
-        lines: ["Socialist, Secular, Integrity", "NOT Democratic, Republic or Fraternity"],
+        lines: [
+          "Socialist, Secular, Integrity",
+          "NOT Democratic, Republic or Fraternity",
+        ],
       },
     ],
-    mainsAngle: "The key words together describe both the form of the State and the society it seeks. Political democracy is to be completed by social and economic democracy, with liberty, equality and fraternity treated as inseparable.",
+    mainsAngle:
+      "The key words together describe both the form of the State and the society it seeks. Political democracy is to be completed by social and economic democracy, with liberty, equality and fraternity treated as inseparable.",
     mainsTheme: "Preamble as a charter of social transformation",
     recall: [
       "Sovereign: no external authority",

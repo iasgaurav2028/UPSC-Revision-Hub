@@ -4,4 +4,330 @@
 // by js/engine/loader.js the first time one of its topics is opened.
 // Edit the source under js/data/ and re-run: node build-bundle.js
 // ═══════════════════════════════════════════════════════════
-__registerContent("gs2/polity/laxmikanth/part1/ch4/criticism", {"notes":{"ch4-criticism":{"era":"Laxmikanth Part I, Chapter 4","significance":["Who-said-what is ideal for match-the-pairs questions","Ambedkar's defence of borrowing is useful in Mains answers"],"features":[{"key":"1. A Borrowed Constitution","main":"Called 'bag of borrowings', 'hotch-potch', 'patchwork'\nANSWER: borrowed features were modified to suit India and avoid their faults","note":"Ambedkar: little can be new so late in history; the charge of blind copying rests on inadequate study"},{"key":"2. Carbon Copy of the 1935 Act","main":"N. Srinivasan: close copy in language and substance\nIvor Jennings: derived directly from the 1935 Act\nP.R. Deshmukh: essentially the 1935 Act with adult franchise added","note":"Ambedkar: no apology; borrowing is not plagiarism. He regretted that the borrowed parts were mostly administrative details"},{"key":"3. Un-Indian or Anti-Indian","main":"K. Hanumanthaiya: wanted music of Veena or Sitar, got an English band\nLokanath Misra: 'slavish imitation of the west'\nLakshminarayan Sahu: no relation to India's spirit; would break down soon","note":""},{"key":"4. Un-Gandhian","main":"Not built on village and district panchayats\nK. Hanumanthaiya: not what Gandhi wanted\nT. Prakasam: blamed Ambedkar's non-participation in the Gandhian movement","note":""},{"key":"5. Elephantine Size","main":"Ivor Jennings: borrowings not always well-selected; too long and complicated\nH.V. Kamath: linked the Assembly's elephant emblem with the bulky Constitution","note":""},{"key":"6. Paradise of the Lawyers","main":"Ivor Jennings: 'lawyer's paradise'\nH.K. Maheswari: would make people more litigious\nP.R. Deshmukh: too ponderous, like a law manual","note":"Deshmukh wanted a vibrant socio-political document"}],"traps":[{"label":"Repeated Names","lines":["Jennings: carbon copy, size, lawyer's paradise","Hanumanthaiya: Un-Indian AND Un-Gandhian","Deshmukh: 1935 Act AND lawyer's paradise"]}],"mainsAngle":"Critics questioned originality, Indian character, size and complexity. The Constitution's endurance and adaptation through amendments answer much of this, especially the prediction of early breakdown, though concerns about litigation and complex language remain relevant.","mainsTheme":"Borrowed in parts, Indian in purpose","recall":["Six: Borrowed, 1935 copy, Un-Indian, Un-Gandhian, Elephantine, Lawyers","Veena/Sitar: Hanumanthaiya","Slavish imitation: Lokanath Misra","Elephant emblem: H.V. Kamath","Lawyer's paradise: Jennings, Maheswari"]}},"quizzes":{"ch4-criticism":{"title":"Criticism of the Constitution","questions":[{"q":"Which is NOT a label used for the 'borrowed Constitution' criticism?","options":["Patchwork","Hotch-potch","Rope of sand","Bag of borrowings"],"correct":2,"explain":"The other three appear in the chapter."},{"q":"Why is the borrowing criticism considered unfair?","options":["Only Indian traditions were used","Borrowed features were modified to suit India","It was copied only temporarily","Nothing was borrowed"],"correct":1,"explain":"Faults were also avoided."},{"q":"Who was Chairman of the Drafting Committee?","options":["H.V. Kamath","B.R. Ambedkar","K.M. Munshi","Rajendra Prasad"],"correct":1,"explain":"Dr. Ambedkar."},{"q":"Who observed that the Constitution is a close copy of the 1935 Act in language and substance?","options":["T. Prakasam","N. Srinivasan","H.V. Kamath","Lokanath Misra"],"correct":1,"explain":"N. Srinivasan."},{"q":"Who said the Constitution was the 1935 Act with only adult franchise added?","options":["K. Hanumanthaiya","H.K. Maheswari","P.R. Deshmukh","Ivor Jennings"],"correct":2,"explain":"P.R. Deshmukh."},{"q":"On borrowing from the 1935 Act, Ambedkar said he:","options":["Denied any borrowing","Blamed the British","Made no apologies","Regretted all borrowing"],"correct":2,"explain":"He saw no plagiarism in it."},{"q":"Ambedkar regretted that provisions taken from the 1935 Act related mostly to:","options":["Details of administration","Directive Principles","The Preamble","Fundamental Rights"],"correct":0,"explain":"Administrative details."},{"q":"Who wanted the music of Veena or Sitar but heard an English band?","options":["K. Hanumanthaiya","Lokanath Misra","T. Prakasam","H.V. Kamath"],"correct":0,"explain":"A criticism of foreign character."},{"q":"'Slavish imitation of the west' is attributed to:","options":["P.R. Deshmukh","N. Srinivasan","Lokanath Misra","Lakshminarayan Sahu"],"correct":2,"explain":"Lokanath Misra."},{"q":"Who predicted the Constitution would break down soon after coming into operation?","options":["K. Hanumanthaiya","H.K. Maheswari","Ivor Jennings","Lakshminarayan Sahu"],"correct":3,"explain":"L.N. Sahu."},{"q":"The Un-Gandhian criticism says the Constitution should have been built on:","options":["A presidential system","Princely states","The 1935 Act","Village and district panchayats"],"correct":3,"explain":"Gandhian decentralisation."},{"q":"Who linked the Gandhian lapse to Ambedkar's non-participation in the Gandhian movement?","options":["Lokanath Misra","T. Prakasam","H.V. Kamath","K. Hanumanthaiya"],"correct":1,"explain":"T. Prakasam."},{"q":"Who observed that borrowed provisions were not always well-selected?","options":["N. Srinivasan","K.C. Wheare","Granville Austin","Ivor Jennings"],"correct":3,"explain":"Jennings."},{"q":"H.V. Kamath compared the bulk of the Constitution with the Assembly's emblem, which was:","options":["A horse","A bull","An elephant","A lion"],"correct":2,"explain":"Hence 'elephantine'."},{"q":"Who called the Constitution a 'lawyer's paradise' besides H.K. Maheswari?","options":["N. Srinivasan","Ivor Jennings","K.M. Munshi","P. Sitaramayya"],"correct":1,"explain":"Both used the phrase."},{"q":"Maheswari feared the draft would make people:","options":["Politically inactive","More litigious","Less educated","More religious"],"correct":1,"explain":"And more inclined to go to court."},{"q":"P.R. Deshmukh wanted the Constitution to be:","options":["A law manual","An unwritten code","A copy of the US text","A socio-political document"],"correct":3,"explain":"Vibrant and life-giving."},{"q":["Consider the following pairs:","I. Hanumanthaiya: Veena and Sitar","II. Kamath: elephant emblem","III. Misra: lawyer's paradise","How many are correctly matched?"],"options":["None","Only three","Only two","Only one"],"correct":2,"explain":"III is wrong; Misra spoke of slavish imitation."},{"q":["Consider the following pairs:","I. Srinivasan: carbon copy","II. Sahu: unsuitable and would break down","III. Prakasam: Un-Gandhian","How many are correctly matched?"],"options":["All three","Only one","None","Only two"],"correct":0,"explain":"All are correct."},{"q":["Consider the following statements:","I. Hanumanthaiya made both Un-Indian and Un-Gandhian remarks.","II. Jennings was a member of the Constituent Assembly.","Which is/are correct?"],"options":["I only","II only","Neither I nor II","Both I and II"],"correct":0,"explain":"Jennings was a British constitutionalist."},{"q":"Which criticism concerns complex legal phraseology?","options":["Paradise of the Lawyers","Un-Indian","Borrowed Constitution","Un-Gandhian"],"correct":0,"explain":"Too legalistic."},{"q":"The charge of a blind copy, said Ambedkar, rested on:","options":["British influence","Political rivalry","Poor translation","Inadequate study of the Constitution"],"correct":3,"explain":"His reply in the Assembly."},{"q":"How many main grounds of criticism does the chapter list?","options":["Six","Eight","Five","Four"],"correct":0,"explain":"Borrowed, 1935 copy, Un-Indian, Un-Gandhian, Elephantine, Lawyers."},{"q":"Who was NOT a member of the Constituent Assembly?","options":["Lokanath Misra","P.R. Deshmukh","H.V. Kamath","Ivor Jennings"],"correct":3,"explain":"He was British."}]}}});
+__registerContent("gs2/polity/laxmikanth/part1/ch4/criticism", {
+  notes: {
+    "ch4-criticism": {
+      era: "Laxmikanth Part I, Chapter 4",
+      significance: [
+        "Who-said-what is ideal for match-the-pairs questions",
+        "Ambedkar's defence of borrowing is useful in Mains answers",
+      ],
+      features: [
+        {
+          key: "1. A Borrowed Constitution",
+          main: "Called 'bag of borrowings', 'hotch-potch', 'patchwork'\nANSWER: borrowed features were modified to suit India and avoid their faults",
+          note: "Ambedkar: little can be new so late in history; the charge of blind copying rests on inadequate study",
+        },
+        {
+          key: "2. Carbon Copy of the 1935 Act",
+          main: "N. Srinivasan: close copy in language and substance\nIvor Jennings: derived directly from the 1935 Act\nP.R. Deshmukh: essentially the 1935 Act with adult franchise added",
+          note: "Ambedkar: no apology; borrowing is not plagiarism. He regretted that the borrowed parts were mostly administrative details",
+        },
+        {
+          key: "3. Un-Indian or Anti-Indian",
+          main: "K. Hanumanthaiya: wanted music of Veena or Sitar, got an English band\nLokanath Misra: 'slavish imitation of the west'\nLakshminarayan Sahu: no relation to India's spirit; would break down soon",
+          note: "",
+        },
+        {
+          key: "4. Un-Gandhian",
+          main: "Not built on village and district panchayats\nK. Hanumanthaiya: not what Gandhi wanted\nT. Prakasam: blamed Ambedkar's non-participation in the Gandhian movement",
+          note: "",
+        },
+        {
+          key: "5. Elephantine Size",
+          main: "Ivor Jennings: borrowings not always well-selected; too long and complicated\nH.V. Kamath: linked the Assembly's elephant emblem with the bulky Constitution",
+          note: "",
+        },
+        {
+          key: "6. Paradise of the Lawyers",
+          main: "Ivor Jennings: 'lawyer's paradise'\nH.K. Maheswari: would make people more litigious\nP.R. Deshmukh: too ponderous, like a law manual",
+          note: "Deshmukh wanted a vibrant socio-political document",
+        },
+      ],
+      traps: [
+        {
+          label: "Repeated Names",
+          lines: [
+            "Jennings: carbon copy, size, lawyer's paradise",
+            "Hanumanthaiya: Un-Indian AND Un-Gandhian",
+            "Deshmukh: 1935 Act AND lawyer's paradise",
+          ],
+        },
+      ],
+      mainsAngle:
+        "Critics questioned originality, Indian character, size and complexity. The Constitution's endurance and adaptation through amendments answer much of this, especially the prediction of early breakdown, though concerns about litigation and complex language remain relevant.",
+      mainsTheme: "Borrowed in parts, Indian in purpose",
+      recall: [
+        "Six: Borrowed, 1935 copy, Un-Indian, Un-Gandhian, Elephantine, Lawyers",
+        "Veena/Sitar: Hanumanthaiya",
+        "Slavish imitation: Lokanath Misra",
+        "Elephant emblem: H.V. Kamath",
+        "Lawyer's paradise: Jennings, Maheswari",
+      ],
+    },
+  },
+  quizzes: {
+    "ch4-criticism": {
+      title: "Criticism of the Constitution",
+      questions: [
+        {
+          q: "Which is NOT a label used for the 'borrowed Constitution' criticism?",
+          options: [
+            "Patchwork",
+            "Hotch-potch",
+            "Rope of sand",
+            "Bag of borrowings",
+          ],
+          correct: 2,
+          explain: "The other three appear in the chapter.",
+        },
+        {
+          q: "Why is the borrowing criticism considered unfair?",
+          options: [
+            "Only Indian traditions were used",
+            "Borrowed features were modified to suit India",
+            "It was copied only temporarily",
+            "Nothing was borrowed",
+          ],
+          correct: 1,
+          explain: "Faults were also avoided.",
+        },
+        {
+          q: "Who was Chairman of the Drafting Committee?",
+          options: [
+            "H.V. Kamath",
+            "B.R. Ambedkar",
+            "K.M. Munshi",
+            "Rajendra Prasad",
+          ],
+          correct: 1,
+          explain: "Dr. Ambedkar.",
+        },
+        {
+          q: "Who observed that the Constitution is a close copy of the 1935 Act in language and substance?",
+          options: [
+            "T. Prakasam",
+            "N. Srinivasan",
+            "H.V. Kamath",
+            "Lokanath Misra",
+          ],
+          correct: 1,
+          explain: "N. Srinivasan.",
+        },
+        {
+          q: "Who said the Constitution was the 1935 Act with only adult franchise added?",
+          options: [
+            "K. Hanumanthaiya",
+            "H.K. Maheswari",
+            "P.R. Deshmukh",
+            "Ivor Jennings",
+          ],
+          correct: 2,
+          explain: "P.R. Deshmukh.",
+        },
+        {
+          q: "On borrowing from the 1935 Act, Ambedkar said he:",
+          options: [
+            "Denied any borrowing",
+            "Blamed the British",
+            "Made no apologies",
+            "Regretted all borrowing",
+          ],
+          correct: 2,
+          explain: "He saw no plagiarism in it.",
+        },
+        {
+          q: "Ambedkar regretted that provisions taken from the 1935 Act related mostly to:",
+          options: [
+            "Details of administration",
+            "Directive Principles",
+            "The Preamble",
+            "Fundamental Rights",
+          ],
+          correct: 0,
+          explain: "Administrative details.",
+        },
+        {
+          q: "Who wanted the music of Veena or Sitar but heard an English band?",
+          options: [
+            "K. Hanumanthaiya",
+            "Lokanath Misra",
+            "T. Prakasam",
+            "H.V. Kamath",
+          ],
+          correct: 0,
+          explain: "A criticism of foreign character.",
+        },
+        {
+          q: "'Slavish imitation of the west' is attributed to:",
+          options: [
+            "P.R. Deshmukh",
+            "N. Srinivasan",
+            "Lokanath Misra",
+            "Lakshminarayan Sahu",
+          ],
+          correct: 2,
+          explain: "Lokanath Misra.",
+        },
+        {
+          q: "Who predicted the Constitution would break down soon after coming into operation?",
+          options: [
+            "K. Hanumanthaiya",
+            "H.K. Maheswari",
+            "Ivor Jennings",
+            "Lakshminarayan Sahu",
+          ],
+          correct: 3,
+          explain: "L.N. Sahu.",
+        },
+        {
+          q: "The Un-Gandhian criticism says the Constitution should have been built on:",
+          options: [
+            "A presidential system",
+            "Princely states",
+            "The 1935 Act",
+            "Village and district panchayats",
+          ],
+          correct: 3,
+          explain: "Gandhian decentralisation.",
+        },
+        {
+          q: "Who linked the Gandhian lapse to Ambedkar's non-participation in the Gandhian movement?",
+          options: [
+            "Lokanath Misra",
+            "T. Prakasam",
+            "H.V. Kamath",
+            "K. Hanumanthaiya",
+          ],
+          correct: 1,
+          explain: "T. Prakasam.",
+        },
+        {
+          q: "Who observed that borrowed provisions were not always well-selected?",
+          options: [
+            "N. Srinivasan",
+            "K.C. Wheare",
+            "Granville Austin",
+            "Ivor Jennings",
+          ],
+          correct: 3,
+          explain: "Jennings.",
+        },
+        {
+          q: "H.V. Kamath compared the bulk of the Constitution with the Assembly's emblem, which was:",
+          options: ["A horse", "A bull", "An elephant", "A lion"],
+          correct: 2,
+          explain: "Hence 'elephantine'.",
+        },
+        {
+          q: "Who called the Constitution a 'lawyer's paradise' besides H.K. Maheswari?",
+          options: [
+            "N. Srinivasan",
+            "Ivor Jennings",
+            "K.M. Munshi",
+            "P. Sitaramayya",
+          ],
+          correct: 1,
+          explain: "Both used the phrase.",
+        },
+        {
+          q: "Maheswari feared the draft would make people:",
+          options: [
+            "Politically inactive",
+            "More litigious",
+            "Less educated",
+            "More religious",
+          ],
+          correct: 1,
+          explain: "And more inclined to go to court.",
+        },
+        {
+          q: "P.R. Deshmukh wanted the Constitution to be:",
+          options: [
+            "A law manual",
+            "An unwritten code",
+            "A copy of the US text",
+            "A socio-political document",
+          ],
+          correct: 3,
+          explain: "Vibrant and life-giving.",
+        },
+        {
+          q: [
+            "Consider the following pairs:",
+            "I. Hanumanthaiya: Veena and Sitar",
+            "II. Kamath: elephant emblem",
+            "III. Misra: lawyer's paradise",
+            "How many are correctly matched?",
+          ],
+          options: ["None", "Only three", "Only two", "Only one"],
+          correct: 2,
+          explain: "III is wrong; Misra spoke of slavish imitation.",
+        },
+        {
+          q: [
+            "Consider the following pairs:",
+            "I. Srinivasan: carbon copy",
+            "II. Sahu: unsuitable and would break down",
+            "III. Prakasam: Un-Gandhian",
+            "How many are correctly matched?",
+          ],
+          options: ["All three", "Only one", "None", "Only two"],
+          correct: 0,
+          explain: "All are correct.",
+        },
+        {
+          q: [
+            "Consider the following statements:",
+            "I. Hanumanthaiya made both Un-Indian and Un-Gandhian remarks.",
+            "II. Jennings was a member of the Constituent Assembly.",
+            "Which is/are correct?",
+          ],
+          options: ["I only", "II only", "Neither I nor II", "Both I and II"],
+          correct: 0,
+          explain: "Jennings was a British constitutionalist.",
+        },
+        {
+          q: "Which criticism concerns complex legal phraseology?",
+          options: [
+            "Paradise of the Lawyers",
+            "Un-Indian",
+            "Borrowed Constitution",
+            "Un-Gandhian",
+          ],
+          correct: 0,
+          explain: "Too legalistic.",
+        },
+        {
+          q: "The charge of a blind copy, said Ambedkar, rested on:",
+          options: [
+            "British influence",
+            "Political rivalry",
+            "Poor translation",
+            "Inadequate study of the Constitution",
+          ],
+          correct: 3,
+          explain: "His reply in the Assembly.",
+        },
+        {
+          q: "How many main grounds of criticism does the chapter list?",
+          options: ["Six", "Eight", "Five", "Four"],
+          correct: 0,
+          explain:
+            "Borrowed, 1935 copy, Un-Indian, Un-Gandhian, Elephantine, Lawyers.",
+        },
+        {
+          q: "Who was NOT a member of the Constituent Assembly?",
+          options: [
+            "Lokanath Misra",
+            "P.R. Deshmukh",
+            "H.V. Kamath",
+            "Ivor Jennings",
+          ],
+          correct: 3,
+          explain: "He was British.",
+        },
+      ],
+    },
+  },
+});

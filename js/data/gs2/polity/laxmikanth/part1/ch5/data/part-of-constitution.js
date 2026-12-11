@@ -6,9 +6,7 @@ const DATA_ch5_partOfTheConstitution = {
   isLeaf: true,
   notes: {
     era: "Laxmikanth Part I, Chapter 5",
-    significance: [
-      "Case-wise position is a favourite Prelims question",
-    ],
+    significance: ["Case-wise position is a favourite Prelims question"],
     features: [
       {
         key: "Berubari Union (1960)",
@@ -42,7 +40,8 @@ const DATA_ch5_partOfTheConstitution = {
         lines: ["1960: not a part", "1973: part", "1995: integral part"],
       },
     ],
-    mainsAngle: "The shift from Berubari to Kesavananda turned the Preamble from an external key into an internal part of the Constitution, though it still confers no independent power.",
+    mainsAngle:
+      "The shift from Berubari to Kesavananda turned the Preamble from an external key into an internal part of the Constitution, though it still confers no independent power.",
     mainsTheme: "From key to integral part",
     recall: [
       "Berubari: not part",

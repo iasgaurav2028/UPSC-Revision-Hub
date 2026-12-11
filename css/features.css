@@ -32,11 +32,24 @@
   background: #6b7685;
   border: 1.5px solid var(--bg-main);
 }
-.sync-dot[data-state="ok"]::after { background: var(--green); }
-.sync-dot[data-state="ro"]::after { background: var(--accent); }
-.sync-dot[data-state="busy"]::after { background: var(--gold); animation: syncPulse 1s infinite; }
-.sync-dot[data-state="err"]::after { background: var(--danger); }
-@keyframes syncPulse { 50% { opacity: 0.3; } }
+.sync-dot[data-state="ok"]::after {
+  background: var(--green);
+}
+.sync-dot[data-state="ro"]::after {
+  background: var(--accent);
+}
+.sync-dot[data-state="busy"]::after {
+  background: var(--gold);
+  animation: syncPulse 1s infinite;
+}
+.sync-dot[data-state="err"]::after {
+  background: var(--danger);
+}
+@keyframes syncPulse {
+  50% {
+    opacity: 0.3;
+  }
+}
 
 /* ── Sidebar nav badge (due count) ────────────────────────── */
 .nav-badge {
@@ -70,7 +83,9 @@
   cursor: pointer;
   font-family: "EB Garamond", Georgia, serif;
 }
-.search-chip:hover { border-color: var(--gold); }
+.search-chip:hover {
+  border-color: var(--gold);
+}
 .search-chip.active {
   background: var(--gold-faint);
   border-color: var(--gold);
@@ -78,7 +93,9 @@
 }
 
 /* ── Due for revision ─────────────────────────────────────── */
-.due-card { margin: 0 0 22px; }
+.due-card {
+  margin: 0 0 22px;
+}
 .due-count {
   font-size: 13px;
   color: var(--gold-light);
@@ -105,11 +122,29 @@
   border-left: 3px solid var(--roli);
   border-radius: 8px;
 }
-.due-main { min-width: 0; flex: 1 1 200px; }
-.due-title { font-size: 14px; color: var(--text); line-height: 1.3; }
-.due-sub { font-size: 11.5px; color: var(--text-dim); margin-top: 2px; }
-.due-sub b { color: var(--gold-light); font-weight: 600; }
-.due-actions { display: flex; gap: 5px; flex-wrap: wrap; }
+.due-main {
+  min-width: 0;
+  flex: 1 1 200px;
+}
+.due-title {
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.3;
+}
+.due-sub {
+  font-size: 11.5px;
+  color: var(--text-dim);
+  margin-top: 2px;
+}
+.due-sub b {
+  color: var(--gold-light);
+  font-weight: 600;
+}
+.due-actions {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
 .due-btn {
   background: var(--gold-faint);
   border: 1px solid var(--gold-border);
@@ -120,9 +155,16 @@
   cursor: pointer;
   font-family: "EB Garamond", Georgia, serif;
 }
-.due-btn:hover { border-color: var(--gold); }
-.due-ok { background: var(--green-bg); border-color: var(--green-border); color: var(--green); }
-.due-empty, .due-more {
+.due-btn:hover {
+  border-color: var(--gold);
+}
+.due-ok {
+  background: var(--green-bg);
+  border-color: var(--green-border);
+  color: var(--green);
+}
+.due-empty,
+.due-more {
   font-size: 13px;
   color: var(--text-dim);
   padding: 12px 14px;
@@ -131,14 +173,38 @@
   border-radius: 8px;
   line-height: 1.5;
 }
-.due-more { margin-top: 6px; padding: 8px 12px; font-size: 12px; }
+.due-more {
+  margin-top: 6px;
+  padding: 8px 12px;
+  font-size: 12px;
+}
 /* compact version inside the narrow sidebar */
-.tree-container .due-row { padding: 9px 10px; }
-.tree-container .due-card, .tree-container > .due-count { margin: 0; }
-.tree-container > .due-count, .tree-container > .due-subhead,
-.tree-container > .due-empty, .tree-container > .due-more { margin-left: 12px; margin-right: 12px; }
-.tree-container > .due-row { margin-left: 10px; margin-right: 10px; }
-.tree-container > .due-count { margin-top: 12px; }
+.tree-container .due-row {
+  padding: 9px 10px;
+}
+.tree-container .due-card,
+.tree-container > .due-count {
+  margin: 0;
+}
+.tree-container > .due-count,
+.tree-container > .due-subhead,
+.tree-container > .due-empty,
+.tree-container > .due-more {
+  margin-left: 12px;
+  margin-right: 12px;
+}
+.tree-container > .due-row {
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.tree-container > .due-count {
+  margin-top: 12px;
+}
 
 /* ── Offline save button note ─────────────────────────────── */
-.sync-note { font-size: 11px; color: var(--text-dim); margin-top: 2px; min-height: 14px; }
+.sync-note {
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-top: 2px;
+  min-height: 14px;
+}

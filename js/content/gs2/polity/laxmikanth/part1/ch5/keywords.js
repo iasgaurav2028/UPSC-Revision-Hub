@@ -4,4 +4,913 @@
 // by js/engine/loader.js the first time one of its topics is opened.
 // Edit the source under js/data/ and re-run: node build-bundle.js
 // ═══════════════════════════════════════════════════════════
-__registerContent("gs2/polity/laxmikanth/part1/ch5/keywords", {"notes":{"ch5-keywords":{"era":"Laxmikanth Part I, Chapter 5","significance":["Asked very frequently in Prelims","Core vocabulary for GS-2, essay and ethics answers"],"features":[{"key":"1. Sovereign","main":"India is neither a dependency nor a dominion of any nation\nNo authority above it; free in internal AND external affairs\nCan acquire foreign territory or cede territory","note":"Commonwealth membership (1949) and UN membership (1945) do not limit sovereignty"},{"key":"Sovereignty: Timeline","main":"Till 1947: British dependency\n15 Aug 1947 to 26 Jan 1950: Dominion\n26 Jan 1950: Sovereign Republic","note":"Pakistan stayed a Dominion till 1956"},{"key":"2. Socialist","main":"Added by 42nd Amendment (1976); earlier IMPLICIT in DPSPs\nCongress Avadi session (1955): 'socialistic pattern of society'\nDEMOCRATIC socialism = mixed economy, public and private sectors co-exist\nCOMMUNISTIC (state) socialism = nationalisation of all production, abolition of private property","note":"LPG reforms of 1991 diluted the socialist character"},{"key":"Socialism: Court View","main":"Aims to end poverty, ignorance, disease and inequality of opportunity\nBlend of Marxism and Gandhism, leaning heavily to GANDHIAN","note":"G.B. Pant University (2000); D.S. Nakara (1982)"},{"key":"3. Secular","main":"Added by 42nd Amendment (1976)\nSC (1974): words 'secular state' absent, but framers clearly intended it; hence Articles 25–28\nPOSITIVE secularism: all religions get same status and support","note":"[Added] S.R. Bommai (1994): secularism is a basic feature"},{"key":"Types of States on Religion","main":"ATHEISTIC: anti-religion\nTHEOCRATIC: has a state religion (e.g. Pakistan)\nSECULAR: neutral, no state religion (e.g. India, USA)","note":"Gajendragadkar: the State is neither irreligious nor anti-religious"},{"key":"4. Democratic","main":"Based on POPULAR sovereignty: supreme power with people\nDemos = people; Kratia = rule","note":""},{"key":"Direct vs Indirect Democracy","main":"DIRECT (Switzerland): Referendum, Initiative, Recall, Plebiscite\nINDIRECT/Representative: Parliamentary or Presidential\nIndia: representative PARLIAMENTARY democracy","note":"Mnemonic: 'RIRP'"},{"key":"Four Devices","main":"REFERENDUM: proposed law put to voters\nINITIATIVE: people propose a bill\nRECALL: voters remove a representative before term ends\nPLEBISCITE: opinion on public issue, often territorial disputes","note":""},{"key":"Social and Economic Democracy","main":"Preamble uses 'democratic' broadly: political, social, economic\nAmbedkar (25 Nov 1949): political democracy needs social democracy\nLiberty, equality, fraternity form a UNION OF TRINITY","note":"Equality without liberty kills initiative; liberty without equality gives rule of the few"},{"key":"5. Republic","main":"Head of State ELECTED, not hereditary\nPresident: indirectly elected for 5 years\nSovereignty in people; no privileged class; public offices open to all","note":"Monarchy example: Britain; Republic example: USA"},{"key":"6. Justice","main":"SOCIAL: no distinction on caste, colour, race, religion, sex; uplift of SCs, STs, OBCs, women\nECONOMIC: remove glaring inequality of wealth, income, property\nPOLITICAL: equal political rights, access to offices, voice","note":"Social + Economic = DISTRIBUTIVE justice. Source: Russian Revolution (1917)"},{"key":"7. Liberty","main":"Absence of restraints + opportunity to develop personality\nThought, expression, belief, faith, worship\nSecured through FRs; NOT a licence, not absolute","note":"Liberty, equality, fraternity: French Revolution (1789–1799)"},{"key":"8. Equality","main":"No special privileges; adequate opportunities for all\nCIVIC: Art 14, 15, 16, 17, 18\nPOLITICAL: Art 325, 326\nECONOMIC: Art 39 (livelihood, equal pay for equal work)","note":""},{"key":"9. Fraternity","main":"Sense of brotherhood\nSingle citizenship; Art 51A duty of harmony\nAssures DIGNITY of individual and UNITY and INTEGRITY of Nation","note":"'Integrity' added by 42nd Amendment"},{"key":"Dignity and Integrity","main":"K.M. Munshi: dignity means material betterment AND sanctity of individual personality\nUnity and integrity: psychological and territorial integration\nArt 1: states cannot secede","note":"Fights communalism, regionalism, casteism, linguism, secessionism"}],"traps":[{"label":"Sources of Ideals","lines":["Justice: Russian Revolution","Liberty, Equality, Fraternity: French Revolution","Preamble idea: American Constitution first"]},{"label":"Easy to Confuse","lines":["Recall removes a person","Referendum decides a law","Initiative starts a law","Plebiscite decides an issue"]},{"label":"Added in 1976","lines":["Socialist, Secular, Integrity","NOT Democratic, Republic or Fraternity"]}],"mainsAngle":"The key words together describe both the form of the State and the society it seeks. Political democracy is to be completed by social and economic democracy, with liberty, equality and fraternity treated as inseparable.","mainsTheme":"Preamble as a charter of social transformation","recall":["Sovereign: no external authority","Democratic socialism: mixed economy","Positive secularism","Four devices: RIRP","Distributive = social + economic","Republic = elected head","Fraternity: dignity, unity, integrity"]}},"quizzes":{"ch5-keywords":{"title":"Key Words in the Preamble","questions":[{"q":"The word 'sovereign' in the Preamble implies that India is:","options":["Bound by external authority in foreign affairs","Neither a dependency nor a dominion of any other nation","A dependency of the British Crown","A dominion within the Commonwealth"],"correct":1,"explain":"India is an independent State with no authority above it."},{"q":"India ceased to be a British dominion on:","options":["15 August 1947","22 January 1947","26 January 1950","26 November 1949"],"correct":2,"explain":"It became a sovereign republic on 26 January 1950."},{"q":"Between 15 August 1947 and 26 January 1950, India's status was that of:","options":["A protectorate","A colony","A sovereign republic","A dominion in the British Commonwealth"],"correct":3,"explain":"It was a dominion in this period."},{"q":"Pakistan continued to be a British Dominion until:","options":["1956","1962","1950","1947"],"correct":0,"explain":"As given in the chapter's footnote."},{"q":["Consider the following statements:","I. India's membership of the Commonwealth limits its sovereignty.","II. India's membership of the UNO limits its sovereignty.","Which of the statements given above is/are correct?"],"options":["Both I and II","Neither I nor II","I only","II only"],"correct":1,"explain":"Neither membership limits sovereignty."},{"q":"India became a member of the United Nations in:","options":["1945","1949","1947","1950"],"correct":0,"explain":"India was a founding member in 1945."},{"q":"Being sovereign, India can:","options":["Neither acquire nor cede territory","Only acquire territory","Never cede any territory","Acquire foreign territory or cede its territory to a foreign state"],"correct":3,"explain":"This is an attribute of sovereignty."},{"q":"Who asked, 'Does a nation lose its independence by an alliance with another country?' while explaining Commonwealth membership?","options":["Rajendra Prasad","B.R. Ambedkar","Jawaharlal Nehru","Sardar Patel"],"correct":2,"explain":"Nehru's 1949 statement."},{"q":["Assertion (A): Commonwealth membership does not affect India's sovereignty.","Reason (R): The declaration of continued membership is an extra-constitutional declaration.","Which one of the following is correct?"],"options":["A is true, but R is false","Both A and R are true, and R is the correct explanation of A","A is false, but R is true","Both A and R are true, but R is not the correct explanation of A"],"correct":1,"explain":"The declaration lies outside the Constitution and does not affect sovereignty."},{"q":"The term 'socialist' was added to the Preamble by the:","options":["42nd Amendment Act, 1976","1st Amendment Act, 1951","44th Amendment Act, 1978","86th Amendment Act, 2002"],"correct":0,"explain":"Added in 1976."},{"q":"Before 1976, the socialist content of the Constitution was found in:","options":["Fundamental Duties","Certain Directive Principles of State Policy","The Ninth Schedule","Fundamental Rights"],"correct":1,"explain":"It was implicit in some DPSPs."},{"q":"The Congress adopted the 'socialistic pattern of society' resolution at its:","options":["Lahore session, 1929","Avadi session, 1955","Karachi session, 1931","Bombay session, 1934"],"correct":1,"explain":"Avadi (1955)."},{"q":"The Indian brand of socialism is best described as:","options":["Democratic socialism","Guild socialism","State socialism","Communistic socialism"],"correct":0,"explain":"Not communistic or state socialism."},{"q":"Democratic socialism holds faith in:","options":["Nationalisation of all means of production","A stateless society","A mixed economy where public and private sectors co-exist","Abolition of private property"],"correct":2,"explain":"Mixed economy."},{"q":"'Communistic socialism' is also known as:","options":["Fabian socialism","Gandhian socialism","State socialism","Democratic socialism"],"correct":2,"explain":"It involves nationalisation of all production and distribution."},{"q":"Indian socialism is described as a blend of:","options":["Marxism and Gandhism, leaning heavily towards Gandhian socialism","Marxism and Leninism, leaning towards Marxism","Gandhism and capitalism","Fabianism and Marxism"],"correct":0,"explain":"As stated in the chapter."},{"q":"In which case did the Supreme Court describe Indian socialism as a blend of Marxism and Gandhism?","options":["S.R. Bommai (1994)","Minerva Mills (1980)","Berubari Union (1960)","D.S. Nakara v. Union of India (1982)"],"correct":3,"explain":"Nakara (1982)."},{"q":"'Democratic socialism aims to end poverty, ignorance, disease and inequality of opportunity' was said in:","options":["Kesavananda Bharati (1973)","G.B. Pant University v. State of UP (2000)","Golaknath (1967)","LIC of India (1995)"],"correct":1,"explain":"Pant University case."},{"q":"Which development diluted the socialist credentials of the Indian State?","options":["Bank nationalisation, 1969","Avadi resolution, 1955","New Economic Policy, 1991","Industrial Policy Resolution, 1956"],"correct":2,"explain":"Liberalisation, privatisation and globalisation."},{"q":["Consider the following statements:","I. Indian socialism involves nationalisation of all means of production.","II. Indira Gandhi said that just nationalisation is not India's type of socialism.","Which of the statements given above is/are correct?"],"options":["I only","Both I and II","II only","Neither I nor II"],"correct":2,"explain":"India has its own brand of socialism."},{"q":"[Added] In Balram Singh v. Union of India (2024), the Supreme Court said 'socialist' in the Preamble reflects:","options":["A commitment to a welfare state, not a specific economic policy","A bar on private enterprise","State ownership of all land","A mandate for nationalisation"],"correct":0,"explain":"The word does not prescribe an economic policy."},{"q":"The term 'secular' was added to the Preamble by the:","options":["44th Amendment Act, 1978","42nd Amendment Act, 1976","73rd Amendment Act, 1992","61st Amendment Act, 1988"],"correct":1,"explain":"Added in 1976."},{"q":"Articles 25 to 28 guarantee:","options":["Cultural and educational rights","Right to constitutional remedies","Freedom of religion","Equality before law"],"correct":2,"explain":"They embody the secular character."},{"q":"The Supreme Court said in 1974 that although 'secular state' was not expressly mentioned, framers wanted to establish such a state. This was in:","options":["Minerva Mills","St. Xavier's College v. State of Gujarat","Kesavananda Bharati","Berubari Union"],"correct":1,"explain":"St. Xavier's College v. State of Gujarat (1974)."},{"q":"The Indian Constitution embodies which concept of secularism?","options":["Atheistic","Negative: complete separation of religion and state","Positive: equal status and support for all religions","Theocratic"],"correct":2,"explain":"Indian secularism is positive."},{"q":"The Western concept of secularism is characterised by:","options":["Equal protection to all religions","State hostility to religion","A state religion","Complete separation of church and state"],"correct":3,"explain":"Hence considered inapplicable to India."},{"q":["Consider the following pairs:","I. Atheistic State: anti-religion","II. Theocratic State: declares one religion as state religion","III. Secular State: neutral in religion","How many of the above pairs are correctly matched?"],"options":["Only two","All three","None","Only one"],"correct":1,"explain":"All three are correctly matched."},{"q":"Which of these is given as an example of a secular state in the chapter?","options":["Sri Lanka","Britain","Pakistan","USA and India"],"correct":3,"explain":"The chapter cites USA and India."},{"q":"'The State does not owe loyalty to any particular religion as such: it is not irreligious or anti-religious' was said by:","options":["N.A. Palkhivala","M. Hidayatullah","H.R. Gokhale","P.B. Gajendragadkar"],"correct":3,"explain":"Gajendragadkar, a former CJI."},{"q":"H.R. Gokhale, who defined secularism in the chapter, was the then:","options":["Speaker of Lok Sabha","Union Law Minister","Chief Justice of India","Union Home Minister"],"correct":1,"explain":"As stated in the footnote."},{"q":"[Added] Secularism was held to be a basic feature of the Constitution in:","options":["A.K. Gopalan (1950)","S.R. Bommai v. Union of India (1994)","Golaknath (1967)","Berubari Union (1960)"],"correct":1,"explain":"Bommai (1994)."},{"q":"The word 'democracy' is derived from the Greek words:","options":["Demos and Kratia","Demos and Polis","Polis and Kratia","Kratos and Ethos"],"correct":0,"explain":"Demos = people; Kratia = rule."},{"q":"A democratic polity, as stipulated in the Preamble, is based on:","options":["Judicial supremacy","Parliamentary sovereignty","Federal supremacy","Popular sovereignty"],"correct":3,"explain":"Supreme power rests with the people."},{"q":"Which of the following is NOT a device of direct democracy?","options":["Recall","Impeachment","Initiative","Referendum"],"correct":1,"explain":"The four devices are referendum, initiative, recall and plebiscite."},{"q":"A procedure whereby a proposed law is referred to the electorate for direct vote is:","options":["Initiative","Plebiscite","Recall","Referendum"],"correct":3,"explain":"Referendum."},{"q":"A method by which people can propose a bill to the legislature for enactment is:","options":["Initiative","Referendum","Plebiscite","Recall"],"correct":0,"explain":"Initiative."},{"q":"A method by which voters can remove a representative before his term expires is:","options":["Initiative","Referendum","Plebiscite","Recall"],"correct":3,"explain":"Recall."},{"q":"A plebiscite is generally used to:","options":["Amend the Constitution","Remove judges","Solve territorial disputes","Elect the President"],"correct":2,"explain":"It obtains opinion on an issue of public importance."},{"q":"Direct democracy is exemplified in the chapter by:","options":["Switzerland","Britain","USA","India"],"correct":0,"explain":"Switzerland."},{"q":"Indirect or representative democracy is of which two kinds?","options":["Federal and unitary","Monarchical and republican","Direct and indirect","Parliamentary and presidential"],"correct":3,"explain":"As stated in the chapter."},{"q":["Consider the following pairs:","I. Referendum: proposed law put to voters","II. Initiative: people propose a bill","III. Recall: voters remove a representative","IV. Plebiscite: method of electing the President","How many of the above pairs are correctly matched?"],"options":["Only one","Only three","Only two","All four"],"correct":1,"explain":"IV is wrong; plebiscite is a method of obtaining opinion on public issues."},{"q":"Who stressed that political democracy cannot last unless there is social democracy at its base?","options":["Mahatma Gandhi","B.R. Ambedkar","Jawaharlal Nehru","Sardar Patel"],"correct":1,"explain":"His concluding speech, 25 November 1949."},{"q":"According to Ambedkar, social democracy means a way of life that recognises:","options":["Rule of law","Federalism","Liberty, equality and fraternity","Secularism"],"correct":2,"explain":"Ambedkar's definition."},{"q":"The term 'democratic' in the Preamble is used in the sense of:","options":["Political democracy only","Economic democracy only","Electoral democracy only","Political, social and economic democracy"],"correct":3,"explain":"A broader sense."},{"q":["Consider the following statements:","I. Liberty, equality and fraternity are separate items in a trinity.","II. They form a union of trinity.","Which of the statements given above is/are correct?"],"options":["II only","Both I and II","Neither I nor II","I only"],"correct":0,"explain":"Divorcing one defeats the purpose of democracy."},{"q":["Assertion (A): India has a representative parliamentary democracy.","Reason (R): The executive is responsible to the legislature for its policies and actions.","Which one of the following is correct?"],"options":["Both A and R are true, and R is the correct explanation of A","A is true, but R is false","Both A and R are true, but R is not the correct explanation of A","A is false, but R is true"],"correct":0,"explain":"This is the feature of parliamentary democracy."},{"q":"In a republic, the head of the State is:","options":["Elected directly or indirectly for a fixed period","Appointed by the army","Nominated by the monarch","Hereditary"],"correct":0,"explain":"As distinct from a monarchy."},{"q":"India's President is elected:","options":["Indirectly for five years","Directly for four years","Directly for five years","Indirectly for six years"],"correct":0,"explain":"Fixed period of five years."},{"q":"Which country is given as an example of a monarchy in the chapter?","options":["India","Switzerland","USA","Britain"],"correct":3,"explain":"Hereditary head of State."},{"q":["Consider the following statements:","I. Political sovereignty in a republic vests in the people.","II. There is no privileged class in a republic.","III. All public offices are open to every citizen.","Which of the statements given above is/are correct?"],"options":["I and II only","I, II and III","I and III only","II and III only"],"correct":1,"explain":"All three are implications of 'republic'."},{"q":"The term 'justice' in the Preamble embraces:","options":["Procedural and substantive justice","Social, economic and political justice","Civil and criminal justice","Legal, moral and social justice"],"correct":1,"explain":"Three distinct forms."},{"q":"The combination of social and economic justice is known as:","options":["Procedural justice","Corrective justice","Distributive justice","Retributive justice"],"correct":2,"explain":"As stated in the chapter."},{"q":"The ideal of justice (social, economic, political) has been taken from:","options":["Irish struggle","French Revolution","American Revolution","Russian Revolution, 1917"],"correct":3,"explain":"Russian Revolution."},{"q":"The ideals of liberty, equality and fraternity have been taken from:","options":["French Revolution (1789–1799)","Glorious Revolution","Russian Revolution (1917)","American Revolution"],"correct":0,"explain":"French Revolution."},{"q":"Social justice denotes:","options":["Elimination of inequalities in wealth","Equal treatment without social distinction, and improvement of backward classes and women","Equal political rights","Free market competition"],"correct":1,"explain":"Absence of privilege."},{"q":"Economic justice involves:","options":["Equal political voice","Freedom of worship","Absence of caste distinction","Eliminating glaring inequalities in wealth, income and property"],"correct":3,"explain":"Non-discrimination on economic factors."},{"q":"Political justice implies that all citizens have:","options":["Equal caste status","Equal wealth","Equal political rights, equal access to political offices and equal voice","Equal land"],"correct":2,"explain":"As stated in the chapter."},{"q":["Consider the following pairs:","I. Social justice: no social distinction based on caste, colour, race, religion or sex","II. Economic justice: elimination of glaring inequalities in wealth and income","III. Political justice: abolition of private property","How many of the above pairs are correctly matched?"],"options":["Only two","All three","None","Only one"],"correct":0,"explain":"III is wrong."},{"q":"Liberty in the Preamble covers:","options":["Thought, expression, belief, faith and worship","Association and assembly","Property and contract","Movement, residence and profession"],"correct":0,"explain":"These five items."},{"q":"Which statement about liberty in the Preamble is correct?","options":["It is non-enforceable","It is absolute","It is not absolute but qualified","It is a licence to do what one likes"],"correct":2,"explain":"It is enjoyed within constitutional limits."},{"q":["Consider the following statements:","I. Liberty in the Preamble means licence to do what one likes.","II. Liberty is secured through Fundamental Rights enforceable in courts.","Which of the statements given above is/are correct?"],"options":["Both I and II","I only","II only","Neither I nor II"],"correct":2,"explain":"Liberty is qualified."},{"q":"The three dimensions of equality in the chapter are:","options":["Formal, substantive and procedural","Legal, moral and social","Social, cultural and religious","Civic, political and economic"],"correct":3,"explain":"Equality of status and opportunity."},{"q":"Which Articles ensure political equality?","options":["Articles 14 and 15","Articles 16 and 17","Articles 325 and 326","Articles 39 and 41"],"correct":2,"explain":"Electoral rolls and adult suffrage."},{"q":"Article 325 ensures that:","options":["Elections are held by the EC","Voting age is 18","No person is ineligible for inclusion in electoral rolls on grounds of religion, race, caste or sex","Elections are on adult suffrage"],"correct":2,"explain":"Article 326 provides adult suffrage."},{"q":"Economic equality is ensured by which DPSP?","options":["Article 40","Article 51","Article 44","Article 39"],"correct":3,"explain":"Adequate means of livelihood and equal pay for equal work."},{"q":["Consider the following pairs:","I. Article 14: equality before law","II. Article 15: no discrimination on grounds of religion, race, caste, sex or place of birth","III. Article 16: equality of opportunity in public employment","IV. Article 17: abolition of titles","How many of the above pairs are correctly matched?"],"options":["Only two","Only three","Only one","All four"],"correct":1,"explain":"Article 17 abolishes untouchability; Article 18 abolishes titles."},{"q":"Fraternity means:","options":["Economic parity","Absence of restraints","Equality before law","A sense of brotherhood"],"correct":3,"explain":"It promotes single citizenship."},{"q":"The Preamble's fraternity assures:","options":["Justice for all","Dignity of the individual and unity and integrity of the Nation","Equality of status","Sovereignty of Parliament"],"correct":1,"explain":"As stated in the Preamble."},{"q":"The word 'integrity' was added to the Preamble by:","options":["42nd Amendment, 1976","97th Amendment, 2011","86th Amendment, 2002","44th Amendment, 1978"],"correct":0,"explain":"Along with socialist and secular."},{"q":"Which Article describes India as a 'Union of States', making clear that states cannot secede?","options":["Article 3","Article 368","Article 1","Article 5"],"correct":2,"explain":"Related to unity and integrity."},{"q":"The duty to promote harmony and the spirit of common brotherhood is found in:","options":["Article 51A","Article 19","Article 39","Article 44"],"correct":0,"explain":"Fundamental Duties."},{"q":"Fraternity aims to overcome all EXCEPT:","options":["Regionalism","Secessionism","Communalism","Federalism"],"correct":3,"explain":"Federalism is a constitutional design, not a hindrance to integration."},{"q":["Consider the following statements:","I. 'Socialist', 'Secular' and 'Integrity' were added in 1976.","II. 'Fraternity' was added in 1976.","III. 'Democratic' was added in 1976.","Which of the statements given above is/are correct?"],"options":["II only","I and II only","I only","II and III only"],"correct":2,"explain":"Only the three words in I were added."},{"q":"How many key words does the chapter explain?","options":["Nine","Five","Eight","Seven"],"correct":0,"explain":"Sovereign, Socialist, Secular, Democratic, Republic, Justice, Liberty, Equality, Fraternity."}]}}});
+__registerContent("gs2/polity/laxmikanth/part1/ch5/keywords", {
+  notes: {
+    "ch5-keywords": {
+      era: "Laxmikanth Part I, Chapter 5",
+      significance: [
+        "Asked very frequently in Prelims",
+        "Core vocabulary for GS-2, essay and ethics answers",
+      ],
+      features: [
+        {
+          key: "1. Sovereign",
+          main: "India is neither a dependency nor a dominion of any nation\nNo authority above it; free in internal AND external affairs\nCan acquire foreign territory or cede territory",
+          note: "Commonwealth membership (1949) and UN membership (1945) do not limit sovereignty",
+        },
+        {
+          key: "Sovereignty: Timeline",
+          main: "Till 1947: British dependency\n15 Aug 1947 to 26 Jan 1950: Dominion\n26 Jan 1950: Sovereign Republic",
+          note: "Pakistan stayed a Dominion till 1956",
+        },
+        {
+          key: "2. Socialist",
+          main: "Added by 42nd Amendment (1976); earlier IMPLICIT in DPSPs\nCongress Avadi session (1955): 'socialistic pattern of society'\nDEMOCRATIC socialism = mixed economy, public and private sectors co-exist\nCOMMUNISTIC (state) socialism = nationalisation of all production, abolition of private property",
+          note: "LPG reforms of 1991 diluted the socialist character",
+        },
+        {
+          key: "Socialism: Court View",
+          main: "Aims to end poverty, ignorance, disease and inequality of opportunity\nBlend of Marxism and Gandhism, leaning heavily to GANDHIAN",
+          note: "G.B. Pant University (2000); D.S. Nakara (1982)",
+        },
+        {
+          key: "3. Secular",
+          main: "Added by 42nd Amendment (1976)\nSC (1974): words 'secular state' absent, but framers clearly intended it; hence Articles 25–28\nPOSITIVE secularism: all religions get same status and support",
+          note: "[Added] S.R. Bommai (1994): secularism is a basic feature",
+        },
+        {
+          key: "Types of States on Religion",
+          main: "ATHEISTIC: anti-religion\nTHEOCRATIC: has a state religion (e.g. Pakistan)\nSECULAR: neutral, no state religion (e.g. India, USA)",
+          note: "Gajendragadkar: the State is neither irreligious nor anti-religious",
+        },
+        {
+          key: "4. Democratic",
+          main: "Based on POPULAR sovereignty: supreme power with people\nDemos = people; Kratia = rule",
+          note: "",
+        },
+        {
+          key: "Direct vs Indirect Democracy",
+          main: "DIRECT (Switzerland): Referendum, Initiative, Recall, Plebiscite\nINDIRECT/Representative: Parliamentary or Presidential\nIndia: representative PARLIAMENTARY democracy",
+          note: "Mnemonic: 'RIRP'",
+        },
+        {
+          key: "Four Devices",
+          main: "REFERENDUM: proposed law put to voters\nINITIATIVE: people propose a bill\nRECALL: voters remove a representative before term ends\nPLEBISCITE: opinion on public issue, often territorial disputes",
+          note: "",
+        },
+        {
+          key: "Social and Economic Democracy",
+          main: "Preamble uses 'democratic' broadly: political, social, economic\nAmbedkar (25 Nov 1949): political democracy needs social democracy\nLiberty, equality, fraternity form a UNION OF TRINITY",
+          note: "Equality without liberty kills initiative; liberty without equality gives rule of the few",
+        },
+        {
+          key: "5. Republic",
+          main: "Head of State ELECTED, not hereditary\nPresident: indirectly elected for 5 years\nSovereignty in people; no privileged class; public offices open to all",
+          note: "Monarchy example: Britain; Republic example: USA",
+        },
+        {
+          key: "6. Justice",
+          main: "SOCIAL: no distinction on caste, colour, race, religion, sex; uplift of SCs, STs, OBCs, women\nECONOMIC: remove glaring inequality of wealth, income, property\nPOLITICAL: equal political rights, access to offices, voice",
+          note: "Social + Economic = DISTRIBUTIVE justice. Source: Russian Revolution (1917)",
+        },
+        {
+          key: "7. Liberty",
+          main: "Absence of restraints + opportunity to develop personality\nThought, expression, belief, faith, worship\nSecured through FRs; NOT a licence, not absolute",
+          note: "Liberty, equality, fraternity: French Revolution (1789–1799)",
+        },
+        {
+          key: "8. Equality",
+          main: "No special privileges; adequate opportunities for all\nCIVIC: Art 14, 15, 16, 17, 18\nPOLITICAL: Art 325, 326\nECONOMIC: Art 39 (livelihood, equal pay for equal work)",
+          note: "",
+        },
+        {
+          key: "9. Fraternity",
+          main: "Sense of brotherhood\nSingle citizenship; Art 51A duty of harmony\nAssures DIGNITY of individual and UNITY and INTEGRITY of Nation",
+          note: "'Integrity' added by 42nd Amendment",
+        },
+        {
+          key: "Dignity and Integrity",
+          main: "K.M. Munshi: dignity means material betterment AND sanctity of individual personality\nUnity and integrity: psychological and territorial integration\nArt 1: states cannot secede",
+          note: "Fights communalism, regionalism, casteism, linguism, secessionism",
+        },
+      ],
+      traps: [
+        {
+          label: "Sources of Ideals",
+          lines: [
+            "Justice: Russian Revolution",
+            "Liberty, Equality, Fraternity: French Revolution",
+            "Preamble idea: American Constitution first",
+          ],
+        },
+        {
+          label: "Easy to Confuse",
+          lines: [
+            "Recall removes a person",
+            "Referendum decides a law",
+            "Initiative starts a law",
+            "Plebiscite decides an issue",
+          ],
+        },
+        {
+          label: "Added in 1976",
+          lines: [
+            "Socialist, Secular, Integrity",
+            "NOT Democratic, Republic or Fraternity",
+          ],
+        },
+      ],
+      mainsAngle:
+        "The key words together describe both the form of the State and the society it seeks. Political democracy is to be completed by social and economic democracy, with liberty, equality and fraternity treated as inseparable.",
+      mainsTheme: "Preamble as a charter of social transformation",
+      recall: [
+        "Sovereign: no external authority",
+        "Democratic socialism: mixed economy",
+        "Positive secularism",
+        "Four devices: RIRP",
+        "Distributive = social + economic",
+        "Republic = elected head",
+        "Fraternity: dignity, unity, integrity",
+      ],
+    },
+  },
+  quizzes: {
+    "ch5-keywords": {
+      title: "Key Words in the Preamble",
+      questions: [
+        {
+          q: "The word 'sovereign' in the Preamble implies that India is:",
+          options: [
+            "Bound by external authority in foreign affairs",
+            "Neither a dependency nor a dominion of any other nation",
+            "A dependency of the British Crown",
+            "A dominion within the Commonwealth",
+          ],
+          correct: 1,
+          explain: "India is an independent State with no authority above it.",
+        },
+        {
+          q: "India ceased to be a British dominion on:",
+          options: [
+            "15 August 1947",
+            "22 January 1947",
+            "26 January 1950",
+            "26 November 1949",
+          ],
+          correct: 2,
+          explain: "It became a sovereign republic on 26 January 1950.",
+        },
+        {
+          q: "Between 15 August 1947 and 26 January 1950, India's status was that of:",
+          options: [
+            "A protectorate",
+            "A colony",
+            "A sovereign republic",
+            "A dominion in the British Commonwealth",
+          ],
+          correct: 3,
+          explain: "It was a dominion in this period.",
+        },
+        {
+          q: "Pakistan continued to be a British Dominion until:",
+          options: ["1956", "1962", "1950", "1947"],
+          correct: 0,
+          explain: "As given in the chapter's footnote.",
+        },
+        {
+          q: [
+            "Consider the following statements:",
+            "I. India's membership of the Commonwealth limits its sovereignty.",
+            "II. India's membership of the UNO limits its sovereignty.",
+            "Which of the statements given above is/are correct?",
+          ],
+          options: ["Both I and II", "Neither I nor II", "I only", "II only"],
+          correct: 1,
+          explain: "Neither membership limits sovereignty.",
+        },
+        {
+          q: "India became a member of the United Nations in:",
+          options: ["1945", "1949", "1947", "1950"],
+          correct: 0,
+          explain: "India was a founding member in 1945.",
+        },
+        {
+          q: "Being sovereign, India can:",
+          options: [
+            "Neither acquire nor cede territory",
+            "Only acquire territory",
+            "Never cede any territory",
+            "Acquire foreign territory or cede its territory to a foreign state",
+          ],
+          correct: 3,
+          explain: "This is an attribute of sovereignty.",
+        },
+        {
+          q: "Who asked, 'Does a nation lose its independence by an alliance with another country?' while explaining Commonwealth membership?",
+          options: [
+            "Rajendra Prasad",
+            "B.R. Ambedkar",
+            "Jawaharlal Nehru",
+            "Sardar Patel",
+          ],
+          correct: 2,
+          explain: "Nehru's 1949 statement.",
+        },
+        {
+          q: [
+            "Assertion (A): Commonwealth membership does not affect India's sovereignty.",
+            "Reason (R): The declaration of continued membership is an extra-constitutional declaration.",
+            "Which one of the following is correct?",
+          ],
+          options: [
+            "A is true, but R is false",
+            "Both A and R are true, and R is the correct explanation of A",
+            "A is false, but R is true",
+            "Both A and R are true, but R is not the correct explanation of A",
+          ],
+          correct: 1,
+          explain:
+            "The declaration lies outside the Constitution and does not affect sovereignty.",
+        },
+        {
+          q: "The term 'socialist' was added to the Preamble by the:",
+          options: [
+            "42nd Amendment Act, 1976",
+            "1st Amendment Act, 1951",
+            "44th Amendment Act, 1978",
+            "86th Amendment Act, 2002",
+          ],
+          correct: 0,
+          explain: "Added in 1976.",
+        },
+        {
+          q: "Before 1976, the socialist content of the Constitution was found in:",
+          options: [
+            "Fundamental Duties",
+            "Certain Directive Principles of State Policy",
+            "The Ninth Schedule",
+            "Fundamental Rights",
+          ],
+          correct: 1,
+          explain: "It was implicit in some DPSPs.",
+        },
+        {
+          q: "The Congress adopted the 'socialistic pattern of society' resolution at its:",
+          options: [
+            "Lahore session, 1929",
+            "Avadi session, 1955",
+            "Karachi session, 1931",
+            "Bombay session, 1934",
+          ],
+          correct: 1,
+          explain: "Avadi (1955).",
+        },
+        {
+          q: "The Indian brand of socialism is best described as:",
+          options: [
+            "Democratic socialism",
+            "Guild socialism",
+            "State socialism",
+            "Communistic socialism",
+          ],
+          correct: 0,
+          explain: "Not communistic or state socialism.",
+        },
+        {
+          q: "Democratic socialism holds faith in:",
+          options: [
+            "Nationalisation of all means of production",
+            "A stateless society",
+            "A mixed economy where public and private sectors co-exist",
+            "Abolition of private property",
+          ],
+          correct: 2,
+          explain: "Mixed economy.",
+        },
+        {
+          q: "'Communistic socialism' is also known as:",
+          options: [
+            "Fabian socialism",
+            "Gandhian socialism",
+            "State socialism",
+            "Democratic socialism",
+          ],
+          correct: 2,
+          explain:
+            "It involves nationalisation of all production and distribution.",
+        },
+        {
+          q: "Indian socialism is described as a blend of:",
+          options: [
+            "Marxism and Gandhism, leaning heavily towards Gandhian socialism",
+            "Marxism and Leninism, leaning towards Marxism",
+            "Gandhism and capitalism",
+            "Fabianism and Marxism",
+          ],
+          correct: 0,
+          explain: "As stated in the chapter.",
+        },
+        {
+          q: "In which case did the Supreme Court describe Indian socialism as a blend of Marxism and Gandhism?",
+          options: [
+            "S.R. Bommai (1994)",
+            "Minerva Mills (1980)",
+            "Berubari Union (1960)",
+            "D.S. Nakara v. Union of India (1982)",
+          ],
+          correct: 3,
+          explain: "Nakara (1982).",
+        },
+        {
+          q: "'Democratic socialism aims to end poverty, ignorance, disease and inequality of opportunity' was said in:",
+          options: [
+            "Kesavananda Bharati (1973)",
+            "G.B. Pant University v. State of UP (2000)",
+            "Golaknath (1967)",
+            "LIC of India (1995)",
+          ],
+          correct: 1,
+          explain: "Pant University case.",
+        },
+        {
+          q: "Which development diluted the socialist credentials of the Indian State?",
+          options: [
+            "Bank nationalisation, 1969",
+            "Avadi resolution, 1955",
+            "New Economic Policy, 1991",
+            "Industrial Policy Resolution, 1956",
+          ],
+          correct: 2,
+          explain: "Liberalisation, privatisation and globalisation.",
+        },
+        {
+          q: [
+            "Consider the following statements:",
+            "I. Indian socialism involves nationalisation of all means of production.",
+            "II. Indira Gandhi said that just nationalisation is not India's type of socialism.",
+            "Which of the statements given above is/are correct?",
+          ],
+          options: ["I only", "Both I and II", "II only", "Neither I nor II"],
+          correct: 2,
+          explain: "India has its own brand of socialism.",
+        },
+        {
+          q: "[Added] In Balram Singh v. Union of India (2024), the Supreme Court said 'socialist' in the Preamble reflects:",
+          options: [
+            "A commitment to a welfare state, not a specific economic policy",
+            "A bar on private enterprise",
+            "State ownership of all land",
+            "A mandate for nationalisation",
+          ],
+          correct: 0,
+          explain: "The word does not prescribe an economic policy.",
+        },
+        {
+          q: "The term 'secular' was added to the Preamble by the:",
+          options: [
+            "44th Amendment Act, 1978",
+            "42nd Amendment Act, 1976",
+            "73rd Amendment Act, 1992",
+            "61st Amendment Act, 1988",
+          ],
+          correct: 1,
+          explain: "Added in 1976.",
+        },
+        {
+          q: "Articles 25 to 28 guarantee:",
+          options: [
+            "Cultural and educational rights",
+            "Right to constitutional remedies",
+            "Freedom of religion",
+            "Equality before law",
+          ],
+          correct: 2,
+          explain: "They embody the secular character.",
+        },
+        {
+          q: "The Supreme Court said in 1974 that although 'secular state' was not expressly mentioned, framers wanted to establish such a state. This was in:",
+          options: [
+            "Minerva Mills",
+            "St. Xavier's College v. State of Gujarat",
+            "Kesavananda Bharati",
+            "Berubari Union",
+          ],
+          correct: 1,
+          explain: "St. Xavier's College v. State of Gujarat (1974).",
+        },
+        {
+          q: "The Indian Constitution embodies which concept of secularism?",
+          options: [
+            "Atheistic",
+            "Negative: complete separation of religion and state",
+            "Positive: equal status and support for all religions",
+            "Theocratic",
+          ],
+          correct: 2,
+          explain: "Indian secularism is positive.",
+        },
+        {
+          q: "The Western concept of secularism is characterised by:",
+          options: [
+            "Equal protection to all religions",
+            "State hostility to religion",
+            "A state religion",
+            "Complete separation of church and state",
+          ],
+          correct: 3,
+          explain: "Hence considered inapplicable to India.",
+        },
+        {
+          q: [
+            "Consider the following pairs:",
+            "I. Atheistic State: anti-religion",
+            "II. Theocratic State: declares one religion as state religion",
+            "III. Secular State: neutral in religion",
+            "How many of the above pairs are correctly matched?",
+          ],
+          options: ["Only two", "All three", "None", "Only one"],
+          correct: 1,
+          explain: "All three are correctly matched.",
+        },
+        {
+          q: "Which of these is given as an example of a secular state in the chapter?",
+          options: ["Sri Lanka", "Britain", "Pakistan", "USA and India"],
+          correct: 3,
+          explain: "The chapter cites USA and India.",
+        },
+        {
+          q: "'The State does not owe loyalty to any particular religion as such: it is not irreligious or anti-religious' was said by:",
+          options: [
+            "N.A. Palkhivala",
+            "M. Hidayatullah",
+            "H.R. Gokhale",
+            "P.B. Gajendragadkar",
+          ],
+          correct: 3,
+          explain: "Gajendragadkar, a former CJI.",
+        },
+        {
+          q: "H.R. Gokhale, who defined secularism in the chapter, was the then:",
+          options: [
+            "Speaker of Lok Sabha",
+            "Union Law Minister",
+            "Chief Justice of India",
+            "Union Home Minister",
+          ],
+          correct: 1,
+          explain: "As stated in the footnote.",
+        },
+        {
+          q: "[Added] Secularism was held to be a basic feature of the Constitution in:",
+          options: [
+            "A.K. Gopalan (1950)",
+            "S.R. Bommai v. Union of India (1994)",
+            "Golaknath (1967)",
+            "Berubari Union (1960)",
+          ],
+          correct: 1,
+          explain: "Bommai (1994).",
+        },
+        {
+          q: "The word 'democracy' is derived from the Greek words:",
+          options: [
+            "Demos and Kratia",
+            "Demos and Polis",
+            "Polis and Kratia",
+            "Kratos and Ethos",
+          ],
+          correct: 0,
+          explain: "Demos = people; Kratia = rule.",
+        },
+        {
+          q: "A democratic polity, as stipulated in the Preamble, is based on:",
+          options: [
+            "Judicial supremacy",
+            "Parliamentary sovereignty",
+            "Federal supremacy",
+            "Popular sovereignty",
+          ],
+          correct: 3,
+          explain: "Supreme power rests with the people.",
+        },
+        {
+          q: "Which of the following is NOT a device of direct democracy?",
+          options: ["Recall", "Impeachment", "Initiative", "Referendum"],
+          correct: 1,
+          explain:
+            "The four devices are referendum, initiative, recall and plebiscite.",
+        },
+        {
+          q: "A procedure whereby a proposed law is referred to the electorate for direct vote is:",
+          options: ["Initiative", "Plebiscite", "Recall", "Referendum"],
+          correct: 3,
+          explain: "Referendum.",
+        },
+        {
+          q: "A method by which people can propose a bill to the legislature for enactment is:",
+          options: ["Initiative", "Referendum", "Plebiscite", "Recall"],
+          correct: 0,
+          explain: "Initiative.",
+        },
+        {
+          q: "A method by which voters can remove a representative before his term expires is:",
+          options: ["Initiative", "Referendum", "Plebiscite", "Recall"],
+          correct: 3,
+          explain: "Recall.",
+        },
+        {
+          q: "A plebiscite is generally used to:",
+          options: [
+            "Amend the Constitution",
+            "Remove judges",
+            "Solve territorial disputes",
+            "Elect the President",
+          ],
+          correct: 2,
+          explain: "It obtains opinion on an issue of public importance.",
+        },
+        {
+          q: "Direct democracy is exemplified in the chapter by:",
+          options: ["Switzerland", "Britain", "USA", "India"],
+          correct: 0,
+          explain: "Switzerland.",
+        },
+        {
+          q: "Indirect or representative democracy is of which two kinds?",
+          options: [
+            "Federal and unitary",
+            "Monarchical and republican",
+            "Direct and indirect",
+            "Parliamentary and presidential",
+          ],
+          correct: 3,
+          explain: "As stated in the chapter.",
+        },
+        {
+          q: [
+            "Consider the following pairs:",
+            "I. Referendum: proposed law put to voters",
+            "II. Initiative: people propose a bill",
+            "III. Recall: voters remove a representative",
+            "IV. Plebiscite: method of electing the President",
+            "How many of the above pairs are correctly matched?",
+          ],
+          options: ["Only one", "Only three", "Only two", "All four"],
+          correct: 1,
+          explain:
+            "IV is wrong; plebiscite is a method of obtaining opinion on public issues.",
+        },
+        {
+          q: "Who stressed that political democracy cannot last unless there is social democracy at its base?",
+          options: [
+            "Mahatma Gandhi",
+            "B.R. Ambedkar",
+            "Jawaharlal Nehru",
+            "Sardar Patel",
+          ],
+          correct: 1,
+          explain: "His concluding speech, 25 November 1949.",
+        },
+        {
+          q: "According to Ambedkar, social democracy means a way of life that recognises:",
+          options: [
+            "Rule of law",
+            "Federalism",
+            "Liberty, equality and fraternity",
+            "Secularism",
+          ],
+          correct: 2,
+          explain: "Ambedkar's definition.",
+        },
+        {
+          q: "The term 'democratic' in the Preamble is used in the sense of:",
+          options: [
+            "Political democracy only",
+            "Economic democracy only",
+            "Electoral democracy only",
+            "Political, social and economic democracy",
+          ],
+          correct: 3,
+          explain: "A broader sense.",
+        },
+        {
+          q: [
+            "Consider the following statements:",
+            "I. Liberty, equality and fraternity are separate items in a trinity.",
+            "II. They form a union of trinity.",
+            "Which of the statements given above is/are correct?",
+          ],
+          options: ["II only", "Both I and II", "Neither I nor II", "I only"],
+          correct: 0,
+          explain: "Divorcing one defeats the purpose of democracy.",
+        },
+        {
+          q: [
+            "Assertion (A): India has a representative parliamentary democracy.",
+            "Reason (R): The executive is responsible to the legislature for its policies and actions.",
+            "Which one of the following is correct?",
+          ],
+          options: [
+            "Both A and R are true, and R is the correct explanation of A",
+            "A is true, but R is false",
+            "Both A and R are true, but R is not the correct explanation of A",
+            "A is false, but R is true",
+          ],
+          correct: 0,
+          explain: "This is the feature of parliamentary democracy.",
+        },
+        {
+          q: "In a republic, the head of the State is:",
+          options: [
+            "Elected directly or indirectly for a fixed period",
+            "Appointed by the army",
+            "Nominated by the monarch",
+            "Hereditary",
+          ],
+          correct: 0,
+          explain: "As distinct from a monarchy.",
+        },
+        {
+          q: "India's President is elected:",
+          options: [
+            "Indirectly for five years",
+            "Directly for four years",
+            "Directly for five years",
+            "Indirectly for six years",
+          ],
+          correct: 0,
+          explain: "Fixed period of five years.",
+        },
+        {
+          q: "Which country is given as an example of a monarchy in the chapter?",
+          options: ["India", "Switzerland", "USA", "Britain"],
+          correct: 3,
+          explain: "Hereditary head of State.",
+        },
+        {
+          q: [
+            "Consider the following statements:",
+            "I. Political sovereignty in a republic vests in the people.",
+            "II. There is no privileged class in a republic.",
+            "III. All public offices are open to every citizen.",
+            "Which of the statements given above is/are correct?",
+          ],
+          options: [
+            "I and II only",
+            "I, II and III",
+            "I and III only",
+            "II and III only",
+          ],
+          correct: 1,
+          explain: "All three are implications of 'republic'.",
+        },
+        {
+          q: "The term 'justice' in the Preamble embraces:",
+          options: [
+            "Procedural and substantive justice",
+            "Social, economic and political justice",
+            "Civil and criminal justice",
+            "Legal, moral and social justice",
+          ],
+          correct: 1,
+          explain: "Three distinct forms.",
+        },
+        {
+          q: "The combination of social and economic justice is known as:",
+          options: [
+            "Procedural justice",
+            "Corrective justice",
+            "Distributive justice",
+            "Retributive justice",
+          ],
+          correct: 2,
+          explain: "As stated in the chapter.",
+        },
+        {
+          q: "The ideal of justice (social, economic, political) has been taken from:",
+          options: [
+            "Irish struggle",
+            "French Revolution",
+            "American Revolution",
+            "Russian Revolution, 1917",
+          ],
+          correct: 3,
+          explain: "Russian Revolution.",
+        },
+        {
+          q: "The ideals of liberty, equality and fraternity have been taken from:",
+          options: [
+            "French Revolution (1789–1799)",
+            "Glorious Revolution",
+            "Russian Revolution (1917)",
+            "American Revolution",
+          ],
+          correct: 0,
+          explain: "French Revolution.",
+        },
+        {
+          q: "Social justice denotes:",
+          options: [
+            "Elimination of inequalities in wealth",
+            "Equal treatment without social distinction, and improvement of backward classes and women",
+            "Equal political rights",
+            "Free market competition",
+          ],
+          correct: 1,
+          explain: "Absence of privilege.",
+        },
+        {
+          q: "Economic justice involves:",
+          options: [
+            "Equal political voice",
+            "Freedom of worship",
+            "Absence of caste distinction",
+            "Eliminating glaring inequalities in wealth, income and property",
+          ],
+          correct: 3,
+          explain: "Non-discrimination on economic factors.",
+        },
+        {
+          q: "Political justice implies that all citizens have:",
+          options: [
+            "Equal caste status",
+            "Equal wealth",
+            "Equal political rights, equal access to political offices and equal voice",
+            "Equal land",
+          ],
+          correct: 2,
+          explain: "As stated in the chapter.",
+        },
+        {
+          q: [
+            "Consider the following pairs:",
+            "I. Social justice: no social distinction based on caste, colour, race, religion or sex",
+            "II. Economic justice: elimination of glaring inequalities in wealth and income",
+            "III. Political justice: abolition of private property",
+            "How many of the above pairs are correctly matched?",
+          ],
+          options: ["Only two", "All three", "None", "Only one"],
+          correct: 0,
+          explain: "III is wrong.",
+        },
+        {
+          q: "Liberty in the Preamble covers:",
+          options: [
+            "Thought, expression, belief, faith and worship",
+            "Association and assembly",
+            "Property and contract",
+            "Movement, residence and profession",
+          ],
+          correct: 0,
+          explain: "These five items.",
+        },
+        {
+          q: "Which statement about liberty in the Preamble is correct?",
+          options: [
+            "It is non-enforceable",
+            "It is absolute",
+            "It is not absolute but qualified",
+            "It is a licence to do what one likes",
+          ],
+          correct: 2,
+          explain: "It is enjoyed within constitutional limits.",
+        },
+        {
+          q: [
+            "Consider the following statements:",
+            "I. Liberty in the Preamble means licence to do what one likes.",
+            "II. Liberty is secured through Fundamental Rights enforceable in courts.",
+            "Which of the statements given above is/are correct?",
+          ],
+          options: ["Both I and II", "I only", "II only", "Neither I nor II"],
+          correct: 2,
+          explain: "Liberty is qualified.",
+        },
+        {
+          q: "The three dimensions of equality in the chapter are:",
+          options: [
+            "Formal, substantive and procedural",
+            "Legal, moral and social",
+            "Social, cultural and religious",
+            "Civic, political and economic",
+          ],
+          correct: 3,
+          explain: "Equality of status and opportunity.",
+        },
+        {
+          q: "Which Articles ensure political equality?",
+          options: [
+            "Articles 14 and 15",
+            "Articles 16 and 17",
+            "Articles 325 and 326",
+            "Articles 39 and 41",
+          ],
+          correct: 2,
+          explain: "Electoral rolls and adult suffrage.",
+        },
+        {
+          q: "Article 325 ensures that:",
+          options: [
+            "Elections are held by the EC",
+            "Voting age is 18",
+            "No person is ineligible for inclusion in electoral rolls on grounds of religion, race, caste or sex",
+            "Elections are on adult suffrage",
+          ],
+          correct: 2,
+          explain: "Article 326 provides adult suffrage.",
+        },
+        {
+          q: "Economic equality is ensured by which DPSP?",
+          options: ["Article 40", "Article 51", "Article 44", "Article 39"],
+          correct: 3,
+          explain: "Adequate means of livelihood and equal pay for equal work.",
+        },
+        {
+          q: [
+            "Consider the following pairs:",
+            "I. Article 14: equality before law",
+            "II. Article 15: no discrimination on grounds of religion, race, caste, sex or place of birth",
+            "III. Article 16: equality of opportunity in public employment",
+            "IV. Article 17: abolition of titles",
+            "How many of the above pairs are correctly matched?",
+          ],
+          options: ["Only two", "Only three", "Only one", "All four"],
+          correct: 1,
+          explain:
+            "Article 17 abolishes untouchability; Article 18 abolishes titles.",
+        },
+        {
+          q: "Fraternity means:",
+          options: [
+            "Economic parity",
+            "Absence of restraints",
+            "Equality before law",
+            "A sense of brotherhood",
+          ],
+          correct: 3,
+          explain: "It promotes single citizenship.",
+        },
+        {
+          q: "The Preamble's fraternity assures:",
+          options: [
+            "Justice for all",
+            "Dignity of the individual and unity and integrity of the Nation",
+            "Equality of status",
+            "Sovereignty of Parliament",
+          ],
+          correct: 1,
+          explain: "As stated in the Preamble.",
+        },
+        {
+          q: "The word 'integrity' was added to the Preamble by:",
+          options: [
+            "42nd Amendment, 1976",
+            "97th Amendment, 2011",
+            "86th Amendment, 2002",
+            "44th Amendment, 1978",
+          ],
+          correct: 0,
+          explain: "Along with socialist and secular.",
+        },
+        {
+          q: "Which Article describes India as a 'Union of States', making clear that states cannot secede?",
+          options: ["Article 3", "Article 368", "Article 1", "Article 5"],
+          correct: 2,
+          explain: "Related to unity and integrity.",
+        },
+        {
+          q: "The duty to promote harmony and the spirit of common brotherhood is found in:",
+          options: ["Article 51A", "Article 19", "Article 39", "Article 44"],
+          correct: 0,
+          explain: "Fundamental Duties.",
+        },
+        {
+          q: "Fraternity aims to overcome all EXCEPT:",
+          options: ["Regionalism", "Secessionism", "Communalism", "Federalism"],
+          correct: 3,
+          explain:
+            "Federalism is a constitutional design, not a hindrance to integration.",
+        },
+        {
+          q: [
+            "Consider the following statements:",
+            "I. 'Socialist', 'Secular' and 'Integrity' were added in 1976.",
+            "II. 'Fraternity' was added in 1976.",
+            "III. 'Democratic' was added in 1976.",
+            "Which of the statements given above is/are correct?",
+          ],
+          options: ["II only", "I and II only", "I only", "II and III only"],
+          correct: 2,
+          explain: "Only the three words in I were added.",
+        },
+        {
+          q: "How many key words does the chapter explain?",
+          options: ["Nine", "Five", "Eight", "Seven"],
+          correct: 0,
+          explain:
+            "Sovereign, Socialist, Secular, Democratic, Republic, Justice, Liberty, Equality, Fraternity.",
+        },
+      ],
+    },
+  },
+});

@@ -45,10 +45,16 @@ const DATA_ch5_significance = {
     traps: [
       {
         label: "Match Carefully",
-        lines: ["Horoscope: Munshi", "Key-note: Barker", "Identity card: Palkhivala", "Soul and jewel: Bhargava"],
+        lines: [
+          "Horoscope: Munshi",
+          "Key-note: Barker",
+          "Identity card: Palkhivala",
+          "Soul and jewel: Bhargava",
+        ],
       },
     ],
-    mainsAngle: "The Preamble works as an interpretive guide and a moral compass, linking constitutional provisions to the aspirations of the freedom struggle.",
+    mainsAngle:
+      "The Preamble works as an interpretive guide and a moral compass, linking constitutional provisions to the aspirations of the freedom struggle.",
     mainsTheme: "Soul and key of the Constitution",
     recall: [
       "Alladi: dreamt so long",

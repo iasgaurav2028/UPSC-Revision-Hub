@@ -132,7 +132,10 @@ function mergeData(a, b) {
     (x) => x.id,
   ).slice(0, 20);
   out["upsc-revision-history"] = byTs(
-    [].concat(a["upsc-revision-history"] || [], b["upsc-revision-history"] || []),
+    [].concat(
+      a["upsc-revision-history"] || [],
+      b["upsc-revision-history"] || [],
+    ),
     (x) => x.id + "|" + x.ts + "|" + x.action,
   ).slice(0, 2000);
   const dt = {};
@@ -206,7 +209,12 @@ async function fetchRemote(cfg) {
 }
 
 function buildPayload(updatedAt) {
-  return { app: "upsc-revision-hub", version: 1, updatedAt, data: readLocalData() };
+  return {
+    app: "upsc-revision-hub",
+    version: 1,
+    updatedAt,
+    data: readLocalData(),
+  };
 }
 
 async function pushRemote(cfg, updatedAt) {
@@ -305,7 +313,11 @@ async function connectSync(token, gistIdInput) {
         "/gists",
         {
           method: "POST",
-          body: JSON.stringify({ description: SYNC_DESC, public: false, files }),
+          body: JSON.stringify({
+            description: SYNC_DESC,
+            public: false,
+            files,
+          }),
         },
         token,
       );
@@ -341,7 +353,8 @@ function exportBackup() {
   });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "upsc-progress-" + new Date().toISOString().slice(0, 10) + ".json";
+  a.download =
+    "upsc-progress-" + new Date().toISOString().slice(0, 10) + ".json";
   document.body.appendChild(a);
   a.click();
   a.remove();
@@ -375,7 +388,9 @@ async function cacheAllForOffline() {
   const note = document.getElementById("offlineNote");
   const say = (t) => note && (note.textContent = t);
   if (!("serviceWorker" in navigator) || !navigator.serviceWorker.controller) {
-    say("Offline mode switches on after the next page reload — reload once, then try again.");
+    say(
+      "Offline mode switches on after the next page reload — reload once, then try again.",
+    );
     return;
   }
   const chunks = new Set();
@@ -411,8 +426,14 @@ async function cacheAllForOffline() {
   }
   say(
     failed
-      ? "Saved " + (urls.length - failed) + " of " + urls.length + " — check your connection and retry."
-      : "✓ All " + urls.length + " note files saved — the site now works offline.",
+      ? "Saved " +
+          (urls.length - failed) +
+          " of " +
+          urls.length +
+          " — check your connection and retry."
+      : "✓ All " +
+          urls.length +
+          " note files saved — the site now works offline.",
   );
 }
 
@@ -466,7 +487,8 @@ function renderSyncPanel(container) {
     </div>
   </div>`;
   const $ = (id) => document.getElementById(id);
-  if ($("syncNowBtn")) $("syncNowBtn").onclick = () => syncNow({ manual: true });
+  if ($("syncNowBtn"))
+    $("syncNowBtn").onclick = () => syncNow({ manual: true });
   if ($("syncDiscBtn")) $("syncDiscBtn").onclick = disconnectSync;
   if ($("syncConnBtn"))
     $("syncConnBtn").onclick = () =>
@@ -486,7 +508,8 @@ function renderSyncPanel(container) {
 function initSync() {
   try {
     // Ask the browser not to evict our storage under pressure.
-    if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+    if (navigator.storage && navigator.storage.persist)
+      navigator.storage.persist();
   } catch (e) {}
   const dot = document.getElementById("syncDot");
   if (dot) {

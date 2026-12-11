@@ -369,7 +369,8 @@ function searchFilterPass(item) {
   if (searchFilter === "todo") return !completed[item.id];
   if (searchFilter === "done") return !!completed[item.id];
   if (searchFilter === "quiz") return item.hasQuiz;
-  if (searchFilter === "due") return srsDueItems().some((d) => d.id === item.id);
+  if (searchFilter === "due")
+    return srsDueItems().some((d) => d.id === item.id);
   return true;
 }
 
