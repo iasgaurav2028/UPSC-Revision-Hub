@@ -1,0 +1,48 @@
+name: Validate & build
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "js/data/**"
+      - "js/engine/**"
+      - "css/**"
+      - "build-bundle.js"
+      - "scan-data.js"
+      - "validate.js"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate data
+        run: node validate.js
+
+      - name: Build bundle + content
+        run: node build-bundle.js
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Generated files already up to date."
+          else
+            git commit -m "Auto-build bundle & content [skip ci]"
+            git push
+          fi
