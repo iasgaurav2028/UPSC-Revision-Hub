@@ -70,6 +70,7 @@ const contentDir = path.join(root, "js", "content");
 const ENGINE_FILES = [
   "js/engine/core.js",
   "js/engine/loader.js",
+  "js/engine/sync.js",
   "js/engine/tree.js",
   "js/engine/notes.js",
   "js/engine/practice.js",

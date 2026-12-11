@@ -89,6 +89,7 @@ const SIDEBAR_VIEWS = [
   { id: "history", label: "History", icon: "📋" },
   { id: "tracker", label: "Tracker", icon: "📅" },
   { id: "timeline", label: "Timeline", icon: "📈" },
+  { id: "sync", label: "Sync", icon: "☁" },
 ];
 
 function renderSidebarNav() {
@@ -131,6 +132,10 @@ function switchSidebarView() {
   }
   if (sidebarView === "tracker") {
     renderTrackerView(container);
+    return;
+  }
+  if (sidebarView === "sync") {
+    renderSyncPanel(container);
     return;
   }
   if (sidebarView === "timeline") {

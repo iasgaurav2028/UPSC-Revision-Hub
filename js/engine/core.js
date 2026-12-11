@@ -91,21 +91,25 @@ function saveCompleted() {
   try {
     localStorage.setItem("upsc-completed", JSON.stringify(completed));
   } catch (err) {}
+  scheduleSync();
 }
 function saveBookmarked() {
   try {
     localStorage.setItem("upsc-bookmarked", JSON.stringify(bookmarked));
   } catch (err) {}
+  scheduleSync();
 }
 function saveFavourited() {
   try {
     localStorage.setItem("upsc-favourited", JSON.stringify(favourited));
   } catch (err) {}
+  scheduleSync();
 }
 function saveRecents() {
   try {
     localStorage.setItem("upsc-recents", JSON.stringify(recents));
   } catch (err) {}
+  scheduleSync();
 }
 function saveRevisionHistory() {
   try {
@@ -114,16 +118,19 @@ function saveRevisionHistory() {
       JSON.stringify(revisionHistory),
     );
   } catch (err) {}
+  scheduleSync();
 }
 function saveDailyTracker() {
   try {
     localStorage.setItem("upsc-daily-tracker", JSON.stringify(dailyTracker));
   } catch (err) {}
+  scheduleSync();
 }
 function saveQuizResults() {
   try {
     localStorage.setItem("upsc-quiz-results", JSON.stringify(quizResults));
   } catch (err) {}
+  scheduleSync();
 }
 
 // Record a completed quiz attempt (keeps best score + attempt count).

@@ -229,3 +229,6 @@ renderNotes();
 // Seed the initial history entry (the dashboard) so the first Back press
 // returns here rather than immediately leaving the site.
 history.replaceState(currentViewState(), "");
+
+// Pull/push progress to the cloud so every browser shows the same data.
+initSync();
