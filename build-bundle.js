@@ -31,13 +31,19 @@
  *   node build-bundle.js
  *
  * HOW TO ADD NEW CONTENT (no changes needed here):
+ *   FOLDER LAYOUT (convention): inside each chapter / topic folder,
+ *   notes go in  <folder>/data/  and quizzes in  <folder>/quizzes/.
+ *   The scanner is recursive and order is computed from the DATA_* /
+ *   QUIZ_* names, so the folders are purely for organisation (see
+ *   reorganize-data.js, which applied this layout once).
  *   DATA files:
- *     1. Create your new file anywhere under js/data/, declaring
+ *     1. Create your new file in <folder>/data/, declaring
  *        const DATA_x = { id, title, ..., children: [...] } (with an
  *        inline `notes: {...}` on leaf topics as usual).
  *     2. Add DATA_x into its parent's `children: [...]` array.
  *   QUIZ files:
- *     1. Create quiz-<topicid>.js declaring const QUIZ_x = {...}.
+ *     1. Create <folder>/quizzes/quiz-<topicid>.js declaring
+ *        const QUIZ_x = {...}.
  *     2. Add one line to js/data/quiz-assembly.js:  "<id>": QUIZ_x,
  *
  *   Then run: node build-bundle.js  — the split into skeleton +
@@ -96,9 +102,18 @@ const SKELETON_FIELDS = [
 // file that declares it).
 const FALLBACK_CHUNK = "misc";
 
-/** "data/gs2/.../file.js"  ->  "gs2/.../file"  (the chunk id / mirror path). */
+/**
+ * "data/gs2/.../ch2/data/file.js"  ->  "gs2/.../ch2/file"
+ * (the chunk id / mirror path). A per-folder "data/" or "quizzes/"
+ * sub-folder is only for organising the source; it is dropped here so
+ * the generated js/content/ URLs stay short and stable no matter how
+ * the source folders are arranged.
+ */
 function relPathToChunk(relPath) {
-  return relPath.replace(/^data\//, "").replace(/\.js$/, "");
+  return relPath
+    .replace(/^data\//, "")
+    .replace(/\.js$/, "")
+    .replace(/\/(?:data|quizzes)\/([^/]+)$/, "/$1");
 }
 
 /**
