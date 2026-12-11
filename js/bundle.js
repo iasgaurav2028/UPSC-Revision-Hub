@@ -6,1307 +6,7 @@
 // source under js/data/ or js/engine/, then re-run: node build-bundle.js
 // ═══════════════════════════════════════════════════════════
 
-const TREE_DATA = [
-  {
-    id: "syllabus",
-    title: "UPSC Syllabus",
-    subtitle: "Overview & Structure",
-    icon: "📋",
-    isLeaf: true,
-  },
-  {
-    id: "gs1",
-    title: "GS-1",
-    subtitle: "History, Geography, Society, Culture",
-    icon: "🏛",
-    children: [
-      {
-        id: "gs1-history",
-        title: "History",
-        icon: "📜",
-        children: [
-          { id: "gs1-history-ancient", title: "Ancient History", icon: "🏺" },
-          { id: "gs1-history-medieval", title: "Medieval History", icon: "🕌" },
-          { id: "gs1-history-modern", title: "Modern History", icon: "🇮🇳" },
-        ],
-      },
-      {
-        id: "gs1-geography",
-        title: "Geography",
-        icon: "🌍",
-        children: [
-          {
-            id: "gs1-geography-ncert",
-            title: "NCERT",
-            icon: "📗",
-            children: [
-              {
-                id: "gs1-geo-class6",
-                title: "Class 6",
-                icon: "📘",
-                children: [
-                  {
-                    id: "geo6-ch1",
-                    title: "The Earth in the Solar System",
-                    subtitle: "NCERT Class 6, Chapter 1",
-                    icon: "🌍",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch1/ch1",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo6-ch2",
-                    title: "Globe: Latitudes and Longitudes",
-                    subtitle: "NCERT Class 6, Chapter 2",
-                    icon: "🌐",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch2/ch2",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo6-ch3",
-                    title: "Motions of the Earth",
-                    subtitle: "NCERT Class 6, Chapter 3",
-                    icon: "🌍",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch3/ch3",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo6-ch4",
-                    title: "Maps",
-                    subtitle: "NCERT Class 6, Chapter 4",
-                    icon: "🗺",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch4/ch4",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo6-ch5",
-                    title: "Major Domains of the Earth",
-                    subtitle: "NCERT Class 6, Chapter 5",
-                    icon: "🌏",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch5/ch5",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo6-ch6",
-                    title: "Our Country – India",
-                    subtitle: "NCERT Class 6, Chapter 6",
-                    icon: "🇮🇳",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch6/ch6",
-                    hasQuiz: true,
-                  },
-                ],
-              },
-              {
-                id: "gs1-geo-class7",
-                title: "Class 7",
-                icon: "📘",
-                children: [
-                  {
-                    id: "geo7-ch1",
-                    title: "Environment",
-                    subtitle: "NCERT Class 7, Chapter 1",
-                    icon: "🌿",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch1/ch1",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo7-ch2",
-                    title: "Inside Our Earth",
-                    subtitle: "NCERT Class 7, Chapter 2",
-                    icon: "🌋",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch2/ch2",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo7-ch3",
-                    title: "Our Changing Earth",
-                    subtitle: "NCERT Class 7, Chapter 3",
-                    icon: "🌊",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch3/ch3",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo7-ch4",
-                    title: "Air",
-                    subtitle: "NCERT Class 7, Chapter 4",
-                    icon: "💨",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch4/ch4",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo7-ch5",
-                    title: "Water",
-                    subtitle: "NCERT Class 7, Chapter 5",
-                    icon: "🌊",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch5/ch5",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo7-ch6",
-                    title:
-                      "Human Environment Interactions: The Tropical and Subtropical Region",
-                    subtitle: "NCERT Class 7, Chapter 6",
-                    icon: "🌴",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch6/ch6",
-                    hasQuiz: true,
-                  },
-                  {
-                    id: "geo7-ch7",
-                    title: "Life in the Deserts",
-                    subtitle: "NCERT Class 7, Chapter 7",
-                    icon: "🏜",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch7/ch7",
-                    hasQuiz: true,
-                  },
-                ],
-              },
-              { id: "gs1-geo-class8", title: "Class 8", icon: "📘" },
-              { id: "gs1-geo-class9", title: "Class 9", icon: "📘" },
-              { id: "gs1-geo-class10", title: "Class 10", icon: "📘" },
-              {
-                id: "gs1-geo-class11",
-                title: "Class 11",
-                subtitle: "Physical Geography — critical",
-                icon: "📘",
-              },
-              { id: "gs1-geo-class12", title: "Class 12", icon: "📘" },
-            ],
-          },
-        ],
-      },
-      { id: "gs1-society", title: "Indian Society", icon: "👥" },
-      { id: "gs1-culture", title: "Art & Culture", icon: "🎭" },
-    ],
-  },
-  {
-    id: "gs2",
-    title: "GS-2",
-    subtitle: "Polity, Governance, IR",
-    icon: "⚖",
-    children: [
-      {
-        id: "gs2-polity",
-        title: "Polity",
-        icon: "🏛",
-        children: [
-          {
-            id: "gs2-polity-ncert",
-            title: "NCERT",
-            icon: "📗",
-            children: [
-              { id: "gs2-polity-ncert-class9", title: "Class 9", icon: "📘" },
-              { id: "gs2-polity-ncert-class10", title: "Class 10", icon: "📘" },
-              { id: "gs2-polity-ncert-class11", title: "Class 11", icon: "📘" },
-              { id: "gs2-polity-ncert-class12", title: "Class 12", icon: "📘" },
-            ],
-          },
-          {
-            id: "gs2-polity-laxmikanth",
-            title: "Laxmikanth",
-            icon: "📕",
-            children: [
-              {
-                id: "lax-part1",
-                title: "Part I",
-                subtitle: "Constitutional Framework",
-                icon: "📖",
-                children: [
-                  {
-                    id: "ch1",
-                    title: "Chapter 1",
-                    subtitle: "Historical Background",
-                    icon: "📚",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch1-company",
-                        title: "Company Rule",
-                        subtitle: "1773 – 1858",
-                        icon: "🏛",
-                        children: [
-                          {
-                            id: "ch1-regulating1773",
-                            title: "Regulating Act of 1773",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/company-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-amending1781",
-                            title: "Amending Act of 1781",
-                            icon: "⚖",
-                            pageRef: "Act of Settlement",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/company-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-pitts1784",
-                            title: "Pitt's India Act of 1784",
-                            icon: "⚖",
-                            pageRef: "By PM William Pitt",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/company-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-act1786",
-                            title: "Act of 1786",
-                            icon: "⚖",
-                            pageRef: "Lord Cornwallis's demands",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/company-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-charter1793",
-                            title: "Charter Act of 1793",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/company-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-charter1813",
-                            title: "Charter Act of 1813",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/company-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-charter1833",
-                            title: "Charter Act of 1833",
-                            icon: "⚖",
-                            pageRef: "Final step to centralisation",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/company-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-charter1853",
-                            title: "Charter Act of 1853",
-                            icon: "⚖",
-                            pageRef: "Last of the Charter Acts",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/company-rule",
-                            hasQuiz: true,
-                          },
-                        ],
-                      },
-                      {
-                        id: "ch1-crown",
-                        title: "Crown Rule",
-                        subtitle: "1858 – 1947",
-                        icon: "👑",
-                        children: [
-                          {
-                            id: "ch1-govact1858",
-                            title: "Government of India Act, 1858",
-                            icon: "⚖",
-                            pageRef: "Post Revolt of 1857",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk: "gs2/polity/laxmikanth/part1/ch1/crown-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-ica1861",
-                            title: "Indian Councils Act, 1861",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk: "gs2/polity/laxmikanth/part1/ch1/crown-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-ica1892",
-                            title: "Indian Councils Act, 1892",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk: "gs2/polity/laxmikanth/part1/ch1/crown-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-ica1909",
-                            title: "Indian Councils Act, 1909",
-                            subtitle: "Morley-Minto Reforms",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk: "gs2/polity/laxmikanth/part1/ch1/crown-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-govact1919",
-                            title: "Government of India Act, 1919",
-                            subtitle: "Montagu-Chelmsford Reforms",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk: "gs2/polity/laxmikanth/part1/ch1/crown-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-simon",
-                            title: "Simon Commission (1927)",
-                            icon: "📋",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk: "gs2/polity/laxmikanth/part1/ch1/crown-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-communalaward",
-                            title: "Communal Award (1932)",
-                            icon: "📋",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk: "gs2/polity/laxmikanth/part1/ch1/crown-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-govact1935",
-                            title: "Government of India Act, 1935",
-                            subtitle: "321 Sections, 10 Schedules",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk: "gs2/polity/laxmikanth/part1/ch1/crown-rule",
-                            hasQuiz: true,
-                          },
-                          {
-                            id: "ch1-indep1947",
-                            title: "Indian Independence Act, 1947",
-                            icon: "🇮🇳",
-                            pageRef: "In force: Aug 15, 1947",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk: "gs2/polity/laxmikanth/part1/ch1/crown-rule",
-                            hasQuiz: true,
-                          },
-                        ],
-                      },
-                    ],
-                  },
-                  {
-                    id: "ch2",
-                    title: "Chapter 2",
-                    subtitle: "Making of the Constitution",
-                    icon: "📚",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch2-ca-demand",
-                        title: "Demand for a Constituent Assembly",
-                        icon: "🏛",
-                        pageRef: "Making of the Constitution",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/constituent-assembly-demand",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-ca-composition",
-                        title: "Composition of the Constituent Assembly",
-                        icon: "🏛",
-                        pageRef: "Making of the Constitution",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/constituent-assembly-composition",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-ca-working",
-                        title: "Working of the Constituent Assembly",
-                        icon: "🏛",
-                        pageRef: "Making of the Constitution",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/constituent-assembly-working",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-obj-resolution",
-                        title: "Objectives Resolution",
-                        icon: "📜",
-                        pageRef: "Objectives Resolution",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/objectives-resolution",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-changes-independence-act",
-                        title: "Changes by the Independence Act",
-                        subtitle: "Sovereignty, Dual Role & Other Functions",
-                        icon: "⚖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/changes-independence-act",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-committees-major",
-                        title: "Major Committees",
-                        subtitle:
-                          "8 Major Committees of the Constituent Assembly",
-                        icon: "🏛",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/major-committees",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-committees-minor",
-                        title: "Minor Committees",
-                        subtitle:
-                          "13 Minor Committees of the Constituent Assembly",
-                        icon: "📋",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/minor-committees",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-committees-drafting",
-                        title: "Drafting Committee",
-                        subtitle: "The Most Important Committee",
-                        icon: "✍",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/drafting-committees",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-criticism",
-                        title: "Criticism of the Constituent Assembly",
-                        subtitle: "6 Major Criticisms",
-                        icon: "⚖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/criticism-constituent-assembly",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-important-facts",
-                        title: "Important Facts About the Constituent Assembly",
-                        subtitle: "Symbol, Officials, Calligraphy & Hindi Text",
-                        icon: "📌",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/important-facts",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-enactment",
-                        title: "Enactment of the Constitution",
-                        subtitle: "Three Readings & Ambedkar's Role",
-                        icon: "📝",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/enactment-constitution",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-enforcement",
-                        title: "Enforcement of the Constitution",
-                        subtitle:
-                          "26 Nov 1949 vs 26 Jan 1950 — Key Distinctions",
-                        icon: "⚡",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/enforcement-constitution",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch2-congress-experts",
-                        title: "Congress Experts Committee",
-                        subtitle:
-                          "The Committee That Set India on the Road to Its Constitution",
-                        icon: "🏛",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/congress-experts-committee",
-                        hasQuiz: true,
-                      },
-                    ],
-                  },
-                  {
-                    id: "ch3",
-                    title: "Chapter 3",
-                    subtitle: "Concept of the Constitution",
-                    icon: "📜",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch3-meaning",
-                        title: "Meaning of Constitution",
-                        subtitle: "Etymology, Definitions & Descriptions",
-                        icon: "📖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch3/meaning",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch3-functions",
-                        title: "Functions of a Constitution",
-                        subtitle: "Elliot Bulmer's 8-Point Framework",
-                        icon: "⚙",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch3/functions",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch3-qualities",
-                        title: "Qualities of a Good Constitution",
-                        subtitle: "7 Essential Characteristics",
-                        icon: "⭐",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch3/qualities",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch3-classification",
-                        title: "Classification of Constitutions",
-                        subtitle: "5 Types with Examples",
-                        icon: "🗂",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch3/classification",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch3-constitutionalism",
-                        title:
-                          "Constitutionalism and Constitutional Government",
-                        subtitle:
-                          "Meaning, Definitions & 8 Elements (Louis Henkin)",
-                        icon: "⚖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch3/constitutionalism",
-                        hasQuiz: true,
-                      },
-                    ],
-                  },
-                  {
-                    id: "ch4",
-                    title: "Chapter 4",
-                    subtitle: "Salient Features of the Constitution",
-                    icon: "🌟",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch4-framework",
-                        title: "Size, Sources and Amendability",
-                        subtitle:
-                          "Features 1–3: Lengthiest, Borrowed, Rigid + Flexible",
-                        icon: "📜",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch4/framework",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch4-government",
-                        title: "Federalism, Parliament and Judiciary",
-                        subtitle: "Features 4–7",
-                        icon: "🏛",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch4/government",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch4-rights",
-                        title: "Rights, Directives, Duties and Secularism",
-                        subtitle: "Features 8–11",
-                        icon: "🕊",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch4/rights",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch4-democracy",
-                        title: "Franchise, Institutions and Governance",
-                        subtitle: "Features 12–17",
-                        icon: "🗳",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch4/democracy",
-                        hasQuiz: true,
-                      },
-                      {
-                        id: "ch4-criticism",
-                        title: "Criticism of the Constitution",
-                        subtitle:
-                          "Six Criticisms, Who Said What, Ambedkar's Reply",
-                        icon: "💬",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch4/criticism",
-                        hasQuiz: true,
-                      },
-                    ],
-                  },
-                ],
-              },
-              {
-                id: "lax-part2",
-                title: "Part II",
-                subtitle: "System of Government",
-                icon: "📖",
-              },
-              {
-                id: "lax-part3",
-                title: "Part III",
-                subtitle: "Central Government",
-                icon: "📖",
-              },
-              {
-                id: "lax-part4",
-                title: "Part IV",
-                subtitle: "State Government",
-                icon: "📖",
-              },
-              {
-                id: "lax-part5",
-                title: "Part V",
-                subtitle: "Local Government",
-                icon: "📖",
-              },
-              {
-                id: "lax-part6",
-                title: "Part VI",
-                subtitle: "UTs and Special Areas",
-                icon: "📖",
-              },
-              {
-                id: "lax-part7",
-                title: "Part VII",
-                subtitle: "Constitutional Bodies",
-                icon: "📖",
-              },
-              {
-                id: "lax-part8",
-                title: "Part VIII",
-                subtitle: "Non-Constitutional Bodies",
-                icon: "📖",
-              },
-              {
-                id: "lax-part9",
-                title: "Part IX",
-                subtitle: "Other Constitution Dimensions",
-                icon: "📖",
-              },
-              {
-                id: "lax-part10",
-                title: "Part X",
-                subtitle: "Political Dynamics",
-                icon: "📖",
-              },
-              {
-                id: "lax-part11",
-                title: "Part XI",
-                subtitle: "Working of the Constitution",
-                icon: "📖",
-              },
-              {
-                id: "lax-part12",
-                title: "Part XII",
-                subtitle: "Judgements and Doctrines",
-                icon: "📖",
-              },
-              {
-                id: "lax-part13",
-                title: "Part XIII",
-                subtitle: "Comparison of the Constitution",
-                icon: "📖",
-              },
-            ],
-          },
-        ],
-      },
-      { id: "gs2-ir", title: "International Relations", icon: "🌐" },
-    ],
-  },
-  {
-    id: "gs3",
-    title: "GS-3",
-    subtitle: "Economy, Security, S&T, Environment",
-    icon: "📊",
-    children: [
-      {
-        id: "gs3-economics",
-        title: "Economics",
-        icon: "💰",
-        children: [
-          {
-            id: "gs3-economics-budget",
-            title: "Union Budget",
-            subtitle: "Yearly Budget Coverage",
-            icon: "💰",
-            isChapter: true,
-            children: [
-              {
-                id: "news-budget-static",
-                title: "Budget — Static Concepts",
-                subtitle: "FRBM, Funds, Process, Rev vs Cap Exp",
-                icon: "📘",
-                isLeaf: true,
-                hasNotes: true,
-                chunk: "gs3/economics/budget/budget-static-concepts",
-                hasQuiz: true,
-              },
-              {
-                id: "news-budget-priority-groups",
-                title: "4 Priority Groups & MSME Stats",
-                subtitle: "Garib, Yuva, Annadata, Nari + MSME figures",
-                icon: "👥",
-                isLeaf: true,
-                hasNotes: true,
-                chunk: "gs3/economics/budget/priority-groups-msme-stats",
-                hasQuiz: true,
-              },
-              {
-                id: "news-budget-2025",
-                title: "Union Budget 2025-26",
-                subtitle: "1 Feb 2025",
-                icon: "📰",
-                isLeaf: true,
-                hasNotes: true,
-                chunk: "gs3/economics/budget/budget-2025",
-                newsType: true,
-                hasQuiz: true,
-              },
-              {
-                id: "news-budget-2026",
-                title: "Union Budget 2026-27",
-                subtitle: "1 Feb 2026",
-                icon: "📰",
-                isLeaf: true,
-                hasNotes: true,
-                chunk: "gs3/economics/budget/budget-2026",
-                newsType: true,
-                hasQuiz: true,
-              },
-            ],
-          },
-        ],
-      },
-      {
-        id: "gs3-security",
-        title: "Internal Security & Challenges",
-        icon: "🛡",
-      },
-      { id: "gs3-scitech", title: "Science & Technology", icon: "🔬" },
-      { id: "gs3-environment", title: "Environment", icon: "🌱" },
-      { id: "gs3-disaster", title: "Disaster Management", icon: "🌊" },
-    ],
-  },
-  {
-    id: "gs4",
-    title: "GS-4",
-    subtitle: "Ethics, Integrity, Aptitude",
-    icon: "🧭",
-    children: [
-      { id: "gs4-ethics", title: "Ethics", icon: "⚖" },
-      { id: "gs4-integrity", title: "Integrity", icon: "🤝" },
-      { id: "gs4-attitude", title: "Attitude", icon: "🧠" },
-    ],
-  },
-  { id: "essay", title: "Essay", subtitle: "Essay Paper", icon: "✍" },
-  {
-    id: "newspaper",
-    title: "Daily Newspaper",
-    subtitle: "The Hindu — Curated for UPSC",
-    icon: "📰",
-    children: [
-      { id: "news-history", title: "History", icon: "📜" },
-      { id: "news-geography", title: "Geography", icon: "🌍" },
-      {
-        id: "news-society",
-        title: "Society",
-        icon: "👥",
-        children: [
-          {
-            id: "news-2026-07-24-education-collapse",
-            title: "An Education System's Collapse, Young India's Trauma",
-            subtitle:
-              "The Hindu, 24 July 2026 — Sonia Gandhi, Chairperson, Congress Parliamentary Party",
-            icon: "🎓",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/society/2026-07-24/education-collapse",
-            newsType: true,
-            hasQuiz: true,
-          },
-        ],
-      },
-      { id: "news-culture", title: "Art & Culture", icon: "🎭" },
-      {
-        id: "news-polity",
-        title: "Polity & Governance",
-        icon: "⚖",
-        children: [
-          {
-            id: "news-2026-08-28-lok-sabha-543",
-            title: "Why 543 Should Remain 543 (Delimitation Debate)",
-            subtitle: "Editorial by S.Y. Quraishi, 28 Aug 2026",
-            icon: "🏛",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/polity/2026-08-28/lok-sabha-543",
-            newsType: true,
-            hasQuiz: true,
-          },
-          {
-            id: "news-2026-08-28-obc-creamy-layer",
-            title: "OBC Creamy Layer Income Test — Stuck Between Ministries",
-            subtitle: "Parliamentary panel flags inconsistency, 28 Aug 2026",
-            icon: "⚖",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/polity/2026-08-28/obc-creamy-layer",
-            newsType: true,
-            hasQuiz: true,
-          },
-          {
-            id: "news-2026-08-04-births-deaths",
-            title: "Registration of Births and Deaths (Amendment) Act, 2026",
-            subtitle:
-              "Parliament, 4 Aug 2026 — Stricter rules for delayed registration",
-            icon: "⚖",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/polity/2026-08-04/births-deaths-amendment",
-            newsType: true,
-            hasQuiz: true,
-          },
-          {
-            id: "news-2026-07-24-rti-corruption",
-            title: "Is Corruption the Biggest Threat to India's Future?",
-            subtitle:
-              "The Hindu, 24 July 2026 — Parley with Shailesh Gandhi & Anjali Bhardwaj",
-            icon: "⚖",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/polity/2026-07-24/rti-corruption",
-            newsType: true,
-            hasQuiz: true,
-          },
-          {
-            id: "news-2026-07-24-right-to-protest",
-            title: "The Right to Protest and the Limits of Police Power",
-            subtitle: "The Hindu, 24 July 2026",
-            icon: "✊",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/polity/2026-07-24/right-to-protest",
-            newsType: true,
-            hasQuiz: true,
-          },
-        ],
-      },
-      { id: "news-ir", title: "International Relations", icon: "🌐" },
-      {
-        id: "news-economics",
-        title: "Economics",
-        icon: "💰",
-        children: [
-          {
-            id: "news-2026-08-28-strategic-fuel",
-            title: "Can India Build a Strategic Fuel System?",
-            subtitle: "Explainer on energy security, 28 Aug 2026",
-            icon: "🛢",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/economics/2026-08-28/strategic-fuel-system",
-            newsType: true,
-            hasQuiz: true,
-          },
-          {
-            id: "news-2026-08-28-sugar-allocation",
-            title: "Government to Introduce Fortnightly Sugar Allocation",
-            subtitle: "New quota system from September, 28 Aug 2026",
-            icon: "💰",
-            isLeaf: true,
-            hasNotes: true,
-            chunk:
-              "newspaper/economics/2026-08-28/fortnightly-sugar-allocation",
-            newsType: true,
-            hasQuiz: true,
-          },
-        ],
-      },
-      { id: "news-security", title: "Internal Security", icon: "🛡" },
-      {
-        id: "news-scitech",
-        title: "Science & Technology",
-        icon: "🔬",
-        children: [
-          {
-            id: "news-2026-07-26-ondevice-ai",
-            title: "Are Smartphones Becoming Smarter with On-Device AI?",
-            subtitle: "The Hindu, 26 July 2026",
-            icon: "📱",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/scitech/26_07_2026/ondevice-ai",
-            newsType: true,
-            hasQuiz: true,
-          },
-        ],
-      },
-      {
-        id: "news-environment",
-        title: "Environment",
-        icon: "🌱",
-        children: [
-          {
-            id: "news-2026-07-26-rice-methane",
-            title: "India's Rice Fields Rank Among World's Top Methane Sources",
-            subtitle: "The Hindu, 26 July 2026",
-            icon: "🌾",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/environment/26_07_2026/rice-methane",
-            hasQuiz: true,
-          },
-        ],
-      },
-      { id: "news-disaster", title: "Disaster Management", icon: "🌊" },
-      { id: "news-ethics", title: "Ethics", icon: "🧭" },
-      { id: "news-misc", title: "Miscellaneous / Schemes", icon: "📌" },
-    ],
-  },
-  {
-    id: "quickrecall",
-    title: "Quick Recall",
-    subtitle: "Rapid revision — every UPSC subject",
-    icon: "⚡",
-    children: [
-      {
-        id: "qr-history",
-        title: "History",
-        icon: "📜",
-        children: [
-          {
-            id: "qr-ancient-india-overview",
-            title: "Ancient Indian History (Overview)",
-            subtitle: "Stone Age to Harshavardhana",
-            icon: "🏺",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/ancient-india-overview",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-buddhism",
-            title: "Buddhism (Bauddha Dharma)",
-            subtitle: "Buddha, Teachings, Councils & Schools",
-            icon: "☸",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/buddhism",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-jagir-mansab",
-            title: "Jagir & Mansab System",
-            subtitle: "Mughal Administration",
-            icon: "🏯",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/jagir-mansab",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-advent-europeans",
-            title: "Advent of Europeans & British Consolidation",
-            subtitle: "Arrival of Trading Companies to Crown Rule",
-            icon: "⛵",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/advent-europeans",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-gg-viceroys",
-            title: "Governors-General & Viceroys of India",
-            subtitle: "1773–1947 — With Major Events",
-            icon: "👑",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/gg-viceroys",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-freedom-journey",
-            title: "India's Freedom Journey (1857–1947)",
-            subtitle: "Timeline of the Freedom Struggle",
-            icon: "🇮🇳",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/freedom-journey",
-            hasQuiz: true,
-          },
-        ],
-      },
-      {
-        id: "qr-geography",
-        title: "Geography",
-        icon: "🌏",
-        children: [
-          {
-            id: "qr-state-nicknames",
-            title: "Indian States & Their Nicknames",
-            subtitle: "States & UTs — Popular Sobriquets",
-            icon: "🗺",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/state-nicknames",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-siliguri-corridor",
-            title: "Chicken's Neck (Siliguri Corridor)",
-            subtitle: "India's Strategic Lifeline to the North-East",
-            icon: "🗺",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/siliguri-corridor",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-types-of-mining",
-            title: "Types of Mining",
-            subtitle: "Surface, Underground, Placer & In-Situ",
-            icon: "⛏",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/types-of-mining",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-river-tributaries",
-            title: "Tributaries of Major Indian Rivers",
-            subtitle: "Ganga, Yamuna, Brahmaputra, Indus, Peninsular",
-            icon: "🌊",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/river-tributaries",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-brahmaputra-system",
-            title: "Brahmaputra River System",
-            subtitle: "Source, Course, Tributaries & Dams",
-            icon: "🏔",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/brahmaputra-system",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-indus-water-treaty",
-            title: "Indus Waters Treaty (1960)",
-            subtitle: "India–Pakistan Water-Sharing Agreement",
-            icon: "🌊",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/indus-waters-treaty",
-            hasQuiz: true,
-          },
-        ],
-      },
-      {
-        id: "qr-polity",
-        title: "Polity & Governance",
-        icon: "⚖",
-        children: [
-          {
-            id: "qr-presidents",
-            title: "Presidents of India (Full List)",
-            subtitle: "1st to 15th — Order, Tenure & Firsts",
-            icon: "🏛",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/presidents",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-anti-defection",
-            title: "Anti-Defection Law",
-            subtitle: "10th Schedule — Grounds, Exceptions & Case Law",
-            icon: "⚖",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/anti-defection",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-original-constitution",
-            title: "The Original Constitution",
-            subtitle: "Calligraphy, Artwork & Preservation Facts",
-            icon: "📜",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/original-constitution",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-governance-social-justice",
-            title: "Governance & Social Justice",
-            subtitle: "Concepts, Constitutional Basis & Institutions",
-            icon: "⚖",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/governance-social-justice",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-rti-act",
-            title: "Right to Information (RTI) Act, 2005",
-            subtitle: "Objectives, Features, Time Limits & Appeals",
-            icon: "📄",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/rti-act",
-            hasQuiz: true,
-          },
-          {
-            id: "qr-exam-fraud-bill",
-            title:
-              "Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
-            subtitle: "Anti-Exam-Fraud Law — Governance",
-            icon: "📝",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/exam-fraud-bill",
-            hasQuiz: true,
-          },
-        ],
-      },
-      { id: "qr-economics", title: "Economy", icon: "💰" },
-      {
-        id: "qr-society",
-        title: "Society",
-        icon: "👥",
-        children: [
-          {
-            id: "qr-important-full-forms",
-            title: "Important Full Forms",
-            subtitle: "Education & Recruitment Bodies / Exams",
-            icon: "🔤",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/society/important-full-forms",
-            hasQuiz: true,
-          },
-        ],
-      },
-      { id: "qr-culture", title: "Art & Culture", icon: "🎭" },
-      {
-        id: "qr-ir",
-        title: "International Relations",
-        icon: "🌐",
-        children: [
-          {
-            id: "qr-levels-of-partnership",
-            title: "Levels of Partnership (Bilateral Relations)",
-            subtitle: "The Hierarchy of Diplomatic Engagement",
-            icon: "🤝",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/ir/levels-of-partnership",
-            hasQuiz: true,
-          },
-        ],
-      },
-      { id: "qr-scitech", title: "Science & Technology", icon: "🔬" },
-      { id: "qr-environment", title: "Environment & Ecology", icon: "🌱" },
-      { id: "qr-security", title: "Internal Security", icon: "🛡" },
-      { id: "qr-disaster", title: "Disaster Management", icon: "🌪" },
-      { id: "qr-ethics", title: "Ethics (GS-4)", icon: "🧭" },
-    ],
-  },
-];
+const TREE_DATA = [{"id":"syllabus","title":"UPSC Syllabus","subtitle":"Overview & Structure","icon":"📋","isLeaf":true},{"id":"gs1","title":"GS-1","subtitle":"History, Geography, Society, Culture","icon":"🏛","children":[{"id":"gs1-history","title":"History","icon":"📜","children":[{"id":"gs1-history-ancient","title":"Ancient History","icon":"🏺"},{"id":"gs1-history-medieval","title":"Medieval History","icon":"🕌"},{"id":"gs1-history-modern","title":"Modern History","icon":"🇮🇳"}]},{"id":"gs1-geography","title":"Geography","icon":"🌍","children":[{"id":"gs1-geography-ncert","title":"NCERT","icon":"📗","children":[{"id":"gs1-geo-class6","title":"Class 6","icon":"📘","children":[{"id":"geo6-ch1","title":"The Earth in the Solar System","subtitle":"NCERT Class 6, Chapter 1","icon":"🌍","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch1/ch1","hasQuiz":true},{"id":"geo6-ch2","title":"Globe: Latitudes and Longitudes","subtitle":"NCERT Class 6, Chapter 2","icon":"🌐","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch2/ch2","hasQuiz":true},{"id":"geo6-ch3","title":"Motions of the Earth","subtitle":"NCERT Class 6, Chapter 3","icon":"🌍","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch3/ch3","hasQuiz":true},{"id":"geo6-ch4","title":"Maps","subtitle":"NCERT Class 6, Chapter 4","icon":"🗺","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch4/ch4","hasQuiz":true},{"id":"geo6-ch5","title":"Major Domains of the Earth","subtitle":"NCERT Class 6, Chapter 5","icon":"🌏","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch5/ch5","hasQuiz":true},{"id":"geo6-ch6","title":"Our Country – India","subtitle":"NCERT Class 6, Chapter 6","icon":"🇮🇳","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch6/ch6","hasQuiz":true}]},{"id":"gs1-geo-class7","title":"Class 7","icon":"📘","children":[{"id":"geo7-ch1","title":"Environment","subtitle":"NCERT Class 7, Chapter 1","icon":"🌿","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch1/ch1","hasQuiz":true},{"id":"geo7-ch2","title":"Inside Our Earth","subtitle":"NCERT Class 7, Chapter 2","icon":"🌋","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch2/ch2","hasQuiz":true},{"id":"geo7-ch3","title":"Our Changing Earth","subtitle":"NCERT Class 7, Chapter 3","icon":"🌊","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch3/ch3","hasQuiz":true},{"id":"geo7-ch4","title":"Air","subtitle":"NCERT Class 7, Chapter 4","icon":"💨","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch4/ch4","hasQuiz":true},{"id":"geo7-ch5","title":"Water","subtitle":"NCERT Class 7, Chapter 5","icon":"🌊","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch5/ch5","hasQuiz":true},{"id":"geo7-ch6","title":"Human Environment Interactions: The Tropical and Subtropical Region","subtitle":"NCERT Class 7, Chapter 6","icon":"🌴","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch6/ch6","hasQuiz":true},{"id":"geo7-ch7","title":"Life in the Deserts","subtitle":"NCERT Class 7, Chapter 7","icon":"🏜","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch7/ch7","hasQuiz":true}]},{"id":"gs1-geo-class8","title":"Class 8","icon":"📘"},{"id":"gs1-geo-class9","title":"Class 9","icon":"📘"},{"id":"gs1-geo-class10","title":"Class 10","icon":"📘"},{"id":"gs1-geo-class11","title":"Class 11","subtitle":"Physical Geography — critical","icon":"📘"},{"id":"gs1-geo-class12","title":"Class 12","icon":"📘"}]}]},{"id":"gs1-society","title":"Indian Society","icon":"👥"},{"id":"gs1-culture","title":"Art & Culture","icon":"🎭"}]},{"id":"gs2","title":"GS-2","subtitle":"Polity, Governance, IR","icon":"⚖","children":[{"id":"gs2-polity","title":"Polity","icon":"🏛","children":[{"id":"gs2-polity-ncert","title":"NCERT","icon":"📗","children":[{"id":"gs2-polity-ncert-class9","title":"Class 9","icon":"📘"},{"id":"gs2-polity-ncert-class10","title":"Class 10","icon":"📘"},{"id":"gs2-polity-ncert-class11","title":"Class 11","icon":"📘"},{"id":"gs2-polity-ncert-class12","title":"Class 12","icon":"📘"}]},{"id":"gs2-polity-laxmikanth","title":"Laxmikanth","icon":"📕","children":[{"id":"lax-part1","title":"Part I","subtitle":"Constitutional Framework","icon":"📖","children":[{"id":"ch1","title":"Chapter 1","subtitle":"Historical Background","icon":"📚","isChapter":true,"children":[{"id":"ch1-company","title":"Company Rule","subtitle":"1773 – 1858","icon":"🏛","children":[{"id":"ch1-regulating1773","title":"Regulating Act of 1773","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-amending1781","title":"Amending Act of 1781","icon":"⚖","pageRef":"Act of Settlement","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-pitts1784","title":"Pitt's India Act of 1784","icon":"⚖","pageRef":"By PM William Pitt","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-act1786","title":"Act of 1786","icon":"⚖","pageRef":"Lord Cornwallis's demands","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-charter1793","title":"Charter Act of 1793","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-charter1813","title":"Charter Act of 1813","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-charter1833","title":"Charter Act of 1833","icon":"⚖","pageRef":"Final step to centralisation","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-charter1853","title":"Charter Act of 1853","icon":"⚖","pageRef":"Last of the Charter Acts","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true}]},{"id":"ch1-crown","title":"Crown Rule","subtitle":"1858 – 1947","icon":"👑","children":[{"id":"ch1-govact1858","title":"Government of India Act, 1858","icon":"⚖","pageRef":"Post Revolt of 1857","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-ica1861","title":"Indian Councils Act, 1861","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-ica1892","title":"Indian Councils Act, 1892","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-ica1909","title":"Indian Councils Act, 1909","subtitle":"Morley-Minto Reforms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-govact1919","title":"Government of India Act, 1919","subtitle":"Montagu-Chelmsford Reforms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-simon","title":"Simon Commission (1927)","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-communalaward","title":"Communal Award (1932)","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-govact1935","title":"Government of India Act, 1935","subtitle":"321 Sections, 10 Schedules","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-indep1947","title":"Indian Independence Act, 1947","icon":"🇮🇳","pageRef":"In force: Aug 15, 1947","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true}]}]},{"id":"ch2","title":"Chapter 2","subtitle":"Making of the Constitution","icon":"📚","isChapter":true,"children":[{"id":"ch2-ca-demand","title":"Demand for a Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-demand","hasQuiz":true},{"id":"ch2-ca-composition","title":"Composition of the Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-composition","hasQuiz":true},{"id":"ch2-ca-working","title":"Working of the Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-working","hasQuiz":true},{"id":"ch2-obj-resolution","title":"Objectives Resolution","icon":"📜","pageRef":"Objectives Resolution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/objectives-resolution","hasQuiz":true},{"id":"ch2-changes-independence-act","title":"Changes by the Independence Act","subtitle":"Sovereignty, Dual Role & Other Functions","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/changes-independence-act","hasQuiz":true},{"id":"ch2-committees-major","title":"Major Committees","subtitle":"8 Major Committees of the Constituent Assembly","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/major-committees","hasQuiz":true},{"id":"ch2-committees-minor","title":"Minor Committees","subtitle":"13 Minor Committees of the Constituent Assembly","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/minor-committees","hasQuiz":true},{"id":"ch2-committees-drafting","title":"Drafting Committee","subtitle":"The Most Important Committee","icon":"✍","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/drafting-committees","hasQuiz":true},{"id":"ch2-criticism","title":"Criticism of the Constituent Assembly","subtitle":"6 Major Criticisms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/criticism-constituent-assembly","hasQuiz":true},{"id":"ch2-important-facts","title":"Important Facts About the Constituent Assembly","subtitle":"Symbol, Officials, Calligraphy & Hindi Text","icon":"📌","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/important-facts","hasQuiz":true},{"id":"ch2-enactment","title":"Enactment of the Constitution","subtitle":"Three Readings & Ambedkar's Role","icon":"📝","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/enactment-constitution","hasQuiz":true},{"id":"ch2-enforcement","title":"Enforcement of the Constitution","subtitle":"26 Nov 1949 vs 26 Jan 1950 — Key Distinctions","icon":"⚡","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/enforcement-constitution","hasQuiz":true},{"id":"ch2-congress-experts","title":"Congress Experts Committee","subtitle":"The Committee That Set India on the Road to Its Constitution","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/congress-experts-committee","hasQuiz":true}]},{"id":"ch3","title":"Chapter 3","subtitle":"Concept of the Constitution","icon":"📜","isChapter":true,"children":[{"id":"ch3-meaning","title":"Meaning of Constitution","subtitle":"Etymology, Definitions & Descriptions","icon":"📖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/meaning","hasQuiz":true},{"id":"ch3-functions","title":"Functions of a Constitution","subtitle":"Elliot Bulmer's 8-Point Framework","icon":"⚙","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/functions","hasQuiz":true},{"id":"ch3-qualities","title":"Qualities of a Good Constitution","subtitle":"7 Essential Characteristics","icon":"⭐","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/qualities","hasQuiz":true},{"id":"ch3-classification","title":"Classification of Constitutions","subtitle":"5 Types with Examples","icon":"🗂","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/classification","hasQuiz":true},{"id":"ch3-constitutionalism","title":"Constitutionalism and Constitutional Government","subtitle":"Meaning, Definitions & 8 Elements (Louis Henkin)","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/constitutionalism","hasQuiz":true}]},{"id":"ch4","title":"Chapter 4","subtitle":"Salient Features of the Constitution","icon":"🌟","isChapter":true,"children":[{"id":"ch4-framework","title":"Size, Sources and Amendability","subtitle":"Features 1–3: Lengthiest, Borrowed, Rigid + Flexible","icon":"📜","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/framework","hasQuiz":true},{"id":"ch4-government","title":"Federalism, Parliament and Judiciary","subtitle":"Features 4–7","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/government","hasQuiz":true},{"id":"ch4-rights","title":"Rights, Directives, Duties and Secularism","subtitle":"Features 8–11","icon":"🕊","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/rights","hasQuiz":true},{"id":"ch4-democracy","title":"Franchise, Institutions and Governance","subtitle":"Features 12–17","icon":"🗳","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/democracy","hasQuiz":true},{"id":"ch4-criticism","title":"Criticism of the Constitution","subtitle":"Six Criticisms, Who Said What, Ambedkar's Reply","icon":"💬","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/criticism","hasQuiz":true}]}]},{"id":"lax-part2","title":"Part II","subtitle":"System of Government","icon":"📖"},{"id":"lax-part3","title":"Part III","subtitle":"Central Government","icon":"📖"},{"id":"lax-part4","title":"Part IV","subtitle":"State Government","icon":"📖"},{"id":"lax-part5","title":"Part V","subtitle":"Local Government","icon":"📖"},{"id":"lax-part6","title":"Part VI","subtitle":"UTs and Special Areas","icon":"📖"},{"id":"lax-part7","title":"Part VII","subtitle":"Constitutional Bodies","icon":"📖"},{"id":"lax-part8","title":"Part VIII","subtitle":"Non-Constitutional Bodies","icon":"📖"},{"id":"lax-part9","title":"Part IX","subtitle":"Other Constitution Dimensions","icon":"📖"},{"id":"lax-part10","title":"Part X","subtitle":"Political Dynamics","icon":"📖"},{"id":"lax-part11","title":"Part XI","subtitle":"Working of the Constitution","icon":"📖"},{"id":"lax-part12","title":"Part XII","subtitle":"Judgements and Doctrines","icon":"📖"},{"id":"lax-part13","title":"Part XIII","subtitle":"Comparison of the Constitution","icon":"📖"}]}]},{"id":"gs2-ir","title":"International Relations","icon":"🌐"}]},{"id":"gs3","title":"GS-3","subtitle":"Economy, Security, S&T, Environment","icon":"📊","children":[{"id":"gs3-economics","title":"Economics","icon":"💰","children":[{"id":"gs3-economics-budget","title":"Union Budget","subtitle":"Yearly Budget Coverage","icon":"💰","isChapter":true,"children":[{"id":"news-budget-static","title":"Budget — Static Concepts","subtitle":"FRBM, Funds, Process, Rev vs Cap Exp","icon":"📘","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-static-concepts","hasQuiz":true},{"id":"news-budget-priority-groups","title":"4 Priority Groups & MSME Stats","subtitle":"Garib, Yuva, Annadata, Nari + MSME figures","icon":"👥","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/priority-groups-msme-stats","hasQuiz":true},{"id":"news-budget-2025","title":"Union Budget 2025-26","subtitle":"1 Feb 2025","icon":"📰","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-2025","newsType":true,"hasQuiz":true},{"id":"news-budget-2026","title":"Union Budget 2026-27","subtitle":"1 Feb 2026","icon":"📰","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-2026","newsType":true,"hasQuiz":true}]}]},{"id":"gs3-security","title":"Internal Security & Challenges","icon":"🛡"},{"id":"gs3-scitech","title":"Science & Technology","icon":"🔬"},{"id":"gs3-environment","title":"Environment","icon":"🌱"},{"id":"gs3-disaster","title":"Disaster Management","icon":"🌊"}]},{"id":"gs4","title":"GS-4","subtitle":"Ethics, Integrity, Aptitude","icon":"🧭","children":[{"id":"gs4-ethics","title":"Ethics","icon":"⚖"},{"id":"gs4-integrity","title":"Integrity","icon":"🤝"},{"id":"gs4-attitude","title":"Attitude","icon":"🧠"}]},{"id":"essay","title":"Essay","subtitle":"Essay Paper","icon":"✍"},{"id":"newspaper","title":"Daily Newspaper","subtitle":"The Hindu — Curated for UPSC","icon":"📰","children":[{"id":"news-history","title":"History","icon":"📜"},{"id":"news-geography","title":"Geography","icon":"🌍"},{"id":"news-society","title":"Society","icon":"👥","children":[{"id":"news-2026-07-24-education-collapse","title":"An Education System's Collapse, Young India's Trauma","subtitle":"The Hindu, 24 July 2026 — Sonia Gandhi, Chairperson, Congress Parliamentary Party","icon":"🎓","isLeaf":true,"hasNotes":true,"chunk":"newspaper/society/2026-07-24/education-collapse","newsType":true,"hasQuiz":true}]},{"id":"news-culture","title":"Art & Culture","icon":"🎭"},{"id":"news-polity","title":"Polity & Governance","icon":"⚖","children":[{"id":"news-2026-08-28-lok-sabha-543","title":"Why 543 Should Remain 543 (Delimitation Debate)","subtitle":"Editorial by S.Y. Quraishi, 28 Aug 2026","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-28/lok-sabha-543","newsType":true,"hasQuiz":true},{"id":"news-2026-08-28-obc-creamy-layer","title":"OBC Creamy Layer Income Test — Stuck Between Ministries","subtitle":"Parliamentary panel flags inconsistency, 28 Aug 2026","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-28/obc-creamy-layer","newsType":true,"hasQuiz":true},{"id":"news-2026-08-04-births-deaths","title":"Registration of Births and Deaths (Amendment) Act, 2026","subtitle":"Parliament, 4 Aug 2026 — Stricter rules for delayed registration","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-04/births-deaths-amendment","newsType":true,"hasQuiz":true},{"id":"news-2026-07-24-rti-corruption","title":"Is Corruption the Biggest Threat to India's Future?","subtitle":"The Hindu, 24 July 2026 — Parley with Shailesh Gandhi & Anjali Bhardwaj","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-07-24/rti-corruption","newsType":true,"hasQuiz":true},{"id":"news-2026-07-24-right-to-protest","title":"The Right to Protest and the Limits of Police Power","subtitle":"The Hindu, 24 July 2026","icon":"✊","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-07-24/right-to-protest","newsType":true,"hasQuiz":true}]},{"id":"news-ir","title":"International Relations","icon":"🌐"},{"id":"news-economics","title":"Economics","icon":"💰","children":[{"id":"news-2026-08-28-strategic-fuel","title":"Can India Build a Strategic Fuel System?","subtitle":"Explainer on energy security, 28 Aug 2026","icon":"🛢","isLeaf":true,"hasNotes":true,"chunk":"newspaper/economics/2026-08-28/strategic-fuel-system","newsType":true,"hasQuiz":true},{"id":"news-2026-08-28-sugar-allocation","title":"Government to Introduce Fortnightly Sugar Allocation","subtitle":"New quota system from September, 28 Aug 2026","icon":"💰","isLeaf":true,"hasNotes":true,"chunk":"newspaper/economics/2026-08-28/fortnightly-sugar-allocation","newsType":true,"hasQuiz":true}]},{"id":"news-security","title":"Internal Security","icon":"🛡"},{"id":"news-scitech","title":"Science & Technology","icon":"🔬","children":[{"id":"news-2026-07-26-ondevice-ai","title":"Are Smartphones Becoming Smarter with On-Device AI?","subtitle":"The Hindu, 26 July 2026","icon":"📱","isLeaf":true,"hasNotes":true,"chunk":"newspaper/scitech/26_07_2026/ondevice-ai","newsType":true,"hasQuiz":true}]},{"id":"news-environment","title":"Environment","icon":"🌱","children":[{"id":"news-2026-07-26-rice-methane","title":"India's Rice Fields Rank Among World's Top Methane Sources","subtitle":"The Hindu, 26 July 2026","icon":"🌾","isLeaf":true,"hasNotes":true,"chunk":"newspaper/environment/26_07_2026/rice-methane","hasQuiz":true}]},{"id":"news-disaster","title":"Disaster Management","icon":"🌊"},{"id":"news-ethics","title":"Ethics","icon":"🧭"},{"id":"news-misc","title":"Miscellaneous / Schemes","icon":"📌"}]},{"id":"quickrecall","title":"Quick Recall","subtitle":"Rapid revision — every UPSC subject","icon":"⚡","children":[{"id":"qr-history","title":"History","icon":"📜","children":[{"id":"qr-ancient-india-overview","title":"Ancient Indian History (Overview)","subtitle":"Stone Age to Harshavardhana","icon":"🏺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/ancient-india-overview","hasQuiz":true},{"id":"qr-buddhism","title":"Buddhism (Bauddha Dharma)","subtitle":"Buddha, Teachings, Councils & Schools","icon":"☸","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/buddhism","hasQuiz":true},{"id":"qr-jagir-mansab","title":"Jagir & Mansab System","subtitle":"Mughal Administration","icon":"🏯","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/jagir-mansab","hasQuiz":true},{"id":"qr-advent-europeans","title":"Advent of Europeans & British Consolidation","subtitle":"Arrival of Trading Companies to Crown Rule","icon":"⛵","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/advent-europeans","hasQuiz":true},{"id":"qr-gg-viceroys","title":"Governors-General & Viceroys of India","subtitle":"1773–1947 — With Major Events","icon":"👑","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/gg-viceroys","hasQuiz":true},{"id":"qr-freedom-journey","title":"India's Freedom Journey (1857–1947)","subtitle":"Timeline of the Freedom Struggle","icon":"🇮🇳","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/freedom-journey","hasQuiz":true}]},{"id":"qr-geography","title":"Geography","icon":"🌏","children":[{"id":"qr-state-nicknames","title":"Indian States & Their Nicknames","subtitle":"States & UTs — Popular Sobriquets","icon":"🗺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/state-nicknames","hasQuiz":true},{"id":"qr-siliguri-corridor","title":"Chicken's Neck (Siliguri Corridor)","subtitle":"India's Strategic Lifeline to the North-East","icon":"🗺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/siliguri-corridor","hasQuiz":true},{"id":"qr-types-of-mining","title":"Types of Mining","subtitle":"Surface, Underground, Placer & In-Situ","icon":"⛏","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/types-of-mining","hasQuiz":true},{"id":"qr-river-tributaries","title":"Tributaries of Major Indian Rivers","subtitle":"Ganga, Yamuna, Brahmaputra, Indus, Peninsular","icon":"🌊","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/river-tributaries","hasQuiz":true},{"id":"qr-brahmaputra-system","title":"Brahmaputra River System","subtitle":"Source, Course, Tributaries & Dams","icon":"🏔","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/brahmaputra-system","hasQuiz":true},{"id":"qr-indus-water-treaty","title":"Indus Waters Treaty (1960)","subtitle":"India–Pakistan Water-Sharing Agreement","icon":"🌊","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/indus-waters-treaty","hasQuiz":true}]},{"id":"qr-polity","title":"Polity & Governance","icon":"⚖","children":[{"id":"qr-presidents","title":"Presidents of India (Full List)","subtitle":"1st to 15th — Order, Tenure & Firsts","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/presidents","hasQuiz":true},{"id":"qr-anti-defection","title":"Anti-Defection Law","subtitle":"10th Schedule — Grounds, Exceptions & Case Law","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/anti-defection","hasQuiz":true},{"id":"qr-original-constitution","title":"The Original Constitution","subtitle":"Calligraphy, Artwork & Preservation Facts","icon":"📜","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/original-constitution","hasQuiz":true},{"id":"qr-governance-social-justice","title":"Governance & Social Justice","subtitle":"Concepts, Constitutional Basis & Institutions","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/governance-social-justice","hasQuiz":true},{"id":"qr-rti-act","title":"Right to Information (RTI) Act, 2005","subtitle":"Objectives, Features, Time Limits & Appeals","icon":"📄","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/rti-act","hasQuiz":true},{"id":"qr-exam-fraud-bill","title":"Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026","subtitle":"Anti-Exam-Fraud Law — Governance","icon":"📝","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/exam-fraud-bill","hasQuiz":true}]},{"id":"qr-economics","title":"Economy","icon":"💰"},{"id":"qr-society","title":"Society","icon":"👥","children":[{"id":"qr-important-full-forms","title":"Important Full Forms","subtitle":"Education & Recruitment Bodies / Exams","icon":"🔤","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/society/important-full-forms","hasQuiz":true}]},{"id":"qr-culture","title":"Art & Culture","icon":"🎭"},{"id":"qr-ir","title":"International Relations","icon":"🌐","children":[{"id":"qr-levels-of-partnership","title":"Levels of Partnership (Bilateral Relations)","subtitle":"The Hierarchy of Diplomatic Engagement","icon":"🤝","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/ir/levels-of-partnership","hasQuiz":true}]},{"id":"qr-scitech","title":"Science & Technology","icon":"🔬"},{"id":"qr-environment","title":"Environment & Ecology","icon":"🌱"},{"id":"qr-security","title":"Internal Security","icon":"🛡"},{"id":"qr-disaster","title":"Disaster Management","icon":"🌪"},{"id":"qr-ethics","title":"Ethics (GS-4)","icon":"🧭"}]}];
 
 // ── js/engine/core.js ──
 // ╔══════════════════════════════════════════════════════════════════╗
@@ -1402,21 +102,25 @@ function saveCompleted() {
   try {
     localStorage.setItem("upsc-completed", JSON.stringify(completed));
   } catch (err) {}
+  scheduleSync();
 }
 function saveBookmarked() {
   try {
     localStorage.setItem("upsc-bookmarked", JSON.stringify(bookmarked));
   } catch (err) {}
+  scheduleSync();
 }
 function saveFavourited() {
   try {
     localStorage.setItem("upsc-favourited", JSON.stringify(favourited));
   } catch (err) {}
+  scheduleSync();
 }
 function saveRecents() {
   try {
     localStorage.setItem("upsc-recents", JSON.stringify(recents));
   } catch (err) {}
+  scheduleSync();
 }
 function saveRevisionHistory() {
   try {
@@ -1425,16 +129,19 @@ function saveRevisionHistory() {
       JSON.stringify(revisionHistory),
     );
   } catch (err) {}
+  scheduleSync();
 }
 function saveDailyTracker() {
   try {
     localStorage.setItem("upsc-daily-tracker", JSON.stringify(dailyTracker));
   } catch (err) {}
+  scheduleSync();
 }
 function saveQuizResults() {
   try {
     localStorage.setItem("upsc-quiz-results", JSON.stringify(quizResults));
   } catch (err) {}
+  scheduleSync();
 }
 
 // Record a completed quiz attempt (keeps best score + attempt count).
@@ -1889,6 +596,437 @@ function renderNoteLoading(node) {
   }
 }
 
+// ── js/engine/sync.js ──
+// ╔══════════════════════════════════════════════════════════════════╗
+// ║  SYNC.JS — Cross-browser progress sync + backup/restore            ║
+// ║                                                                    ║
+// ║  Progress used to live only in this browser's localStorage, so     ║
+// ║  clearing site data (or opening another browser) meant 0%. This    ║
+// ║  module mirrors every progress key to a private GitHub Gist and    ║
+// ║  pulls it back on load, so every browser shows the same progress.  ║
+// ║                                                                    ║
+// ║  Setup (once per browser): sidebar → ☁ Sync → paste a GitHub       ║
+// ║  token with ONLY the "gist" scope. After that it's automatic.      ║
+// ║                                                                    ║
+// ║  Optional zero-setup viewing: put your Gist ID into                ║
+// ║  PUBLIC_GIST_ID below and every browser loads your progress        ║
+// ║  read-only with no token (a token is only needed to SAVE).         ║
+// ╚══════════════════════════════════════════════════════════════════╝
+
+const PUBLIC_GIST_ID = ""; // ← paste your Gist ID here (shown in ☁ Sync panel)
+
+const SYNC_KEYS = [
+  "upsc-completed",
+  "upsc-bookmarked",
+  "upsc-favourited",
+  "upsc-recents",
+  "upsc-revision-history",
+  "upsc-daily-tracker",
+  "upsc-quiz-results",
+];
+const SYNC_FILE = "upsc-progress.json";
+const SYNC_DESC = "UPSC Revision Hub — progress (auto-generated)";
+const SYNC_CFG_KEY = "upsc-sync-config"; // { token, gistId }
+const SYNC_META_KEY = "upsc-sync-meta"; // { updatedAt }
+
+let syncStatus = "Not connected";
+let syncTimer = null;
+let syncBusy = false;
+
+function syncCfg() {
+  try {
+    const c = JSON.parse(localStorage.getItem(SYNC_CFG_KEY) || "{}");
+    if (!c.gistId && PUBLIC_GIST_ID) c.gistId = PUBLIC_GIST_ID;
+    return c;
+  } catch (e) {
+    return PUBLIC_GIST_ID ? { gistId: PUBLIC_GIST_ID } : {};
+  }
+}
+function setSyncCfg(c) {
+  try {
+    localStorage.setItem(SYNC_CFG_KEY, JSON.stringify(c));
+  } catch (e) {}
+}
+function syncMeta() {
+  try {
+    return JSON.parse(localStorage.getItem(SYNC_META_KEY) || "{}");
+  } catch (e) {
+    return {};
+  }
+}
+function setSyncMeta(m) {
+  try {
+    localStorage.setItem(SYNC_META_KEY, JSON.stringify(m));
+  } catch (e) {}
+}
+
+function setSyncStatus(s) {
+  syncStatus = s;
+  const el = document.getElementById("syncStatusLine");
+  if (el) el.textContent = s;
+}
+
+// ── Snapshot / apply ──────────────────────────────────────────────
+function readLocalData() {
+  const data = {};
+  SYNC_KEYS.forEach((k) => {
+    try {
+      const v = localStorage.getItem(k);
+      if (v) data[k] = JSON.parse(v);
+    } catch (e) {}
+  });
+  return data;
+}
+function hasLocalProgress() {
+  const d = readLocalData();
+  return Object.keys(d).some((k) => {
+    const v = d[k];
+    return Array.isArray(v) ? v.length > 0 : Object.keys(v || {}).length > 0;
+  });
+}
+function writeLocalData(data) {
+  SYNC_KEYS.forEach((k) => {
+    try {
+      if (data[k] !== undefined)
+        localStorage.setItem(k, JSON.stringify(data[k]));
+    } catch (e) {}
+  });
+}
+
+// Non-destructive merge of two progress snapshots (used on first
+// connect / import, when we can't tell which side is "newer").
+function mergeData(a, b) {
+  const out = {};
+  ["upsc-completed", "upsc-bookmarked", "upsc-favourited"].forEach((k) => {
+    const m = Object.assign({}, a[k] || {}, b[k] || {});
+    Object.keys(m).forEach((id) => {
+      if (!m[id]) delete m[id];
+    });
+    out[k] = m;
+  });
+  const byTs = (arr, keyFn) => {
+    const seen = {};
+    arr.forEach((x) => {
+      const key = keyFn(x);
+      if (!seen[key] || (x.ts || 0) > (seen[key].ts || 0)) seen[key] = x;
+    });
+    return Object.values(seen).sort((x, y) => (y.ts || 0) - (x.ts || 0));
+  };
+  out["upsc-recents"] = byTs(
+    [].concat(a["upsc-recents"] || [], b["upsc-recents"] || []),
+    (x) => x.id,
+  ).slice(0, 20);
+  out["upsc-revision-history"] = byTs(
+    [].concat(a["upsc-revision-history"] || [], b["upsc-revision-history"] || []),
+    (x) => x.id + "|" + x.ts + "|" + x.action,
+  ).slice(0, 2000);
+  const dt = {};
+  [a["upsc-daily-tracker"] || {}, b["upsc-daily-tracker"] || {}].forEach((t) =>
+    Object.keys(t).forEach((d) => (dt[d] = Math.max(dt[d] || 0, t[d] || 0))),
+  );
+  out["upsc-daily-tracker"] = dt;
+  const qa = a["upsc-quiz-results"] || {};
+  const qb = b["upsc-quiz-results"] || {};
+  const qr = {};
+  new Set([...Object.keys(qa), ...Object.keys(qb)]).forEach((id) => {
+    const x = qa[id];
+    const y = qb[id];
+    if (!x || !y) {
+      qr[id] = x || y;
+      return;
+    }
+    const latest = (x.ts || 0) >= (y.ts || 0) ? x : y;
+    qr[id] = Object.assign({}, latest, {
+      bestPct: Math.max(x.bestPct || 0, y.bestPct || 0),
+      attempts: Math.max(x.attempts || 0, y.attempts || 0),
+    });
+  });
+  out["upsc-quiz-results"] = qr;
+  return out;
+}
+
+// ── GitHub Gist API ───────────────────────────────────────────────
+async function gh(path, opts, token) {
+  const headers = { Accept: "application/vnd.github+json" };
+  if (token) headers.Authorization = "Bearer " + token;
+  if (opts && opts.body) headers["Content-Type"] = "application/json";
+  const res = await fetch(
+    "https://api.github.com" + path,
+    Object.assign({ headers, cache: "no-store" }, opts || {}),
+  );
+  if (!res.ok) {
+    const err = new Error("GitHub " + res.status);
+    err.status = res.status;
+    throw err;
+  }
+  return res.json();
+}
+
+async function findGist(token) {
+  for (let page = 1; page <= 5; page++) {
+    const list = await gh("/gists?per_page=100&page=" + page, {}, token);
+    const hit = list.find((g) => g.description === SYNC_DESC);
+    if (hit) return hit.id;
+    if (list.length < 100) break;
+  }
+  return null;
+}
+
+async function fetchRemote(cfg) {
+  const g = await gh("/gists/" + cfg.gistId, {}, cfg.token);
+  const f = g.files && g.files[SYNC_FILE];
+  if (!f) return null;
+  let text = f.content;
+  if (f.truncated) text = await (await fetch(f.raw_url)).text();
+  return JSON.parse(text);
+}
+
+function buildPayload(updatedAt) {
+  return { app: "upsc-revision-hub", version: 1, updatedAt, data: readLocalData() };
+}
+
+async function pushRemote(cfg, updatedAt) {
+  const content = JSON.stringify(buildPayload(updatedAt));
+  const files = {};
+  files[SYNC_FILE] = { content };
+  await gh(
+    "/gists/" + cfg.gistId,
+    { method: "PATCH", body: JSON.stringify({ files }) },
+    cfg.token,
+  );
+}
+
+// ── Public API used by the rest of the app ────────────────────────
+// Called from every save*() in core.js whenever progress changes.
+function scheduleSync() {
+  setSyncMeta({ updatedAt: Date.now() });
+  const cfg = syncCfg();
+  if (!cfg.token || !cfg.gistId) return;
+  setSyncStatus("Changes pending…");
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(syncNow, 2500);
+}
+
+async function syncNow(opts) {
+  const cfg = syncCfg();
+  if (!cfg.gistId) return;
+  if (syncBusy) return;
+  syncBusy = true;
+  const manual = opts && opts.manual;
+  try {
+    setSyncStatus("Syncing…");
+    const remote = await fetchRemote(cfg);
+    const localTs = syncMeta().updatedAt || 0;
+    const remoteTs = remote ? remote.updatedAt || 0 : 0;
+
+    // Remote is newer (or this browser is fresh/cleared) → pull.
+    if (remote && remote.data && remoteTs > localTs) {
+      let data = remote.data;
+      if (localTs === 0 && hasLocalProgress()) {
+        // Never synced here but has progress → merge, don't clobber.
+        data = mergeData(readLocalData(), remote.data);
+        writeLocalData(data);
+        const ts = Date.now();
+        setSyncMeta({ updatedAt: ts });
+        if (cfg.token) await pushRemote(cfg, ts);
+      } else {
+        writeLocalData(data);
+        setSyncMeta({ updatedAt: remoteTs });
+      }
+      setSyncStatus("Restored from cloud ✓ — reloading…");
+      setTimeout(() => location.reload(), 400);
+      return;
+    }
+
+    // Local is newer (or cloud empty) → push (needs a token).
+    if (cfg.token && (localTs > remoteTs || !remote)) {
+      const ts = localTs || Date.now();
+      await pushRemote(cfg, ts);
+      setSyncMeta({ updatedAt: ts });
+      setSyncStatus("Saved to cloud ✓ " + new Date().toLocaleTimeString());
+    } else if (!cfg.token) {
+      setSyncStatus("Loaded (read-only — add a token to save changes)");
+    } else {
+      setSyncStatus("Up to date ✓ " + new Date().toLocaleTimeString());
+    }
+  } catch (e) {
+    setSyncStatus(
+      e.status === 401
+        ? "Token rejected by GitHub — reconnect"
+        : e.status === 404
+          ? "Gist not found / token lacks 'gist' scope"
+          : "Offline or GitHub unreachable — will retry",
+    );
+  } finally {
+    syncBusy = false;
+  }
+}
+
+async function connectSync(token, gistIdInput) {
+  token = (token || "").trim();
+  gistIdInput = (gistIdInput || "").trim();
+  if (!token && !gistIdInput) {
+    setSyncStatus("Paste a token (or a Gist ID for read-only)");
+    return;
+  }
+  try {
+    setSyncStatus("Connecting…");
+    let gistId = gistIdInput || PUBLIC_GIST_ID || null;
+    if (token && !gistId) gistId = await findGist(token);
+    if (!gistId) {
+      // First ever connect: create a private gist with current progress.
+      const files = {};
+      files[SYNC_FILE] = { content: JSON.stringify(buildPayload(Date.now())) };
+      const g = await gh(
+        "/gists",
+        {
+          method: "POST",
+          body: JSON.stringify({ description: SYNC_DESC, public: false, files }),
+        },
+        token,
+      );
+      gistId = g.id;
+      setSyncMeta({ updatedAt: Date.now() });
+    }
+    setSyncCfg({ token: token || undefined, gistId });
+    await syncNow({ manual: true });
+    renderSyncPanel(document.getElementById("treeContainer"));
+  } catch (e) {
+    setSyncStatus(
+      e.status === 401
+        ? "GitHub rejected this token"
+        : e.status === 403 || e.status === 404
+          ? "Token needs the 'gist' scope (use a classic token)"
+          : "Could not connect — check internet",
+    );
+  }
+}
+
+function disconnectSync() {
+  try {
+    localStorage.removeItem(SYNC_CFG_KEY);
+  } catch (e) {}
+  setSyncStatus("Not connected");
+  renderSyncPanel(document.getElementById("treeContainer"));
+}
+
+// ── File backup / restore ─────────────────────────────────────────
+function exportBackup() {
+  const blob = new Blob([JSON.stringify(buildPayload(Date.now()), null, 1)], {
+    type: "application/json",
+  });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "upsc-progress-" + new Date().toISOString().slice(0, 10) + ".json";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+
+function importBackup(file) {
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      const p = JSON.parse(r.result);
+      if (!p || !p.data) throw new Error("bad file");
+      const merged = mergeData(readLocalData(), p.data);
+      writeLocalData(merged);
+      setSyncMeta({ updatedAt: Date.now() });
+      setSyncStatus("Backup imported ✓ — reloading…");
+      const cfg = syncCfg();
+      const done = () => setTimeout(() => location.reload(), 500);
+      if (cfg.token && cfg.gistId) {
+        pushRemote(cfg, syncMeta().updatedAt).then(done, done);
+      } else done();
+    } catch (e) {
+      setSyncStatus("That file isn't a valid progress backup");
+    }
+  };
+  r.readAsText(file);
+}
+
+// ── Sidebar panel ─────────────────────────────────────────────────
+function renderSyncPanel(container) {
+  if (!container) return;
+  const cfg = syncCfg();
+  const connected = !!cfg.gistId;
+  const canWrite = !!cfg.token;
+  container.innerHTML = `
+  <div class="sync-panel">
+    <div class="sync-title">☁ Cloud sync</div>
+    <div class="sync-status" id="syncStatusLine">${esc(syncStatus)}</div>
+    ${
+      connected
+        ? `<div class="sync-help">Progress ${canWrite ? "auto-saves to" : "loads from"} your private Gist.<br>Gist ID: <code>${esc(cfg.gistId)}</code></div>
+           <div class="sync-row">
+             <button class="sync-btn" id="syncNowBtn">Sync now</button>
+             <button class="sync-btn sync-danger" id="syncDiscBtn">Disconnect</button>
+           </div>`
+        : `<div class="sync-help">Open the site in any browser and see the same progress. One-time setup:<br>
+           1. GitHub → Settings → Developer settings → <b>Personal access tokens → Tokens (classic)</b><br>
+           2. Generate new token, tick <b>only “gist”</b><br>
+           3. Paste it below.</div>`
+    }
+    ${
+      !canWrite
+        ? `<input class="sync-input" id="syncTokenIn" type="password" placeholder="GitHub token (gist scope)" autocomplete="off" />`
+        : ""
+    }
+    ${
+      !connected
+        ? `<input class="sync-input" id="syncGistIn" type="text" placeholder="Gist ID (optional — read-only)" autocomplete="off" />`
+        : ""
+    }
+    ${
+      !canWrite
+        ? `<div class="sync-row"><button class="sync-btn sync-primary" id="syncConnBtn">${connected ? "Add token to save" : "Connect"}</button></div>`
+        : ""
+    }
+    <div class="sync-title" style="margin-top:16px">💾 File backup</div>
+    <div class="sync-help">Download your progress as a file, or restore one (merged into current progress).</div>
+    <div class="sync-row">
+      <button class="sync-btn" id="syncExpBtn">Export</button>
+      <button class="sync-btn" id="syncImpBtn">Import</button>
+      <input type="file" id="syncImpFile" accept="application/json,.json" style="display:none" />
+    </div>
+  </div>`;
+  const $ = (id) => document.getElementById(id);
+  if ($("syncNowBtn")) $("syncNowBtn").onclick = () => syncNow({ manual: true });
+  if ($("syncDiscBtn")) $("syncDiscBtn").onclick = disconnectSync;
+  if ($("syncConnBtn"))
+    $("syncConnBtn").onclick = () =>
+      connectSync(
+        $("syncTokenIn") && $("syncTokenIn").value,
+        $("syncGistIn") && $("syncGistIn").value,
+      );
+  $("syncExpBtn").onclick = exportBackup;
+  $("syncImpBtn").onclick = () => $("syncImpFile").click();
+  $("syncImpFile").onchange = (e) => {
+    if (e.target.files[0]) importBackup(e.target.files[0]);
+  };
+}
+
+// ── Startup ───────────────────────────────────────────────────────
+function initSync() {
+  try {
+    // Ask the browser not to evict our storage under pressure.
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+  } catch (e) {}
+  const cfg = syncCfg();
+  if (cfg.gistId) {
+    syncNow();
+    // Flush pending changes when the tab is hidden / closed.
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden" && cfg.token && syncTimer) {
+        clearTimeout(syncTimer);
+        syncTimer = null;
+        syncNow();
+      }
+    });
+  }
+}
+
 // ── js/engine/tree.js ──
 // ╔══════════════════════════════════════════════════════════════════╗
 // ║  ENGINE-TREE.JS — Sidebar: tree rendering & navigation views        ║
@@ -1981,6 +1119,7 @@ const SIDEBAR_VIEWS = [
   { id: "history", label: "History", icon: "📋" },
   { id: "tracker", label: "Tracker", icon: "📅" },
   { id: "timeline", label: "Timeline", icon: "📈" },
+  { id: "sync", label: "Sync", icon: "☁" },
 ];
 
 function renderSidebarNav() {
@@ -2023,6 +1162,10 @@ function switchSidebarView() {
   }
   if (sidebarView === "tracker") {
     renderTrackerView(container);
+    return;
+  }
+  if (sidebarView === "sync") {
+    renderSyncPanel(container);
     return;
   }
   if (sidebarView === "timeline") {
@@ -3783,3 +2926,7 @@ renderNotes();
 // Seed the initial history entry (the dashboard) so the first Back press
 // returns here rather than immediately leaving the site.
 history.replaceState(currentViewState(), "");
+
+// Pull/push progress to the cloud so every browser shows the same data.
+initSync();
+
