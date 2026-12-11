@@ -89,6 +89,7 @@ const SIDEBAR_VIEWS = [
   { id: "history", label: "History", icon: "📋" },
   { id: "tracker", label: "Tracker", icon: "📅" },
   { id: "timeline", label: "Timeline", icon: "📈" },
+  { id: "revise", label: "Revise", icon: "🔁" },
   { id: "sync", label: "Sync", icon: "☁" },
 ];
 
@@ -96,7 +97,7 @@ function renderSidebarNav() {
   const nav = document.getElementById("sidebarNav");
   nav.innerHTML = SIDEBAR_VIEWS.map(
     (v) => `
-    <button class="sidebar-nav-btn ${v.id === sidebarView ? "active" : ""}" data-view="${v.id}">${v.icon} ${v.label}</button>
+    <button class="sidebar-nav-btn ${v.id === sidebarView ? "active" : ""}" data-view="${v.id}">${v.icon} ${v.label}${v.id === "revise" && srsDueCount() > 0 ? `<span class="nav-badge">${srsDueCount()}</span>` : ""}</button>
   `,
   ).join("");
   nav.querySelectorAll(".sidebar-nav-btn").forEach((btn) => {
@@ -132,6 +133,10 @@ function switchSidebarView() {
   }
   if (sidebarView === "tracker") {
     renderTrackerView(container);
+    return;
+  }
+  if (sidebarView === "revise") {
+    renderDueInto(container, 50);
     return;
   }
   if (sidebarView === "sync") {
@@ -335,18 +340,56 @@ function attachTreeHandlers() {
 const searchInput = document.getElementById("searchInput");
 const searchResults = document.getElementById("searchResults");
 
-searchInput.addEventListener("input", () => {
+const SEARCH_FILTERS = [
+  { id: "all", label: "All" },
+  { id: "todo", label: "Not done" },
+  { id: "done", label: "Done" },
+  { id: "quiz", label: "Has quiz" },
+  { id: "due", label: "Due" },
+];
+let searchFilter = "all";
+
+function renderSearchFilters() {
+  const el = document.getElementById("searchFilters");
+  if (!el) return;
+  el.innerHTML = SEARCH_FILTERS.map(
+    (f) =>
+      `<button class="search-chip ${f.id === searchFilter ? "active" : ""}" data-sf="${f.id}">${f.label}</button>`,
+  ).join("");
+  el.querySelectorAll(".search-chip").forEach((b) =>
+    b.addEventListener("click", () => {
+      searchFilter = b.getAttribute("data-sf");
+      renderSearchFilters();
+      runSearch();
+    }),
+  );
+}
+
+function searchFilterPass(item) {
+  if (searchFilter === "todo") return !completed[item.id];
+  if (searchFilter === "done") return !!completed[item.id];
+  if (searchFilter === "quiz") return item.hasQuiz;
+  if (searchFilter === "due") return srsDueItems().some((d) => d.id === item.id);
+  return true;
+}
+
+searchInput.addEventListener("input", runSearch);
+renderSearchFilters();
+
+function runSearch() {
   const q = searchInput.value.trim().toLowerCase();
-  if (!q) {
+  if (!q && searchFilter === "all") {
     searchResults.classList.remove("active");
     searchResults.innerHTML = "";
     return;
   }
-  const matches = SEARCH_INDEX.filter(
-    (item) =>
-      item.title.toLowerCase().includes(q) ||
-      item.path.toLowerCase().includes(q),
-  ).slice(0, 15);
+  // every word typed must appear in the title or its path (any order)
+  const terms = q.split(/\s+/).filter(Boolean);
+  const matches = SEARCH_INDEX.filter((item) => {
+    if (!searchFilterPass(item)) return false;
+    const hay = (item.title + " " + item.path).toLowerCase();
+    return terms.every((t) => hay.includes(t));
+  }).slice(0, 15);
   if (matches.length === 0) {
     searchResults.innerHTML = `<div class="search-empty">No matching topics found</div>`;
   } else {
@@ -371,7 +414,7 @@ searchInput.addEventListener("input", () => {
       closeMobileDrawer();
     });
   });
-});
+}
 
 document.addEventListener("click", (e) => {
   if (!e.target.closest(".search-wrap"))

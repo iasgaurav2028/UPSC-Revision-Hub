@@ -24,6 +24,7 @@ const SYNC_KEYS = [
   "upsc-revision-history",
   "upsc-daily-tracker",
   "upsc-quiz-results",
+  "upsc-srs",
 ];
 const SYNC_FILE = "upsc-progress.json";
 const SYNC_DESC = "UPSC Revision Hub — progress (auto-generated)";
@@ -61,10 +62,23 @@ function setSyncMeta(m) {
   } catch (e) {}
 }
 
+function syncStateOf(s) {
+  if (/^Not connected/.test(s)) return "off";
+  if (/read-only/.test(s)) return "ro";
+  if (/Syncing|Connecting|pending|reloading/.test(s)) return "busy";
+  if (/✓|Up to date/.test(s)) return "ok";
+  return "err";
+}
+
 function setSyncStatus(s) {
   syncStatus = s;
   const el = document.getElementById("syncStatusLine");
   if (el) el.textContent = s;
+  const dot = document.getElementById("syncDot");
+  if (dot) {
+    dot.setAttribute("data-state", syncStateOf(s));
+    dot.title = "Cloud sync: " + s;
+  }
 }
 
 // ── Snapshot / apply ──────────────────────────────────────────────
@@ -143,6 +157,15 @@ function mergeData(a, b) {
     });
   });
   out["upsc-quiz-results"] = qr;
+  const sa = a["upsc-srs"] || {};
+  const sb = b["upsc-srs"] || {};
+  const sr = {};
+  new Set([...Object.keys(sa), ...Object.keys(sb)]).forEach((id) => {
+    const x = sa[id];
+    const y = sb[id];
+    sr[id] = !x || !y ? x || y : (x.last || 0) >= (y.last || 0) ? x : y;
+  });
+  out["upsc-srs"] = sr;
   return out;
 }
 
@@ -347,6 +370,52 @@ function importBackup(file) {
   r.readAsText(file);
 }
 
+// ── Offline: fetch every notes file once so the service worker caches it
+async function cacheAllForOffline() {
+  const note = document.getElementById("offlineNote");
+  const say = (t) => note && (note.textContent = t);
+  if (!("serviceWorker" in navigator) || !navigator.serviceWorker.controller) {
+    say("Offline mode switches on after the next page reload — reload once, then try again.");
+    return;
+  }
+  const chunks = new Set();
+  (function walk(nodes) {
+    nodes.forEach((n) => {
+      if (n.chunk) chunks.add(n.chunk);
+      if (n.children) walk(n.children);
+    });
+  })(TREE_DATA);
+  const urls = [...chunks].map((c) => "js/content/" + c + ".js");
+  if (!urls.length) {
+    say("Nothing to download.");
+    return;
+  }
+  let done = 0;
+  let failed = 0;
+  for (let i = 0; i < urls.length; i += 6) {
+    await Promise.all(
+      urls.slice(i, i + 6).map((u) =>
+        fetch(u).then(
+          (r) => {
+            if (!r.ok) failed++;
+            done++;
+          },
+          () => {
+            failed++;
+            done++;
+          },
+        ),
+      ),
+    );
+    say("Saving… " + done + "/" + urls.length);
+  }
+  say(
+    failed
+      ? "Saved " + (urls.length - failed) + " of " + urls.length + " — check your connection and retry."
+      : "✓ All " + urls.length + " note files saved — the site now works offline.",
+  );
+}
+
 // ── Sidebar panel ─────────────────────────────────────────────────
 function renderSyncPanel(container) {
   if (!container) return;
@@ -384,6 +453,10 @@ function renderSyncPanel(container) {
         ? `<div class="sync-row"><button class="sync-btn sync-primary" id="syncConnBtn">${connected ? "Add token to save" : "Connect"}</button></div>`
         : ""
     }
+    <div class="sync-title" style="margin-top:16px">📥 Offline use</div>
+    <div class="sync-help">Open notes are cached automatically. To read everything with no internet (metro, travel), save it all once.</div>
+    <div class="sync-row"><button class="sync-btn" id="offlineBtn">Save all notes offline</button></div>
+    <div class="sync-note" id="offlineNote"></div>
     <div class="sync-title" style="margin-top:16px">💾 File backup</div>
     <div class="sync-help">Download your progress as a file, or restore one (merged into current progress).</div>
     <div class="sync-row">
@@ -401,6 +474,7 @@ function renderSyncPanel(container) {
         $("syncTokenIn") && $("syncTokenIn").value,
         $("syncGistIn") && $("syncGistIn").value,
       );
+  $("offlineBtn").onclick = cacheAllForOffline;
   $("syncExpBtn").onclick = exportBackup;
   $("syncImpBtn").onclick = () => $("syncImpFile").click();
   $("syncImpFile").onchange = (e) => {
@@ -414,7 +488,17 @@ function initSync() {
     // Ask the browser not to evict our storage under pressure.
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
   } catch (e) {}
+  const dot = document.getElementById("syncDot");
+  if (dot) {
+    dot.addEventListener("click", () => {
+      sidebarView = "sync";
+      renderSidebarNav();
+      switchSidebarView();
+      if (typeof openSidebar === "function") openSidebar();
+    });
+  }
   const cfg = syncCfg();
+  setSyncStatus(cfg.gistId ? "Syncing…" : "Not connected");
   if (cfg.gistId) {
     syncNow();
     // Flush pending changes when the tab is hidden / closed.

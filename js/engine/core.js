@@ -91,6 +91,7 @@ function saveCompleted() {
   try {
     localStorage.setItem("upsc-completed", JSON.stringify(completed));
   } catch (err) {}
+  srsReconcile(false); // keep the spaced-revision schedule in step
   scheduleSync();
 }
 function saveBookmarked() {
@@ -146,6 +147,7 @@ function recordQuizResult(nodeId, score, total) {
     ts: Date.now(),
   };
   saveQuizResults();
+  srsOnQuiz(nodeId, pct); // weak score → revise sooner
 }
 
 // Aggregate quiz stats for the dashboard.
@@ -430,7 +432,12 @@ function buildSearchIndex() {
     for (const n of nodes) {
       const newPath = [...pathTitles, n.title];
       if (n.isLeaf && n.id !== "syllabus") {
-        index.push({ id: n.id, title: n.title, path: pathTitles.join(" › ") });
+        index.push({
+          id: n.id,
+          title: n.title,
+          path: pathTitles.join(" › "),
+          hasQuiz: !!n.hasQuiz,
+        });
       }
       if (n.children) walk(n.children, newPath);
     }

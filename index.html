@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>UPSC Master Notes — Complete Syllabus</title>
     <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap"
-      rel="stylesheet"
-    />
+    <!-- Fonts are self-hosted (css/fonts.css + fonts/) — no Google request. -->
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="theme-color" content="#0a1628" />
+    <link rel="apple-touch-icon" href="./images/icon-192.png" />
     <!--
   STYLESHEET — index.html links only this ONE file. main.css
   internally @imports variables.css, layout.css, components.css,
   views.css, and responsive.css. To edit styles, open the relevant
   file inside css/ directly — you never need to touch this line.
 -->
-    <link rel="stylesheet" href="css/main.css?v=20" />
+    <link rel="stylesheet" href="css/main.css?v=171bb070" />
   </head>
 
   <body>
@@ -89,6 +89,7 @@
           </div>
           <div class="overall-progress-pct" id="overallPct">0%</div>
         </div>
+        <div class="search-filters" id="searchFilters"></div>
         <div class="search-wrap">
           <input
             type="text"
@@ -118,6 +119,13 @@
             ⌂
           </button>
           <div class="topbar-title" id="topbarTitle">Dashboard</div>
+          <button
+            class="sync-dot"
+            id="syncDot"
+            data-state="off"
+            title="Cloud sync: not connected"
+            aria-label="Cloud sync status"
+          ></button>
           <button
             class="reading-mode-btn"
             id="readingModeBtn"
@@ -250,6 +258,14 @@
   Never edit js/bundle.js or js/content/*.js directly; edit the source
   files under js/data/ (or js/engine/) and re-run the command above.
 -->
-    <script src="js/bundle.js?v=20"></script>
+    <script src="js/bundle.js?v=171bb070"></script>
+    <script>
+      // Offline support: cache the app so it opens without internet.
+      if ("serviceWorker" in navigator && location.protocol !== "file:") {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker.register("./sw.js").catch(function () {});
+        });
+      }
+    </script>
   </body>
 </html>

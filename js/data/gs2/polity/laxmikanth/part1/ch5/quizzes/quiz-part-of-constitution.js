@@ -1,0 +1,133 @@
+const QUIZ_ch5_partOfTheConstitution = {
+  title: "Preamble as Part of the Constitution",
+  questions: [
+    {
+      q: "In which case did the Supreme Court hold that the Preamble is NOT a part of the Constitution?",
+      options: ["Kesavananda Bharati (1973)", "Minerva Mills (1980)", "Berubari Union (1960)", "LIC of India (1995)"],
+      correct: 2,
+      explain: "Berubari.",
+    },
+    {
+      q: "Berubari Union (1960) arose from a reference under:",
+      options: ["Article 143", "Article 32", "Article 368", "Article 226"],
+      correct: 0,
+      explain: "Presidential reference on the Indo-Pakistan agreement of 1958.",
+    },
+    {
+      q: "Which case rejected the earlier view and held the Preamble to be part of the Constitution?",
+      options: ["Golaknath (1967)", "Berubari Union (1960)", "Kesavananda Bharati (1973)", "Maneka Gandhi (1978)"],
+      correct: 2,
+      explain: "Kesavananda.",
+    },
+    {
+      q: "In which case did the Supreme Court again hold the Preamble an integral part?",
+      options: ["LIC of India v. Consumer Education and Research Centre (1995)", "Bommai (1994)", "Nakara (1982)", "Minerva Mills (1980)"],
+      correct: 0,
+      explain: "LIC (1995).",
+    },
+    {
+      q: "In Berubari, the Court said the Preamble is:",
+      options: ["An enforceable right", "An integral part", "A key to the minds of the makers but not a part", "A source of legislative power"],
+      correct: 2,
+      explain: "It helps in interpretation.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. In Berubari, the Court held the Preamble to be a part of the Constitution.",
+        "II. In Kesavananda Bharati, the Court held it to be a part.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["Both I and II", "II only", "I only", "Neither I nor II"],
+      correct: 1,
+      explain: "Berubari said it is not a part.",
+    },
+    {
+      q: "The Preamble was enacted by the Constituent Assembly:",
+      options: ["Not enacted", "Last, after the rest of the Constitution", "Before the Objectives Resolution", "First"],
+      correct: 1,
+      explain: "To ensure conformity.",
+    },
+    {
+      q: "Why was the Preamble enacted at the end?",
+      options: ["To delay adoption", "To ensure it conforms to the Constitution as adopted", "To follow the American model", "To avoid debate"],
+      correct: 1,
+      explain: "As stated in the chapter.",
+    },
+    {
+      q: "The Preamble is neither a source of power nor:",
+      options: ["An introduction", "A prohibition on the legislature", "A guide to interpretation", "A statement of ideals"],
+      correct: 1,
+      explain: "Two limitations.",
+    },
+    {
+      q: "The Preamble is non-justiciable. This means:",
+      options: ["It is enforceable by writs", "It can be amended only by states", "It is an Article", "It is not enforceable in courts"],
+      correct: 3,
+      explain: "Its provisions are not enforceable in courts.",
+    },
+    {
+      q: [
+        "Assertion (A): The Preamble can help interpret ambiguous provisions.",
+        "Reason (R): The Preamble is a key to the minds of the makers of the Constitution.",
+        "Which one of the following is correct?",
+      ],
+      options: ["Both A and R are true, but R is not the correct explanation of A", "Both A and R are true, and R is the correct explanation of A", "A is true, but R is false", "A is false, but R is true"],
+      correct: 1,
+      explain: "Interpretive aid.",
+    },
+    {
+      q: [
+        "Consider the following pairs:",
+        "I. Berubari Union: 1960: not a part",
+        "II. Kesavananda Bharati: 1973: a part",
+        "III. LIC of India: 1995: integral part",
+        "How many of the above pairs are correctly matched?",
+      ],
+      options: ["All three", "Only two", "Only one", "None"],
+      correct: 0,
+      explain: "All correct.",
+    },
+    {
+      q: "Arrange chronologically: I. LIC of India II. Berubari III. Kesavananda",
+      options: ["III, II, I", "II, I, III", "II, III, I", "I, II, III"],
+      correct: 2,
+      explain: "1960, 1973, 1995.",
+    },
+    {
+      q: "Which decision overruled the earlier opinion on whether the Preamble is part of the Constitution?",
+      options: ["LIC", "Berubari", "Bommai", "Kesavananda Bharati"],
+      correct: 3,
+      explain: "Kesavananda.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. The Preamble is a source of power for the legislature.",
+        "II. The Preamble is a prohibition on legislative powers.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["Neither I nor II", "II only", "Both I and II", "I only"],
+      correct: 0,
+      explain: "It is neither.",
+    },
+    {
+      q: "Berubari Union concerned the implementation of the Indo-Pakistan agreement of:",
+      options: ["1947", "1950", "1965", "1958"],
+      correct: 3,
+      explain: "As stated in the footnote.",
+    },
+    {
+      q: "Which statement is correct?",
+      options: ["The Preamble is part of the Constitution but non-justiciable", "The Preamble is part and enforceable", "The Preamble is not part and non-justiciable", "The Preamble is not part and enforceable"],
+      correct: 0,
+      explain: "As held later.",
+    },
+    {
+      q: "The motion before the Constituent Assembly was:",
+      options: ["The Preamble be deleted", "The Preamble be postponed", "The Preamble be amended", "The Preamble stands part of the Constitution"],
+      correct: 3,
+      explain: "Adopted at the end.",
+    },
+  ],
+};

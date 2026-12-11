@@ -377,7 +377,7 @@
 }
 .note-eyebrow {
   font-family: "Cinzel", Georgia, serif;
-  font-size: 8.5px;
+  font-size: 10px;
   color: rgba(201, 168, 76, 0.42);
   letter-spacing: 3px;
   text-transform: uppercase;
@@ -509,7 +509,7 @@
   align-items: center;
   gap: 10px;
   font-family: "Cinzel", Georgia, serif;
-  font-size: 9.5px;
+  font-size: 11px;
   color: var(--gold);
   letter-spacing: 2.5px;
   text-transform: uppercase;
@@ -655,7 +655,7 @@
 .mains-theme-label {
   color: rgba(147, 197, 253, 0.5);
   font-family: "Cinzel", Georgia, serif;
-  font-size: 9px;
+  font-size: 10.5px;
   letter-spacing: 2px;
   text-transform: uppercase;
   margin-bottom: 5px;

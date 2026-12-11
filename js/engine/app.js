@@ -222,6 +222,7 @@ try {
   localStorage.removeItem("upsc-tree-state");
 } catch (err) {}
 
+srsReconcile(true); // schedule revision for topics completed earlier
 refreshTree();
 renderSidebarNav();
 renderNotes();

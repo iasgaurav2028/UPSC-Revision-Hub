@@ -77,6 +77,7 @@ const ENGINE_FILES = [
   "js/engine/core.js",
   "js/engine/loader.js",
   "js/engine/sync.js",
+  "js/engine/revise.js",
   "js/engine/tree.js",
   "js/engine/notes.js",
   "js/engine/practice.js",
@@ -192,6 +193,44 @@ function buildQuizzesByChunk(quizData, idToChunk) {
   return { quizzesByChunk, orphanQuizzes };
 }
 
+/**
+ * Cache-busting: derive a short hash from the generated bundle + all CSS,
+ * then stamp it into index.html (?v=...) and sw.js (CACHE_VERSION). This
+ * replaces the old manual "bump ?v=19 -> ?v=20" step, and makes sure
+ * visitors / the offline cache always pick up a fresh build.
+ */
+function stampVersions() {
+  const crypto = require("crypto");
+  const h = crypto.createHash("sha1");
+  h.update(fs.readFileSync(outFile));
+  const cssDir = path.join(root, "css");
+  if (fs.existsSync(cssDir)) {
+    for (const f of fs.readdirSync(cssDir).sort()) {
+      if (f.endsWith(".css")) h.update(fs.readFileSync(path.join(cssDir, f)));
+    }
+  }
+  const v = h.digest("hex").slice(0, 8);
+
+  const htmlPath = path.join(root, "index.html");
+  if (fs.existsSync(htmlPath)) {
+    let html = fs.readFileSync(htmlPath, "utf8");
+    const next = html
+      .replace(/(js\/bundle\.js\?v=)[\w.-]+/g, "$1" + v)
+      .replace(/(css\/main\.css\?v=)[\w.-]+/g, "$1" + v);
+    if (next !== html) fs.writeFileSync(htmlPath, next, "utf8");
+  }
+  const swPath = path.join(root, "sw.js");
+  if (fs.existsSync(swPath)) {
+    let sw = fs.readFileSync(swPath, "utf8");
+    const next = sw.replace(
+      /const CACHE_VERSION = "[^"]*";/,
+      `const CACHE_VERSION = "${v}";`,
+    );
+    if (next !== sw) fs.writeFileSync(swPath, next, "utf8");
+  }
+  return v;
+}
+
 function main() {
   console.log("Scanning js/data/ ...");
   const records = scanDataFiles(dataDir);
@@ -296,6 +335,9 @@ __registerContent(${JSON.stringify(chunkId)}, ${JSON.stringify(payload)});
     fs.mkdirSync(path.dirname(outPath), { recursive: true });
     fs.writeFileSync(outPath, content, "utf8");
   }
+
+  const buildVersion = stampVersions();
+  console.log(`🔖 cache version stamped: ${buildVersion} (index.html + sw.js)`);
 
   console.log(
     `✅ js/bundle.js written (skeleton: ${skeleton.length} top-level nodes, ${bundle.length} chars).`,

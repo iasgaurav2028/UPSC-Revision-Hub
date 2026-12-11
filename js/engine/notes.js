@@ -56,6 +56,8 @@ function renderDashboard() {
         <div class="stat-tile"><div class="stat-ico">🔥</div><div class="stat-val">${streak}</div><div class="stat-cap">Day streak</div></div>
       </div>
     </div>
+    <div class="dash-section-label">Revise today</div>
+    <div class="due-card" id="dueCardHost"></div>
     <div class="dash-section-label">Subjects</div>
     <div class="dash-grid">`;
   let cardIndex = 0;
@@ -74,6 +76,7 @@ function renderDashboard() {
   }
   html += `</div>`;
   document.getElementById("notesContent").innerHTML = html;
+  renderDueInto(document.getElementById("dueCardHost"), 6);
 
   document.querySelectorAll(".dash-card").forEach((card) => {
     card.addEventListener("click", () => {

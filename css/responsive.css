@@ -87,7 +87,7 @@
     text-align: center;
   }
   .note-eyebrow {
-    font-size: 7.5px;
+    font-size: 9.5px;
     letter-spacing: 2px;
   }
   .two-col {
@@ -110,14 +110,14 @@
     padding: 12px 13px;
   }
   .section-title {
-    font-size: 9px;
+    font-size: 10.5px;
     letter-spacing: 2px;
   }
   .topbar {
     padding: 10px 14px;
   }
   .topbar-title {
-    font-size: 8px;
+    font-size: 10px;
   }
   .topbar-tag {
     display: none;
@@ -181,7 +181,7 @@
   }
   .mark-done-btn,
   .quiz-cta-btn {
-    font-size: 9px;
+    font-size: 10.5px;
     padding: 8px 10px;
     min-width: 0;
   }
