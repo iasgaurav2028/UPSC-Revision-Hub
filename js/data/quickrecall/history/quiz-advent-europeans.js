@@ -15,7 +15,12 @@ const QUIZ_qr_advent_europeans = {
     },
     {
       q: "The English East India Company was granted its charter by:",
-      options: ["King James I", "Queen Elizabeth I", "Queen Victoria", "King George III"],
+      options: [
+        "King James I",
+        "Queen Elizabeth I",
+        "Queen Victoria",
+        "King George III",
+      ],
       correct: 1,
       explain:
         "The English East India Company was established in 1600 under a charter granted by Queen Elizabeth I.",
@@ -30,8 +35,7 @@ const QUIZ_qr_advent_europeans = {
       ],
       options: ["2 → 1 → 3", "1 → 2 → 3", "3 → 2 → 1", "2 → 3 → 1"],
       correct: 0,
-      explain:
-        "English EIC (1600) → Dutch VOC (1602) → French (1664).",
+      explain: "English EIC (1600) → Dutch VOC (1602) → French (1664).",
     },
     {
       q: "Which battle is regarded as the 'turning point' that laid the foundation of British power in Bengal?",
@@ -47,12 +51,7 @@ const QUIZ_qr_advent_europeans = {
     },
     {
       q: "The Diwani rights of Bengal, Bihar and Odisha were granted to the British in 1765 by:",
-      options: [
-        "Siraj-ud-Daulah",
-        "Mir Jafar",
-        "Shah Alam II",
-        "Tipu Sultan",
-      ],
+      options: ["Siraj-ud-Daulah", "Mir Jafar", "Shah Alam II", "Tipu Sultan"],
       correct: 2,
       explain:
         "After the Battle of Buxar, the Mughal Emperor Shah Alam II granted the Diwani (revenue rights) of Bengal, Bihar and Odisha to the Company in 1765.",
@@ -100,7 +99,12 @@ const QUIZ_qr_advent_europeans = {
         "II. Danish — b) Pondicherry",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-a", "I-a, II-b", "Both had HQ at Surat", "Neither can be matched"],
+      options: [
+        "I-b, II-a",
+        "I-a, II-b",
+        "Both had HQ at Surat",
+        "Neither can be matched",
+      ],
       correct: 0,
       explain:
         "The French HQ was Pondicherry (b); the Danish had centres at Tranquebar and Serampore (a).",
@@ -217,7 +221,12 @@ const QUIZ_qr_advent_europeans = {
     },
     {
       q: "The Permanent Settlement of 1793 was introduced by:",
-      options: ["Lord Wellesley", "Lord Cornwallis", "Warren Hastings", "Lord Dalhousie"],
+      options: [
+        "Lord Wellesley",
+        "Lord Cornwallis",
+        "Warren Hastings",
+        "Lord Dalhousie",
+      ],
       correct: 1,
       explain:
         "Lord Cornwallis introduced the Permanent Settlement (Zamindari system) in Bengal in 1793.",

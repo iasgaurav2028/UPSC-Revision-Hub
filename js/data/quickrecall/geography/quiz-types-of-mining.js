@@ -195,8 +195,7 @@ const QUIZ_qr_types_of_mining = {
       q: "Rat-hole mining for coal is most associated with which Indian state?",
       options: ["Rajasthan", "Meghalaya", "Kerala", "Goa"],
       correct: 1,
-      explain:
-        "Rat-hole coal mining is traditionally practised in Meghalaya.",
+      explain: "Rat-hole coal mining is traditionally practised in Meghalaya.",
     },
     {
       q: "Which mining method is described as the cheapest, safest and highest-output among the four types?",

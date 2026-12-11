@@ -118,7 +118,12 @@ const QUIZ_qr_anti_defection = {
     },
     {
       q: "Which Article, inserted by the 91st Amendment, bars a disqualified member from holding a remunerative political post?",
-      options: ["Article 361A", "Article 361B", "Article 164(1A)", "Article 75(1B)"],
+      options: [
+        "Article 361A",
+        "Article 361B",
+        "Article 164(1A)",
+        "Article 75(1B)",
+      ],
       correct: 1,
       explain:
         "Article 361B bars a member disqualified on the ground of defection from being appointed to any remunerative political post until re-election or the end of the term.",
@@ -170,12 +175,7 @@ const QUIZ_qr_anti_defection = {
     },
     {
       q: "Match List-I (Amendment) with List-II (Contribution) and select the correct answer:\nA. 52nd Amendment  B. 91st Amendment\n1. Deleted the split exception  2. Added the Tenth Schedule",
-      options: [
-        "A-2, B-1",
-        "A-1, B-2",
-        "A-2, B-2",
-        "A-1, B-1",
-      ],
+      options: ["A-2, B-1", "A-1, B-2", "A-2, B-2", "A-1, B-1"],
       correct: 0,
       explain:
         "The 52nd Amendment (1985) added the Tenth Schedule; the 91st Amendment (2003) deleted the one-third split exception. Hence A-2, B-1.",

@@ -118,9 +118,15 @@ const QUIZ_qr_jagir_mansab = {
         "II. Sawar — b) personal rank/status",
         "Select the correct answer:",
       ],
-      options: ["I-a, II-b", "I-b, II-a", "Both mean rank", "Both mean cavalry"],
+      options: [
+        "I-a, II-b",
+        "I-b, II-a",
+        "Both mean rank",
+        "Both mean cavalry",
+      ],
       correct: 1,
-      explain: "Zat = personal rank/status (b); Sawar = cavalry to be maintained (a).",
+      explain:
+        "Zat = personal rank/status (b); Sawar = cavalry to be maintained (a).",
     },
     {
       q: "The King's power to transfer or resume a jagir mainly served to:",
@@ -136,9 +142,15 @@ const QUIZ_qr_jagir_mansab = {
     },
     {
       q: "Revenue from a jagir was collected from:",
-      options: ["The King's treasury", "Peasants", "Foreign traders", "Other nobles"],
+      options: [
+        "The King's treasury",
+        "Peasants",
+        "Foreign traders",
+        "Other nobles",
+      ],
       correct: 1,
-      explain: "Jagirdars collected revenue from the peasants of the assigned area.",
+      explain:
+        "Jagirdars collected revenue from the peasants of the assigned area.",
     },
     {
       q: "The Mansabdari system primarily helped the Mughal empire achieve:",

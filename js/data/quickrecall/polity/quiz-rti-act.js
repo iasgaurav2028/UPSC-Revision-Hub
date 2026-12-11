@@ -3,7 +3,12 @@ const QUIZ_qr_rti_act = {
   questions: [
     {
       q: "The Right to Information Act came into force on:",
-      options: ["15 August 2005", "12 October 2005", "26 January 2006", "1 April 2005"],
+      options: [
+        "15 August 2005",
+        "12 October 2005",
+        "26 January 2006",
+        "1 April 2005",
+      ],
       correct: 1,
       explain: "The RTI Act came into force on 12 October 2005.",
     },
@@ -196,12 +201,7 @@ const QUIZ_qr_rti_act = {
     },
     {
       q: "Match List-I (Stage) with List-II (Time limit) and select the correct answer:\nA. First Appeal  B. Second Appeal\n1. Within 90 days  2. Within 30 days",
-      options: [
-        "A-2, B-1",
-        "A-1, B-2",
-        "A-2, B-2",
-        "A-1, B-1",
-      ],
+      options: ["A-2, B-1", "A-1, B-2", "A-2, B-2", "A-1, B-1"],
       correct: 0,
       explain:
         "The First Appeal must be filed within 30 days (to the First Appellate Authority) and the Second Appeal within 90 days (to the Information Commission). Hence A-2, B-1.",

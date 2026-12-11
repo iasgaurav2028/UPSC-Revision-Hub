@@ -107,7 +107,12 @@ const QUIZ_qr_levels_partnership = {
         "4. Special & Privileged Strategic Partnership",
         "Select the correct order (lowest first):",
       ],
-      options: ["2 → 3 → 1 → 4", "3 → 2 → 1 → 4", "2 → 1 → 3 → 4", "4 → 1 → 3 → 2"],
+      options: [
+        "2 → 3 → 1 → 4",
+        "3 → 2 → 1 → 4",
+        "2 → 1 → 3 → 4",
+        "4 → 1 → 3 → 2",
+      ],
       correct: 0,
       explain:
         "Rising order: Cooperative Partnership → Strategic Partnership → Comprehensive Strategic Partnership → Special & Privileged Strategic Partnership.",
@@ -239,7 +244,12 @@ const QUIZ_qr_levels_partnership = {
         "II. Cooperative Partnership — b) defence, security, technology, counter-terrorism",
         "Select the correct answer:",
       ],
-      options: ["I-a, II-b", "I-b, II-a", "Both mean sectoral cooperation", "Both mean defence cooperation"],
+      options: [
+        "I-a, II-b",
+        "I-b, II-a",
+        "Both mean sectoral cooperation",
+        "Both mean defence cooperation",
+      ],
       correct: 1,
       explain:
         "Strategic Partnership = defence/security/technology cooperation (b); Cooperative Partnership = sectoral cooperation in trade, education, health, etc. (a).",

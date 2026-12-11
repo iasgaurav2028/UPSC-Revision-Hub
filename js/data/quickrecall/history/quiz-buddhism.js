@@ -26,8 +26,7 @@ const QUIZ_qr_buddhism = {
       q: "Buddha delivered his first sermon (Dharmachakra Pravartana) at:",
       options: ["Lumbini", "Sarnath", "Rajgriha", "Pataliputra"],
       correct: 1,
-      explain:
-        "Buddha delivered his first sermon at Sarnath (near Varanasi).",
+      explain: "Buddha delivered his first sermon at Sarnath (near Varanasi).",
     },
     {
       q: [
@@ -70,7 +69,12 @@ const QUIZ_qr_buddhism = {
         "III. Fourth Council (Kashmir) — c) Kanishka",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-a, III-c", "I-a, II-b, III-c", "I-c, II-a, III-b", "I-b, II-c, III-a"],
+      options: [
+        "I-b, II-a, III-c",
+        "I-a, II-b, III-c",
+        "I-c, II-a, III-b",
+        "I-b, II-c, III-a",
+      ],
       correct: 0,
       explain:
         "First Council: Ajatashatru (b); Third Council: Ashoka (a); Fourth Council: Kanishka (c).",
@@ -102,7 +106,12 @@ const QUIZ_qr_buddhism = {
         "III. Abhidhamma Pitaka — c) Teachings/sermons",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-c, III-a", "I-a, II-b, III-c", "I-c, II-a, III-b", "I-b, II-a, III-c"],
+      options: [
+        "I-b, II-c, III-a",
+        "I-a, II-b, III-c",
+        "I-c, II-a, III-b",
+        "I-b, II-a, III-c",
+      ],
       correct: 0,
       explain:
         "Vinaya = monastic rules (b); Sutta = teachings/sermons (c); Abhidhamma = philosophy (a).",
@@ -136,7 +145,12 @@ const QUIZ_qr_buddhism = {
         "III. Stupa — c) Death (Mahaparinirvana)",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-a, III-c", "I-a, II-b, III-c", "I-c, II-a, III-b", "I-b, II-c, III-a"],
+      options: [
+        "I-b, II-a, III-c",
+        "I-a, II-b, III-c",
+        "I-c, II-a, III-b",
+        "I-b, II-c, III-a",
+      ],
       correct: 0,
       explain:
         "Lotus = birth (b); Bodhi tree = enlightenment (a); Stupa = death/Mahaparinirvana (c). The Wheel symbolises the first sermon and the horse renunciation.",
@@ -174,7 +188,12 @@ const QUIZ_qr_buddhism = {
     },
     {
       q: "Which emperor is most associated with the spread of Buddhism across and beyond India?",
-      options: ["Chandragupta Maurya", "Ashoka", "Samudragupta", "Harshavardhana"],
+      options: [
+        "Chandragupta Maurya",
+        "Ashoka",
+        "Samudragupta",
+        "Harshavardhana",
+      ],
       correct: 1,
       explain:
         "Emperor Ashoka played the greatest role in propagating Buddhism, sending missionaries across and beyond India.",

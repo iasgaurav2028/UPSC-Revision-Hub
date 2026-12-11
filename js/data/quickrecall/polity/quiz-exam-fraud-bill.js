@@ -1,5 +1,6 @@
 const QUIZ_qr_exam_fraud = {
-  title: "Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
+  title:
+    "Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
   questions: [
     {
       q: "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026 is a revised version of which law?",
@@ -117,8 +118,7 @@ const QUIZ_qr_exam_fraud = {
       q: "The Bill's debarment period for offenders is extended to:",
       options: ["2 years", "4 years", "6 years", "8 years"],
       correct: 3,
-      explain:
-        "The debarment period is extended from 4 years to 8 years.",
+      explain: "The debarment period is extended from 4 years to 8 years.",
     },
     {
       q: "Which Ministry is the nodal ministry for the Bill?",

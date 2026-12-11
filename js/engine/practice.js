@@ -102,8 +102,7 @@ function renderQuizResult() {
   document.getElementById("quizProgressFill").style.width = "100%";
   document.getElementById("quizFooter").style.display = "none";
 
-  const ringColor =
-    pct >= 75 ? "#5fb3a3" : pct >= 40 ? "#C9A84C" : "#e8886b";
+  const ringColor = pct >= 75 ? "#5fb3a3" : pct >= 40 ? "#C9A84C" : "#e8886b";
   const verdict =
     pct >= 85
       ? "Outstanding! 🏆"

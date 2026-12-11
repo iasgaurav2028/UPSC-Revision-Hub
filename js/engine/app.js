@@ -108,7 +108,7 @@ function enterReadingMode() {
   // (e.g. some mobile browsers or iframes disallow it) — the CSS-based
   // distraction-free layout above still applies either way.
   const el = document.documentElement;
-  if (el.requestFullscreen) el.requestFullscreen().catch(() => { });
+  if (el.requestFullscreen) el.requestFullscreen().catch(() => {});
   else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
   document.querySelector(".notes-scroll").scrollTop = 0;
 }
@@ -116,7 +116,7 @@ function enterReadingMode() {
 function exitReadingMode() {
   appEl.classList.remove("reading-mode");
   if (document.fullscreenElement) {
-    document.exitFullscreen().catch(() => { });
+    document.exitFullscreen().catch(() => {});
   } else if (document.webkitFullscreenElement) {
     document.webkitExitFullscreen();
   }
@@ -220,7 +220,7 @@ window.addEventListener("popstate", (e) => {
 try {
   localStorage.removeItem("upsc-tree-expanded");
   localStorage.removeItem("upsc-tree-state");
-} catch (err) { }
+} catch (err) {}
 
 refreshTree();
 renderSidebarNav();

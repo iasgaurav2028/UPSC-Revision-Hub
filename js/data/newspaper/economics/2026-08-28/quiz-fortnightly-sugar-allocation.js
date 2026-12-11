@@ -15,7 +15,12 @@ const QUIZ_news_sugar = {
     },
     {
       q: "Under the new system, what proportion of the allocation must mills sell in the first week?",
-      options: ["At least 25%", "At least 40%", "At least 50%", "The entire allocation"],
+      options: [
+        "At least 25%",
+        "At least 40%",
+        "At least 50%",
+        "The entire allocation",
+      ],
       correct: 1,
       explain:
         "Mills must sell at least 40% of the allocation in the first week and the balance in the succeeding week.",

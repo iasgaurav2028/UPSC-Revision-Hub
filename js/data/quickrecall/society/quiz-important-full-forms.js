@@ -160,12 +160,7 @@ const QUIZ_qr_full_forms = {
     },
     {
       q: "The entrance examinations NEET, JEE (Main) and CUET are conducted by which body?",
-      options: [
-        "CBSE",
-        "National Testing Agency (NTA)",
-        "UGC",
-        "SSC",
-      ],
+      options: ["CBSE", "National Testing Agency (NTA)", "UGC", "SSC"],
       correct: 1,
       explain:
         "The National Testing Agency (NTA) conducts NEET, JEE (Main) and CUET.",
@@ -189,7 +184,12 @@ const QUIZ_qr_full_forms = {
         "II. CUET — b) Graduate Aptitude Test in Engineering",
         "Select the correct answer:",
       ],
-      options: ["I-a, II-b", "I-b, II-a", "Both relate to engineering", "Both relate to universities"],
+      options: [
+        "I-a, II-b",
+        "I-b, II-a",
+        "Both relate to engineering",
+        "Both relate to universities",
+      ],
       correct: 1,
       explain:
         "GATE = Graduate Aptitude Test in Engineering (b); CUET = Common University Entrance Test (a).",

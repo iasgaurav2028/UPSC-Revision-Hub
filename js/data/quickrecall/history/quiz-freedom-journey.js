@@ -81,7 +81,12 @@ const QUIZ_qr_freedom_journey = {
         "III. 1942 — c) Quit India Movement",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-a, III-c", "I-a, II-b, III-c", "I-c, II-a, III-b", "I-b, II-c, III-a"],
+      options: [
+        "I-b, II-a, III-c",
+        "I-a, II-b, III-c",
+        "I-c, II-a, III-b",
+        "I-b, II-c, III-a",
+      ],
       correct: 0,
       explain:
         "1931 — Gandhi–Irwin Pact (b); 1935 — Government of India Act (a); 1942 — Quit India Movement (c).",
@@ -161,7 +166,12 @@ const QUIZ_qr_freedom_journey = {
     },
     {
       q: "India attained independence on:",
-      options: ["26 January 1947", "15 August 1947", "26 November 1949", "15 August 1950"],
+      options: [
+        "26 January 1947",
+        "15 August 1947",
+        "26 November 1949",
+        "15 August 1950",
+      ],
       correct: 1,
       explain: "India became independent on 15 August 1947.",
     },

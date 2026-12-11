@@ -63,8 +63,7 @@ const DATA_qr_brahmaputra = {
     ],
     mainsAngle:
       "The Brahmaputra, as a transboundary river shared by China, India and Bangladesh, is both a lifeline and a source of strategic concern — its floods and sediment shape Assam's ecology and economy, while upstream Chinese dam-building raises questions of water security and the need for cooperative basin management.",
-    mainsTheme:
-      "Transboundary rivers — ecology, floods and water diplomacy",
+    mainsTheme: "Transboundary rivers — ecology, floods and water diplomacy",
     recall: [
       "Source: Angsi Glacier, near Mt. Kailash, Tibet; length ~2,900 km",
       "Names: Yarlung Tsangpo (Tibet) → Siang/Dihang (Arunachal) → Brahmaputra (Assam) → Jamuna (Bangladesh)",

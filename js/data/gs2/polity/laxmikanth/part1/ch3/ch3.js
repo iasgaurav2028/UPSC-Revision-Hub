@@ -1,7 +1,7 @@
 const DATA_ch3 = {
   id: "ch3",
   title: "Chapter 3",
-  subtitle: "The Constitution: Why and How?",
+  subtitle: "Concept of the Constitution",
   icon: "📜",
   isChapter: true,
   children: [

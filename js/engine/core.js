@@ -90,22 +90,22 @@ function saveExpanded() {
 function saveCompleted() {
   try {
     localStorage.setItem("upsc-completed", JSON.stringify(completed));
-  } catch (err) { }
+  } catch (err) {}
 }
 function saveBookmarked() {
   try {
     localStorage.setItem("upsc-bookmarked", JSON.stringify(bookmarked));
-  } catch (err) { }
+  } catch (err) {}
 }
 function saveFavourited() {
   try {
     localStorage.setItem("upsc-favourited", JSON.stringify(favourited));
-  } catch (err) { }
+  } catch (err) {}
 }
 function saveRecents() {
   try {
     localStorage.setItem("upsc-recents", JSON.stringify(recents));
-  } catch (err) { }
+  } catch (err) {}
 }
 function saveRevisionHistory() {
   try {
@@ -113,17 +113,17 @@ function saveRevisionHistory() {
       "upsc-revision-history",
       JSON.stringify(revisionHistory),
     );
-  } catch (err) { }
+  } catch (err) {}
 }
 function saveDailyTracker() {
   try {
     localStorage.setItem("upsc-daily-tracker", JSON.stringify(dailyTracker));
-  } catch (err) { }
+  } catch (err) {}
 }
 function saveQuizResults() {
   try {
     localStorage.setItem("upsc-quiz-results", JSON.stringify(quizResults));
-  } catch (err) { }
+  } catch (err) {}
 }
 
 // Record a completed quiz attempt (keeps best score + attempt count).
@@ -144,11 +144,15 @@ function recordQuizResult(nodeId, score, total) {
 // Aggregate quiz stats for the dashboard.
 function quizStats() {
   const ids = Object.keys(quizResults);
-  const attempts = ids.reduce((s, id) => s + (quizResults[id].attempts || 0), 0);
+  const attempts = ids.reduce(
+    (s, id) => s + (quizResults[id].attempts || 0),
+    0,
+  );
   const avgBest = ids.length
     ? Math.round(
-      ids.reduce((s, id) => s + (quizResults[id].bestPct || 0), 0) / ids.length,
-    )
+        ids.reduce((s, id) => s + (quizResults[id].bestPct || 0), 0) /
+          ids.length,
+      )
     : 0;
   return { quizzesTaken: ids.length, attempts, avgBest };
 }

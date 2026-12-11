@@ -3,14 +3,24 @@ const QUIZ_qr_governance_sj = {
   questions: [
     {
       q: "Fundamental Rights are contained in which Articles of the Constitution?",
-      options: ["Articles 12–35", "Articles 36–51", "Articles 52–78", "Article 51A"],
+      options: [
+        "Articles 12–35",
+        "Articles 36–51",
+        "Articles 52–78",
+        "Article 51A",
+      ],
       correct: 0,
       explain:
         "Fundamental Rights are enshrined in Articles 12–35 of the Constitution.",
     },
     {
       q: "The Directive Principles of State Policy are contained in:",
-      options: ["Articles 12–35", "Articles 36–51", "Article 51A", "Articles 79–124"],
+      options: [
+        "Articles 12–35",
+        "Articles 36–51",
+        "Article 51A",
+        "Articles 79–124",
+      ],
       correct: 1,
       explain:
         "The Directive Principles of State Policy are in Articles 36–51 (Part IV).",
@@ -67,7 +77,12 @@ const QUIZ_qr_governance_sj = {
         "III. Beti Bachao Beti Padhao — c) Girl child welfare",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-a, III-c", "I-a, II-b, III-c", "I-c, II-a, III-b", "I-b, II-c, III-a"],
+      options: [
+        "I-b, II-a, III-c",
+        "I-a, II-b, III-c",
+        "I-c, II-a, III-b",
+        "I-b, II-c, III-a",
+      ],
       correct: 0,
       explain:
         "Ayushman Bharat — health (b); MGNREGA — rural employment (a); Beti Bachao Beti Padhao — girl child welfare (c).",
@@ -161,7 +176,12 @@ const QUIZ_qr_governance_sj = {
     },
     {
       q: "Fundamental Duties were added to the Constitution by which amendment?",
-      options: ["42nd Amendment", "44th Amendment", "73rd Amendment", "86th Amendment"],
+      options: [
+        "42nd Amendment",
+        "44th Amendment",
+        "73rd Amendment",
+        "86th Amendment",
+      ],
       correct: 0,
       explain:
         "Fundamental Duties (Article 51A) were added by the 42nd Amendment (1976), on the recommendation of the Swaran Singh Committee.",

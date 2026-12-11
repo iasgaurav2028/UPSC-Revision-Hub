@@ -22,11 +22,31 @@ const DATA_qr_advent_europeans = {
         title: "🏳 The European Companies",
         headers: ["Company", "Est.", "Key Facts"],
         rows: [
-          ["Portuguese", "1498 (arrival)", "Vasco da Gama reached Calicut (20 May 1498); Francisco de Almeida (Blue Water Policy); Alfonso de Albuquerque (real founder of Portuguese power, captured Goa 1510)"],
-          ["English (EIC)", "1600", "Charter by Queen Elizabeth I; Hawkins & Sir Thomas Roe at Jahangir's court; factory at Surat (1613); presidencies: Madras (Fort St. George), Bombay, Calcutta (Fort William)"],
-          ["Dutch (VOC)", "1602", "United East India Company (VOC); mainly spice trade; focused on Indonesia; defeated by the English at the Battle of Bedara (1759)"],
-          ["Danish", "1616", "Small presence; centres at Tranquebar (Tamil Nadu) and Serampore (Bengal); sold settlements to the British (1845)"],
-          ["French", "1664", "Est. by Colbert; HQ Pondicherry; Dupleix (greatest French governor); lost political power after the Third Carnatic War (Battle of Wandiwash 1760; Treaty of Paris 1763)"],
+          [
+            "Portuguese",
+            "1498 (arrival)",
+            "Vasco da Gama reached Calicut (20 May 1498); Francisco de Almeida (Blue Water Policy); Alfonso de Albuquerque (real founder of Portuguese power, captured Goa 1510)",
+          ],
+          [
+            "English (EIC)",
+            "1600",
+            "Charter by Queen Elizabeth I; Hawkins & Sir Thomas Roe at Jahangir's court; factory at Surat (1613); presidencies: Madras (Fort St. George), Bombay, Calcutta (Fort William)",
+          ],
+          [
+            "Dutch (VOC)",
+            "1602",
+            "United East India Company (VOC); mainly spice trade; focused on Indonesia; defeated by the English at the Battle of Bedara (1759)",
+          ],
+          [
+            "Danish",
+            "1616",
+            "Small presence; centres at Tranquebar (Tamil Nadu) and Serampore (Bengal); sold settlements to the British (1845)",
+          ],
+          [
+            "French",
+            "1664",
+            "Est. by Colbert; HQ Pondicherry; Dupleix (greatest French governor); lost political power after the Third Carnatic War (Battle of Wandiwash 1760; Treaty of Paris 1763)",
+          ],
         ],
       },
       {
@@ -34,18 +54,39 @@ const DATA_qr_advent_europeans = {
         title: "📜 Consolidation of British Power — Timeline",
         headers: ["Year", "Event"],
         rows: [
-          ["1600", "English East India Company established (charter by Elizabeth I)"],
-          ["1757", "Battle of Plassey — turning point of British power in Bengal"],
+          [
+            "1600",
+            "English East India Company established (charter by Elizabeth I)",
+          ],
+          [
+            "1757",
+            "Battle of Plassey — turning point of British power in Bengal",
+          ],
           ["1764", "Battle of Buxar — British supremacy established"],
-          ["1765", "Diwani rights of Bengal, Bihar & Odisha granted (by Shah Alam II)"],
-          ["1773", "Regulating Act — first step towards British control over the Company"],
+          [
+            "1765",
+            "Diwani rights of Bengal, Bihar & Odisha granted (by Shah Alam II)",
+          ],
+          [
+            "1773",
+            "Regulating Act — first step towards British control over the Company",
+          ],
           ["1793", "Permanent Settlement introduced by Lord Cornwallis"],
           ["1798–1805", "Subsidiary Alliance introduced by Lord Wellesley"],
-          ["1813", "Charter Act — ended the Company's trade monopoly (except tea & trade with China)"],
+          [
+            "1813",
+            "Charter Act — ended the Company's trade monopoly (except tea & trade with China)",
+          ],
           ["1833", "Charter Act — Company became a purely administrative body"],
-          ["1853", "Charter Act — end of Company patronage; more administrative reforms"],
+          [
+            "1853",
+            "Charter Act — end of Company patronage; more administrative reforms",
+          ],
           ["1857", "Revolt of 1857 — the First War of Independence"],
-          ["1858", "Government of India Act — end of Company rule; power transferred to the British Crown"],
+          [
+            "1858",
+            "Government of India Act — end of Company rule; power transferred to the British Crown",
+          ],
         ],
       },
       {

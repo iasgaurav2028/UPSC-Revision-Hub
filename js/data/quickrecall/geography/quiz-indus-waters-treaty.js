@@ -5,12 +5,16 @@ const QUIZ_qr_indus_water_treaty = {
       q: "The Indus Waters Treaty was signed in which year?",
       options: ["1947", "1950", "1960", "1972"],
       correct: 2,
-      explain:
-        "The Indus Waters Treaty was signed on 19 September 1960.",
+      explain: "The Indus Waters Treaty was signed on 19 September 1960.",
     },
     {
       q: "The Indus Waters Treaty was brokered by:",
-      options: ["The United Nations", "The World Bank", "The USA", "The Commonwealth"],
+      options: [
+        "The United Nations",
+        "The World Bank",
+        "The USA",
+        "The Commonwealth",
+      ],
       correct: 1,
       explain:
         "The World Bank brokered the Indus Waters Treaty between India and Pakistan.",
@@ -96,7 +100,12 @@ const QUIZ_qr_indus_water_treaty = {
     },
     {
       q: "The Indus Waters Treaty was signed by Jawaharlal Nehru and which Pakistani leader?",
-      options: ["Liaquat Ali Khan", "Ayub Khan", "Zulfikar Ali Bhutto", "Muhammad Ali Jinnah"],
+      options: [
+        "Liaquat Ali Khan",
+        "Ayub Khan",
+        "Zulfikar Ali Bhutto",
+        "Muhammad Ali Jinnah",
+      ],
       correct: 1,
       explain:
         "The treaty was signed by PM Jawaharlal Nehru (India) and President Ayub Khan (Pakistan) at Karachi in 1960.",
@@ -108,7 +117,12 @@ const QUIZ_qr_indus_water_treaty = {
         "II. Baglihar — b) Jhelum",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-a", "I-a, II-b", "Both on the Ravi", "Both on the Sutlej"],
+      options: [
+        "I-b, II-a",
+        "I-a, II-b",
+        "Both on the Ravi",
+        "Both on the Sutlej",
+      ],
       correct: 0,
       explain:
         "The Kishanganga project is on the Jhelum (b) and the Baglihar dam is on the Chenab (a) — both are Indian projects on western rivers.",

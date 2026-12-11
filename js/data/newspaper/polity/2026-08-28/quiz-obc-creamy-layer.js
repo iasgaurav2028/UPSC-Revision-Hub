@@ -127,8 +127,7 @@ const QUIZ_news_obc_creamy = {
         "S.Y. Quraishi",
       ],
       correct: 1,
-      explain:
-        "The committee is chaired by BJP MP Ganesh Singh.",
+      explain: "The committee is chaired by BJP MP Ganesh Singh.",
     },
     {
       q: "Which Ministry is the nodal ministry for the welfare of OBCs?",

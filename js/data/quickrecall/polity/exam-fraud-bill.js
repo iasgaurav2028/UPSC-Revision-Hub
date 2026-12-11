@@ -1,6 +1,7 @@
 const DATA_qr_exam_fraud = {
   id: "qr-exam-fraud-bill",
-  title: "Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
+  title:
+    "Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
   subtitle: "Anti-Exam-Fraud Law — Governance",
   icon: "📝",
   isLeaf: true,

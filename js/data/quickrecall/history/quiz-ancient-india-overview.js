@@ -72,8 +72,7 @@ const QUIZ_qr_ancient_india = {
       ],
       options: ["2 → 3 → 1", "1 → 2 → 3", "3 → 1 → 2", "2 → 1 → 3"],
       correct: 0,
-      explain:
-        "The order is Chandragupta Maurya → Bindusara → Ashoka.",
+      explain: "The order is Chandragupta Maurya → Bindusara → Ashoka.",
     },
     {
       q: "The last ruler of the Maurya dynasty was:",
@@ -142,7 +141,12 @@ const QUIZ_qr_ancient_india = {
         "II. Gupta — b) Ashoka",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-a", "I-a, II-b", "Both belong to the Guptas", "Both belong to the Mauryas"],
+      options: [
+        "I-b, II-a",
+        "I-a, II-b",
+        "Both belong to the Guptas",
+        "Both belong to the Mauryas",
+      ],
       correct: 0,
       explain:
         "Ashoka belongs to the Mauryas (b) and Skandagupta to the Guptas (a).",
@@ -197,7 +201,12 @@ const QUIZ_qr_ancient_india = {
     },
     {
       q: "In the Stone Age classification, the 'Neolithic' period is also called the:",
-      options: ["Old Stone Age", "Middle Stone Age", "New Stone Age", "Copper Age"],
+      options: [
+        "Old Stone Age",
+        "Middle Stone Age",
+        "New Stone Age",
+        "Copper Age",
+      ],
       correct: 2,
       explain:
         "'Neolithic' means the New Stone Age (Paleolithic = Old, Mesolithic = Middle).",

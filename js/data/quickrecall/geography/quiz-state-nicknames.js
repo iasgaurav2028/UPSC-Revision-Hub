@@ -75,8 +75,7 @@ const QUIZ_qr_state_nicknames = {
         "Coral Islands",
       ],
       correct: 1,
-      explain:
-        "Jammu & Kashmir is famously called 'Paradise on Earth'.",
+      explain: "Jammu & Kashmir is famously called 'Paradise on Earth'.",
     },
     {
       q: "Which nickname is associated with Rajasthan?",
@@ -87,8 +86,7 @@ const QUIZ_qr_state_nicknames = {
         "Land of Saints",
       ],
       correct: 0,
-      explain:
-        "Rajasthan means the 'Land of Kings' (Raja-sthan).",
+      explain: "Rajasthan means the 'Land of Kings' (Raja-sthan).",
     },
     {
       q: "'Land of High Passes' is the nickname of which Union Territory?",

@@ -3,7 +3,12 @@ const QUIZ_qr_brahmaputra = {
   questions: [
     {
       q: "The Brahmaputra originates from which glacier?",
-      options: ["Gangotri Glacier", "Angsi Glacier (near Mount Kailash)", "Siachen Glacier", "Zemu Glacier"],
+      options: [
+        "Gangotri Glacier",
+        "Angsi Glacier (near Mount Kailash)",
+        "Siachen Glacier",
+        "Zemu Glacier",
+      ],
       correct: 1,
       explain:
         "The Brahmaputra originates from the Angsi Glacier near Mount Kailash in Tibet.",
@@ -86,7 +91,12 @@ const QUIZ_qr_brahmaputra = {
         "II. Yarlung Tsangpo — b) Bangladesh",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-a", "I-a, II-b", "Both refer to Assam", "Neither can be matched"],
+      options: [
+        "I-b, II-a",
+        "I-a, II-b",
+        "Both refer to Assam",
+        "Neither can be matched",
+      ],
       correct: 0,
       explain:
         "In Bangladesh the river is the Jamuna (b); in Tibet it is the Yarlung Tsangpo (a).",

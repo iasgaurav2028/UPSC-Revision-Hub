@@ -178,12 +178,7 @@ const QUIZ_qr_original_constitution = {
     },
     {
       q: "Match List-I (Person) with List-II (Contribution) and select the correct answer:\nA. Prem Bihari Narain Raizada  B. Nandalal Bose\n1. Artwork / illustrations  2. English calligraphy",
-      options: [
-        "A-2, B-1",
-        "A-1, B-2",
-        "A-2, B-2",
-        "A-1, B-1",
-      ],
+      options: ["A-2, B-1", "A-1, B-2", "A-2, B-2", "A-1, B-1"],
       correct: 0,
       explain:
         "Prem Bihari Narain Raizada did the English calligraphy and Nandalal Bose led the artwork. Hence A-2, B-1.",

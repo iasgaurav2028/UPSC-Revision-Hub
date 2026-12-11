@@ -3,7 +3,12 @@ const QUIZ_qr_gg_viceroys = {
   questions: [
     {
       q: "Who was the first Governor-General of Bengal?",
-      options: ["Lord Clive", "Warren Hastings", "Lord Cornwallis", "Lord William Bentinck"],
+      options: [
+        "Lord Clive",
+        "Warren Hastings",
+        "Lord Cornwallis",
+        "Lord William Bentinck",
+      ],
       correct: 1,
       explain:
         "Warren Hastings became the first Governor-General of Bengal under the Regulating Act of 1773.",
@@ -41,7 +46,12 @@ const QUIZ_qr_gg_viceroys = {
     },
     {
       q: "The Partition of Bengal (1905) took place during the tenure of:",
-      options: ["Lord Minto II", "Lord Curzon", "Lord Hardinge II", "Lord Ripon"],
+      options: [
+        "Lord Minto II",
+        "Lord Curzon",
+        "Lord Hardinge II",
+        "Lord Ripon",
+      ],
       correct: 1,
       explain:
         "The Partition of Bengal was carried out in 1905 under Viceroy Lord Curzon.",
@@ -54,7 +64,12 @@ const QUIZ_qr_gg_viceroys = {
         "III. Lord Chelmsford — c) Jallianwala Bagh massacre",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-a, III-c", "I-a, II-b, III-c", "I-c, II-a, III-b", "I-b, II-c, III-a"],
+      options: [
+        "I-b, II-a, III-c",
+        "I-a, II-b, III-c",
+        "I-c, II-a, III-b",
+        "I-b, II-c, III-a",
+      ],
       correct: 0,
       explain:
         "INC was founded (1885) under Dufferin (b); the capital shifted to Delhi (1911) under Hardinge II (a); Jallianwala Bagh (1919) occurred under Chelmsford (c).",
@@ -82,7 +97,12 @@ const QUIZ_qr_gg_viceroys = {
     },
     {
       q: "The Morley-Minto Reforms (1909), which introduced separate electorates, are associated with which Viceroy?",
-      options: ["Lord Minto II", "Lord Curzon", "Lord Chelmsford", "Lord Hardinge II"],
+      options: [
+        "Lord Minto II",
+        "Lord Curzon",
+        "Lord Chelmsford",
+        "Lord Hardinge II",
+      ],
       correct: 0,
       explain:
         "The Morley-Minto Reforms (Indian Councils Act 1909) were introduced under Lord Minto II and brought in separate electorates.",
@@ -108,21 +128,36 @@ const QUIZ_qr_gg_viceroys = {
     },
     {
       q: "The Quit India Movement (1942) occurred during the tenure of which Viceroy, who was also the longest-serving Viceroy?",
-      options: ["Lord Willingdon", "Lord Linlithgow", "Lord Wavell", "Lord Irwin"],
+      options: [
+        "Lord Willingdon",
+        "Lord Linlithgow",
+        "Lord Wavell",
+        "Lord Irwin",
+      ],
       correct: 1,
       explain:
         "The Quit India Movement (1942) occurred under Lord Linlithgow, the longest-serving Viceroy (1936–1944).",
     },
     {
       q: "The Permanent Settlement (1793) was introduced by:",
-      options: ["Warren Hastings", "Lord Cornwallis", "Lord Wellesley", "Sir John Shore"],
+      options: [
+        "Warren Hastings",
+        "Lord Cornwallis",
+        "Lord Wellesley",
+        "Sir John Shore",
+      ],
       correct: 1,
       explain:
         "Lord Cornwallis introduced the Permanent Settlement of Bengal in 1793.",
     },
     {
       q: "The Subsidiary Alliance system was introduced by which Governor-General?",
-      options: ["Lord Wellesley", "Lord Hastings", "Lord Cornwallis", "Lord Dalhousie"],
+      options: [
+        "Lord Wellesley",
+        "Lord Hastings",
+        "Lord Cornwallis",
+        "Lord Dalhousie",
+      ],
       correct: 0,
       explain:
         "Lord Wellesley introduced the Subsidiary Alliance system (1798) to expand British control.",
@@ -137,19 +172,28 @@ const QUIZ_qr_gg_viceroys = {
       ],
       options: ["3 → 2 → 1", "1 → 2 → 3", "2 → 3 → 1", "3 → 1 → 2"],
       correct: 0,
-      explain:
-        "Dalhousie (1848–56) → Ripon (1880–84) → Curzon (1899–1905).",
+      explain: "Dalhousie (1848–56) → Ripon (1880–84) → Curzon (1899–1905).",
     },
     {
       q: "The Gandhi-Irwin Pact (1931) was signed during the tenure of Viceroy:",
-      options: ["Lord Reading", "Lord Irwin", "Lord Willingdon", "Lord Linlithgow"],
+      options: [
+        "Lord Reading",
+        "Lord Irwin",
+        "Lord Willingdon",
+        "Lord Linlithgow",
+      ],
       correct: 1,
       explain:
         "The Gandhi-Irwin Pact (1931) was signed during Lord Irwin's tenure, during the Civil Disobedience period.",
     },
     {
       q: "The abolition of Sati (1829) and the suppression of Thuggee are associated with:",
-      options: ["Lord William Bentinck", "Lord Cornwallis", "Lord Dalhousie", "Warren Hastings"],
+      options: [
+        "Lord William Bentinck",
+        "Lord Cornwallis",
+        "Lord Dalhousie",
+        "Warren Hastings",
+      ],
       correct: 0,
       explain:
         "Lord William Bentinck abolished Sati (1829) and suppressed Thuggee; he was also the first GG of India.",

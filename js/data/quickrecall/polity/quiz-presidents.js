@@ -118,12 +118,7 @@ const QUIZ_qr_presidents = {
     },
     {
       q: "Arrange the following Presidents in correct chronological order of assuming office:\n1. K. R. Narayanan  2. Giani Zail Singh  3. Pranab Mukherjee  4. R. Venkataraman",
-      options: [
-        "2, 4, 1, 3",
-        "4, 2, 3, 1",
-        "2, 1, 4, 3",
-        "1, 2, 4, 3",
-      ],
+      options: ["2, 4, 1, 3", "4, 2, 3, 1", "2, 1, 4, 3", "1, 2, 4, 3"],
       correct: 0,
       explain:
         "The order is Giani Zail Singh (1982), R. Venkataraman (1987), K. R. Narayanan (1997), Pranab Mukherjee (2012) — i.e. 2, 4, 1, 3.",
@@ -173,12 +168,7 @@ const QUIZ_qr_presidents = {
     },
     {
       q: "Match List-I (President) with List-II (Distinction) and select the correct answer:\nA. Pratibha Patil  B. Droupadi Murmu\n1. First tribal woman President  2. First woman President",
-      options: [
-        "A-2, B-1",
-        "A-1, B-2",
-        "A-2, B-2",
-        "A-1, B-1",
-      ],
+      options: ["A-2, B-1", "A-1, B-2", "A-2, B-2", "A-1, B-1"],
       correct: 0,
       explain:
         "Pratibha Patil was the first woman President (2007) and Droupadi Murmu the first tribal woman President (2022). Hence A-2, B-1.",

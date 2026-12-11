@@ -71,6 +71,12 @@ const QUIZ_DATA = {
   "ch3-classification": QUIZ_classification,
   "ch3-constitutionalism": QUIZ_constitutionalism,
 
+  "ch4-framework": QUIZ_ch4_framework,
+  "ch4-government": QUIZ_ch4_government,
+  "ch4-rights": QUIZ_ch4_rights,
+  "ch4-democracy": QUIZ_ch4_democracy,
+  "ch4-criticism": QUIZ_ch4_criticism,
+
   "news-budget-2025": QUIZ_news_budget_2025,
   "news-budget-2026": QUIZ_news_budget_2026,
   "news-budget-static": QUIZ_news_budget_static,

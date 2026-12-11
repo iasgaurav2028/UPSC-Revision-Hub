@@ -64,8 +64,7 @@ const DATA_qr_ancient_india = {
     ],
     mainsAngle:
       "Ancient India's trajectory — from Stone Age foraging to the urbanism of the Indus, the pastoral-agrarian Vedic society, the rise of territorial states and empires (Magadha, Maurya, Gupta) — reflects a long evolution in technology (stone to iron), economy and state formation that shaped the subcontinent's cultural foundations.",
-    mainsTheme:
-      "State formation and cultural evolution in ancient India",
+    mainsTheme: "State formation and cultural evolution in ancient India",
     recall: [
       "Stone Age: Paleolithic → Mesolithic → Neolithic",
       "Chalcolithic = Copper; Indus/Bronze Age also called chalcolithic",

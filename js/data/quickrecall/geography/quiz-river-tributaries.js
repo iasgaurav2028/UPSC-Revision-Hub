@@ -61,7 +61,12 @@ const QUIZ_qr_river_tributaries = {
         "II. Narmada — b) Indravati",
         "Select the correct answer:",
       ],
-      options: ["I-b, II-a", "I-a, II-b", "Both flow into the Indus", "Neither can be matched"],
+      options: [
+        "I-b, II-a",
+        "I-a, II-b",
+        "Both flow into the Indus",
+        "Neither can be matched",
+      ],
       correct: 0,
       explain:
         "Indravati is a tributary of the Godavari (b); Tawa is a tributary of the Narmada (a).",
@@ -107,8 +112,7 @@ const QUIZ_qr_river_tributaries = {
       q: "Koyna and Bhima are tributaries of which river?",
       options: ["Godavari", "Krishna", "Kaveri", "Tapi"],
       correct: 1,
-      explain:
-        "Koyna and Bhima are tributaries of the Krishna.",
+      explain: "Koyna and Bhima are tributaries of the Krishna.",
     },
     {
       q: "Which of the following are tributaries of the Ganga?",
@@ -145,15 +149,13 @@ const QUIZ_qr_river_tributaries = {
       q: "Tawa, Shakkar and Hiran are tributaries of which west-flowing river?",
       options: ["Tapi", "Narmada", "Mahi", "Sabarmati"],
       correct: 1,
-      explain:
-        "Tawa, Shakkar and Hiran are tributaries of the Narmada.",
+      explain: "Tawa, Shakkar and Hiran are tributaries of the Narmada.",
     },
     {
       q: "Ghataprabha and Malaprabha are tributaries of which river?",
       options: ["Godavari", "Krishna", "Kaveri", "Narmada"],
       correct: 1,
-      explain:
-        "Ghataprabha and Malaprabha are tributaries of the Krishna.",
+      explain: "Ghataprabha and Malaprabha are tributaries of the Krishna.",
     },
     {
       q: [
@@ -162,7 +164,12 @@ const QUIZ_qr_river_tributaries = {
         "II. Godavari — b) Pranhita, Indravati, Manjira",
         "Select the correct answer:",
       ],
-      options: ["I-a, II-b", "I-b, II-a", "Both belong to the Ganga", "Neither can be matched"],
+      options: [
+        "I-a, II-b",
+        "I-b, II-a",
+        "Both belong to the Ganga",
+        "Neither can be matched",
+      ],
       correct: 0,
       explain:
         "Tapi's tributaries include Purna, Girna and Panjhra (a); Godavari's include Pranhita, Indravati and Manjira (b).",
@@ -190,8 +197,7 @@ const QUIZ_qr_river_tributaries = {
       q: "Purna, Girna and Panjhra are tributaries of which west-flowing river?",
       options: ["Narmada", "Tapi (Tapti)", "Mahi", "Sabarmati"],
       correct: 1,
-      explain:
-        "Purna, Girna and Panjhra are tributaries of the Tapi (Tapti).",
+      explain: "Purna, Girna and Panjhra are tributaries of the Tapi (Tapti).",
     },
   ],
 };

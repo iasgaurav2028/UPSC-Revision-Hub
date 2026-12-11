@@ -70,7 +70,12 @@ const QUIZ_news_strategic_fuel = {
     },
     {
       q: "Which type of underground formation, used by the US Strategic Petroleum Reserve, allows faster injection/withdrawal and frequent cycling of stored fuel?",
-      options: ["Coal seams", "Salt caverns", "Granite intrusions", "Basalt flows"],
+      options: [
+        "Coal seams",
+        "Salt caverns",
+        "Granite intrusions",
+        "Basalt flows",
+      ],
       correct: 1,
       explain:
         "Salt caverns (created by solution mining) allow faster injection and withdrawal; the US SPR stores crude in salt caverns.",

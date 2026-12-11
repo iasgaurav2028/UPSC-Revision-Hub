@@ -169,7 +169,12 @@ const QUIZ_news_ls_543 = {
     },
     {
       q: "The Lok Sabha and Rajya Sabha were adjourned sine die and the session prorogued around which date mentioned in the article?",
-      options: ["13 August 2026", "15 August 2026", "1 September 2026", "26 January 2026"],
+      options: [
+        "13 August 2026",
+        "15 August 2026",
+        "1 September 2026",
+        "26 January 2026",
+      ],
       correct: 0,
       explain:
         "The article notes both Houses were adjourned sine die on 13 August 2026, with the monsoon session subsequently prorogued.",
@@ -182,7 +187,12 @@ const QUIZ_news_ls_543 = {
         "III. It permanently abolished delimitation.",
         "Which of the statements given above are correct?",
       ],
-      options: ["I and II only", "II and III only", "I and III only", "I, II and III"],
+      options: [
+        "I and II only",
+        "II and III only",
+        "I and III only",
+        "I, II and III",
+      ],
       correct: 0,
       explain:
         "Statements I and II are correct. III is wrong — the freeze only paused seat REALLOCATION among states; delimitation of constituencies within states continued (e.g. based on 2001 Census).",
@@ -213,7 +223,12 @@ const QUIZ_news_ls_543 = {
     },
     {
       q: "Which Census is expected to provide the basis for the next delimitation/redistribution referred to in the article?",
-      options: ["The 2011 Census", "The 2021 Census", "The Census taken after 2026 (e.g. 2027)", "No Census is needed"],
+      options: [
+        "The 2011 Census",
+        "The 2021 Census",
+        "The Census taken after 2026 (e.g. 2027)",
+        "No Census is needed",
+      ],
       correct: 2,
       explain:
         "The freeze ends after the first Census taken post-2026; the article refers to the 2027 Census providing the basis for reforming constituencies within each state.",
