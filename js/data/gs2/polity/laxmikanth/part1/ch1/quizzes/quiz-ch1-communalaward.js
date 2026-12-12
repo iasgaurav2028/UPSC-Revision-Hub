@@ -5,12 +5,12 @@ const QUIZ_ch1_communalaward = {
     {
       q: "The Communal Award was announced in August 1932 by:",
       options: [
-        "Lord Irwin",
         "Ramsay MacDonald",
+        "Lord Irwin",
         "Winston Churchill",
         "Lord Willingdon",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Ramsay MacDonald, the British Prime Minister, announced the Communal Award.",
     },
@@ -30,23 +30,23 @@ const QUIZ_ch1_communalaward = {
       q: "The extension of separate electorates to the Depressed Classes under the Communal Award primarily distressed which leader, prompting a significant political response?",
       options: [
         "Jawaharlal Nehru",
-        "Mahatma Gandhi",
         "Muhammad Ali Jinnah",
+        "Mahatma Gandhi",
         "Sardar Vallabhbhai Patel",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Gandhiji was deeply distressed by this extension, viewing it as a threat to Hindu social unity, and responded with direct political action.",
     },
     {
       q: "Gandhiji's response to the Communal Award's provision for Depressed Classes took the form of:",
       options: [
-        "Resignation from the Congress",
         "A fast unto death at Yerawada Jail, Poona",
+        "Resignation from the Congress",
         "Launch of the Quit India Movement",
         "A formal appeal to the League of Nations",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Gandhiji undertook a fast unto death at Yerawada Jail (Poona) specifically to press for modification of the Award's provisions for Depressed Classes.",
     },
@@ -70,11 +70,11 @@ const QUIZ_ch1_communalaward = {
       q: "The Poona Pact was concluded as an agreement between the Indian National Congress and which leader of the Depressed Classes?",
       options: [
         "Muhammad Ali Jinnah",
-        "Dr. B.R. Ambedkar",
         "Sardar Patel",
+        "Dr. B.R. Ambedkar",
         "Subhas Chandra Bose",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Poona Pact was an agreement between the Congress and Dr. B.R. Ambedkar, the recognised leader of the Depressed Classes.",
     },
@@ -82,11 +82,11 @@ const QUIZ_ch1_communalaward = {
       q: "Under the Poona Pact, what specifically replaced the idea of separate electorates for the Depressed Classes?",
       options: [
         "Complete exclusion from any political representation",
-        "A joint (Hindu) electorate combined with reserved seats for the Depressed Classes",
-        "Continuation of separate electorates, unchanged",
         "Nomination only, with no electoral mechanism at all",
+        "Continuation of separate electorates, unchanged",
+        "A joint (Hindu) electorate combined with reserved seats for the Depressed Classes",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Poona Pact retained a Hindu JOINT electorate while providing RESERVED seats specifically for the Depressed Classes — a structural compromise distinct from the original Communal Award provision.",
     },
@@ -123,12 +123,12 @@ const QUIZ_ch1_communalaward = {
     {
       q: "The provisions of the Poona Pact, following British acceptance, were ultimately incorporated into which subsequent Act?",
       options: [
-        "Government of India Act, 1919",
         "Government of India Act, 1935",
+        "Government of India Act, 1919",
         "Indian Independence Act, 1947",
         "Indian Councils Act, 1909",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Poona Pact's provisions on Depressed Classes representation were incorporated into the Government of India Act, 1935.",
     },
@@ -136,11 +136,11 @@ const QUIZ_ch1_communalaward = {
       q: "Which of the following best summarises the shift achieved by the Poona Pact, relative to the original Communal Award?",
       options: [
         "From joint electorate to separate electorate for Depressed Classes",
-        "From separate electorate to joint electorate with reserved seats for Depressed Classes",
-        "From reserved seats to complete exclusion from representation",
         "From nomination to direct separate representation",
+        "From reserved seats to complete exclusion from representation",
+        "From separate electorate to joint electorate with reserved seats for Depressed Classes",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The key shift was FROM separate electorate (under the Communal Award) TO joint electorate with reserved seats (under the Poona Pact) — reversing this direction is a classic examination trap.",
     },
@@ -160,11 +160,11 @@ const QUIZ_ch1_communalaward = {
       q: "A student writes: 'The Poona Pact represented Gandhiji's complete victory, eliminating any special political provisions for the Depressed Classes.' Which of the following best evaluates this claim?",
       options: [
         "The claim is correct in every respect",
-        "The claim is partially incorrect — while separate electorates were removed, reserved seats (a form of special provision) were retained under the Pact",
-        "The claim is entirely incorrect, since separate electorates were retained",
         "The claim is irrelevant since the Poona Pact was never implemented",
+        "The claim is entirely incorrect, since separate electorates were retained",
+        "The claim is partially incorrect — while separate electorates were removed, reserved seats (a form of special provision) were retained under the Pact",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This nuance is important — Gandhiji succeeded in removing separate electorates, but the compromise still involved RESERVED SEATS, a distinct form of special political provision that persisted.",
     },
@@ -172,35 +172,35 @@ const QUIZ_ch1_communalaward = {
       q: "Which British Prime Minister's name is associated with the Communal Award of 1932?",
       options: [
         "Winston Churchill",
-        "Ramsay MacDonald",
-        "Stanley Baldwin",
         "Neville Chamberlain",
+        "Stanley Baldwin",
+        "Ramsay MacDonald",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Ramsay MacDonald announced the Communal Award — a detail frequently tested alongside the Simon Commission's Sir John Simon and the Morley-Minto/Montford reformer pairs.",
     },
     {
       q: "Which of the following statements about the Communal Award of 1932 is NOT correct?",
       options: [
-        "It was announced by British PM Ramsay MacDonald",
+        "It was announced by the Viceroy, not the British Prime Minister",
         "It extended separate electorate to the Depressed Classes",
         "It led directly to the Poona Pact",
-        "It was announced by the Viceroy, not the British Prime Minister",
+        "It was announced by British PM Ramsay MacDonald",
       ],
-      correct: 3,
+      correct: 0,
       explain:
         "This is the incorrect statement, and thus the answer — the Communal Award was announced by British PM Ramsay MacDonald, NOT by the Viceroy.",
     },
     {
       q: "The Poona Pact is best understood as representing which broader theme in India's political and social history?",
       options: [
-        "A purely religious dispute with no lasting political consequence",
         "A foundational compromise in the ongoing debate over political representation and social justice for historically marginalised communities",
+        "A purely religious dispute with no lasting political consequence",
         "A purely symbolic gesture with no legal effect",
         "An agreement exclusively concerning economic issues",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Poona Pact represents a foundational moment in the enduring debate over political representation for marginalised communities — a theme that continues to resonate in India's reservation policy debates today.",
     },
@@ -244,11 +244,11 @@ const QUIZ_ch1_communalaward = {
       q: "In the broader chronology of communal representation in British India, the Communal Award of 1932 represents which stage?",
       options: [
         "The first introduction of communal representation of any kind",
-        "The point at which communal/special representation was extended furthest, incorporating caste-based representation alongside religion-based representation",
-        "The final abolition of all communal representation",
         "A stage entirely disconnected from earlier developments (1909, 1919)",
+        "The final abolition of all communal representation",
+        "The point at which communal/special representation was extended furthest, incorporating caste-based representation alongside religion-based representation",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Communal Award represents the point of maximum extension of this principle — building on religion-based separate electorates (1909, 1919) by adding caste-based representation for Depressed Classes, before the Poona Pact partially reversed this specific extension.",
     },
@@ -257,10 +257,10 @@ const QUIZ_ch1_communalaward = {
       options: [
         "Muslims",
         "Sikhs",
-        "The Depressed Classes (Scheduled Castes)",
         "Anglo-Indians",
+        "The Depressed Classes (Scheduled Castes)",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Award newly extended separate electorates to the Depressed Classes; other communities already had them.",
     },
@@ -294,11 +294,11 @@ const QUIZ_ch1_communalaward = {
       q: "The Poona Pact was an agreement between the Indian National Congress and:",
       options: [
         "Muhammad Ali Jinnah",
-        "Dr. B.R. Ambedkar",
         "Ramsay MacDonald",
+        "Dr. B.R. Ambedkar",
         "Lord Willingdon",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Poona Pact was concluded between the Congress and Dr. B.R. Ambedkar, leader of the Depressed Classes.",
     },
@@ -333,11 +333,11 @@ const QUIZ_ch1_communalaward = {
       q: "The provisions of the Poona Pact were incorporated into which Act?",
       options: [
         "Government of India Act, 1919",
-        "Government of India Act, 1935",
         "Indian Independence Act, 1947",
+        "Government of India Act, 1935",
         "Indian Councils Act, 1909",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "After British acceptance, the Poona Pact's provisions were incorporated into the Government of India Act, 1935.",
     },
@@ -356,12 +356,12 @@ const QUIZ_ch1_communalaward = {
     {
       q: "The Communal Award of 1932 continued separate electorates that already existed for which communities?",
       options: [
-        "Muslims, Sikhs, Indian Christians, Anglo-Indians and Europeans",
-        "Only the Depressed Classes",
         "Only women and labour",
+        "Only the Depressed Classes",
+        "Muslims, Sikhs, Indian Christians, Anglo-Indians and Europeans",
         "Only zamindars",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "It continued the pre-existing separate electorates for Muslims, Sikhs, Indian Christians, Anglo-Indians, and Europeans.",
     },
@@ -370,10 +370,10 @@ const QUIZ_ch1_communalaward = {
       options: [
         "It was announced by Ramsay MacDonald",
         "It extended separate electorate to the Depressed Classes",
-        "It was welcomed by Gandhiji as a step towards unity",
         "It led to the Poona Pact",
+        "It was welcomed by Gandhiji as a step towards unity",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Gandhiji strongly opposed the Award's extension to Depressed Classes, undertaking a fast unto death against it.",
     },

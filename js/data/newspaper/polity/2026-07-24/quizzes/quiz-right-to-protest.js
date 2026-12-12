@@ -17,11 +17,11 @@ const QUIZ_news_right_to_protest = {
       q: "Under the Bharatiya Nyaya Sanhita (BNS), an assembly of five or more persons becomes 'unlawful' only when:",
       options: [
         "The assembly is not registered with local authorities in advance",
-        "Its common object falls within specific categories such as using criminal force or resisting execution of law",
         "The assembly exceeds 100 persons",
+        "Its common object falls within specific categories such as using criminal force or resisting execution of law",
         "The assembly blocks a public road for more than one hour",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Under BNS, an assembly of 5+ persons is unlawful only if its common object includes using criminal force, resisting legal processes, committing an offence, or compelling another person by force — merely assembling for protest is NOT unlawful.",
     },
@@ -29,11 +29,11 @@ const QUIZ_news_right_to_protest = {
       q: "The BNSS's identification requirement for police officers has a significant gap. Which of the following correctly describes it?",
       options: [
         "Police officers need not identify themselves in any situation",
-        "Police officers must identify themselves when making arrests, but this requirement does NOT extend to officers engaged in crowd-control or dispersal",
-        "Police officers must identify themselves only during night operations",
         "The BNSS has no provision at all regarding police identification",
+        "Police officers must identify themselves only during night operations",
+        "Police officers must identify themselves when making arrests, but this requirement does NOT extend to officers engaged in crowd-control or dispersal",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The BNSS requires police officers to bear accurate, visible name identification when making arrests, but crucially contains NO corresponding requirement for police personnel engaged in crowd-control or dispersal of assemblies — creating a significant accountability gap.",
     },
@@ -53,11 +53,11 @@ const QUIZ_news_right_to_protest = {
       q: "The BNSS (Bharatiya Nagarik Suraksha Sanhita) became operative on:",
       options: [
         "15 August 2023",
-        "26 January 2024",
         "1 July 2024",
+        "26 January 2024",
         "2 October 2024",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The BNSS became operative on 1 July 2024, replacing the CrPC (Code of Criminal Procedure, 1973) as part of the three-criminal-law reform package.",
     },
@@ -78,10 +78,10 @@ const QUIZ_news_right_to_protest = {
       options: [
         "Anita Thakur v. State of J&K (2016)",
         "Mazdoor Kisan Shakti Sangathan v. Union of India (2018)",
-        "Amit Sahni v. Commissioner of Police (2020)",
         "S.P. Gupta v. Union of India (1982)",
+        "Amit Sahni v. Commissioner of Police (2020)",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "In Amit Sahni v. Commissioner of Police (2020), arising from the Shaheen Bagh protests, the SC affirmed that dissent is a constitutional right but held it cannot result in the indefinite occupation of public spaces.",
     },
@@ -106,12 +106,12 @@ const QUIZ_news_right_to_protest = {
     {
       q: "Reasonable restrictions on the right to assemble under Article 19(3) can be imposed in the interest of:",
       options: [
-        "Public order and the sovereignty and integrity of India",
+        "Protecting the ruling party's reputation",
         "Economic growth and industrial policy",
         "Administrative convenience alone",
-        "Protecting the ruling party's reputation",
+        "Public order and the sovereignty and integrity of India",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Article 19(3) permits reasonable restrictions on the right to assemble in the interests of the sovereignty and integrity of India and public order.",
     },
@@ -130,12 +130,12 @@ const QUIZ_news_right_to_protest = {
     {
       q: "In which case did the Supreme Court hold that use of excessive force by police violates fundamental rights and must remain reasonable and accountable?",
       options: [
-        "Anita Thakur v. State of J&K (2016)",
         "Mazdoor Kisan Shakti Sangathan v. UoI (2018)",
+        "Anita Thakur v. State of J&K (2016)",
         "Amit Sahni v. Commissioner of Police (2020)",
         "Kesavananda Bharati v. State of Kerala (1973)",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Anita Thakur v. State of J&K (2016) held that excessive force violates fundamental rights, that victims may be compensated, and that police action must remain reasonable and accountable.",
     },
@@ -147,15 +147,15 @@ const QUIZ_news_right_to_protest = {
         "3. Amit Sahni v. Commissioner of Police",
         "Select the correct order (earliest first):",
       ],
-      options: ["1 → 2 → 3", "2 → 1 → 3", "3 → 2 → 1", "1 → 3 → 2"],
-      correct: 0,
+      options: ["2 → 1 → 3", "1 → 2 → 3", "3 → 2 → 1", "1 → 3 → 2"],
+      correct: 1,
       explain:
         "The chronological order is Anita Thakur (2016) → Mazdoor Kisan Shakti Sangathan (2018) → Amit Sahni (2020).",
     },
     {
       q: "Which provision of the BNSS governs prohibitory orders for the New Delhi district (with an exception for the designated Jantar Mantar protest site)?",
-      options: ["Section 144", "Section 163", "Section 41", "Section 197"],
-      correct: 1,
+      options: ["Section 144", "Section 41", "Section 163", "Section 197"],
+      correct: 2,
       explain:
         "Section 163 of the BNSS deals with such prohibitory orders (the successor to the old Section 144 CrPC), with an exception for the designated Jantar Mantar protest site with prior permission.",
     },
@@ -167,8 +167,8 @@ const QUIZ_news_right_to_protest = {
         "III. It extends the same identification requirement to officers engaged in crowd control/dispersal.",
         "How many of the statements are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct. III is wrong — the identification requirement applies to arrests but NOT to officers engaged in crowd control or dispersal, which is the accountability gap highlighted.",
     },
@@ -188,11 +188,11 @@ const QUIZ_news_right_to_protest = {
       q: "According to the NHRC's Manual on Human Rights for Police Officers, effective policing and respect for human rights are:",
       options: [
         "Inherently conflicting goals",
-        "Complementary, not conflicting",
-        "Irrelevant to each other",
         "Achievable only in wartime",
+        "Irrelevant to each other",
+        "Complementary, not conflicting",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The NHRC manual stresses that effective policing and respect for human rights are complementary — democratic policing treats police as protectors of citizens' rights.",
     },
@@ -200,23 +200,23 @@ const QUIZ_news_right_to_protest = {
       q: "The 'necessity' limb of the proportionality test for use of force means:",
       options: [
         "Force must be applied as quickly as possible",
-        "No less coercive alternative is available to achieve the legitimate objective",
         "The maximum available force should be used to deter future protests",
+        "No less coercive alternative is available to achieve the legitimate objective",
         "Force must be authorised by a court in advance",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Necessity requires that no less coercive alternative is available; combined with lawfulness and proportionality, this forms the UN Basic Principles standard for use of force.",
     },
     {
       q: "The Model Police Act, 2006 recommended which mechanism to strengthen external police accountability?",
       options: [
-        "Independent Police Complaints Authorities",
         "Abolition of the NHRC",
+        "Independent Police Complaints Authorities",
         "Merging police with the armed forces",
         "Transferring policing entirely to the Centre",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "The Model Police Act, 2006 recommended independent Police Complaints Authorities — barely implemented by states, reflecting a structural accountability gap.",
     },

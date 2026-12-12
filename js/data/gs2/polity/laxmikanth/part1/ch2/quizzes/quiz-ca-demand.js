@@ -6,11 +6,11 @@ const QUIZ_ca_demand = {
       q: "The idea of a Constituent Assembly for India was put forward for the first time in 1934 by which of the following?",
       options: [
         "Jawaharlal Nehru",
-        "M.N. Roy",
-        "Mahatma Gandhi",
         "B.R. Ambedkar",
+        "Mahatma Gandhi",
+        "M.N. Roy",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "M.N. Roy, a pioneer of the communist movement in India, first put forward the idea of a Constituent Assembly in 1934.",
     },
@@ -37,11 +37,11 @@ const QUIZ_ca_demand = {
       q: "In 1938, who declared on behalf of the INC that the Constitution of free India must be framed, without outside interference, by a Constituent Assembly elected on the basis of adult franchise?",
       options: [
         "Mahatma Gandhi",
-        "Sardar Patel",
         "Jawaharlal Nehru",
+        "Sardar Patel",
         "Dr. Rajendra Prasad",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Jawaharlal Nehru made this declaration in 1938 on behalf of the INC.",
     },
@@ -49,11 +49,11 @@ const QUIZ_ca_demand = {
       q: "Nehru's 1938 declaration on the framing of India's Constitution emphasised which two key principles?",
       options: [
         "Dominion status and communal electorates",
-        "No outside interference and election on the basis of adult franchise",
         "Two constituent assemblies and separate electorates",
+        "No outside interference and election on the basis of adult franchise",
         "British supervision and limited franchise",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Nehru stressed that the Constitution be framed (1) without outside interference, and (2) by a Constituent Assembly elected on the basis of adult franchise.",
     },
@@ -67,24 +67,24 @@ const QUIZ_ca_demand = {
     {
       q: "The demand for a Constituent Assembly was finally accepted 'in principle' by the British Government in which of the following?",
       options: [
-        "August Offer of 1940",
+        "Government of India Act, 1935",
         "Cripps Proposals of 1942",
         "Cabinet Mission Plan of 1946",
-        "Government of India Act, 1935",
+        "August Offer of 1940",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The 'August Offer' of 1940 was the first time the British Government accepted the demand for a Constituent Assembly in principle.",
     },
     {
       q: "Sir Stafford Cripps came to India in 1942 with a draft proposal on the framing of an independent Constitution. When was this Constitution proposed to be adopted?",
       options: [
-        "Immediately in 1942",
         "After the end of World War II",
+        "Immediately in 1942",
         "Before the 1937 provincial elections",
         "After the Cabinet Mission's arrival",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Cripps draft proposed that the independent Constitution be adopted after World War II.",
     },
@@ -92,11 +92,11 @@ const QUIZ_ca_demand = {
       q: "Why did the Muslim League reject the Cripps Proposals of 1942?",
       options: [
         "It wanted immediate independence without any assembly",
-        "It wanted India divided into two autonomous states with two separate Constituent Assemblies",
-        "It wanted the British to frame the Constitution directly",
         "It demanded a single assembly elected on adult franchise",
+        "It wanted the British to frame the Constitution directly",
+        "It wanted India divided into two autonomous states with two separate Constituent Assemblies",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Muslim League rejected the Cripps Proposals because it wanted India divided into two autonomous states, each with its own separate Constituent Assembly.",
     },
@@ -116,11 +116,11 @@ const QUIZ_ca_demand = {
       q: "Which of the following was NOT a member of the Cabinet Mission that arrived in India in 1946?",
       options: [
         "Lord Pethick-Lawrence",
-        "Sir Stafford Cripps",
-        "A.V. Alexander",
         "Lord Mountbatten",
+        "A.V. Alexander",
+        "Sir Stafford Cripps",
       ],
-      correct: 3,
+      correct: 1,
       explain:
         "The Cabinet Mission comprised Lord Pethick-Lawrence, Sir Stafford Cripps and A.V. Alexander. Lord Mountbatten was not a member.",
     },
@@ -139,11 +139,11 @@ const QUIZ_ca_demand = {
       q: "The Cabinet Mission published its plan on which date?",
       options: [
         "March 24, 1946",
-        "May 16, 1946",
         "July 18, 1946",
+        "May 16, 1946",
         "August 16, 1946",
       ],
-      correct: 1,
+      correct: 2,
       explain: "The Cabinet Mission published its plan on May 16, 1946.",
     },
     {
@@ -155,12 +155,12 @@ const QUIZ_ca_demand = {
         "IV. Cripps Mission",
       ],
       options: [
-        "II → I → IV → III",
+        "IV → II → I → III",
         "I → II → III → IV",
         "II → IV → I → III",
-        "IV → II → I → III",
+        "II → I → IV → III",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Correct order: M.N. Roy's proposal (1934) → August Offer (1940) → Cripps Mission (1942) → Cabinet Mission (1946).",
     },
@@ -193,8 +193,8 @@ const QUIZ_ca_demand = {
     },
     {
       q: "How many members constituted the Cabinet Mission that came to India in 1946?",
-      options: ["Two", "Three", "Four", "Five"],
-      correct: 1,
+      options: ["Three", "Two", "Four", "Five"],
+      correct: 0,
       explain:
         "The Cabinet Mission had three members — Lord Pethick-Lawrence, Sir Stafford Cripps and A.V. Alexander.",
     },
@@ -257,10 +257,10 @@ const QUIZ_ca_demand = {
       options: [
         "The Muslim League",
         "The Cripps Mission",
-        "The Cabinet Mission",
         "The August Offer",
+        "The Cabinet Mission",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Cabinet Mission rejected the idea of two Constituent Assemblies and instead proposed a single assembly.",
     },
@@ -285,12 +285,12 @@ const QUIZ_ca_demand = {
         "IV. August Offer",
       ],
       options: [
-        "II → I → III → IV",
+        "I → III → II → IV",
         "I → II → III → IV",
         "II → III → I → IV",
-        "I → III → II → IV",
+        "II → I → III → IV",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Correct order: INC's first demand (1935) → Nehru's declaration (1938) → INC resolution (1939) → August Offer (1940).",
     },
@@ -314,11 +314,11 @@ const QUIZ_ca_demand = {
       q: "Nehru's 1938 declaration proposed that the Constituent Assembly be elected on the basis of which franchise?",
       options: [
         "Limited franchise based on property",
-        "Adult franchise",
-        "Communal electorates",
         "Franchise restricted to provincial legislators",
+        "Communal electorates",
+        "Adult franchise",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Nehru declared that the Assembly should be elected on the basis of adult franchise, without outside interference.",
     },
@@ -343,8 +343,8 @@ const QUIZ_ca_demand = {
         "III. Cabinet Mission's arrival in India — 1946",
         "How many of the pairs given above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["All three", "Only two", "Only one", "None"],
+      correct: 0,
       explain:
         "All three pairs are correctly matched — August Offer (1940), Cripps Mission (1942), and Cabinet Mission arrival (24 March 1946).",
     },
@@ -357,12 +357,12 @@ const QUIZ_ca_demand = {
         "IV. Cripps Mission",
       ],
       options: [
-        "II → I → III → IV",
+        "I → III → II → IV",
         "I → II → III → IV",
         "II → III → I → IV",
-        "I → III → II → IV",
+        "II → I → III → IV",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Order: M.N. Roy's idea (1934) → INC demand (1935) → Nehru's declaration (1938) → Cripps Mission (1942).",
     },
@@ -385,24 +385,24 @@ const QUIZ_ca_demand = {
     {
       q: "The demand for a Constituent Assembly was translated into a concrete scheme for a single Constituent Assembly by which of the following?",
       options: [
-        "The August Offer",
-        "The Cripps Mission",
         "The Cabinet Mission",
+        "The Cripps Mission",
+        "The August Offer",
         "The Mountbatten Plan",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "The Cabinet Mission (1946) rejected the idea of two assemblies and put forth a scheme for a single Constituent Assembly.",
     },
     {
       q: "Which of the following pairs relating to the Cabinet Mission is correctly matched?",
       options: [
-        "Lord Pethick-Lawrence — Secretary of State for India",
-        "A.V. Alexander — Viceroy of India",
         "Sir Stafford Cripps — Governor-General",
+        "A.V. Alexander — Viceroy of India",
+        "Lord Pethick-Lawrence — Secretary of State for India",
         "Lord Mountbatten — member of the Cabinet Mission",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Lord Pethick-Lawrence, the Secretary of State for India, headed the Cabinet Mission. Mountbatten was not a member; Cripps and Alexander held no such posts.",
     },
@@ -410,11 +410,11 @@ const QUIZ_ca_demand = {
       q: "The idea of two separate Constituent Assemblies for India was:",
       options: [
         "proposed by the Cabinet Mission",
-        "demanded by the Muslim League but rejected by the Cabinet Mission",
-        "accepted in the August Offer of 1940",
         "first proposed by M.N. Roy in 1934",
+        "accepted in the August Offer of 1940",
+        "demanded by the Muslim League but rejected by the Cabinet Mission",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Muslim League wanted two separate Constituent Assemblies for two autonomous states; the Cabinet Mission rejected this and proposed a single assembly.",
     },
@@ -426,32 +426,32 @@ const QUIZ_ca_demand = {
         "III. The demand was first accepted in principle in the Cripps proposals of 1942.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Statements I and II are correct. Statement III is wrong — the demand was first accepted in principle in the August Offer of 1940, not the Cripps proposals.",
     },
     {
       q: "Which of the following represents the correct chronological sequence?",
       options: [
-        "Idea of a Constituent Assembly (1934) → August Offer (1940) → Cripps Mission (1942) → Cabinet Mission (1946)",
+        "Idea of a Constituent Assembly (1934) → Cripps Mission (1942) → August Offer (1940) → Cabinet Mission (1946)",
         "August Offer (1940) → Idea of a Constituent Assembly (1934) → Cabinet Mission (1946) → Cripps Mission (1942)",
         "Cripps Mission (1942) → Idea of a Constituent Assembly (1934) → August Offer (1940) → Cabinet Mission (1946)",
-        "Idea of a Constituent Assembly (1934) → Cripps Mission (1942) → August Offer (1940) → Cabinet Mission (1946)",
+        "Idea of a Constituent Assembly (1934) → August Offer (1940) → Cripps Mission (1942) → Cabinet Mission (1946)",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The correct sequence is: idea (1934) → August Offer (1940) → Cripps Mission (1942) → Cabinet Mission (1946).",
     },
     {
       q: "The Government of India Act, 1935, in the context of the demand for a Constituent Assembly, was significant because:",
       options: [
-        "it conceded the demand for a Constituent Assembly for the first time",
         "it provided the limited franchise on which the provincial assemblies (which later elected Assembly members) were constituted",
+        "it conceded the demand for a Constituent Assembly for the first time",
         "it created two separate Constituent Assemblies",
         "it was drafted by M.N. Roy",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The GoI Act 1935 did NOT concede the demand; it provided the limited franchise for the provincial assemblies that later indirectly elected members of the Constituent Assembly.",
     },

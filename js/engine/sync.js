@@ -25,6 +25,8 @@ const SYNC_KEYS = [
   "upsc-daily-tracker",
   "upsc-quiz-results",
   "upsc-srs",
+  "upsc-test-results",
+  "upsc-test-seen",
 ];
 const SYNC_FILE = "upsc-progress.json";
 const SYNC_DESC = "UPSC Revision Hub — progress (auto-generated)";
@@ -169,6 +171,32 @@ function mergeData(a, b) {
     sr[id] = !x || !y ? x || y : (x.last || 0) >= (y.last || 0) ? x : y;
   });
   out["upsc-srs"] = sr;
+  const ra = a["upsc-test-results"] || {};
+  const rb = b["upsc-test-results"] || {};
+  const tr = {};
+  new Set([...Object.keys(ra), ...Object.keys(rb)]).forEach((id) => {
+    const x = ra[id];
+    const y = rb[id];
+    if (!x || !y) {
+      tr[id] = x || y;
+      return;
+    }
+    const latest = (x.ts || 0) >= (y.ts || 0) ? x : y;
+    tr[id] = Object.assign({}, latest, {
+      bestPct: Math.max(x.bestPct || 0, y.bestPct || 0),
+      attempts: Math.max(x.attempts || 0, y.attempts || 0),
+    });
+  });
+  out["upsc-test-results"] = tr;
+  const ua = a["upsc-test-seen"] || {};
+  const ub = b["upsc-test-seen"] || {};
+  const ts = {};
+  new Set([...Object.keys(ua), ...Object.keys(ub)]).forEach((id) => {
+    ts[id] = Array.from(new Set([].concat(ua[id] || [], ub[id] || []))).slice(
+      -4000,
+    );
+  });
+  out["upsc-test-seen"] = ts;
   return out;
 }
 

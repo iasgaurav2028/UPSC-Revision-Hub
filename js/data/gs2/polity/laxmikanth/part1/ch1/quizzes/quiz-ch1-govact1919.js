@@ -6,11 +6,11 @@ const QUIZ_ch1_govact1919 = {
       q: "The Government of India Act, 1919 is also known as the:",
       options: [
         "Morley-Minto Reforms",
-        "Montagu-Chelmsford Reforms",
         "Simon Reforms",
+        "Montagu-Chelmsford Reforms",
         "Ripon Reforms",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "This Act is known as the Montagu-Chelmsford (Montford) Reforms.",
     },
@@ -18,11 +18,11 @@ const QUIZ_ch1_govact1919 = {
       q: "In the Montagu-Chelmsford Reforms, Montagu held which office?",
       options: [
         "Viceroy of India",
-        "Secretary of State for India",
-        "Governor-General of Bengal",
         "President of the Board of Control",
+        "Governor-General of Bengal",
+        "Secretary of State for India",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Montagu was the Secretary of State for India; Chelmsford was the Viceroy of India.",
     },
@@ -69,19 +69,19 @@ const QUIZ_ch1_govact1919 = {
     {
       q: "Under provincial dyarchy, which of the following subjects would typically fall under 'transferred subjects', administered by the Governor WITH accountable ministers?",
       options: [
-        "Police",
         "Education",
+        "Police",
         "Administration of justice",
         "Land revenue",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Education is a classic example of a 'transferred' subject; police, justice, and land revenue were typically 'reserved' subjects, administered without legislative accountability.",
     },
     {
       q: "The word 'dyarchy', used to describe the scheme introduced in provinces by the 1919 Act, is derived from a Greek term meaning:",
-      options: ["Single rule", "Double rule", "No rule", "Divine rule"],
-      correct: 1,
+      options: ["Single rule", "No rule", "Double rule", "Divine rule"],
+      correct: 2,
       explain:
         "'Dyarchy' derives from the Greek 'di-arche', meaning double rule — referring to the dual transferred/reserved subject administration.",
     },
@@ -89,11 +89,11 @@ const QUIZ_ch1_govact1919 = {
       q: "Which of the following did the Government of India Act, 1919 introduce for the FIRST TIME in Indian legislative history?",
       options: [
         "Legislative councils of any kind",
-        "Bicameralism and direct elections at the Centre",
         "Separate electorates",
+        "Bicameralism and direct elections at the Centre",
         "Indian participation in any executive council",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The 1919 Act introduced bicameralism (Council of State + Legislative Assembly) and direct elections for the first time — legislative councils, separate electorates, and Indian executive participation all predate this Act.",
     },
@@ -101,18 +101,18 @@ const QUIZ_ch1_govact1919 = {
       q: "Under the Government of India Act, 1919, the Upper House of the central legislature was called the:",
       options: [
         "Legislative Assembly",
-        "Council of State",
-        "Rajya Sabha",
         "Indian Legislative Council",
+        "Rajya Sabha",
+        "Council of State",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Upper House was the Council of State; the Lower House was the Legislative Assembly.",
     },
     {
       q: "How many of the six members of the Viceroy's Executive Council (excluding the Commander-in-Chief) were required to be Indian under the 1919 Act?",
-      options: ["One", "Two", "Three", "Four"],
-      correct: 2,
+      options: ["One", "Two", "Four", "Three"],
+      correct: 3,
       explain:
         "Three of the six members (excluding the Commander-in-Chief) were required to be Indian.",
     },
@@ -127,11 +127,11 @@ const QUIZ_ch1_govact1919 = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
         "All three pairs",
+        "Only two pairs",
         "None of the pairs",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "All three pairs are correctly matched — this is a dense but accurate set of factual details from the Act.",
     },
@@ -153,11 +153,11 @@ const QUIZ_ch1_govact1919 = {
       q: "For the first time, the Government of India Act, 1919 separated which of the following?",
       options: [
         "Judiciary from the executive",
-        "Provincial budgets from the Central budget",
         "Legislature from the judiciary",
+        "Provincial budgets from the Central budget",
         "Police from the judiciary",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Act separated provincial budgets from the Central budget for the first time, authorising provinces to enact their own budgets — a significant fiscal decentralisation.",
     },
@@ -189,23 +189,23 @@ const QUIZ_ch1_govact1919 = {
       q: "Which new office in London was created by the Government of India Act, 1919, taking over some functions previously held by the Secretary of State?",
       options: [
         "Secretary of State for India",
-        "High Commissioner for India",
-        "Viceroy's London Representative",
         "Board of Control Chairman",
+        "Viceroy's London Representative",
+        "High Commissioner for India",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act created the office of High Commissioner for India in London, absorbing certain functions previously exercised by the Secretary of State.",
     },
     {
       q: "The August 20, 1917 declaration that preceded the Government of India Act, 1919 marked the first official British commitment to:",
       options: [
-        "Complete and immediate independence for India",
         "The gradual introduction of responsible government in India",
+        "Complete and immediate independence for India",
         "Dominion status for India within one year",
         "Abolition of the office of Viceroy",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The 1917 declaration promised the gradual, progressive realisation of responsible government in India — a phased commitment, not immediate independence or dominion status.",
     },
@@ -213,11 +213,11 @@ const QUIZ_ch1_govact1919 = {
       q: "Under the 1919 Act, franchise (voting rights) was extended based on:",
       options: [
         "Universal adult suffrage",
-        "Property, tax, or other qualifications",
         "Educational qualifications alone",
+        "Property, tax, or other qualifications",
         "Religious affiliation alone",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Franchise remained limited, granted based on property, tax, or other qualifications — universal adult suffrage came only with the Indian Constitution post-independence.",
     },
@@ -236,12 +236,12 @@ const QUIZ_ch1_govact1919 = {
     {
       q: "In the Montagu-Chelmsford Reforms, Chelmsford held which office?",
       options: [
-        "Secretary of State for India",
         "Viceroy of India",
+        "Secretary of State for India",
         "Prime Minister of Britain",
         "Governor of Bombay",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Chelmsford was the Viceroy of India; Montagu was the Secretary of State.",
     },
@@ -253,8 +253,8 @@ const QUIZ_ch1_govact1919 = {
         "III. It introduced separate electorates for Muslims for the first time.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is wrong — separate electorates for Muslims were introduced in 1909; 1919 extended them to other communities.",
     },
@@ -273,12 +273,12 @@ const QUIZ_ch1_govact1919 = {
     {
       q: "Under provincial dyarchy of the 1919 Act, subjects administered by the Governor with the help of ministers responsible to the legislature were called:",
       options: [
-        "Reserved subjects",
         "Transferred subjects",
+        "Reserved subjects",
         "Central subjects",
         "Concurrent subjects",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Transferred subjects were administered by the Governor with responsible ministers; reserved subjects were administered by the Governor with his Executive Council.",
     },
@@ -308,11 +308,11 @@ const QUIZ_ch1_govact1919 = {
       q: "The Government of India Act, 1919 introduced bicameralism at the Centre with which two houses?",
       options: [
         "Rajya Sabha and Lok Sabha",
-        "Council of State and Legislative Assembly",
-        "Council of India and Chamber of Princes",
         "Federal Assembly and Council of States",
+        "Council of India and Chamber of Princes",
+        "Council of State and Legislative Assembly",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The two houses were the Council of State (Upper) and the Legislative Assembly (Lower).",
     },
@@ -327,22 +327,22 @@ const QUIZ_ch1_govact1919 = {
       q: "The statutory commission provided for by the 1919 Act, to review its working after ten years, materialised as the:",
       options: [
         "Lee Commission",
-        "Simon Commission",
-        "Hunter Commission",
         "Cabinet Mission",
+        "Hunter Commission",
+        "Simon Commission",
       ],
-      correct: 1,
+      correct: 3,
       explain: "This provision led to the Simon Commission, appointed in 1927.",
     },
     {
       q: "Which of the following was NOT a feature of the Government of India Act, 1919?",
       options: [
         "Dyarchy in the provinces",
-        "Separation of central and provincial subjects",
         "Provincial Autonomy replacing dyarchy",
+        "Separation of central and provincial subjects",
         "Creation of the office of High Commissioner for India",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Provincial Autonomy (replacing dyarchy) was introduced by the Government of India Act, 1935, not 1919.",
     },

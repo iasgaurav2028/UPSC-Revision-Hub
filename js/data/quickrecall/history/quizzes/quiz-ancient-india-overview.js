@@ -29,11 +29,11 @@ const QUIZ_qr_ancient_india = {
       q: "The widespread use of iron in ancient India is associated with which period?",
       options: [
         "Early / Rig Vedic period",
-        "Later Vedic period",
-        "Paleolithic period",
         "Harappan period",
+        "Paleolithic period",
+        "Later Vedic period",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Iron came into widespread use in the Later Vedic period, aiding agricultural expansion and larger state formation.",
     },
@@ -45,20 +45,20 @@ const QUIZ_qr_ancient_india = {
         "3. Shishunaga",
         "Select the correct order (earliest first):",
       ],
-      options: ["2 → 3 → 1", "1 → 2 → 3", "3 → 2 → 1", "2 → 1 → 3"],
-      correct: 0,
+      options: ["1 → 2 → 3", "2 → 3 → 1", "3 → 2 → 1", "2 → 1 → 3"],
+      correct: 1,
       explain:
         "The order is Haryanka → Shishunaga → Nanda (followed by the Mauryas).",
     },
     {
       q: "Jainism and Buddhism, as religious movements, were broadly contemporary with the:",
       options: [
-        "Gupta Empire",
         "16 Mahajanapadas",
+        "Gupta Empire",
         "Indus Valley Civilization",
         "Harappan cities",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The rise of Jainism and Buddhism (6th century BCE) was contemporary with the age of the 16 Mahajanapadas.",
     },
@@ -76,15 +76,15 @@ const QUIZ_qr_ancient_india = {
     },
     {
       q: "The last ruler of the Maurya dynasty was:",
-      options: ["Ashoka", "Bindusara", "Brihadratha", "Pushyamitra Sunga"],
-      correct: 2,
+      options: ["Ashoka", "Bindusara", "Pushyamitra Sunga", "Brihadratha"],
+      correct: 3,
       explain:
         "Brihadratha was the last Maurya ruler; he was overthrown by Pushyamitra Sunga, who founded the Sunga dynasty.",
     },
     {
       q: "Which dynasty came to power immediately after the Mauryas?",
-      options: ["Kushan", "Sunga (Shunga)", "Gupta", "Nanda"],
-      correct: 1,
+      options: ["Kushan", "Nanda", "Gupta", "Sunga (Shunga)"],
+      correct: 3,
       explain:
         "The Sunga (Shunga) dynasty, founded by Pushyamitra Sunga, followed the Mauryas; the Kushans came later.",
     },
@@ -96,15 +96,15 @@ const QUIZ_qr_ancient_india = {
         "3. Chandragupta I",
         "Select the correct order (earliest first):",
       ],
-      options: ["3 → 2 → 1", "1 → 2 → 3", "2 → 3 → 1", "3 → 1 → 2"],
-      correct: 0,
+      options: ["2 → 3 → 1", "1 → 2 → 3", "3 → 2 → 1", "3 → 1 → 2"],
+      correct: 2,
       explain:
         "The order is Chandragupta I → Samudragupta → Chandragupta II (followed by Kumaragupta I and Skandagupta).",
     },
     {
       q: "Which ruler is associated with the post-Gupta (later Gupta) period, ruling from Kannauj/Thanesar?",
-      options: ["Harshavardhana", "Kanishka", "Ashoka", "Samudragupta"],
-      correct: 0,
+      options: ["Samudragupta", "Kanishka", "Ashoka", "Harshavardhana"],
+      correct: 3,
       explain:
         "Harshavardhana is the major ruler of the post-Gupta period, based at Thanesar and later Kannauj.",
     },
@@ -155,11 +155,11 @@ const QUIZ_qr_ancient_india = {
       q: "Which of the following is the correct broad sequence of ancient Indian history?",
       options: [
         "Vedic Age → Indus Civilization → Maurya → Gupta",
-        "Indus Civilization → Vedic Age → Mahajanapadas → Maurya → Gupta",
         "Maurya → Gupta → Indus Civilization → Vedic Age",
+        "Indus Civilization → Vedic Age → Mahajanapadas → Maurya → Gupta",
         "Mahajanapadas → Indus Civilization → Maurya → Vedic Age",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The broad sequence: Indus Civilization → Vedic Age → Mahajanapadas → Magadha/Maurya → Gupta.",
     },
@@ -167,11 +167,11 @@ const QUIZ_qr_ancient_india = {
       q: "The Kushans in ancient India are placed:",
       options: [
         "Before the Mauryas",
-        "In the later-Maurya/post-Maurya phase",
         "After the Guptas",
+        "In the later-Maurya/post-Maurya phase",
         "During the Rig Vedic period",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Kushans belong to the post-Maurya phase (along with the Sungas in the broader later-Maurya period), before the Guptas.",
     },
@@ -179,11 +179,11 @@ const QUIZ_qr_ancient_india = {
       q: "The Gupta period is popularly described as the:",
       options: [
         "Dark Age of India",
-        "Golden Age of ancient India",
-        "Age of Foreign Invasions",
         "Age of the Mahajanapadas",
+        "Age of Foreign Invasions",
+        "Golden Age of ancient India",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Gupta era is often called the 'Golden Age' of ancient India for its achievements in art, science and literature.",
     },
@@ -203,11 +203,11 @@ const QUIZ_qr_ancient_india = {
       q: "In the Stone Age classification, the 'Neolithic' period is also called the:",
       options: [
         "Old Stone Age",
-        "Middle Stone Age",
         "New Stone Age",
+        "Middle Stone Age",
         "Copper Age",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "'Neolithic' means the New Stone Age (Paleolithic = Old, Mesolithic = Middle).",
     },

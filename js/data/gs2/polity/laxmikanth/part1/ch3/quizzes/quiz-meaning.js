@@ -5,11 +5,11 @@ const QUIZ_meaning = {
       q: "The word 'constitution' is derived from the Latin word 'constituere', which means:",
       options: [
         "To govern and administer",
-        "To establish or to set up",
-        "To protect and safeguard",
         "To divide and separate",
+        "To protect and safeguard",
+        "To establish or to set up",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "'Constituere' means 'to establish' or 'to set up' — the Latin etymological root of the modern term 'constitution'.",
     },
@@ -23,12 +23,12 @@ const QUIZ_meaning = {
         "Select the correct answer using the code given below:",
       ],
       options: [
-        "I, II and III only",
         "I and II only",
+        "I, II and III only",
         "I, II, III and IV",
         "II and III only",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "The present meaning of constitution covers: (I) organisation and working of the government, (II) relationship between government and people, and (III) rights and duties of citizens. Economic planning targets are NOT part of the definitional core.",
     },
@@ -46,8 +46,8 @@ const QUIZ_meaning = {
     },
     {
       q: "The concept of 'Grundnorm' was given by:",
-      options: ["A.V. Dicey", "Hans Kelsen", "K.C. Wheare", "Lord James Bryce"],
-      correct: 1,
+      options: ["A.V. Dicey", "Lord James Bryce", "K.C. Wheare", "Hans Kelsen"],
+      correct: 3,
       explain:
         "Grundnorm is Hans Kelsen's concept from his 'Pure Theory of Law' (Reine Rechtslehre). It refers to the basic foundational legal norm from which all other legal norms in a legal system derive their validity.",
     },
@@ -74,35 +74,35 @@ const QUIZ_meaning = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
-        "Only three pairs",
         "All four pairs",
+        "Only three pairs",
+        "Only two pairs",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Pairs I and III are correctly matched. Pair II is incorrect — 'special legal sanctity' belongs to WADE AND PHILLIPS (not Gettell). Pair IV is incorrect — 'body of rules determining organization of government' is GILCHRIST's definition.",
     },
     {
       q: "Wheare's definition of constitution is best characterised as:",
       options: [
-        "The most detailed and comprehensive among the four definitions in the chapter",
         "The shortest and most concise — focusing on constitution as 'collection of rules which establish and regulate the government'",
+        "The most detailed and comprehensive among the four definitions in the chapter",
         "The only definition that mentions rights and duties of citizens",
         "The only definition that uses the term 'special legal sanctity'",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Wheare's definition is the shortest: 'The Constitution describes the whole system of government of a country, the collection of rules which establish and regulate or govern the government.' It is notable for its conciseness.",
     },
     {
       q: "Wade and Phillips' definition of constitution is distinctive because it specifically adds the idea that:",
       options: [
-        "A constitution distributes sovereign powers among various organs",
         "A constitution is a document having 'special legal sanctity'",
+        "A constitution distributes sovereign powers among various organs",
         "A constitution establishes the method by which the state is organised",
         "A constitution describes the relationship of the government to the people",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Wade and Phillips specifically added that a constitution is a DOCUMENT with 'special legal sanctity' — giving it a higher legal status than ordinary laws. This distinguishes their definition from the others.",
     },
@@ -139,8 +139,8 @@ const QUIZ_meaning = {
         "'The constitution consists of that body of rules or laws which determine the organization of government, the distribution of powers to the various organs of government, and the general principles on which these powers are to be exercised.'",
         "This definition was given by:",
       ],
-      options: ["Gilchrist", "Gettell", "Wheare", "Wade and Phillips"],
-      correct: 0,
+      options: ["Wheare", "Gettell", "Gilchrist", "Wade and Phillips"],
+      correct: 2,
       explain:
         "This is Gilchrist's definition — identifiable by: 'body of rules or laws', 'distribution of powers to the various organs', and 'general principles on which these powers are to be exercised'.",
     },
@@ -204,11 +204,11 @@ const QUIZ_meaning = {
       q: "According to the definitions studied, which element is COMMON to ALL FOUR scholars' definitions of constitution (Gilchrist, Gettell, Wheare, Wade and Phillips)?",
       options: [
         "The constitution is a document with special legal sanctity",
-        "The constitution involves some form of rules or principles governing the organisation/working of government",
         "The constitution must specify sovereign powers of the state",
+        "The constitution involves some form of rules or principles governing the organisation/working of government",
         "The constitution must be in written form",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "All four definitions — despite different emphases — share the common element that a constitution involves rules/principles/framework governing the organisation and working of government. The 'document with special sanctity' is only Wade & Phillips; 'sovereign powers' is only Gettell; 'written form' is not required by any of them.",
     },
@@ -256,12 +256,12 @@ const QUIZ_meaning = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "II and III only",
+        "III only",
         "I and II only",
         "I, II and III",
-        "III only",
+        "II and III only",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Statements II and III are correct. Statement I is incorrect — the constitution is called 'fundamental law' because it is the FOUNDATIONAL/SUPREME law, not merely because it is oldest. Many constitutional amendments and ordinary laws are older than some constitutional provisions in other countries.",
     },
@@ -287,11 +287,11 @@ const QUIZ_meaning = {
       ],
       options: [
         "I and II only",
-        "II and III only",
         "I, II and III",
+        "II and III only",
         "I and III only",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "All three are correct — 'constituere' is a Latin word meaning 'to establish' or 'to set up', and it is the etymological root from which the modern term 'constitution' is derived.",
     },
@@ -299,11 +299,11 @@ const QUIZ_meaning = {
       q: "Hans Kelsen, who gave the concept of 'grundnorm', is best described as:",
       options: [
         "A British constitutional historian",
-        "An Austrian jurist known for the Pure Theory of Law",
         "An American Supreme Court judge",
+        "An Austrian jurist known for the Pure Theory of Law",
         "A member of the Indian Constituent Assembly",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Hans Kelsen was an Austrian jurist associated with the 'Pure Theory of Law' (Reine Rechtslehre). His concept of 'grundnorm' refers to the foundational legal norm from which all other norms derive their validity.",
     },
@@ -327,11 +327,11 @@ const QUIZ_meaning = {
       q: "The description of a constitution as the 'supreme law of the state' primarily conveys that:",
       options: [
         "It is the longest legal document of the state",
-        "All other laws must conform to it and cannot override it",
         "It can only be interpreted by the head of state",
+        "All other laws must conform to it and cannot override it",
         "It applies only to government officials, not ordinary citizens",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Describing the constitution as the 'supreme law of the state' means it stands above all other laws — every ordinary law must conform to it, and any inconsistent law is invalid.",
     },
@@ -346,10 +346,10 @@ const QUIZ_meaning = {
       options: [
         "Only one pair",
         "Only two pairs",
-        "All three pairs",
         "None of the pairs",
+        "All three pairs",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "All three pairs are correctly matched — Wheare's is the shortest and most concise; Wade and Phillips emphasise 'special legal sanctity' and the document idea; Gilchrist speaks of a 'body of rules or laws'.",
     },
@@ -357,11 +357,11 @@ const QUIZ_meaning = {
       q: "Which of the following elements is present in Gettell's definition but absent in Gilchrist's definition of a constitution?",
       options: [
         "Distribution of powers to the various organs of government",
-        "The relation of the government to the people over whom its authority is exercised",
-        "The general principles on which powers are exercised",
         "The organisation of government",
+        "The general principles on which powers are exercised",
+        "The relation of the government to the people over whom its authority is exercised",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Gettell adds 'the relation of the government to the people over whom its authority is exercised' — an element not present in Gilchrist's definition, which focuses on organisation of government, distribution of powers, and general principles of exercise.",
     },
@@ -369,11 +369,11 @@ const QUIZ_meaning = {
       q: "The phrase 'instrument of the government' as a description of the constitution emphasises that the constitution is:",
       options: [
         "A musical framework for state ceremonies",
-        "A tool or means through which the government is organised and operates",
         "A document exclusively concerned with citizens' duties",
+        "A tool or means through which the government is organised and operates",
         "A temporary arrangement that lapses after each election",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "'Instrument of the government' describes the constitution as the fundamental tool or means through which government is constituted and functions — all government power operates through this instrument.",
     },
@@ -386,12 +386,12 @@ const QUIZ_meaning = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I and II only",
+        "I, II and III",
         "I and III only",
         "II and III only",
-        "I, II and III",
+        "I and II only",
       ],
-      correct: 3,
+      correct: 0,
       explain:
         "All three are correct — a constitution in its modern sense covers the organisation and working of government, the distribution of powers among its organs, and the rights and duties of citizens in relation to the government.",
     },
@@ -399,11 +399,11 @@ const QUIZ_meaning = {
       q: "Which one of the following pairs is correctly matched?",
       options: [
         "Grundnorm — K.C. Wheare",
-        "'Special legal sanctity' — Wade and Phillips",
         "'Collection of rules which establish and regulate the government' — Gettell",
+        "'Special legal sanctity' — Wade and Phillips",
         "'Distribution of sovereign powers' — Gilchrist",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "'Special legal sanctity' belongs to Wade and Phillips. Grundnorm is Kelsen's (not Wheare's), the 'collection of rules' phrase is Wheare's (not Gettell's), and 'distribution of sovereign powers' is Gettell's (not Gilchrist's).",
     },

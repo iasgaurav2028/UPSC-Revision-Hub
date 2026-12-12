@@ -15,8 +15,8 @@ const QUIZ_qr_brahmaputra = {
     },
     {
       q: "In Tibet, the Brahmaputra is known as the:",
-      options: ["Siang", "Yarlung Tsangpo", "Jamuna", "Padma"],
-      correct: 1,
+      options: ["Yarlung Tsangpo", "Siang", "Jamuna", "Padma"],
+      correct: 0,
       explain:
         "In Tibet, the Brahmaputra is called the Yarlung Tsangpo (Tsangpo).",
     },
@@ -28,15 +28,15 @@ const QUIZ_qr_brahmaputra = {
         "III. Bangladesh",
         "How many of the above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "Only two", "None", "All three"],
+      correct: 3,
       explain:
         "The Brahmaputra flows through Tibet (China), India (Arunachal Pradesh & Assam) and Bangladesh.",
     },
     {
       q: "In Arunachal Pradesh, the Brahmaputra is known as the:",
-      options: ["Jamuna", "Siang / Dihang", "Padma", "Meghna"],
-      correct: 1,
+      options: ["Jamuna", "Meghna", "Padma", "Siang / Dihang"],
+      correct: 3,
       explain:
         "On entering India in Arunachal Pradesh, the river is called the Siang (Dihang).",
     },
@@ -44,11 +44,11 @@ const QUIZ_qr_brahmaputra = {
       q: "The Brahmaputra and the Ganga together form which delta?",
       options: [
         "The Godavari Delta",
-        "The Sundarbans Delta",
         "The Krishna Delta",
+        "The Sundarbans Delta",
         "The Mahanadi Delta",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Ganga and Brahmaputra form the Sundarbans Delta — one of the world's largest — before emptying into the Bay of Bengal.",
     },
@@ -60,8 +60,8 @@ const QUIZ_qr_brahmaputra = {
         "III. Kameng",
         "How many of the above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "Only two", "None", "All three"],
+      correct: 3,
       explain:
         "Manas, Subansiri and Kameng are all tributaries of the Brahmaputra.",
     },
@@ -79,8 +79,8 @@ const QUIZ_qr_brahmaputra = {
     },
     {
       q: "The Brahmaputra is infamous for causing severe floods in which Indian state?",
-      options: ["West Bengal", "Assam", "Bihar", "Odisha"],
-      correct: 1,
+      options: ["West Bengal", "Bihar", "Assam", "Odisha"],
+      correct: 2,
       explain:
         "The Brahmaputra is infamous for devastating floods in Assam, due to heavy rainfall and its wide, braided basin.",
     },
@@ -123,27 +123,27 @@ const QUIZ_qr_brahmaputra = {
     },
     {
       q: "The Brahmaputra joins which river in Bangladesh before emptying into the Bay of Bengal?",
-      options: ["Meghna", "Ganga (Padma)", "Indus", "Teesta"],
-      correct: 1,
+      options: ["Meghna", "Indus", "Ganga (Padma)", "Teesta"],
+      correct: 2,
       explain:
         "The Brahmaputra joins the Ganga (called the Padma in Bangladesh) before flowing into the Bay of Bengal.",
     },
     {
       q: "The Lower Subansiri and Kameng dams are built on tributaries of which river system?",
-      options: ["Ganga", "Indus", "Brahmaputra", "Godavari"],
-      correct: 2,
+      options: ["Ganga", "Brahmaputra", "Indus", "Godavari"],
+      correct: 1,
       explain:
         "The Lower Subansiri and Kameng dams are on tributaries of the Brahmaputra system.",
     },
     {
       q: "Which of the following are the three major Himalayan river systems of North India?",
       options: [
-        "Ganga, Godavari, Krishna",
         "Ganga, Indus, Brahmaputra",
+        "Ganga, Godavari, Krishna",
         "Indus, Narmada, Tapi",
         "Brahmaputra, Mahanadi, Kaveri",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The three Himalayan (North Indian) river systems are the Ganga, Indus and Brahmaputra.",
     },
@@ -161,8 +161,8 @@ const QUIZ_qr_brahmaputra = {
     },
     {
       q: "The Dibang, a tributary of the Brahmaputra, originates in:",
-      options: ["Bhutan", "Tibet", "Nepal", "Myanmar"],
-      correct: 1,
+      options: ["Bhutan", "Myanmar", "Nepal", "Tibet"],
+      correct: 3,
       explain:
         "The Dibang originates in Tibet and joins the Lohit before entering Assam.",
     },
@@ -181,19 +181,19 @@ const QUIZ_qr_brahmaputra = {
     {
       q: "The Brahmaputra is a transboundary river of strategic concern chiefly because:",
       options: [
-        "It flows only within India",
         "It is shared by China, India and Bangladesh, raising water-security and dam-building issues",
+        "It flows only within India",
         "It has no tributaries",
         "It never floods",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "As a transboundary river shared by China, India and Bangladesh, upstream activities (like dam-building) raise water-security and diplomacy concerns.",
     },
     {
       q: "The Subansiri tributary enters India through which state?",
-      options: ["Assam", "Arunachal Pradesh", "Nagaland", "Sikkim"],
-      correct: 1,
+      options: ["Assam", "Nagaland", "Arunachal Pradesh", "Sikkim"],
+      correct: 2,
       explain:
         "The Subansiri originates in Tibet and enters India through Arunachal Pradesh.",
     },
@@ -201,11 +201,11 @@ const QUIZ_qr_brahmaputra = {
       q: "The Sundarbans Delta, formed by the Ganga-Brahmaputra, is best known for its:",
       options: [
         "Cold desert ecosystem",
-        "Mangrove forests and the Royal Bengal Tiger",
-        "Coral reefs",
         "Volcanic islands",
+        "Coral reefs",
+        "Mangrove forests and the Royal Bengal Tiger",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Sundarbans is famous for its mangrove forests and the Royal Bengal Tiger.",
     },

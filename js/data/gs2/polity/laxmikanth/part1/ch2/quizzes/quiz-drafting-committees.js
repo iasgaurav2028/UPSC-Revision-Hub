@@ -7,10 +7,10 @@ const QUIZ_drafting_committees = {
       options: [
         "15 August 1947",
         "26 January 1947",
-        "29 August 1947",
         "22 January 1947",
+        "29 August 1947",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Drafting Committee was set up on 29 August 1947, entrusted with the task of preparing a draft of the new Constitution.",
     },
@@ -31,12 +31,12 @@ const QUIZ_drafting_committees = {
         "Which of the above were actually members of the Drafting Committee?",
       ],
       options: [
-        "I, II and IV only",
         "I, II, III and IV",
+        "I, II and IV only",
         "II and IV only",
         "I and III only",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "N. Gopalaswamy Ayyangar, Alladi Krishnaswami Ayyar, and Dr. K.M. Munshi were members. Jawaharlal Nehru was NOT a member of the Drafting Committee — he chaired three other major committees.",
     },
@@ -44,11 +44,11 @@ const QUIZ_drafting_committees = {
       q: "N. Madhava Rau replaced which original member of the Drafting Committee, and why?",
       options: [
         "He replaced D.P. Khaitan, who died in 1948",
-        "He replaced B.L. Mitter, who resigned due to ill-health",
         "He replaced Syed Mohammad Saadullah, who moved to Pakistan",
+        "He replaced B.L. Mitter, who resigned due to ill-health",
         "He replaced Alladi Krishnaswami Ayyar, who became a judge",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "N. Madhava Rau replaced B.L. Mitter, who resigned due to ill-health.",
     },
@@ -57,10 +57,10 @@ const QUIZ_drafting_committees = {
       options: [
         "He replaced B.L. Mitter, who resigned due to ill-health",
         "He replaced N. Gopalaswamy Ayyangar, who was appointed a minister",
-        "He replaced D.P. Khaitan, who died in 1948",
         "He replaced Syed Mohammad Saadullah, who was disqualified",
+        "He replaced D.P. Khaitan, who died in 1948",
       ],
-      correct: 2,
+      correct: 3,
       explain: "T.T. Krishnamachari replaced D.P. Khaitan, who died in 1948.",
     },
     {
@@ -83,11 +83,11 @@ const QUIZ_drafting_committees = {
       q: "The first draft of the Constitution prepared by the Drafting Committee was published in:",
       options: [
         "August 1947",
-        "February 1948",
-        "October 1948",
         "November 1949",
+        "October 1948",
+        "February 1948",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The first draft was published in February 1948, after which the public was given 8 months to discuss and propose amendments.",
     },
@@ -127,11 +127,11 @@ const QUIZ_drafting_committees = {
       q: "The Drafting Committee took how long to prepare its draft?",
       options: [
         "Less than 3 months",
-        "Less than 6 months",
         "Exactly 1 year",
+        "Less than 6 months",
         "More than 2 years",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Drafting Committee took less than 6 months to prepare its draft.",
     },
@@ -174,12 +174,12 @@ const QUIZ_drafting_committees = {
     {
       q: "Which of the following correctly lists the original 7 members of the Drafting Committee (before any replacements)?",
       options: [
-        "Ambedkar, Gopalaswamy Ayyangar, Alladi Krishnaswami Ayyar, K.M. Munshi, Saadullah, B.L. Mitter, D.P. Khaitan",
-        "Ambedkar, Nehru, Patel, Prasad, Munshi, Mitter, Khaitan",
         "Ambedkar, Gopalaswamy Ayyangar, Munshi, N. Madhava Rau, Saadullah, Alladi Krishnaswami Ayyar, T.T. Krishnamachari",
+        "Ambedkar, Nehru, Patel, Prasad, Munshi, Mitter, Khaitan",
+        "Ambedkar, Gopalaswamy Ayyangar, Alladi Krishnaswami Ayyar, K.M. Munshi, Saadullah, B.L. Mitter, D.P. Khaitan",
         "Ambedkar, Mitter, Khaitan, Nehru, Patel, Prasad, Mavalankar",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "The original 7 were: Ambedkar (Chairman), N. Gopalaswamy Ayyangar, Alladi Krishnaswami Ayyar, Dr. K.M. Munshi, Syed Mohammad Saadullah, B.L. Mitter (later replaced), and D.P. Khaitan (later replaced).",
     },
@@ -198,12 +198,12 @@ const QUIZ_drafting_committees = {
     {
       q: "What process did the Drafting Committee follow after receiving the public's comments on the first draft?",
       options: [
-        "It submitted the first draft directly to the President for assent",
         "It prepared a second draft incorporating public comments, criticisms, and suggestions",
+        "It submitted the first draft directly to the President for assent",
         "It dissolved and a new committee was formed to prepare the second draft",
         "It sent the first draft to the British Parliament for approval",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "In light of public comments, criticisms, and suggestions, the Drafting Committee prepared a second draft, published in October 1948.",
     },
@@ -223,11 +223,11 @@ const QUIZ_drafting_committees = {
       q: "Why is the Drafting Committee considered 'the most important committee' of the Constituent Assembly?",
       options: [
         "Because it had the most members of any committee",
-        "Because it was chaired by the President of the Constituent Assembly",
         "Because it was entrusted with preparing the actual text of the Constitution — the core task of constitutional drafting",
+        "Because it was chaired by the President of the Constituent Assembly",
         "Because it met for the longest number of days",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The Drafting Committee's primacy stems from its core task — writing the actual text of the Constitution. Other committees prepared proposals; the Drafting Committee gave those proposals their final legal form.",
     },
@@ -239,8 +239,8 @@ const QUIZ_drafting_committees = {
         "III. The first draft was published in October 1948.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "II and III only", "I, II and III", "I only"],
-      correct: 0,
+      options: ["I only", "II and III only", "I, II and III", "I and II only"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is incorrect — the FIRST draft was published in February 1948; October 1948 was when the SECOND draft was published.",
     },
@@ -265,20 +265,20 @@ const QUIZ_drafting_committees = {
         "III. Syed Mohammad Saadullah — Alladi Krishnaswami Ayyar",
         "How many of the pairs given above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Pairs I and II are correct. Pair III is wrong — Saadullah was not replaced; he remained a member throughout.",
     },
     {
       q: "B.L. Mitter left the Drafting Committee because he:",
       options: [
-        "died in 1948",
         "resigned due to ill-health",
+        "died in 1948",
         "joined the Pakistan Constituent Assembly",
         "was appointed a High Court judge",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "B.L. Mitter resigned due to ill-health and was replaced by N. Madhava Rau.",
     },
@@ -307,24 +307,24 @@ const QUIZ_drafting_committees = {
         "IV. The eight-month public comment period",
       ],
       options: [
-        "II → III → IV → I",
-        "II → III → I → IV",
         "III → II → IV → I",
+        "II → III → I → IV",
+        "II → III → IV → I",
         "II → IV → III → I",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Order: Drafting Committee set up (29 Aug 1947) → first draft (Feb 1948) → 8-month public comment period → second draft (Oct 1948).",
     },
     {
       q: "Who was appointed as the Chairman of the Drafting Committee?",
       options: [
-        "Jawaharlal Nehru",
         "Dr. B.R. Ambedkar",
+        "Jawaharlal Nehru",
         "Alladi Krishnaswami Ayyar",
         "Dr. Rajendra Prasad",
       ],
-      correct: 1,
+      correct: 0,
       explain: "Dr. B.R. Ambedkar was the Chairman of the Drafting Committee.",
     },
     {
@@ -348,10 +348,10 @@ const QUIZ_drafting_committees = {
       options: [
         "Dr. K.M. Munshi",
         "N. Gopalaswamy Ayyangar",
-        "Sardar Vallabhbhai Patel",
         "Syed Mohammad Saadullah",
+        "Sardar Vallabhbhai Patel",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Sardar Patel was not a member of the Drafting Committee. He chaired the Provincial Constitution and Advisory Committees.",
     },
@@ -375,8 +375,8 @@ const QUIZ_drafting_committees = {
         "III. The Drafting Committee sat for 114 days in total.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is wrong — the Drafting Committee sat for 141 days; 114 days was the time the full Assembly considered the Draft Constitution.",
     },

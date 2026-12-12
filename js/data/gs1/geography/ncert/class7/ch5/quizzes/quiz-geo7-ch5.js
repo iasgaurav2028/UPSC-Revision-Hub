@@ -4,12 +4,12 @@ const QUIZ_geo7_ch5 = {
     {
       q: "The water cycle is best defined as:",
       options: [
-        "The process by which rivers flow into oceans",
         "The process by which water continually changes its form and circulates between oceans, atmosphere and land",
+        "The process by which rivers flow into oceans",
         "The process of water purification in treatment plants",
         "The movement of groundwater to the surface",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The water cycle is the continuous process by which water changes form (liquid → vapour → clouds → precipitation) and circulates between oceans, atmosphere and land.",
     },
@@ -48,29 +48,29 @@ const QUIZ_geo7_ch5 = {
       options: [
         "The Dead Sea has no waves",
         "The water is extremely cold and dense",
-        "The high salt content makes the water denser, providing greater buoyancy",
         "The Dead Sea is very shallow",
+        "The high salt content makes the water denser, providing greater buoyancy",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Dead Sea's extraordinary salinity (340 g/litre vs ocean average of 35 parts per thousand) makes the water much denser than the human body — providing enough buoyancy for people to float effortlessly.",
     },
     {
       q: "World Water Day is celebrated on:",
-      options: ["5 June", "22 April", "22 March", "21 March"],
-      correct: 2,
+      options: ["22 March", "22 April", "5 June", "21 March"],
+      correct: 0,
       explain:
         "World Water Day is celebrated on 22 March, when the need to conserve water is reinforced in different ways.",
     },
     {
       q: "The three broad categories of movements that occur in oceans are:",
       options: [
-        "Rainfall, tides, and evaporation",
         "Waves, tides, and ocean currents",
+        "Rainfall, tides, and evaporation",
         "Rivers, waves, and precipitation",
         "Currents, precipitation, and floods",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The movements that occur in oceans are broadly categorised as waves, tides, and ocean currents.",
     },
@@ -88,20 +88,20 @@ const QUIZ_geo7_ch5 = {
     },
     {
       q: "The word 'Tsunami' is a Japanese word that means:",
-      options: ["Killer wave", "Harbour waves", "Giant ocean", "Wall of water"],
-      correct: 1,
+      options: ["Killer wave", "Wall of water", "Giant ocean", "Harbour waves"],
+      correct: 3,
       explain:
         "Tsunami is a Japanese word meaning 'Harbour waves' — because harbours get destroyed whenever there is a tsunami.",
     },
     {
       q: "The 2004 Tsunami in the Indian Ocean was triggered by:",
       options: [
-        "A volcanic eruption in Indonesia",
         "An earthquake of magnitude 9.0 near the western boundary of Sumatra, as the Indian plate went under the Burma plate",
+        "A volcanic eruption in Indonesia",
         "A massive underwater landslide near Sri Lanka",
         "An unusually strong cyclone in the Bay of Bengal",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The 2004 Tsunami was caused by a magnitude 9.0 earthquake near the western boundary of Sumatra — the Indian plate went under the Burma plate causing a sudden movement of the sea floor.",
     },
@@ -162,10 +162,10 @@ const QUIZ_geo7_ch5 = {
       options: [
         "The moon is in its first or last quarter (at right angles to Sun-Earth)",
         "The season of spring begins in the Northern Hemisphere",
-        "The Sun, Moon and Earth are in a straight line during full moon and new moon",
         "Ocean currents warm the coastal waters",
+        "The Sun, Moon and Earth are in a straight line during full moon and new moon",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Spring tides occur on FULL MOON and NEW MOON days when the Sun, Moon, and Earth are in a straight line — gravitational pull is combined, producing the highest tides. They are NOT seasonal — they occur twice a month.",
     },
@@ -173,11 +173,11 @@ const QUIZ_geo7_ch5 = {
       q: "Neap tides occur when:",
       options: [
         "The Sun, Moon and Earth are aligned in a straight line",
-        "The Moon is in its first or last quarter (Moon at right angles to the Sun-Earth line), resulting in low tides",
-        "Ocean currents are at their strongest",
         "There is a solar eclipse",
+        "Ocean currents are at their strongest",
+        "The Moon is in its first or last quarter (Moon at right angles to the Sun-Earth line), resulting in low tides",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Neap tides occur when the Moon is in its first or last quarter — its gravitational pull and the Sun's pull act in different (diagonally opposite) directions, resulting in LOW tides.",
     },
@@ -189,8 +189,8 @@ const QUIZ_geo7_ch5 = {
         "III. They are used to generate electricity in some places.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "II and III only", "I, II and III", "I only"],
-      correct: 2,
+      options: ["I, II and III", "II and III only", "I and II only", "I only"],
+      correct: 0,
       explain:
         "All three statements are correct — high tides aid navigation, help fishermen, and can be used to generate tidal energy.",
     },
@@ -198,11 +198,11 @@ const QUIZ_geo7_ch5 = {
       q: "Ocean currents are best described as:",
       options: [
         "The rise and fall of ocean water due to gravitational pull",
-        "Streams of water flowing constantly on the ocean surface in definite directions",
-        "Wind-generated waves on the ocean surface",
         "The movement of cold and warm air over the ocean",
+        "Wind-generated waves on the ocean surface",
+        "Streams of water flowing constantly on the ocean surface in definite directions",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Ocean currents are streams of water flowing constantly on the ocean surface in definite directions — they may be warm or cold.",
     },
@@ -227,11 +227,11 @@ const QUIZ_geo7_ch5 = {
       q: "Where warm and cold ocean currents meet, which of the following conditions are typically found?",
       options: [
         "Desert conditions with no marine life",
-        "Best fishing grounds AND foggy weather that is difficult for navigation",
         "Extremely rough seas with no fisheries",
+        "Best fishing grounds AND foggy weather that is difficult for navigation",
         "Clear, calm weather with no marine life",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Where warm and cold currents meet, they create the best fishing grounds in the world (areas around Japan, eastern coast of North America), but also produce foggy weather that makes navigation difficult.",
     },
@@ -243,8 +243,8 @@ const QUIZ_geo7_ch5 = {
         "III. Early warning systems in the Indian Ocean successfully gave a 3-hour advance warning.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "I, II and III", "II and III only", "I only"],
-      correct: 0,
+      options: ["II and III only", "I, II and III", "I and II only", "I only"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is incorrect — the chapter specifically states that early warning systems existed across the Pacific Ocean but NOT in the Indian Ocean at the time — which is why the damage was so severe.",
     },
@@ -274,8 +274,8 @@ const QUIZ_geo7_ch5 = {
     },
     {
       q: "Which of the following holds the largest share of the Earth's fresh water?",
-      options: ["Rivers", "Fresh water lakes", "Ice caps", "The atmosphere"],
-      correct: 2,
+      options: ["Ice caps", "Fresh water lakes", "Rivers", "The atmosphere"],
+      correct: 0,
       explain:
         "Ice caps hold about 2.0% of all water — the largest share of fresh water. Groundwater is 0.68% and rivers only 0.0001%.",
     },
@@ -290,11 +290,11 @@ const QUIZ_geo7_ch5 = {
       q: "Warm ocean currents are best described as those which:",
       options: [
         "Carry water from polar regions towards the tropics",
-        "Originate near the equator and move towards the poles, bringing warm temperatures over the land surface",
-        "Flow only along the ocean floor",
         "Are caused by the gravitational pull of the moon",
+        "Flow only along the ocean floor",
+        "Originate near the equator and move towards the poles, bringing warm temperatures over the land surface",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Warm currents originate near the equator and move towards the poles, bringing warm temperatures over land. Cold currents carry water from polar/higher latitudes to tropical/lower latitudes.",
     },
@@ -302,11 +302,11 @@ const QUIZ_geo7_ch5 = {
       q: "The rhythmic rise and fall of ocean water twice a day (tides) is caused mainly by:",
       options: [
         "Winds scraping across the ocean surface",
-        "The strong gravitational pull of the sun and the moon on the Earth's surface",
         "Underwater earthquakes and volcanic eruptions",
+        "The strong gravitational pull of the sun and the moon on the Earth's surface",
         "The rotation of ocean currents",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Tides are caused by the strong gravitational pull of the sun and the moon on the Earth's surface, producing high and low tides twice a day.",
     },
@@ -342,11 +342,11 @@ const QUIZ_geo7_ch5 = {
       q: "Which of the following correctly distinguishes high tide from low tide?",
       options: [
         "High tide: water recedes to its lowest level; Low tide: water rises to its highest level",
-        "High tide: water rises to its highest level covering much of the shore; Low tide: water falls to its lowest level and recedes",
-        "High tide and low tide occur only during full moon",
         "High tide occurs in summer; low tide occurs in winter",
+        "High tide and low tide occur only during full moon",
+        "High tide: water rises to its highest level covering much of the shore; Low tide: water falls to its lowest level and recedes",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "During high tide, water covers much of the shore by rising to its highest level. During low tide, water falls to its lowest level and recedes from the shore.",
     },

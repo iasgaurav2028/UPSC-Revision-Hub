@@ -5,11 +5,11 @@ const QUIZ_criticism = {
       q: "Which of the following is cited as the primary reason for criticising the Constituent Assembly as 'not a representative body'?",
       options: [
         "The Assembly was created by the British Government",
-        "Members were not directly elected by the people on the basis of universal adult franchise",
-        "The Assembly was dominated by a single political party",
         "The Assembly did not include representatives from princely states",
+        "The Assembly was dominated by a single political party",
+        "Members were not directly elected by the people on the basis of universal adult franchise",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The core of this criticism is that members were elected by provincial assemblies (with limited franchise), not directly by the people through universal adult franchise.",
     },
@@ -17,23 +17,23 @@ const QUIZ_criticism = {
       q: "The Constituent Assembly has been criticised as 'not a sovereign body' primarily because:",
       options: [
         "It refused to include minority representatives",
-        "It was created by proposals of the British Government and held sessions with British permission",
         "It did not have the power to make ordinary laws",
+        "It was created by proposals of the British Government and held sessions with British permission",
         "The Drafting Committee worked too slowly",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Assembly was created under the Cabinet Mission Plan (British proposals) and held its sessions with British permission — both cited as evidence of it not being fully sovereign until the Independence Act, 1947.",
     },
     {
       q: "Naziruddin Ahmed, a member of the Constituent Assembly, mockingly renamed the Drafting Committee as the:",
       options: [
-        "Delaying Committee",
         "Drifting Committee",
+        "Delaying Committee",
         "Drowning Committee",
         "Drafting Disaster",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Naziruddin Ahmed coined the name 'Drifting Committee' to show his contempt for what he saw as the Drafting Committee's slow pace of work.",
     },
@@ -57,11 +57,11 @@ const QUIZ_criticism = {
       q: "Granville Austin, an American constitutional expert, described the Constituent Assembly as:",
       options: [
         "'A body of Hindus with no Muslim representation'",
-        "'A one-party body in an essentially one-party country. The Assembly was the Congress and the Congress was India.'",
         "'A drifting committee that wasted years on procedural debates'",
+        "'A one-party body in an essentially one-party country. The Assembly was the Congress and the Congress was India.'",
         "'A sovereign and representative body that reflected the people's will'",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Granville Austin made this remark about Congress domination. Despite the critical framing, Austin was broadly sympathetic to the Assembly's constitutional achievements.",
     },
@@ -69,11 +69,11 @@ const QUIZ_criticism = {
       q: "Who called the Constituent Assembly 'a body of Hindus'?",
       options: [
         "Winston Churchill",
-        "Lord Viscount Simon",
         "Granville Austin",
+        "Lord Viscount Simon",
         "Naziruddin Ahmed",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Lord Viscount Simon called the Constituent Assembly 'a body of Hindus', implying it did not adequately represent other religious communities.",
     },
@@ -100,11 +100,11 @@ const QUIZ_criticism = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
-        "All three pairs",
         "None of the pairs",
+        "All three pairs",
+        "Only two pairs",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Pairs I and III are correctly matched. Pair II is incorrect — the 'one-party body' remark was made by Granville Austin (American constitutional expert), NOT Winston Churchill.",
     },
@@ -128,23 +128,23 @@ const QUIZ_criticism = {
       ],
       options: [
         "Lord Viscount Simon",
-        "Winston Churchill",
-        "Naziruddin Ahmed",
         "Granville Austin",
+        "Naziruddin Ahmed",
+        "Winston Churchill",
       ],
-      correct: 3,
+      correct: 1,
       explain:
         "This remark was made by Granville Austin, an American constitutional expert, commenting on the Congress party's dominance in the Constituent Assembly.",
     },
     {
       q: "Which of the following correctly lists ALL SIX major criticisms of the Constituent Assembly?",
       options: [
-        "Not representative; not sovereign; time-consuming; Congress-dominated; lawyer-politician dominated; Hindu-dominated",
+        "Not representative; time-consuming; Hindu-dominated; Congress-dominated; anti-secular; not sovereign",
         "Not representative; not sovereign; time-consuming; Muslim-dominated; lawyer dominated; anti-federal",
         "Not sovereign; Congress-dominated; anti-democratic; lawyer-dominated; time-consuming; pro-British",
-        "Not representative; time-consuming; Hindu-dominated; Congress-dominated; anti-secular; not sovereign",
+        "Not representative; not sovereign; time-consuming; Congress-dominated; lawyer-politician dominated; Hindu-dominated",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The six criticisms are: (1) not representative, (2) not sovereign, (3) time-consuming, (4) Congress-dominated, (5) lawyer-politician dominated, (6) Hindu-dominated.",
     },
@@ -165,10 +165,10 @@ const QUIZ_criticism = {
       options: [
         "Not a representative body",
         "Not a sovereign body",
-        "Dominated by Congress",
         "Dominated by Hindus",
+        "Dominated by Congress",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Austin's remark directly addresses the criticism that the Congress party so thoroughly dominated the Assembly that it effectively functioned as a one-party institution.",
     },
@@ -176,11 +176,11 @@ const QUIZ_criticism = {
       q: "Which of the following statements about the 'time-consuming' criticism is correct?",
       options: [
         "The Drafting Committee took more than two years; the US Constitution was drafted in six months",
-        "India's full Assembly sat for nearly three years; the US Constitution's framers completed work in approximately four months",
-        "The Assembly took time because it studied constitutions of only five countries",
         "The Steering Committee caused most of the delays, not the Drafting Committee",
+        "The Assembly took time because it studied constitutions of only five countries",
+        "India's full Assembly sat for nearly three years; the US Constitution's framers completed work in approximately four months",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The comparison is: India — ~2 years, 11 months, 18 days (full Assembly); USA — approximately 4 months. This contrast forms the basis of the 'time-consuming' criticism.",
     },
@@ -203,12 +203,12 @@ const QUIZ_criticism = {
     {
       q: "Which of the following critics of the Constituent Assembly was himself a MEMBER of the Assembly?",
       options: [
-        "Lord Viscount Simon",
-        "Winston Churchill",
         "Naziruddin Ahmed",
+        "Winston Churchill",
+        "Lord Viscount Simon",
         "Granville Austin",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "Naziruddin Ahmed was himself a member of the Constituent Assembly — making his 'Drifting Committee' remark an internal critique, unlike Simon, Churchill, and Austin who were external observers.",
     },
@@ -216,11 +216,11 @@ const QUIZ_criticism = {
       q: "Lord Viscount Simon and Winston Churchill's criticisms both relate to which category of criticism?",
       options: [
         "Not a representative body",
-        "Dominated by Congress",
         "Dominated by Hindus",
+        "Dominated by Congress",
         "Not a sovereign body",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Both Simon ('body of Hindus') and Churchill ('only one major community') were making the same category of criticism — that the Assembly was dominated by Hindus and did not represent India's religious diversity.",
     },
@@ -274,15 +274,15 @@ const QUIZ_criticism = {
         "III. Granville Austin was a British constitutional expert.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Statements I and II are correct. Statement III is wrong — Granville Austin was an American constitutional expert.",
     },
     {
       q: "How many major criticisms of the Constituent Assembly are commonly listed?",
-      options: ["Four", "Five", "Six", "Seven"],
-      correct: 2,
+      options: ["Four", "Six", "Five", "Seven"],
+      correct: 1,
       explain:
         "Six major criticisms are listed: not representative, not sovereign, time-consuming, Congress-dominated, lawyer-politician dominated, and Hindu-dominated.",
     },
@@ -294,8 +294,8 @@ const QUIZ_criticism = {
         "III. 'Drifting Committee' — Granville Austin",
         "How many of the pairs given above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Pairs I and II are correct. Pair III is wrong — 'Drifting Committee' was coined by Naziruddin Ahmed, not Granville Austin.",
     },
@@ -320,10 +320,10 @@ const QUIZ_criticism = {
       options: [
         "It was time-consuming",
         "It was dominated by the Congress",
-        "It was dominated by lawyers and politicians",
         "It was dominated by the princely states",
+        "It was dominated by lawyers and politicians",
       ],
-      correct: 3,
+      correct: 2,
       explain:
         "'Dominated by the princely states' was not a criticism. The six criticisms concerned representation, sovereignty, time, Congress, lawyer-politicians, and Hindus.",
     },
@@ -347,11 +347,11 @@ const QUIZ_criticism = {
       q: "Which criticism of the Constituent Assembly was effectively resolved by the passage of the Indian Independence Act, 1947?",
       options: [
         "Time-consuming",
-        "Not a sovereign body",
-        "Dominated by Hindus",
         "Dominated by lawyers",
+        "Dominated by Hindus",
+        "Not a sovereign body",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The 'not a sovereign body' criticism was addressed once the Indian Independence Act, 1947 made the Assembly fully sovereign.",
     },
@@ -363,8 +363,8 @@ const QUIZ_criticism = {
         "III. The 'Drifting Committee' jibe reflected the criticism of Congress dominance.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is wrong — the 'Drifting Committee' jibe reflected the 'time-consuming' criticism, not Congress dominance.",
     },
@@ -372,11 +372,11 @@ const QUIZ_criticism = {
       q: "The remarks 'a body of Hindus' and 'only one major community in India' together point to the criticism that the Assembly was:",
       options: [
         "not sovereign",
-        "dominated by a single community (Hindus)",
         "time-consuming",
+        "dominated by a single community (Hindus)",
         "dominated by lawyers and politicians",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Both remarks (by Simon and Churchill respectively) point to the criticism that the Assembly was dominated by Hindus.",
     },

@@ -5,11 +5,11 @@ const QUIZ_news_obc_creamy = {
       q: "The concept of the 'creamy layer' among OBCs was laid down by the Supreme Court in which case?",
       options: [
         "Kesavananda Bharati v. State of Kerala (1973)",
-        "Indra Sawhney v. Union of India (1992)",
-        "M. Nagaraj v. Union of India (2006)",
         "Champakam Dorairajan v. State of Madras (1951)",
+        "M. Nagaraj v. Union of India (2006)",
+        "Indra Sawhney v. Union of India (1992)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The creamy-layer concept was laid down in Indra Sawhney v. Union of India (1992), the Mandal Commission case, which also upheld 27% OBC reservation and the 50% ceiling.",
     },
@@ -28,12 +28,12 @@ const QUIZ_news_obc_creamy = {
     {
       q: "The two components of OBC creamy-layer exclusion that are 'stuck between ministries' are:",
       options: [
-        "Caste census and headcount",
         "The income/wealth test and the equivalence of posts",
+        "Caste census and headcount",
         "Reservation percentage and roster system",
         "Domicile and language criteria",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The article identifies the income/wealth test and the equivalence of posts as the two unresolved components.",
     },
@@ -52,12 +52,12 @@ const QUIZ_news_obc_creamy = {
     {
       q: "The two ministries between which the issue is stuck are the Ministry of Social Justice and Empowerment and the:",
       options: [
-        "Ministry of Home Affairs",
         "Ministry of Personnel (DoPT)",
+        "Ministry of Home Affairs",
         "Ministry of Law and Justice",
         "Ministry of Education",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The issue is stuck between the Ministry of Social Justice and Empowerment and the Ministry of Personnel (which houses the DoPT).",
     },
@@ -72,11 +72,11 @@ const QUIZ_news_obc_creamy = {
       q: "The 'hostile discrimination' identified by the panel arose because the income test was applied differently based on:",
       options: [
         "The religion of the candidate",
-        "Whether the candidate's parents were in government service or in jobs where post-equivalence was not established",
-        "The state of domicile of the candidate",
         "The candidate's own income",
+        "The state of domicile of the candidate",
+        "Whether the candidate's parents were in government service or in jobs where post-equivalence was not established",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The DoPT applied the income test differently to OBC candidates with parents in government service versus those whose parents' posts had no established equivalence — producing unequal treatment.",
     },
@@ -122,11 +122,11 @@ const QUIZ_news_obc_creamy = {
       q: "The Parliamentary Standing Committee on the Welfare of OBCs is chaired by:",
       options: [
         "Virendra Kumar",
-        "Ganesh Singh",
-        "Narendra Modi",
         "S.Y. Quraishi",
+        "Narendra Modi",
+        "Ganesh Singh",
       ],
-      correct: 1,
+      correct: 3,
       explain: "The committee is chaired by BJP MP Ganesh Singh.",
     },
     {
@@ -173,8 +173,8 @@ const QUIZ_news_obc_creamy = {
         "III. Salary is fully counted while computing creamy-layer income.",
         "How many of the statements are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct. III is wrong — salary (and agricultural income) is EXCLUDED from the creamy-layer income computation.",
     },
@@ -205,12 +205,12 @@ const QUIZ_news_obc_creamy = {
     {
       q: "Which body identifies and recommends inclusion/exclusion of communities in the OBC central list?",
       options: [
-        "The Election Commission",
         "The National Commission for Backward Classes (NCBC)",
+        "The Election Commission",
         "The Finance Commission",
         "The Law Commission",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The National Commission for Backward Classes (a constitutional body since the 102nd Amendment) examines and recommends on the central OBC list.",
     },
@@ -218,11 +218,11 @@ const QUIZ_news_obc_creamy = {
       q: "The Rohini Commission, associated with OBC reservation, was constituted to examine:",
       options: [
         "The creamy-layer income ceiling",
-        "Sub-categorisation of OBCs for more equitable distribution of reservation benefits",
-        "Reservation in promotions",
         "The 50% ceiling",
+        "Reservation in promotions",
+        "Sub-categorisation of OBCs for more equitable distribution of reservation benefits",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Rohini Commission was constituted to examine the sub-categorisation of OBCs so that reservation benefits are distributed more equitably among backward communities.",
     },

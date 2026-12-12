@@ -7,12 +7,12 @@ const QUIZ_geo6_ch1 = {
     {
       q: "Which of the following best defines a 'celestial body'?",
       options: [
-        "Only planets and their moons",
         "The sun, the moon, and all objects shining in the night sky",
+        "Only planets and their moons",
         "Only stars visible without a telescope",
         "Only human-made satellites",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Celestial bodies include the sun, moon, and all shining objects in the night sky — a broad category covering stars, planets, satellites, asteroids, and meteoroids.",
     },
@@ -24,15 +24,15 @@ const QUIZ_geo6_ch1 = {
         "III. All stars appear small because they are inherently smaller than planets.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "II and III only", "I, II and III", "I only"],
-      correct: 0,
+      options: ["I, II and III", "II and III only", "I and II only", "I only"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is incorrect — stars appear small/tiny because of their extreme DISTANCE from us, not because they are inherently small; in fact the Sun (a star) is far larger than Earth.",
     },
     {
       q: "The Sun is classified as a:",
-      options: ["Planet", "Star", "Satellite", "Dwarf planet"],
-      correct: 1,
+      options: ["Planet", "Satellite", "Star", "Dwarf planet"],
+      correct: 2,
       explain:
         "The Sun is a star — a huge, hot celestial body made of gases with its own heat and light.",
     },
@@ -40,18 +40,18 @@ const QUIZ_geo6_ch1 = {
       q: "A 'constellation' is best defined as:",
       options: [
         "A single very bright star",
-        "A pattern formed by a group of stars",
-        "Another name for a galaxy",
         "A belt of asteroids",
+        "Another name for a galaxy",
+        "A pattern formed by a group of stars",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A constellation is a pattern formed by different groups of stars, such as Ursa Major.",
     },
     {
       q: "The Saptarishi, a group of seven stars, forms part of which constellation?",
-      options: ["Orion", "Ursa Major (Big Bear)", "Ursa Minor", "Cassiopeia"],
-      correct: 1,
+      options: ["Ursa Major (Big Bear)", "Orion", "Ursa Minor", "Cassiopeia"],
+      correct: 0,
       explain:
         "The Saptarishi is a group of seven stars forming part of the Ursa Major (Big Bear) constellation.",
     },
@@ -75,11 +75,11 @@ const QUIZ_geo6_ch1 = {
       q: "The position of the Pole Star can be located with the help of which group of stars?",
       options: [
         "Orion's Belt",
-        "The Saptarishi (pointer stars)",
-        "The Milky Way band",
         "The Asteroid Belt",
+        "The Milky Way band",
+        "The Saptarishi (pointer stars)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "An imaginary line joining the Saptarishi's 'pointer stars' and extended further points to the Pole Star.",
     },
@@ -97,8 +97,8 @@ const QUIZ_geo6_ch1 = {
     },
     {
       q: "The word 'planet' is derived from the Greek word 'Planetai', which means:",
-      options: ["Shining objects", "Wanderers", "Fixed stars", "Giant bodies"],
-      correct: 1,
+      options: ["Shining objects", "Fixed stars", "Wanderers", "Giant bodies"],
+      correct: 2,
       explain:
         "'Planetai' means 'wanderers' — reflecting how planets appear to move against the fixed backdrop of stars.",
     },
@@ -106,23 +106,23 @@ const QUIZ_geo6_ch1 = {
       q: "A 'satellite' is best defined as a celestial body that:",
       options: [
         "Moves around the Sun directly, like a planet",
-        "Moves around a planet, in the same way planets move around the Sun",
-        "Generates its own heat and light",
         "Is found only in the asteroid belt",
+        "Generates its own heat and light",
+        "Moves around a planet, in the same way planets move around the Sun",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A satellite orbits a planet, analogous to how planets orbit the Sun — the Moon is Earth's natural satellite.",
     },
     {
       q: "Which of the following are examples of Indian human-made satellites?",
       options: [
-        "INSAT, IRS, EDUSAT",
         "Sputnik, Apollo, Voyager",
+        "INSAT, IRS, EDUSAT",
         "Hubble, Kepler, Chandra",
         "Artemis, Orion, Gemini",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "INSAT, IRS, and EDUSAT are examples of Indian satellites mentioned in the chapter.",
     },
@@ -134,20 +134,20 @@ const QUIZ_geo6_ch1 = {
         "III. Pluto is officially counted among the eight planets of the Solar System.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "I, II and III", "II and III only", "I only"],
-      correct: 0,
+      options: ["I, II and III", "I and II only", "II and III only", "I only"],
+      correct: 1,
       explain:
         "Statements I and II are correct. Statement III is incorrect — Pluto was reclassified as a 'dwarf planet' in August 2006 and is not among the eight planets.",
     },
     {
       q: "What force does the Sun provide that binds the Solar System together?",
       options: [
-        "Magnetic force",
         "The pulling (gravitational) force",
+        "Magnetic force",
         "Nuclear force",
         "Electrostatic force",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Sun provides the pulling (gravitational) force that binds the entire Solar System together.",
     },
@@ -165,24 +165,24 @@ const QUIZ_geo6_ch1 = {
     {
       q: "Which of the following correctly lists the eight planets of the Solar System in order of increasing distance from the Sun?",
       options: [
-        "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune",
-        "Venus, Mercury, Earth, Mars, Saturn, Jupiter, Neptune, Uranus",
         "Mercury, Earth, Venus, Mars, Jupiter, Uranus, Saturn, Neptune",
+        "Venus, Mercury, Earth, Mars, Saturn, Jupiter, Neptune, Uranus",
+        "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune",
         "Mercury, Venus, Mars, Earth, Jupiter, Saturn, Neptune, Uranus",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "The correct order, matching the mnemonic 'My Very Efficient Mother Just Served Us Nuts', is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
     },
     {
       q: "Which planet is nearest to the Sun, and approximately how long does it take to complete one orbit?",
       options: [
-        "Venus; about 255 days",
         "Mercury; about 88 days",
+        "Venus; about 255 days",
         "Earth; about 365 days",
         "Mars; about 687 days",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Mercury is nearest to the Sun and takes about 88 days to complete one orbit.",
     },
@@ -203,11 +203,11 @@ const QUIZ_geo6_ch1 = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
         "All three pairs",
+        "Only two pairs",
         "None of the pairs",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Pairs I and III are correctly matched. Pair II is incorrect — Jupiter's distance is approximately 778 million km; 1,427 million km is Saturn's distance.",
     },
@@ -251,11 +251,11 @@ const QUIZ_geo6_ch1 = {
       q: "The Earth is called the 'Blue Planet' because:",
       options: [
         "Its atmosphere scatters blue light exclusively",
-        "Two-thirds of its surface is covered by water",
         "It appears blue due to its core temperature",
+        "Two-thirds of its surface is covered by water",
         "Its polar ice caps are blue in colour",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Earth appears blue from outer space because two-thirds of its surface is covered by water.",
     },
@@ -263,11 +263,11 @@ const QUIZ_geo6_ch1 = {
       q: "Which planet has rings around it, as visible with powerful telescopes?",
       options: [
         "Only Saturn",
-        "Jupiter, Saturn, and Uranus",
         "Only Jupiter and Mars",
+        "Jupiter, Saturn, and Uranus",
         "Mercury, Venus, and Mars",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Jupiter, Saturn, and Uranus all have rings — belts of small debris — visible from Earth with powerful telescopes.",
     },
@@ -279,15 +279,15 @@ const QUIZ_geo6_ch1 = {
         "III. Ceres and 2003 UB313 were reclassified alongside Pluto.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "I, II and III", "II and III only", "I only"],
-      correct: 1,
+      options: ["I and II only", "I only", "II and III only", "I, II and III"],
+      correct: 3,
       explain:
         "All three statements are correct — Pluto's 2006 reclassification alongside Ceres and 2003 UB313 into the 'dwarf planet' category is a frequently tested fact.",
     },
     {
       q: "The Moon's diameter is approximately what fraction of the Earth's diameter?",
-      options: ["One-half", "One-third", "One-quarter", "One-tenth"],
-      correct: 2,
+      options: ["One-half", "One-third", "One-tenth", "One-quarter"],
+      correct: 3,
       explain:
         "The Moon's diameter is only about one-quarter that of the Earth's.",
     },
@@ -318,11 +318,11 @@ const QUIZ_geo6_ch1 = {
       q: "Which of the following features are found on the Moon's surface?",
       options: [
         "Oceans and rivers only",
-        "Mountains, plains, and depressions",
-        "Dense forests",
         "Polar ice caps only",
+        "Dense forests",
+        "Mountains, plains, and depressions",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Moon's surface has mountains, plains, and depressions, which cast shadows visible from Earth.",
     },
@@ -330,11 +330,11 @@ const QUIZ_geo6_ch1 = {
       q: "Asteroids are found primarily in the belt located between the orbits of which two planets?",
       options: [
         "Earth and Mars",
-        "Mars and Jupiter",
         "Jupiter and Saturn",
+        "Mars and Jupiter",
         "Venus and Earth",
       ],
-      correct: 1,
+      correct: 2,
       explain: "The Asteroid Belt lies between the orbits of Mars and Jupiter.",
     },
     {
@@ -372,30 +372,30 @@ const QUIZ_geo6_ch1 = {
       q: "The whitish, broad, glowing band visible across a clear night sky is:",
       options: [
         "The Asteroid Belt",
-        "The Milky Way galaxy",
-        "The Pole Star's halo",
         "Earth's shadow",
+        "The Pole Star's halo",
+        "The Milky Way galaxy",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This band is the Milky Way galaxy, a cluster of millions of stars — our Solar System is part of it.",
     },
     {
       q: "In ancient India, the Milky Way was imagined as a river of light flowing in the sky and was named:",
-      options: ["Ganga Sagar", "Akash Ganga", "Nakshatra Path", "Surya Marg"],
-      correct: 1,
+      options: ["Ganga Sagar", "Surya Marg", "Nakshatra Path", "Akash Ganga"],
+      correct: 3,
       explain:
         "The Milky Way was poetically named Akash Ganga in ancient India.",
     },
     {
       q: "A 'galaxy' is best defined as:",
       options: [
-        "A single very large star",
         "A huge system of billions of stars along with clouds of dust and gases",
+        "A single very large star",
         "The path a planet takes around the Sun",
         "A collection of all the planets in one solar system",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "A galaxy is a huge system of billions of stars and clouds of dust and gases — millions of such galaxies together form the Universe.",
     },
@@ -415,11 +415,11 @@ const QUIZ_geo6_ch1 = {
       q: "The night sky is best observed on which of the following nights, according to the chapter?",
       options: [
         "Poornima (Full Moon)",
-        "Amavasya (New Moon), provided it is clear",
         "Any night with a full sky of clouds",
+        "Amavasya (New Moon), provided it is clear",
         "Only during a solar eclipse",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "On Amavasya (New Moon night), with no bright moonlight to interfere, the night sky can be observed best, provided it is a clear night.",
     },
@@ -427,11 +427,11 @@ const QUIZ_geo6_ch1 = {
       q: "Neil Armstrong became the first human to step on the surface of the Moon on which date?",
       options: [
         "15 August 1969",
-        "20 July 1969",
-        "4 July 1969",
         "12 April 1961",
+        "4 July 1969",
+        "20 July 1969",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Neil Armstrong stepped onto the Moon's surface on 20 July 1969.",
     },
@@ -467,8 +467,8 @@ const QUIZ_geo6_ch1 = {
         "III. It is made up of extremely hot gases.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "II and III only", "I, II and III", "I only"],
-      correct: 2,
+      options: ["I, II and III", "II and III only", "I and II only", "I only"],
+      correct: 0,
       explain:
         "All three are correct — the Sun is the centre of the Solar System, made of hot gases, and its gravitational pull holds the system together.",
     },
@@ -499,15 +499,15 @@ const QUIZ_geo6_ch1 = {
     },
     {
       q: "Which is the farthest planet from the Sun?",
-      options: ["Uranus", "Saturn", "Neptune", "Jupiter"],
-      correct: 2,
+      options: ["Neptune", "Saturn", "Uranus", "Jupiter"],
+      correct: 0,
       explain:
         "Neptune, at about 4,496 million km, is the farthest planet from the Sun.",
     },
     {
       q: "Which is the largest planet in the Solar System?",
-      options: ["Saturn", "Jupiter", "Earth", "Neptune"],
-      correct: 1,
+      options: ["Saturn", "Neptune", "Earth", "Jupiter"],
+      correct: 3,
       explain:
         "Jupiter is the largest planet; it also lies about 778 million km from the Sun.",
     },
@@ -531,11 +531,11 @@ const QUIZ_geo6_ch1 = {
       q: "The Universe is best described as:",
       options: [
         "A single galaxy containing our Solar System",
-        "Millions of galaxies together",
-        "The Sun and its eight planets",
         "The band of the Milky Way alone",
+        "The Sun and its eight planets",
+        "Millions of galaxies together",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Millions of galaxies together make up the Universe; a galaxy itself is a huge system of billions of stars with dust and gases.",
     },
@@ -553,8 +553,8 @@ const QUIZ_geo6_ch1 = {
     },
     {
       q: "The Saptarishi is described as a group of how many stars?",
-      options: ["Five", "Six", "Seven", "Nine"],
-      correct: 2,
+      options: ["Five", "Six", "Nine", "Seven"],
+      correct: 3,
       explain:
         "Saptarishi means 'seven sages' — a group of seven stars forming part of the Ursa Major constellation.",
     },

@@ -6,11 +6,11 @@ const QUIZ_ca_composition = {
       q: "The Constituent Assembly was constituted in November 1946 under the scheme formulated by which of the following?",
       options: [
         "Cripps Mission",
-        "Cabinet Mission Plan",
-        "August Offer",
         "Mountbatten Plan",
+        "August Offer",
+        "Cabinet Mission Plan",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Constituent Assembly was constituted in November 1946 under the scheme formulated by the Cabinet Mission Plan.",
     },
@@ -32,30 +32,30 @@ const QUIZ_ca_composition = {
       q: "The 296 seats allotted to British India were divided as:",
       options: [
         "296 all from the governors' provinces",
-        "292 from the eleven governors' provinces and 4 from the four Chief Commissioners' provinces",
-        "290 from provinces and 6 from Delhi",
         "292 from princely states and 4 from provinces",
+        "290 from provinces and 6 from Delhi",
+        "292 from the eleven governors' provinces and 4 from the four Chief Commissioners' provinces",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "292 members were drawn from the eleven governors' provinces and 4 from the four Chief Commissioners' provinces (one each).",
     },
     {
       q: "Which of the following was one of the four Chief Commissioners' provinces allotted one seat each?",
-      options: ["Assam", "Sindh", "Coorg", "Punjab"],
-      correct: 2,
+      options: ["Assam", "Sindh", "Punjab", "Coorg"],
+      correct: 3,
       explain:
         "The four Chief Commissioners' provinces were Delhi, Ajmer-Merwara, Coorg and British Baluchistan. Assam, Sindh and Punjab were governors' provinces.",
     },
     {
       q: "Under the Cabinet Mission scheme, roughly how many seats were allotted per population?",
       options: [
-        "One seat for every ten lakh (one million) population",
-        "One seat for every five lakh population",
         "One seat for every two million population",
+        "One seat for every five lakh population",
+        "One seat for every ten lakh (one million) population",
         "One seat for every state regardless of population",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Seats were allotted in proportion to population — roughly one seat for every one million (ten lakh) population.",
     },
@@ -63,11 +63,11 @@ const QUIZ_ca_composition = {
       q: "The seats allocated to each British province were divided among which three principal communities?",
       options: [
         "Hindus, Muslims and Christians",
-        "Muslims, Sikhs and General (all except Muslims and Sikhs)",
         "Muslims, Sikhs and Scheduled Castes",
+        "Muslims, Sikhs and General (all except Muslims and Sikhs)",
         "Hindus, Muslims and Sikhs",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Seats were divided among Muslims, Sikhs, and General — where 'General' meant all communities except Muslims and Sikhs.",
     },
@@ -75,23 +75,23 @@ const QUIZ_ca_composition = {
       q: "By what method were the representatives of each community elected to the Constituent Assembly?",
       options: [
         "Direct election on adult franchise",
-        "Nomination by the Governor-General",
         "Proportional representation by means of single transferable vote",
+        "Nomination by the Governor-General",
         "First-past-the-post by the general public",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Representatives of each community were elected by members of that community in the provincial legislative assembly through proportional representation by single transferable vote.",
     },
     {
       q: "How were the representatives of the princely states to be chosen for the Constituent Assembly?",
       options: [
-        "Directly elected by the people of the states",
-        "Elected by the provincial assemblies",
         "Nominated by the heads of the princely states",
+        "Elected by the provincial assemblies",
+        "Directly elected by the people of the states",
         "Appointed by the Cabinet Mission",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "The representatives of the princely states were to be nominated by the heads (rulers) of the princely states.",
     },
@@ -131,22 +131,22 @@ const QUIZ_ca_composition = {
       options: [
         "Muslim League — 208 seats",
         "INC — 73 seats",
-        "Small groups & independents — 15 seats",
         "Princely states — 93 seats filled",
+        "Small groups & independents — 15 seats",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Small groups and independents won 15 seats. INC won 208, Muslim League 73, and the 93 princely-state seats remained unfilled.",
     },
     {
       q: "Why did the 93 seats allotted to the princely states remain unfilled initially?",
       options: [
-        "The Cabinet Mission cancelled those seats",
         "The princely states decided to stay away from the Constituent Assembly",
+        "The Cabinet Mission cancelled those seats",
         "No suitable representatives could be nominated",
         "The Muslim League vetoed their entry",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The 93 seats were not filled because the princely states decided to stay away from the Constituent Assembly.",
     },
@@ -154,30 +154,30 @@ const QUIZ_ca_composition = {
       q: "Which prominent leader was NOT a member of the Constituent Assembly, despite the Assembly including virtually all important personalities of the time?",
       options: [
         "Jawaharlal Nehru",
-        "B.R. Ambedkar",
         "Mahatma Gandhi",
+        "B.R. Ambedkar",
         "Sardar Patel",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The Assembly included all important personalities of the time with the exception of Mahatma Gandhi.",
     },
     {
       q: "In which month and year was the Constituent Assembly constituted?",
       options: [
-        "August 1946",
         "November 1946",
+        "August 1946",
         "December 1946",
         "January 1947",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Constituent Assembly was constituted in November 1946 under the Cabinet Mission scheme.",
     },
     {
       q: "How many governors' provinces contributed members to the Constituent Assembly from British India?",
-      options: ["Nine", "Ten", "Eleven", "Twelve"],
-      correct: 2,
+      options: ["Eleven", "Ten", "Nine", "Twelve"],
+      correct: 0,
       explain:
         "There were eleven governors' provinces contributing 292 of the British-India seats.",
     },
@@ -192,11 +192,11 @@ const QUIZ_ca_composition = {
       q: "How many Chief Commissioners' provinces were allotted seats, and how many seats each?",
       options: [
         "Three provinces, two seats each",
-        "Four provinces, one seat each",
-        "Four provinces, two seats each",
         "Five provinces, one seat each",
+        "Four provinces, two seats each",
+        "Four provinces, one seat each",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "There were four Chief Commissioners' provinces — Delhi, Ajmer-Merwara, Coorg and British Baluchistan — each allotted one seat.",
     },
@@ -205,17 +205,17 @@ const QUIZ_ca_composition = {
       options: [
         "United Provinces",
         "Central Provinces",
-        "Ajmer-Merwara",
         "Orissa",
+        "Ajmer-Merwara",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Ajmer-Merwara was a Chief Commissioners' province, not a governors' province. UP, Central Provinces and Orissa were governors' provinces.",
     },
     {
       q: "Which of the following was a governors' province under the seat-allocation scheme?",
-      options: ["Delhi", "Coorg", "NWFP", "British Baluchistan"],
-      correct: 2,
+      options: ["NWFP", "Coorg", "Delhi", "British Baluchistan"],
+      correct: 0,
       explain:
         "The North-West Frontier Province (NWFP) was a governors' province. Delhi, Coorg and British Baluchistan were Chief Commissioners' provinces.",
     },
@@ -235,11 +235,11 @@ const QUIZ_ca_composition = {
       q: "The method of proportional representation by single transferable vote was used for electing which members of the Constituent Assembly?",
       options: [
         "The nominated princely-state representatives",
-        "The community representatives from the British provinces",
         "The women members only",
+        "The community representatives from the British provinces",
         "The Chief Commissioners' provinces' members only",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Community representatives from the British provinces were elected by proportional representation via single transferable vote; princely-state members were nominated.",
     },
@@ -264,8 +264,8 @@ const QUIZ_ca_composition = {
     },
     {
       q: "Which of the following communities was NOT one of the three principal categories used for dividing provincial seats?",
-      options: ["Muslims", "Sikhs", "General", "Anglo-Indians"],
-      correct: 3,
+      options: ["Muslims", "Anglo-Indians", "General", "Sikhs"],
+      correct: 1,
       explain:
         "The three categories were Muslims, Sikhs and General. 'General' covered everyone else (including Anglo-Indians), who were not a separate seat-division category.",
     },
@@ -285,11 +285,11 @@ const QUIZ_ca_composition = {
       q: "With respect to the participation of women in the Constituent Assembly, which statement is correct?",
       options: [
         "No women were members of the Assembly",
-        "Women from all represented sections were included as members",
-        "Only women nominated by the princely states were members",
         "Women were allowed only as observers",
+        "Only women nominated by the princely states were members",
+        "Women from all represented sections were included as members",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Assembly included women from all the represented sections of Indian society.",
     },
@@ -329,8 +329,8 @@ const QUIZ_ca_composition = {
         "III. Seats were allotted roughly in the ratio of one seat per one million population.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 2,
       explain:
         "Statements I and III are correct. Statement II is wrong — 296 seats were allotted to British India and 93 to the princely states.",
     },
@@ -342,8 +342,8 @@ const QUIZ_ca_composition = {
         "III. Ajmer-Merwara — Governors' province",
         "How many of the pairs given above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Pairs I and II are correct. Pair III is wrong — Ajmer-Merwara was a Chief Commissioners' province, not a governors' province.",
     },
@@ -351,11 +351,11 @@ const QUIZ_ca_composition = {
       q: "In the scheme for dividing the provincial seats, the category 'General' referred to:",
       options: [
         "Only caste Hindus",
-        "All communities except Muslims and Sikhs",
         "Only the Scheduled Castes",
+        "All communities except Muslims and Sikhs",
         "Muslims and Sikhs taken together",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "'General' covered all communities except Muslims and Sikhs — the three seat-division categories were Muslims, Sikhs and General.",
     },
@@ -394,24 +394,24 @@ const QUIZ_ca_composition = {
     {
       q: "The 4 seats of the Chief Commissioners' provinces, when added to the 292 seats of the governors' provinces, give the total seats allotted to:",
       options: [
-        "British India (296)",
+        "The governors' provinces alone",
         "The princely states (93)",
         "The whole Assembly (389)",
-        "The governors' provinces alone",
+        "British India (296)",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "292 (governors' provinces) + 4 (Chief Commissioners' provinces) = 296, the total seats allotted to British India.",
     },
     {
       q: "The representatives of each community in a British province were elected by:",
       options: [
-        "The general electorate of the province through direct vote",
         "Members of that community in the provincial legislative assembly through single transferable vote",
+        "The general electorate of the province through direct vote",
         "Nomination by the provincial Governor",
         "The Cabinet Mission members",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Representatives of each community were elected by members of that community in the provincial legislative assembly, using proportional representation by single transferable vote.",
     },
@@ -419,23 +419,23 @@ const QUIZ_ca_composition = {
       q: "Which of the following statements about representation in the Constituent Assembly is correct?",
       options: [
         "It excluded Scheduled Castes and Scheduled Tribes",
-        "It included representatives of all sections, including SCs, STs, and women",
         "It included only elected Hindus and Muslims",
+        "It included representatives of all sections, including SCs, STs, and women",
         "Princely states were barred from any representation",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Assembly included representatives of all sections of society — Hindus, Muslims, Sikhs, Parsis, Anglo-Indians, Indian Christians, SCs, STs and women from all these sections.",
     },
     {
       q: "The elections for the 296 British-India seats of the Constituent Assembly were held in:",
       options: [
-        "July–August 1946",
+        "January 1947",
         "November 1946",
         "December 1946",
-        "January 1947",
+        "July–August 1946",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Elections for the 296 British-India seats were held in July–August 1946 (INC 208, Muslim League 73, others 15).",
     },

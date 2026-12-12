@@ -16,8 +16,8 @@ const QUIZ_ch1_ica1861 = {
     },
     {
       q: "The Indian Councils Act of 1861 was the first of how many Councils Acts passed in the 19th century?",
-      options: ["Two", "Three", "Four", "Five"],
-      correct: 1,
+      options: ["Three", "Two", "Four", "Five"],
+      correct: 0,
       explain:
         "It was the first of three Councils Acts — 1861, 1892, and 1909 — each progressively expanding (in limited ways) Indian participation in legislative councils.",
     },
@@ -35,8 +35,8 @@ const QUIZ_ch1_ica1861 = {
     },
     {
       q: "In 1862, which Viceroy first nominated Indians to the legislative council under the provisions of the 1861 Act?",
-      options: ["Lord Canning", "Lord Minto", "Lord Curzon", "Lord Ripon"],
-      correct: 0,
+      options: ["Lord Ripon", "Lord Minto", "Lord Curzon", "Lord Canning"],
+      correct: 3,
       explain:
         "Lord Canning, in 1862, nominated the first Indians to the council under this Act's provisions.",
     },
@@ -56,11 +56,11 @@ const QUIZ_ch1_ica1861 = {
       q: "The Indian Councils Act of 1861 restored legislative powers to which of the following Presidencies?",
       options: [
         "Bengal and Agra",
-        "Bombay and Madras",
         "Punjab and Sindh",
+        "Bombay and Madras",
         "Assam and Orissa",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Act restored legislative powers to Bombay and Madras, reversing the centralising trend that had run from 1773 to its climax in 1833.",
     },
@@ -84,23 +84,23 @@ const QUIZ_ch1_ica1861 = {
       q: "The centralising trend reversed by the Indian Councils Act of 1861 had reached its climax under which earlier Act?",
       options: [
         "Regulating Act of 1773",
-        "Charter Act of 1833",
         "Pitt's India Act of 1784",
+        "Charter Act of 1833",
         "Charter Act of 1853",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Centralisation of legislative power peaked with the Charter Act of 1833; the 1861 Act began reversing this trend toward decentralisation.",
     },
     {
       q: "The 'portfolio system', given legal recognition by the Indian Councils Act of 1861, had originally been introduced by:",
       options: [
-        "Lord Canning in 1859",
+        "Lord Dalhousie in 1848",
         "Warren Hastings in 1774",
         "Lord Cornwallis in 1786",
-        "Lord Dalhousie in 1848",
+        "Lord Canning in 1859",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The portfolio system was introduced administratively by Lord Canning in 1859 and later given formal legal recognition by the 1861 Act.",
     },
@@ -108,11 +108,11 @@ const QUIZ_ch1_ica1861 = {
       q: "Under the portfolio system recognised by the Indian Councils Act of 1861, a council member holding a portfolio was authorised to:",
       options: [
         "Consult the full council before every decision in his department",
-        "Issue final orders on behalf of the council for the department(s) under his charge",
-        "Exercise no independent decision-making authority",
         "Only handle judicial matters, regardless of portfolio",
+        "Exercise no independent decision-making authority",
+        "Issue final orders on behalf of the council for the department(s) under his charge",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A council member in charge of a department (or departments) could issue final orders on behalf of the council specifically for that department — a significant administrative delegation.",
     },
@@ -134,11 +134,11 @@ const QUIZ_ch1_ica1861 = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
         "All three pairs",
+        "Only two pairs",
         "None of the pairs",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "All three pairs are correctly matched — Bengal's council was established in 1862, North-Western Provinces' in 1886, and Punjab's in 1897.",
     },
@@ -146,23 +146,23 @@ const QUIZ_ch1_ica1861 = {
       q: "Which of the following statements about the Indian Councils Act of 1861 is NOT correct?",
       options: [
         "It restored legislative powers to Bombay and Madras",
-        "It provided for direct election of Indian members to the legislative council",
         "It gave legal recognition to the portfolio system",
+        "It provided for direct election of Indian members to the legislative council",
         "It empowered the Viceroy to issue time-limited emergency ordinances",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "This is the incorrect statement, and thus the answer — Indian members were NOMINATED under this Act, not directly elected; direct election came much later.",
     },
     {
       q: "The Indian Councils Act of 1861 eventually contributed, through its policy of legislative devolution, to which later development?",
       options: [
-        "Complete Indian independence achieved in 1861 itself",
         "The grant of near-complete provincial autonomy in 1937",
+        "Complete Indian independence achieved in 1861 itself",
         "The Poona Pact of 1932",
         "The formation of the Constituent Assembly in 1946",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The policy of legislative devolution begun in 1861 eventually culminated in the grant of near-complete internal autonomy to provinces in 1937, under the Government of India Act, 1935.",
     },
@@ -170,11 +170,11 @@ const QUIZ_ch1_ica1861 = {
       q: "A historian describes the 1861 Act's Indian nominees as members of a 'non-official' category. Which of the following best explains what 'non-official' meant in this context?",
       options: [
         "They were elected representatives with no government affiliation",
-        "They were nominated individuals who were not government officials, distinct from official (bureaucrat) members of the council",
-        "They held no real membership status at all",
         "They were foreign observers with no voting rights",
+        "They held no real membership status at all",
+        "They were nominated individuals who were not government officials, distinct from official (bureaucrat) members of the council",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "'Non-official' members were individuals (often notable Indians) nominated by the Viceroy who were NOT part of the official government bureaucracy — distinguishing them from 'official' members who were serving administrators.",
     },
@@ -182,11 +182,11 @@ const QUIZ_ch1_ica1861 = {
       q: "Which of the following correctly describes the overall thrust of the Indian Councils Act of 1861, compared to the centralising Acts of 1773–1833?",
       options: [
         "It continued and intensified centralisation of power in the Governor-General",
-        "It began a policy shift toward decentralisation and limited association of Indians with governance",
         "It had no relationship to the earlier centralising trend",
+        "It began a policy shift toward decentralisation and limited association of Indians with governance",
         "It centralised power while also disbanding all Presidency governments",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The 1861 Act represents a clear policy pivot — from the centralising trajectory of 1773–1833 toward decentralisation (restoring Presidency powers) and limited, controlled association of Indians with administration.",
     },
@@ -194,23 +194,23 @@ const QUIZ_ch1_ica1861 = {
       q: "Which of the following is the most accurate characterisation of the pace of reform introduced by the Indian Councils Act, 1861?",
       options: [
         "Rapid and comprehensive, granting Indians full legislative equality",
-        "Cautious and limited — nomination rather than election, and administrative rather than political power-sharing",
-        "Non-existent — the Act made no changes to Indian participation",
         "Focused exclusively on judicial reform",
+        "Non-existent — the Act made no changes to Indian participation",
+        "Cautious and limited — nomination rather than election, and administrative rather than political power-sharing",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The 1861 Act's reforms were cautious and limited in nature — nominated (not elected) Indian participation, and administrative devolution to Presidencies rather than a fundamental political power-sharing arrangement.",
     },
     {
       q: "The post-1857 policy shift reflected in the Indian Councils Act of 1861 is best described as one of:",
       options: [
-        "Complete exclusion of Indians from any administrative role",
         "Co-option of select Indians into governance structures, alongside administrative decentralisation",
+        "Complete exclusion of Indians from any administrative role",
         "Immediate transfer of full self-government to India",
         "Abolition of all legislative councils",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Crown's post-1857 approach favoured controlled co-option of prominent Indians (via nomination) combined with administrative decentralisation — rather than either exclusion or full self-government.",
     },
@@ -242,11 +242,11 @@ const QUIZ_ch1_ica1861 = {
       q: "Under the Indian Councils Act of 1861, Indians nominated to the legislative council were classified as:",
       options: [
         "Official members",
-        "Non-official members",
-        "Elected members",
         "Ex-officio members",
+        "Elected members",
+        "Non-official members",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The nominated Indians were non-official members, distinct from official (bureaucrat) members.",
     },
@@ -300,19 +300,19 @@ const QUIZ_ch1_ica1861 = {
     },
     {
       q: "The emergency ordinance issued by the Viceroy under the 1861 Act, without the council's concurrence, had a validity of:",
-      options: ["3 months", "6 months", "1 year", "2 years"],
-      correct: 1,
+      options: ["3 months", "1 year", "6 months", "2 years"],
+      correct: 2,
       explain: "Such ordinances had a maximum life of 6 months.",
     },
     {
       q: "Which of the following Indians was nominated to the legislative council by Lord Canning in 1862?",
       options: [
         "Satyendra Prasad Sinha",
-        "Sir Dinkar Rao",
         "Dadabhai Naoroji",
+        "Sir Dinkar Rao",
         "Surendranath Banerjee",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Canning nominated the Raja of Benaras, the Maharaja of Patiala, and Sir Dinkar Rao in 1862.",
     },
@@ -331,12 +331,12 @@ const QUIZ_ch1_ica1861 = {
     {
       q: "Which of the following pairs of new legislative council and year is correctly matched under the 1861 Act's provisions?",
       options: [
-        "Bengal — 1862",
+        "Madras — 1862",
         "Punjab — 1886",
         "North-Western Provinces — 1897",
-        "Madras — 1862",
+        "Bengal — 1862",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Bengal's council was established in 1862; NW Provinces in 1886 and Punjab in 1897.",
     },

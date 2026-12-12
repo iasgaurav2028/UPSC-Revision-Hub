@@ -6,11 +6,11 @@ const QUIZ_ch1_charter1793 = {
       q: "The Charter Act of 1793 extended the override power — first granted personally to Lord Cornwallis in 1786 — to:",
       options: [
         "Only future Governor-Generals of Bengal",
-        "All future Governor-Generals and Governors of Presidencies",
         "Only the Governor of Madras",
+        "All future Governor-Generals and Governors of Presidencies",
         "Members of the Board of Control",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The 1793 Act generalised the override power to ALL future Governor-Generals and Presidency Governors, not just Cornwallis's successors in Bengal.",
     },
@@ -30,11 +30,11 @@ const QUIZ_ch1_charter1793 = {
       q: "Under the Charter Act of 1793, the salaries of Board of Control members and their staff were to be paid from:",
       options: [
         "The British Parliament's treasury",
-        "Indian revenues",
-        "The Company's trading profits exclusively",
         "Personal funds of the Governor-General",
+        "The Company's trading profits exclusively",
+        "Indian revenues",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act specified that Board of Control members and staff were to be paid out of Indian revenues, not British funds.",
     },
@@ -55,10 +55,10 @@ const QUIZ_ch1_charter1793 = {
       options: [
         "Override power for all future Governor-Generals",
         "20-year extension of the Company's trade monopoly",
-        "Establishment of the Board of Control",
         "Payment of Board of Control staff from Indian revenue",
+        "Establishment of the Board of Control",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Board of Control was established earlier, by Pitt's India Act of 1784 — not by the Charter Act of 1793.",
     },
@@ -88,11 +88,11 @@ const QUIZ_ch1_charter1793 = {
       q: "The Charter Act of 1793 falls within which broader phase of British constitutional control over India?",
       options: [
         "Crown Rule (1858–1947)",
-        "Company Rule (1773–1858)",
         "Post-Independence era",
+        "Company Rule (1773–1858)",
         "Interim Government era",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "It falls within the Company Rule period (1773–1858), well before the Crown assumed direct control in 1858.",
     },
@@ -130,24 +130,24 @@ const QUIZ_ch1_charter1793 = {
     {
       q: "Under the Charter Act of 1793, in what circumstance could the Commander-in-Chief become a member of the Governor-General's council?",
       options: [
-        "Automatically, as a permanent entitlement of the office",
         "Only if specifically appointed as such",
+        "Automatically, as a permanent entitlement of the office",
         "Only during a declared state of war",
         "Never, under any circumstance",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The C-in-C was NOT automatically a council member — this required a specific appointment, a frequently tested nuance.",
     },
     {
       q: "The provision requiring Board of Control salaries to be paid from Indian revenues, rather than British funds, is best interpreted as reflecting:",
       options: [
-        "British reluctance to bear the financial cost of governing India directly",
-        "A gesture of financial independence granted to India",
         "A temporary wartime measure with no lasting significance",
+        "A gesture of financial independence granted to India",
+        "British reluctance to bear the financial cost of governing India directly",
         "A power explicitly demanded by Indian merchants",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "This arrangement reflects the British Government's preference to fund its oversight machinery from Indian revenues rather than its own treasury — a recurring pattern in colonial financial administration.",
     },
@@ -155,11 +155,11 @@ const QUIZ_ch1_charter1793 = {
       q: "Which of the following statements about the Charter Act of 1793 is INCORRECT?",
       options: [
         "It generalised Cornwallis's personal override power to all future Governors-General",
-        "It reduced the Governor-General's control over Bombay and Madras",
-        "It extended the Company's trade monopoly by 20 years",
         "It specified conditions for the Commander-in-Chief's council membership",
+        "It extended the Company's trade monopoly by 20 years",
+        "It reduced the Governor-General's control over Bombay and Madras",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This statement is incorrect and thus the answer — the Act INCREASED, not reduced, the Governor-General's control over Bombay and Madras.",
     },
@@ -178,8 +178,8 @@ const QUIZ_ch1_charter1793 = {
         "III. It abolished the Company's trade monopoly.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is wrong — the trade monopoly was EXTENDED, not abolished (abolition came in 1813).",
     },
@@ -228,23 +228,23 @@ const QUIZ_ch1_charter1793 = {
       q: "The Charter Act of 1793 increased the Governor-General's control over which governments?",
       options: [
         "Bengal and Punjab",
-        "Bombay and Madras",
-        "Madras and Agra",
         "Bombay and Bengal",
+        "Madras and Agra",
+        "Bombay and Madras",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act enhanced the Governor-General's control over the Bombay and Madras governments.",
     },
     {
       q: "The provision to pay Board of Control salaries from Indian revenues reflects which colonial financial pattern?",
       options: [
-        "Funding British oversight machinery from Indian resources",
         "Granting India fiscal autonomy",
+        "Funding British oversight machinery from Indian resources",
         "Reducing taxation on Indians",
         "Transferring costs to the British treasury",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "It reflects the recurring pattern of funding British administrative and oversight machinery out of Indian revenues.",
     },

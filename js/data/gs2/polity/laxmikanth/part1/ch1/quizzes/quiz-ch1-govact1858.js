@@ -6,11 +6,11 @@ const QUIZ_ch1_govact1858 = {
       q: "The Government of India Act, 1858 was enacted in the immediate aftermath of:",
       options: [
         "The Charter Act of 1853",
-        "The Revolt of 1857",
         "The Simon Commission report",
+        "The Revolt of 1857",
         "The Poona Pact",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "This Act was a direct legislative response to the Revolt of 1857 (First War of Independence / Sepoy Mutiny).",
     },
@@ -41,12 +41,12 @@ const QUIZ_ch1_govact1858 = {
     {
       q: "Under the Government of India Act, 1858, the Governor-General of India's designation was changed to:",
       options: [
-        "President of India",
         "Viceroy of India",
+        "President of India",
         "Chief Administrator of India",
         "Secretary of State for India",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Governor-General of India was redesignated Viceroy of India — the direct representative of the Crown.",
     },
@@ -54,11 +54,11 @@ const QUIZ_ch1_govact1858 = {
       q: "Who became the first Viceroy of India under the Government of India Act, 1858?",
       options: [
         "Lord William Bentinck",
-        "Lord Canning",
-        "Lord Curzon",
         "Lord Mountbatten",
+        "Lord Curzon",
+        "Lord Canning",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Lord Canning, who was already serving as Governor-General, became the first Viceroy of India upon the Act's enactment.",
     },
@@ -82,11 +82,11 @@ const QUIZ_ch1_govact1858 = {
       q: "The new office created by the Government of India Act, 1858, holding complete authority over Indian administration and answerable to the British Parliament, was the:",
       options: [
         "Viceroy of India",
-        "Secretary of State for India",
-        "Governor-General of Bengal",
         "High Commissioner for India",
+        "Governor-General of Bengal",
+        "Secretary of State for India",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Secretary of State for India was newly created, holding complete control over Indian administration as a member of the British Cabinet.",
     },
@@ -101,11 +101,11 @@ const QUIZ_ch1_govact1858 = {
       q: "Who served as Chairman of the newly-formed Council of India established by the Government of India Act, 1858?",
       options: [
         "The Viceroy",
-        "The Secretary of State for India",
         "The Governor-General of Bengal",
+        "The Secretary of State for India",
         "The Chief Justice of Calcutta",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Secretary of State for India himself was made the Chairman of the advisory Council of India.",
     },
@@ -124,24 +124,24 @@ const QUIZ_ch1_govact1858 = {
     {
       q: "Which two bodies were abolished by the Government of India Act, 1858, thereby ending the system of 'double government' that had existed since 1784?",
       options: [
-        "The Supreme Court and the Privy Council",
         "The Board of Control and the Court of Directors",
+        "The Supreme Court and the Privy Council",
         "The Governor-General's post and the Viceroy's post",
         "The Legislative and Executive Councils",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Both the Board of Control (created 1784) and the Court of Directors (the Company's own governing body) were abolished, finally ending the double-government arrangement.",
     },
     {
       q: "Which of the following best describes the scope and practical effect of the Government of India Act, 1858?",
       options: [
-        "It introduced a complete overhaul of governance mechanisms within India itself",
         "It primarily restructured administrative control mechanisms in England, with limited immediate change to India's internal governance",
+        "It introduced a complete overhaul of governance mechanisms within India itself",
         "It introduced universal adult franchise in India",
         "It created a federal structure with clearly demarcated Union and State lists",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Act largely reorganised control mechanisms based in England (abolishing the Board/Court, creating the Secretary of State); substantive changes to India's actual internal governance came only with later Acts (1861, 1892, 1909, 1919, 1935).",
     },
@@ -150,10 +150,10 @@ const QUIZ_ch1_govact1858 = {
       options: [
         "It abolished the East India Company",
         "It created the office of Secretary of State for India",
-        "It introduced separate electorates for religious communities",
         "It redesignated the Governor-General of India as Viceroy",
+        "It introduced separate electorates for religious communities",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Separate electorates were introduced much later, by the Indian Councils Act of 1909 — not by the 1858 Act.",
     },
@@ -179,12 +179,12 @@ const QUIZ_ch1_govact1858 = {
     {
       q: "A student argues: 'The 1858 Act was less about changing how India was governed on the ground, and more about who in London controlled that governance.' Which feature of the Act BEST supports this view?",
       options: [
-        "The abolition of the Company and creation of the Secretary of State, Council of India, replacing the Board of Control/Court of Directors structure",
+        "The creation of the Federal Court of India",
         "The introduction of universal franchise for Indians",
         "The establishment of provincial legislatures with elected majorities",
-        "The creation of the Federal Court of India",
+        "The abolition of the Company and creation of the Secretary of State, Council of India, replacing the Board of Control/Court of Directors structure",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The restructuring of London-based oversight bodies (Company → Crown, Board/Directors → Secretary of State/Council) is precisely the kind of change that altered control in England without immediately changing governance mechanisms within India.",
     },
@@ -203,12 +203,12 @@ const QUIZ_ch1_govact1858 = {
     {
       q: "The Government of India Act, 1858 can be seen as the culmination of a trend beginning with which earlier Act?",
       options: [
-        "The Regulating Act of 1773, which first asserted Parliamentary oversight over the Company",
-        "The Indian Councils Act of 1861",
         "The Charter Act of 1853",
+        "The Indian Councils Act of 1861",
+        "The Regulating Act of 1773, which first asserted Parliamentary oversight over the Company",
         "The Government of India Act of 1919",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "The trajectory of increasing British Parliamentary control, beginning with the Regulating Act (1773) and passing through Pitt's India Act (1784), the Charter Acts, culminated in full Crown takeover via the 1858 Act.",
     },
@@ -216,11 +216,11 @@ const QUIZ_ch1_govact1858 = {
       q: "Which of the following statements correctly distinguishes the pre-1858 and post-1858 status of India's governing authority?",
       options: [
         "Before 1858: governed by the Crown directly; After 1858: governed by the Company",
-        "Before 1858: governed by the East India Company (under Parliamentary oversight); After 1858: governed directly by the British Crown",
         "There was no change in governing authority before or after 1858",
+        "Before 1858: governed by the East India Company (under Parliamentary oversight); After 1858: governed directly by the British Crown",
         "Before 1858: governed by Parliament directly; After 1858: governed by the Company",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "This is the fundamental shift the Act achieved — from Company rule (increasingly regulated by Parliament since 1773) to direct Crown rule.",
     },
@@ -252,11 +252,11 @@ const QUIZ_ch1_govact1858 = {
       q: "The Government of India Act, 1858 transferred power, territories, and revenues from the East India Company to:",
       options: [
         "The British Parliament",
-        "The British Crown",
-        "The Board of Control",
         "The Governor-General",
+        "The Board of Control",
+        "The British Crown",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act transferred power, territories, and revenues from the Company directly to the British Crown.",
     },
@@ -268,8 +268,8 @@ const QUIZ_ch1_govact1858 = {
         "III. It introduced the portfolio system.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Statements I and II are correct. Statement III is wrong — the portfolio system was introduced by Canning in 1859 and recognised by the Act of 1861.",
     },
@@ -288,12 +288,12 @@ const QUIZ_ch1_govact1858 = {
     {
       q: "The Secretary of State for India, created by the 1858 Act, was:",
       options: [
-        "A member of the British Cabinet responsible to the British Parliament",
+        "The head of the Court of Directors",
         "An officer appointed by the Viceroy",
         "A member of the Indian legislature",
-        "The head of the Court of Directors",
+        "A member of the British Cabinet responsible to the British Parliament",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Secretary of State for India was a member of the British Cabinet, responsible to the British Parliament.",
     },
@@ -329,11 +329,11 @@ const QUIZ_ch1_govact1858 = {
       q: "Lord Canning holds the unique distinction of being:",
       options: [
         "The last Governor-General of Bengal",
-        "The last Governor-General of India and the first Viceroy of India",
-        "The first Secretary of State for India",
         "The first Governor-General of India",
+        "The first Secretary of State for India",
+        "The last Governor-General of India and the first Viceroy of India",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Canning was the last Governor-General of India and became the first Viceroy of India under the 1858 Act.",
     },
@@ -352,12 +352,12 @@ const QUIZ_ch1_govact1858 = {
     {
       q: "Which of the following best captures the practical scope of the 1858 Act?",
       options: [
-        "It fundamentally reorganised governance within India",
         "It mainly improved the administrative machinery in England, with little change to governance within India",
+        "It fundamentally reorganised governance within India",
         "It introduced elected legislatures in India",
         "It granted dominion status to India",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Act primarily restructured control machinery in England; it did not substantially change the system of governance within India.",
     },
@@ -366,10 +366,10 @@ const QUIZ_ch1_govact1858 = {
       options: [
         "Abolition of the East India Company",
         "Creation of the Secretary of State for India",
-        "Introduction of separate electorates",
         "Renaming of the Governor-General as Viceroy",
+        "Introduction of separate electorates",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Separate electorates were introduced by the Indian Councils Act of 1909, not the 1858 Act.",
     },

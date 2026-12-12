@@ -4,8 +4,8 @@ const QUIZ_news_budget_priority_groups = {
   questions: [
     {
       q: "Recent Union Budgets have framed welfare spending around how many priority groups?",
-      options: ["Two", "Three", "Four", "Five"],
-      correct: 2,
+      options: ["Four", "Three", "Two", "Five"],
+      correct: 0,
       explain:
         "Union Budgets since around 2023-24 have consistently framed welfare spending around 4 priority groups.",
     },
@@ -37,11 +37,11 @@ const QUIZ_news_budget_priority_groups = {
       q: "Which scheme is most directly associated with the 'Annadata' priority group in recent Budgets?",
       options: [
         "Atal Tinkering Labs",
-        "PM Dhan-Dhaanya Krishi Yojana",
-        "BharatTradeNet",
         "National Manufacturing Mission",
+        "BharatTradeNet",
+        "PM Dhan-Dhaanya Krishi Yojana",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The PM Dhan-Dhaanya Krishi Yojana, an agricultural scheme, aligns directly with the 'Annadata' (farmer) priority group.",
     },
@@ -90,37 +90,37 @@ const QUIZ_news_budget_priority_groups = {
       q: "Which of the following MSME statistics is INCORRECTLY stated?",
       options: [
         "GDP contribution — approximately 30%",
-        "Manufacturing output share — approximately 45%",
-        "Export share — approximately 45%",
         "Employment contribution — approximately 90% of GDP",
+        "Export share — approximately 45%",
+        "Manufacturing output share — approximately 45%",
       ],
-      correct: 3,
+      correct: 1,
       explain:
         "This option is incorrect and thus the answer — '90% of GDP' conflates unrelated figures; it is not one of the standard cited MSME statistics in this framework.",
     },
     {
       q: "The 4 priority-group framing (Garib, Yuva, Annadata, Nari) primarily reflects which broader policy approach?",
       options: [
-        "Universal basic income for all citizens",
         "Targeted, demographic-based welfare architecture",
+        "Universal basic income for all citizens",
         "Complete privatisation of welfare delivery",
         "A uniform subsidy applied equally to all citizens",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "This framing reflects a shift toward targeted, demographic-based welfare architecture, as opposed to universal or uniform approaches.",
     },
     {
       q: "Which priority group is primarily addressed through skilling missions, education infrastructure, and employment-linked incentives?",
-      options: ["Garib", "Yuva", "Annadata", "Nari"],
-      correct: 1,
+      options: ["Yuva", "Garib", "Annadata", "Nari"],
+      correct: 0,
       explain:
         "'Yuva' (youth) is addressed through skilling missions, education infrastructure, and employment-linked incentives.",
     },
     {
       q: "Government schemes targeting poverty alleviation, food security, and direct benefit transfers primarily fall under which priority group?",
-      options: ["Garib", "Yuva", "Annadata", "Nari"],
-      correct: 0,
+      options: ["Nari", "Yuva", "Annadata", "Garib"],
+      correct: 3,
       explain:
         "'Garib' (poor) is the priority group associated with poverty alleviation, food security, and direct benefit transfer schemes.",
     },
@@ -139,12 +139,12 @@ const QUIZ_news_budget_priority_groups = {
     {
       q: "Among the three commonly cited MSME statistics (GDP contribution, manufacturing output share, export share), which is the LOWEST?",
       options: [
-        "GDP contribution",
         "Manufacturing output share",
+        "GDP contribution",
         "Export share",
         "All three are exactly equal",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "GDP contribution (~30%) is the lowest of the three, notably below manufacturing output share and export share (~45% each).",
     },
@@ -152,23 +152,23 @@ const QUIZ_news_budget_priority_groups = {
       q: "The 4 priority groups framing is most directly relevant to which GS Paper(s) for Mains preparation?",
       options: [
         "GS-1 only",
-        "GS-2 and GS-3 (Welfare policy, Inclusive growth)",
-        "GS-4 only",
         "It has no relevance to any GS paper",
+        "GS-4 only",
+        "GS-2 and GS-3 (Welfare policy, Inclusive growth)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This framing is relevant to GS-2 (Social Justice/Welfare) and GS-3 (Inclusive Growth), and is also useful for Essay writing.",
     },
     {
       q: "A UPSC-style distractor option asking 'which is NOT one of the 4 priority groups' would most plausibly include which added, non-genuine term?",
       options: [
-        "Senior citizens or differently-abled persons",
-        "Kisan (as an alternate label for Annadata)",
         "Government employees",
+        "Kisan (as an alternate label for Annadata)",
+        "Senior citizens or differently-abled persons",
         "Urban middle class",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Distractors commonly include plausible-sounding but NOT genuinely part of the 4-group framing, such as senior citizens or differently-abled persons.",
     },

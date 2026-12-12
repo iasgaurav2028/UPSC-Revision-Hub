@@ -12,12 +12,12 @@ const QUIZ_minor_committees = {
     {
       q: "Who chaired the Ad-hoc Committee on the National Flag?",
       options: [
-        "Jawaharlal Nehru",
         "Dr. Rajendra Prasad",
+        "Jawaharlal Nehru",
         "G.V. Mavalankar",
         "Dr. B.R. Ambedkar",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Dr. Rajendra Prasad chaired the Ad-hoc Committee on the National Flag, which led to the adoption of the National Flag on 22 July 1947.",
     },
@@ -25,11 +25,11 @@ const QUIZ_minor_committees = {
       q: "Which of the following minor committee chairmen were NOT members of the Constituent Assembly?",
       options: [
         "B. Pattabhi Sitaramayya and G.V. Mavalankar",
-        "S. Varadachari, Nalini Ranjan Sarkar, and S.K. Dar",
-        "Alladi Krishnaswami Ayyar and Dr. K.M. Munshi",
         "Usha Nath Sen and Dr. Rajendra Prasad",
+        "Alladi Krishnaswami Ayyar and Dr. K.M. Munshi",
+        "S. Varadachari, Nalini Ranjan Sarkar, and S.K. Dar",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "S. Varadachari (Ad-hoc Committees on Supreme Court and Citizenship), Nalini Ranjan Sarkar (Expert Committee on Financial Provisions), and S.K. Dar (Linguistic Provinces Commission) were NOT members of the Constituent Assembly.",
     },
@@ -37,11 +37,11 @@ const QUIZ_minor_committees = {
       q: "The Linguistic Provinces Commission was chaired by:",
       options: [
         "G.V. Mavalankar",
-        "Nalini Ranjan Sarkar",
         "S.K. Dar",
+        "Nalini Ranjan Sarkar",
         "B. Pattabhi Sitaramayya",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "S.K. Dar chaired the Linguistic Provinces Commission — he was not a member of the Constituent Assembly.",
     },
@@ -49,11 +49,11 @@ const QUIZ_minor_committees = {
       q: "B. Pattabhi Sitaramayya chaired which two minor committees?",
       options: [
         "Finance and Staff Committee; Press Gallery Committee",
-        "House Committee; Committee on Chief Commissioners' Provinces",
-        "Order of Business Committee; Credentials Committee",
         "Ad-hoc Committee on Citizenship; House Committee",
+        "Order of Business Committee; Credentials Committee",
+        "House Committee; Committee on Chief Commissioners' Provinces",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "B. Pattabhi Sitaramayya chaired both the House Committee and the Committee on Chief Commissioners' Provinces.",
     },
@@ -86,10 +86,10 @@ const QUIZ_minor_committees = {
       options: [
         "G.V. Mavalankar",
         "B. Pattabhi Sitaramayya",
-        "Dr. K.M. Munshi",
         "Usha Nath Sen",
+        "Dr. K.M. Munshi",
       ],
-      correct: 2,
+      correct: 3,
       explain: "Dr. K.M. Munshi chaired the Order of Business Committee.",
     },
     {
@@ -126,12 +126,12 @@ const QUIZ_minor_committees = {
     {
       q: "The Special Committee to Examine the Draft Constitution was chaired by:",
       options: [
-        "Dr. B.R. Ambedkar",
-        "Dr. Rajendra Prasad",
         "Jawaharlal Nehru",
+        "Dr. Rajendra Prasad",
+        "Dr. B.R. Ambedkar",
         "Sardar Patel",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "Jawaharlal Nehru chaired the Special Committee to Examine the Draft Constitution — one of his minor committee roles in addition to his three major committee chairmanships.",
     },
@@ -166,12 +166,12 @@ const QUIZ_minor_committees = {
     {
       q: "Which of the following correctly pairs Alladi Krishnaswami Ayyar with his roles in the Constituent Assembly?",
       options: [
-        "Chairman — Credentials Committee (minor); Member — Drafting Committee (major)",
-        "Chairman — Drafting Committee (major); Member — Credentials Committee (minor)",
         "Chairman — Minorities Sub-Committee; Member — House Committee",
+        "Chairman — Drafting Committee (major); Member — Credentials Committee (minor)",
+        "Chairman — Credentials Committee (minor); Member — Drafting Committee (major)",
         "Chairman — Advisory Committee; Member — Finance Committee",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Alladi Krishnaswami Ayyar chaired the Credentials Committee (minor committee) and was also a member of the Drafting Committee (major committee) — two distinct roles.",
     },
@@ -195,11 +195,11 @@ const QUIZ_minor_committees = {
       q: "G.V. Mavalankar held which of the following roles in the constitutional framework?",
       options: [
         "Chairman of the Drafting Committee and Speaker of the Dominion Legislature",
-        "Chairman — Committee on the Functions of the Constituent Assembly AND Speaker of the Dominion Legislature",
-        "President of the Constituent Assembly and Chairman of the Steering Committee",
         "Chairman — Rules of Procedure Committee and Speaker of the Dominion Legislature",
+        "President of the Constituent Assembly and Chairman of the Steering Committee",
+        "Chairman — Committee on the Functions of the Constituent Assembly AND Speaker of the Dominion Legislature",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "G.V. Mavalankar chaired the Committee on Functions of the Constituent Assembly (minor committee) and also served as Speaker of the Dominion Legislature when the Assembly sat in its legislative capacity.",
     },
@@ -208,10 +208,10 @@ const QUIZ_minor_committees = {
       options: [
         "House Committee",
         "Credentials Committee",
-        "Order of Business Committee",
         "Finance and Staff Committee",
+        "Order of Business Committee",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Dr. K.M. Munshi chaired the Order of Business Committee. He was also a member of the Drafting Committee.",
     },
@@ -231,12 +231,12 @@ const QUIZ_minor_committees = {
     {
       q: "The Press Gallery Committee of the Constituent Assembly was chaired by:",
       options: [
-        "G.V. Mavalankar",
-        "Dr. Rajendra Prasad",
         "Usha Nath Sen",
+        "Dr. Rajendra Prasad",
+        "G.V. Mavalankar",
         "B. Pattabhi Sitaramayya",
       ],
-      correct: 2,
+      correct: 0,
       explain: "Usha Nath Sen chaired the Press Gallery Committee.",
     },
     {
@@ -272,20 +272,20 @@ const QUIZ_minor_committees = {
         "III. Finance and Staff Committee — G.V. Mavalankar",
         "How many of the pairs given above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Pairs I and II are correct. Pair III is wrong — the Finance and Staff Committee was chaired by Dr. Rajendra Prasad.",
     },
     {
       q: "The Linguistic Provinces Commission chaired by S.K. Dar is also popularly known as the:",
       options: [
-        "Dar Commission",
+        "Fazl Ali Commission",
         "Sarkar Commission",
         "States Reorganisation Commission",
-        "Fazl Ali Commission",
+        "Dar Commission",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Linguistic Provinces Commission under S.K. Dar is popularly called the 'Dar Commission'.",
     },
@@ -309,11 +309,11 @@ const QUIZ_minor_committees = {
       q: "The Credentials Committee of the Constituent Assembly was chaired by:",
       options: [
         "S. Varadachari",
-        "Alladi Krishnaswami Ayyar",
         "Usha Nath Sen",
+        "Alladi Krishnaswami Ayyar",
         "B. Pattabhi Sitaramayya",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Alladi Krishnaswami Ayyar chaired the Credentials Committee (and was also a member of the Drafting Committee).",
     },
@@ -341,8 +341,8 @@ const QUIZ_minor_committees = {
         "III. He was a member of the Constituent Assembly.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Statements I and II are correct. Statement III is wrong — S. Varadachari was NOT a member of the Constituent Assembly.",
     },
@@ -350,11 +350,11 @@ const QUIZ_minor_committees = {
       q: "The Special Committee to Examine the Draft Constitution was chaired by:",
       options: [
         "Dr. B.R. Ambedkar",
-        "Jawaharlal Nehru",
-        "Dr. Rajendra Prasad",
         "G.V. Mavalankar",
+        "Dr. Rajendra Prasad",
+        "Jawaharlal Nehru",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Jawaharlal Nehru chaired the Special Committee to Examine the Draft Constitution.",
     },
@@ -362,18 +362,18 @@ const QUIZ_minor_committees = {
       q: "Which of the following minor committees was chaired by Dr. Rajendra Prasad?",
       options: [
         "Order of Business Committee",
-        "Finance and Staff Committee",
         "Credentials Committee",
+        "Finance and Staff Committee",
         "Press Gallery Committee",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Dr. Rajendra Prasad chaired the Finance and Staff Committee (and the Ad-hoc Committee on the National Flag).",
     },
     {
       q: "How many of the minor committee chairmen were NOT members of the Constituent Assembly?",
-      options: ["Two", "Three", "Four", "Five"],
-      correct: 1,
+      options: ["Two", "Five", "Four", "Three"],
+      correct: 3,
       explain:
         "Three chairmen were not Assembly members: S. Varadachari, Nalini Ranjan Sarkar, and S.K. Dar.",
     },

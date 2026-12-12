@@ -16,24 +16,24 @@ const QUIZ_qr_anti_defection = {
     {
       q: "The Anti-Defection Law is contained in which Schedule of the Constitution?",
       options: [
-        "Ninth Schedule",
         "Tenth Schedule",
+        "Ninth Schedule",
         "Eleventh Schedule",
         "Twelfth Schedule",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Anti-Defection provisions are in the Tenth Schedule, added by the 52nd Amendment in 1985.",
     },
     {
       q: "What key change did the 91st Constitutional Amendment Act, 2003 make to the Anti-Defection Law?",
       options: [
-        "It introduced the law for the first time",
         "It deleted the 'split' (one-third) exception",
+        "It introduced the law for the first time",
         "It abolished the role of the Speaker",
         "It extended the law to local bodies",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The 91st Amendment deleted the one-third 'split' exception; now only a merger agreed by two-thirds of members is protected. It also capped the Council of Ministers at 15% of the House.",
     },
@@ -42,22 +42,22 @@ const QUIZ_qr_anti_defection = {
       options: [
         "One-third of the members",
         "One-half of the members",
-        "Two-thirds of the members",
         "Three-fourths of the members",
+        "Two-thirds of the members",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "After the 91st Amendment, only a merger agreed to by at least two-thirds of the legislature party's members is exempt from disqualification.",
     },
     {
       q: "In which case did the Supreme Court hold that the Presiding Officer's decision under the Tenth Schedule is subject to judicial review?",
       options: [
-        "Kesavananda Bharati v. State of Kerala (1973)",
         "Kihoto Hollohan v. Zachillhu (1992)",
+        "Kesavananda Bharati v. State of Kerala (1973)",
         "S. R. Bommai v. Union of India (1994)",
         "Indra Sawhney v. Union of India (1992)",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "In Kihoto Hollohan v. Zachillhu (1992), the Supreme Court struck down Paragraph 7 (which barred courts) and held that the Presiding Officer acts as a tribunal, making the decision subject to judicial review.",
     },
@@ -77,11 +77,11 @@ const QUIZ_qr_anti_defection = {
       q: "Who is the deciding authority on questions of disqualification under the Tenth Schedule?",
       options: [
         "The President / Governor",
-        "The Election Commission of India",
         "The Presiding Officer (Speaker / Chairman) of the House",
+        "The Election Commission of India",
         "The Supreme Court directly",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The Presiding Officer of the House decides disqualification questions, though the decision is subject to judicial review as held in Kihoto Hollohan (1992).",
     },
@@ -97,10 +97,10 @@ const QUIZ_qr_anti_defection = {
       options: [
         "One month from taking his seat",
         "Three months from taking his seat",
-        "Six months from taking his seat",
         "One year from taking his seat",
+        "Six months from taking his seat",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "A nominated member is disqualified if he joins any political party after six months from taking his seat. He may join a party within that six-month window.",
     },
@@ -119,12 +119,12 @@ const QUIZ_qr_anti_defection = {
     {
       q: "Which Article, inserted by the 91st Amendment, bars a disqualified member from holding a remunerative political post?",
       options: [
-        "Article 361A",
         "Article 361B",
+        "Article 361A",
         "Article 164(1A)",
         "Article 75(1B)",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Article 361B bars a member disqualified on the ground of defection from being appointed to any remunerative political post until re-election or the end of the term.",
     },
@@ -138,12 +138,12 @@ const QUIZ_qr_anti_defection = {
     {
       q: "The phrase 'Aaya Ram Gaya Ram', which the Anti-Defection Law sought to curb, refers to:",
       options: [
-        "Corruption in the bureaucracy",
         "Unprincipled floor-crossing / frequent party switching by legislators",
+        "Corruption in the bureaucracy",
         "Delay in passing bills",
         "Misuse of the whip in money bills",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "'Aaya Ram Gaya Ram' symbolises the culture of unprincipled and frequent floor-crossing by legislators, which the Anti-Defection Law aimed to end.",
     },
@@ -175,8 +175,8 @@ const QUIZ_qr_anti_defection = {
     },
     {
       q: "Match List-I (Amendment) with List-II (Contribution) and select the correct answer:\nA. 52nd Amendment  B. 91st Amendment\n1. Deleted the split exception  2. Added the Tenth Schedule",
-      options: ["A-2, B-1", "A-1, B-2", "A-2, B-2", "A-1, B-1"],
-      correct: 0,
+      options: ["A-1, B-1", "A-1, B-2", "A-2, B-2", "A-2, B-1"],
+      correct: 3,
       explain:
         "The 52nd Amendment (1985) added the Tenth Schedule; the 91st Amendment (2003) deleted the one-third split exception. Hence A-2, B-1.",
     },

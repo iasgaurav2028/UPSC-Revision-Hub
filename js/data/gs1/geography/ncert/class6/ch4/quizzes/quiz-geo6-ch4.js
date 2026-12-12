@@ -17,11 +17,11 @@ const QUIZ_geo6_ch4 = {
       q: "When many maps are put together, we get a/an:",
       options: [
         "Encyclopedia",
-        "Atlas",
         "Thematic collection",
+        "Atlas",
         "Survey report",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "When many maps are put together, we get an Atlas. Atlases are of various sizes, with measurements drawn on different scales.",
     },
@@ -29,11 +29,11 @@ const QUIZ_geo6_ch4 = {
       q: "Which of the following correctly lists the three components of a map?",
       options: [
         "Scale, Colour, Legend",
-        "Distance (Scale), Direction, Symbol",
-        "Title, Scale, North Arrow",
         "Latitude, Longitude, Scale",
+        "Title, Scale, North Arrow",
+        "Distance (Scale), Direction, Symbol",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The three components of a map are Distance (Scale), Direction, and Symbol.",
     },
@@ -42,17 +42,17 @@ const QUIZ_geo6_ch4 = {
       options: [
         "Political maps",
         "Thematic maps",
-        "Physical or relief maps",
         "Sketch maps",
+        "Physical or relief maps",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Maps showing natural physical features are called physical or relief maps.",
     },
     {
       q: "Which type of map would show cities, towns, villages, and country/state boundaries?",
-      options: ["Physical map", "Political map", "Thematic map", "Sketch map"],
-      correct: 1,
+      options: ["Political map", "Physical map", "Thematic map", "Sketch map"],
+      correct: 0,
       explain:
         "Political maps show cities, towns, villages, and different countries and states with their boundaries.",
     },
@@ -72,18 +72,18 @@ const QUIZ_geo6_ch4 = {
       q: "Scale is defined as:",
       options: [
         "The actual distance between two places on the ground",
-        "The ratio between the actual distance on the ground and the distance shown on the map",
         "The size of the map relative to a globe",
+        "The ratio between the actual distance on the ground and the distance shown on the map",
         "The number of kilometres represented by one degree of longitude",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Scale = ratio of actual ground distance to map distance. It allows you to calculate real-world distances from a map.",
     },
     {
       q: "If a map shows 10 km as 2 cm, what is the scale of the map?",
-      options: ["1 cm = 2 km", "1 cm = 5 km", "1 cm = 10 km", "2 cm = 1 km"],
-      correct: 1,
+      options: ["1 cm = 2 km", "2 cm = 1 km", "1 cm = 10 km", "1 cm = 5 km"],
+      correct: 3,
       explain: "10 km shown as 2 cm → 1 cm = 5 km. This is the map's scale.",
     },
     {
@@ -95,12 +95,12 @@ const QUIZ_geo6_ch4 = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I and II only",
+        "III only",
         "II and III only",
         "I, II and III",
-        "III only",
+        "I and II only",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is incorrect — large scale maps show SMALL areas (village, town) with great detail; SMALL scale maps show large areas.",
     },
@@ -124,11 +124,11 @@ const QUIZ_geo6_ch4 = {
       q: "The arrow marked 'N' at the upper right-hand corner of a map is called the:",
       options: [
         "Compass rose",
-        "North line",
-        "Cardinal marker",
         "Meridian arrow",
+        "Cardinal marker",
+        "North line",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The arrow marked 'N' showing north direction is called the north line. Knowing north allows you to determine all other directions.",
     },
@@ -136,11 +136,11 @@ const QUIZ_geo6_ch4 = {
       q: "The four major directions (North, South, East, West) are collectively called:",
       options: [
         "Intermediate directions",
-        "Cardinal points",
         "Primary meridians",
+        "Cardinal points",
         "Compass bearings",
       ],
-      correct: 1,
+      correct: 2,
       explain: "The four major directions are called cardinal points.",
     },
     {
@@ -161,11 +161,11 @@ const QUIZ_geo6_ch4 = {
       q: "A compass is used to find directions. Which of the following correctly describes its magnetic needle?",
       options: [
         "It always points towards the east",
-        "It always points towards the north-south direction",
-        "It rotates freely to show all eight directions simultaneously",
         "It points towards the geographic South Pole only",
+        "It rotates freely to show all eight directions simultaneously",
+        "It always points towards the north-south direction",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The magnetic needle of a compass always points towards the north-south direction, helping determine north (and consequently all other directions).",
     },
@@ -192,11 +192,11 @@ const QUIZ_geo6_ch4 = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
-        "Only three pairs",
         "All four pairs",
+        "Only three pairs",
+        "Only two pairs",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Pairs I and II are correctly matched. Pair III is incorrect — Green represents PLAINS (not plateau). Pair IV is incorrect — Yellow represents PLATEAU (not plains). The correct set: Blue=water, Brown=mountains, Yellow=plateau, Green=plains.",
     },
@@ -204,11 +204,11 @@ const QUIZ_geo6_ch4 = {
       q: "Which of the following colour conventions for maps is correctly stated?",
       options: [
         "Yellow is used for water bodies; blue for plateau",
-        "Brown is used for plains; green for mountains",
         "Blue is used for water bodies; brown for mountains; yellow for plateau; green for plains",
+        "Brown is used for plains; green for mountains",
         "Green is used for water bodies; yellow for mountains",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The correct colour convention: Blue = water bodies, Brown = mountains, Yellow = plateau, Green = plains.",
     },
@@ -217,22 +217,22 @@ const QUIZ_geo6_ch4 = {
       options: [
         "A map drawn to an accurate scale",
         "A plan of a small area drawn on a large scale",
-        "A drawing mainly based on memory and spot observation, NOT to scale",
         "A satellite image of a region",
+        "A drawing mainly based on memory and spot observation, NOT to scale",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "A sketch is drawn mainly from memory and spot observation, and is NOT to scale. A rough drawing of an area showing location relative to other places is called a sketch map.",
     },
     {
       q: "A plan differs from a map primarily in that a plan:",
       options: [
-        "Is not drawn to scale",
         "Is a drawing of a small area on a large scale, showing detailed measurements",
+        "Is not drawn to scale",
         "Shows only physical features, not administrative boundaries",
         "Can only be drawn for entire countries",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "A plan is a drawing of a SMALL area on a LARGE scale — it shows detailed measurements (like length and breadth of a room) that cannot be shown on a regular map.",
     },
@@ -243,12 +243,12 @@ const QUIZ_geo6_ch4 = {
         "Which of the following is most directly supported by this passage?",
       ],
       options: [
-        "Conventional symbols must be translated before use in different countries",
         "Conventional symbols make maps a universal information tool, transcending language barriers",
+        "Conventional symbols must be translated before use in different countries",
         "Only trained geographers can understand conventional symbols",
         "Conventional symbols differ from country to country with no international agreement",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The passage explicitly states that symbols allow maps to be understood even without knowing the local language, and that they are governed by international agreement — making them universally comprehensible.",
     },
@@ -279,8 +279,8 @@ const QUIZ_geo6_ch4 = {
     },
     {
       q: "Including both cardinal and intermediate directions, how many principal directions are there?",
-      options: ["Four", "Six", "Eight", "Ten"],
-      correct: 2,
+      options: ["Eight", "Six", "Four", "Ten"],
+      correct: 0,
       explain:
         "There are eight principal directions — four cardinal (N, S, E, W) and four intermediate (NE, SE, SW, NW).",
     },
@@ -297,15 +297,15 @@ const QUIZ_geo6_ch4 = {
     },
     {
       q: "To show the detailed length and breadth of a single room, which of the following is most suitable?",
-      options: ["A small scale map", "A sketch", "A plan", "A political map"],
-      correct: 2,
+      options: ["A small scale map", "A plan", "A sketch", "A political map"],
+      correct: 1,
       explain:
         "A plan — a drawing of a small area on a large scale — is used to show detailed measurements such as the length and breadth of a room.",
     },
     {
       q: "On a map, the colour brown is conventionally used to represent:",
-      options: ["Water bodies", "Mountains", "Plains", "Plateau"],
-      correct: 1,
+      options: ["Mountains", "Water bodies", "Plains", "Plateau"],
+      correct: 0,
       explain:
         "Brown is used to represent mountains (Blue=water, Yellow=plateau, Green=plains).",
     },
@@ -329,11 +329,11 @@ const QUIZ_geo6_ch4 = {
       q: "Physical maps are also known as:",
       options: [
         "Political maps",
-        "Relief maps",
         "Thematic maps",
+        "Relief maps",
         "Sketch maps",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Maps showing natural features such as mountains, plains and rivers are called physical or relief maps.",
     },
@@ -346,8 +346,8 @@ const QUIZ_geo6_ch4 = {
     },
     {
       q: "Which of the following is NOT one of the three components of a map?",
-      options: ["Distance (Scale)", "Direction", "Symbol", "Title"],
-      correct: 3,
+      options: ["Title", "Direction", "Symbol", "Distance (Scale)"],
+      correct: 0,
       explain:
         "The three components of a map are Distance (Scale), Direction, and Symbol. Title is not counted among these three components.",
     },
@@ -365,8 +365,8 @@ const QUIZ_geo6_ch4 = {
     },
     {
       q: "A rough drawing of an area drawn from memory and not to scale is called a:",
-      options: ["Plan", "Sketch map", "Relief map", "Political map"],
-      correct: 1,
+      options: ["Plan", "Relief map", "Sketch map", "Political map"],
+      correct: 2,
       explain:
         "A drawing based mainly on memory and spot observation, and not drawn to scale, is called a sketch (sketch map).",
     },

@@ -5,23 +5,23 @@ const QUIZ_enforcement = {
       q: "Which of the following correctly describes the provisions that came into force on 26 November 1949 itself?",
       options: [
         "All 395 Articles came into force on 26 November 1949",
-        "Only Articles relating to citizenship, elections, provisional parliament, temporary/transitional provisions, and short title came into force on 26 November 1949",
-        "No provisions came into force on 26 November 1949 — all waited for 26 January 1950",
         "Only the Preamble came into force on 26 November 1949",
+        "No provisions came into force on 26 November 1949 — all waited for 26 January 1950",
+        "Only Articles relating to citizenship, elections, provisional parliament, temporary/transitional provisions, and short title came into force on 26 November 1949",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "15 specific Articles (5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392, 393) covering citizenship, elections, provisional parliament, transitional provisions, and short title came into force on 26 November 1949.",
     },
     {
       q: "The major part of the Constitution came into force on 26 January 1950. This day is referred to in the Constitution as:",
       options: [
-        "The date of adoption",
-        "The date of signing",
         "The date of its commencement",
+        "The date of signing",
+        "The date of adoption",
         "The date of enactment",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "26 January 1950 is referred to in the Constitution as the 'date of its commencement' — celebrated as Republic Day.",
     },
@@ -75,12 +75,12 @@ const QUIZ_enforcement = {
     {
       q: "Upon commencement of the Constitution, which of the following Acts were REPEALED?",
       options: [
-        "Indian Independence Act, 1947 and Government of India Act, 1935 only",
-        "Indian Independence Act, 1947, Government of India Act, 1935, and Abolition of Privy Council Jurisdiction Act, 1949",
         "Only the Government of India Act, 1935",
+        "Indian Independence Act, 1947, Government of India Act, 1935, and Abolition of Privy Council Jurisdiction Act, 1949",
+        "Indian Independence Act, 1947 and Government of India Act, 1935 only",
         "Only the Indian Independence Act, 1947",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "The Indian Independence Act, 1947 and the Government of India Act, 1935 (with all supplementing Acts) were repealed. The Abolition of Privy Council Jurisdiction Act, 1949 was NOT repealed — it was continued.",
     },
@@ -132,8 +132,8 @@ const QUIZ_enforcement = {
     },
     {
       q: "The Purna Swaraj resolution was passed at the Lahore Session of the INC in which month and year?",
-      options: ["January 1929", "December 1929", "August 1930", "March 1931"],
-      correct: 1,
+      options: ["January 1929", "March 1931", "August 1930", "December 1929"],
+      correct: 3,
       explain:
         "The Lahore Session of the INC was held in December 1929, where the Purna Swaraj resolution was passed — leading to 26 January 1930 being celebrated as Purna Swaraj Day.",
     },
@@ -169,8 +169,8 @@ const QUIZ_enforcement = {
         "III. The Preamble came into force on 26 November 1949.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Statements I and II are correct. Statement III is wrong — the Preamble, being part of the major body of the Constitution, came into force on 26 January 1950.",
     },
@@ -194,8 +194,8 @@ const QUIZ_enforcement = {
         "III. 26 January 1930 — Cabinet Mission arrived in India",
         "How many of the pairs given above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Pairs I and II are correct. Pair III is wrong — 26 January 1930 was celebrated as Purna Swaraj Day, not the Cabinet Mission's arrival.",
     },
@@ -224,12 +224,12 @@ const QUIZ_enforcement = {
         "IV. Constitution adopted",
       ],
       options: [
-        "II → III → IV → I",
+        "II → III → I → IV",
         "II → IV → III → I",
         "III → II → IV → I",
-        "II → III → I → IV",
+        "II → III → IV → I",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Order: Lahore Session (Dec 1929) → Purna Swaraj Day (26 Jan 1930) → Constitution adopted (26 Nov 1949) → Constitution commenced (26 Jan 1950).",
     },
@@ -269,8 +269,8 @@ const QUIZ_enforcement = {
         "III. Both dates fall in the year 1949.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is wrong — the date of commencement (26 January) falls in 1950, not 1949.",
     },
@@ -285,11 +285,11 @@ const QUIZ_enforcement = {
       q: "The Articles that came into force on 26 November 1949 primarily dealt with:",
       options: [
         "fundamental rights and directive principles",
-        "citizenship, elections, provisional parliament and transitional provisions",
-        "the union judiciary and the executive",
         "centre-state financial relations",
+        "the union judiciary and the executive",
+        "citizenship, elections, provisional parliament and transitional provisions",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The 15 Articles operative from 26 November 1949 dealt with citizenship, elections, provisional parliament, temporary/transitional provisions and the short title.",
     },

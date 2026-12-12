@@ -3,8 +3,8 @@ const QUIZ_important_facts = {
   questions: [
     {
       q: "Which animal was adopted as the symbol (seal) of the Constituent Assembly?",
-      options: ["Lion", "Tiger", "Elephant", "Horse"],
-      correct: 2,
+      options: ["Elephant", "Tiger", "Lion", "Horse"],
+      correct: 0,
       explain:
         "The elephant was adopted as the symbol (seal) of the Constituent Assembly.",
     },
@@ -12,11 +12,11 @@ const QUIZ_important_facts = {
       q: "Who was appointed as the Constitutional Advisor (Legal Advisor) to the Constituent Assembly?",
       options: [
         "S.N. Mukherjee",
-        "H.V.R. Iyengar",
         "Sir B.N. Rau",
+        "H.V.R. Iyengar",
         "Prem Behari Narain Raizada",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Sir B.N. Rau was appointed as the Constitutional Advisor to the Constituent Assembly. He played a key role in preparing the initial constitutional framework before the Drafting Committee began work.",
     },
@@ -24,11 +24,11 @@ const QUIZ_important_facts = {
       q: "Who served as the Secretary to the Constituent Assembly?",
       options: [
         "Sir B.N. Rau",
-        "H.V.R. Iyengar",
-        "S.N. Mukherjee",
         "G.V. Mavalankar",
+        "S.N. Mukherjee",
+        "H.V.R. Iyengar",
       ],
-      correct: 1,
+      correct: 3,
       explain: "H.V.R. Iyengar was the Secretary to the Constituent Assembly.",
     },
     {
@@ -48,10 +48,10 @@ const QUIZ_important_facts = {
       options: [
         "Vasant Krishan Vaidya",
         "Nand Lal Bose",
-        "Prem Behari Narain Raizada",
         "Beohar Rammanohar Sinha",
+        "Prem Behari Narain Raizada",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Prem Behari Narain Raizada handwrote the original Constitution in a flowing italic style — the entire document was handwritten, not printed.",
     },
@@ -67,47 +67,47 @@ const QUIZ_important_facts = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
-        "Only three pairs",
         "All four pairs",
+        "Only three pairs",
+        "Only two pairs",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Pairs I and III are correctly matched. Pair II is incorrect — H.V.R. Iyengar was the Secretary, not the Chief Draftsman (S.N. Mukherjee). Pair IV is incorrect — S.N. Mukherjee was the Chief Draftsman, not the Secretary.",
     },
     {
       q: "The artists who beautified and decorated the original Constitution were from:",
       options: [
-        "Visva-Bharati, Santiniketan",
         "Delhi School of Art",
+        "Visva-Bharati, Santiniketan",
         "Bombay Art School",
         "Calcutta School of Fine Arts",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Artists from Shantiniketan (Visva-Bharati) beautified the original Constitution, including Nand Lal Bose and Beohar Rammanohar Sinha.",
     },
     {
       q: "Who illuminated, beautified, and ornamented the original Preamble of the Constitution?",
       options: [
-        "Nand Lal Bose",
-        "Vasant Krishan Vaidya",
         "Beohar Rammanohar Sinha",
+        "Vasant Krishan Vaidya",
+        "Nand Lal Bose",
         "Prem Behari Narain Raizada",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "Beohar Rammanohar Sinha illuminated, beautified, and ornamented the original Preamble (which was calligraphed by Prem Behari Narain Raizada).",
     },
     {
       q: "The calligraphy of the Hindi version of the original Constitution was done by:",
       options: [
-        "Nand Lal Bose",
+        "Vasant Krishan Vaidya",
         "Prem Behari Narain Raizada",
         "Beohar Rammanohar Sinha",
-        "Vasant Krishan Vaidya",
+        "Nand Lal Bose",
       ],
-      correct: 3,
+      correct: 0,
       explain:
         "Vasant Krishan Vaidya did the calligraphy of the Hindi version. The Hindi version was then elegantly decorated and illuminated by Nand Lal Bose.",
     },
@@ -174,11 +174,11 @@ const QUIZ_important_facts = {
       q: "Under Article 394-A, who is responsible for causing the publication of the Hindi translation of the Constitution?",
       options: [
         "The Prime Minister",
-        "The Speaker of Lok Sabha",
         "The President",
+        "The Speaker of Lok Sabha",
         "The Chief Justice of India",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Article 394-A states the President shall cause to be published the Hindi translation of the Constitution and of every amendment.",
     },
@@ -203,11 +203,11 @@ const QUIZ_important_facts = {
       ],
       options: [
         "The Hindi text supersedes the English text in case of conflict",
-        "The Hindi translation, once published under the President's authority, is the official authoritative Hindi version for all legal purposes",
-        "The Hindi text is merely advisory and has no legal standing",
         "Only the Parliament can declare a Hindi translation authoritative",
+        "The Hindi text is merely advisory and has no legal standing",
+        "The Hindi translation, once published under the President's authority, is the official authoritative Hindi version for all legal purposes",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The passage makes the published Hindi translation the authoritative Hindi text for all purposes. However, in cases of conflict with the English text, the English original prevails — the Hindi text is an authoritative translation, not a replacement.",
     },
@@ -243,8 +243,8 @@ const QUIZ_important_facts = {
         "III. The calligrapher of the Hindi version was Prem Behari Narain Raizada.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "II and III only", "I, II and III", "I only"],
-      correct: 0,
+      options: ["I, II and III", "II and III only", "I and II only", "I only"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is incorrect — Prem Behari Narain Raizada calligraphed the ENGLISH version; the Hindi calligrapher was Vasant Krishan Vaidya.",
     },
@@ -269,8 +269,8 @@ const QUIZ_important_facts = {
         "III. Chief Draftsman — Prem Behari Narain Raizada",
         "How many of the pairs given above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Pairs I and II are correct. Pair III is wrong — the Chief Draftsman was S.N. Mukherjee; Raizada was the English calligrapher.",
     },
@@ -294,11 +294,11 @@ const QUIZ_important_facts = {
       q: "The 58th Constitutional Amendment Act, 1987 is associated with:",
       options: [
         "the anti-defection law",
-        "the authoritative Hindi text of the Constitution",
-        "the reduction of the voting age",
         "the creation of new states",
+        "the reduction of the voting age",
+        "the authoritative Hindi text of the Constitution",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The 58th Amendment, 1987 inserted Article 394-A to provide for an authoritative Hindi text of the Constitution.",
     },
@@ -318,11 +318,11 @@ const QUIZ_important_facts = {
       q: "Which of the following correctly pairs a person with their contribution to the Constitution?",
       options: [
         "Prem Behari Narain Raizada — Hindi calligraphy",
-        "Vasant Krishan Vaidya — Hindi calligraphy",
         "Nand Lal Bose — illumination of the English Preamble",
+        "Vasant Krishan Vaidya — Hindi calligraphy",
         "S.N. Mukherjee — English calligraphy",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Vasant Krishan Vaidya did the calligraphy of the Hindi version. Raizada did the English calligraphy, Sinha illuminated the English Preamble, and Mukherjee was Chief Draftsman.",
     },
@@ -334,20 +334,20 @@ const QUIZ_important_facts = {
         "III. It empowers the Prime Minister to publish the Hindi text.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Statements I and II are correct. Statement III is wrong — it empowers the President (not the Prime Minister) to cause publication of the Hindi text.",
     },
     {
       q: "Sir B.N. Rau's principal contribution to the making of the Constitution was:",
       options: [
-        "chairing the Drafting Committee",
         "preparing the initial/preliminary constitutional framework as Constitutional Advisor",
+        "chairing the Drafting Committee",
         "calligraphing the original Constitution",
         "serving as Secretary to the Assembly",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "As Constitutional Advisor, Sir B.N. Rau prepared the initial constitutional framework before the Drafting Committee began its work.",
     },
@@ -355,11 +355,11 @@ const QUIZ_important_facts = {
       q: "The technical drafting of the Constitution's text within the Drafting Committee process was handled by the Chief Draftsman, namely:",
       options: [
         "Dr. B.R. Ambedkar",
-        "S.N. Mukherjee",
-        "Sir B.N. Rau",
         "H.V.R. Iyengar",
+        "Sir B.N. Rau",
+        "S.N. Mukherjee",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "S.N. Mukherjee was the Chief Draftsman responsible for the technical drafting of the Constitution's text.",
     },

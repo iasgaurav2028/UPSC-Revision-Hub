@@ -12,11 +12,11 @@ const QUIZ_major_committees = {
       q: "Who chaired the Drafting Committee of the Constituent Assembly?",
       options: [
         "Jawaharlal Nehru",
-        "Dr. Rajendra Prasad",
         "Dr. B.R. Ambedkar",
+        "Dr. Rajendra Prasad",
         "Sardar Patel",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Dr. B.R. Ambedkar chaired the Drafting Committee — the most important of all committees.",
     },
@@ -31,11 +31,11 @@ const QUIZ_major_committees = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
-        "All three pairs",
         "None of the pairs",
+        "All three pairs",
+        "Only two pairs",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Pairs II and III are correctly matched. Pair I is incorrect — the Union Powers Committee was chaired by Jawaharlal Nehru, not Patel.",
     },
@@ -43,11 +43,11 @@ const QUIZ_major_committees = {
       q: "Jawaharlal Nehru served as Chairman of which of the following sets of major committees?",
       options: [
         "Union Powers Committee, Drafting Committee, States Committee",
-        "Union Powers Committee, Union Constitution Committee, States Committee",
-        "Union Constitution Committee, Provincial Constitution Committee, Steering Committee",
         "Union Powers Committee, Advisory Committee, States Committee",
+        "Union Constitution Committee, Provincial Constitution Committee, Steering Committee",
+        "Union Powers Committee, Union Constitution Committee, States Committee",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Nehru chaired three committees: Union Powers, Union Constitution, and States Committee. Patel chaired Provincial Constitution and Advisory Committee; Ambedkar chaired the Drafting Committee.",
     },
@@ -55,11 +55,11 @@ const QUIZ_major_committees = {
       q: "Which leader chaired BOTH the Provincial Constitution Committee AND the Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas?",
       options: [
         "Jawaharlal Nehru",
-        "Dr. B.R. Ambedkar",
-        "Dr. Rajendra Prasad",
         "Sardar Vallabhbhai Patel",
+        "Dr. Rajendra Prasad",
+        "Dr. B.R. Ambedkar",
       ],
-      correct: 3,
+      correct: 1,
       explain:
         "Sardar Patel chaired both the Provincial Constitution Committee and the Advisory Committee on FR, Minorities, and Tribal/Excluded Areas.",
     },
@@ -112,11 +112,11 @@ const QUIZ_major_committees = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
         "Only three pairs",
+        "Only two pairs",
         "All four pairs",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Pairs I, III, and IV are correctly matched. Pair II is incorrect — Minorities was chaired by H.C. Mukherjee, not Gopinath Bardoloi.",
     },
@@ -125,10 +125,10 @@ const QUIZ_major_committees = {
       options: [
         "Its chairman refused to participate",
         "It was merged with the Advisory Committee directly",
-        "NWFP and Baluchistan became part of Pakistan after June 3, 1947 and a subsequent referendum",
         "The tribal areas were exempted from the Constitution's purview by a special order",
+        "NWFP and Baluchistan became part of Pakistan after June 3, 1947 and a subsequent referendum",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Following the British Government's June 3, 1947 statement and a referendum, NWFP and Baluchistan joined Pakistan, making the sub-committee's mandate irrelevant for India.",
     },
@@ -152,11 +152,11 @@ const QUIZ_major_committees = {
       q: "The members of the NW Frontier Tribal Areas Sub-Committee included which of the following?",
       options: [
         "J.B. Kripalani, H.C. Mukherjee, A.V. Thakkar",
-        "Khan Abdul Ghaffar Khan, Khan Abdul Samad Khan, Mehr Chand Khanna",
-        "Gopinath Bardoloi, A.V. Thakkar, G.V. Mavalankar",
         "Sardar Patel, Jawaharlal Nehru, Dr. Rajendra Prasad",
+        "Gopinath Bardoloi, A.V. Thakkar, G.V. Mavalankar",
+        "Khan Abdul Ghaffar Khan, Khan Abdul Samad Khan, Mehr Chand Khanna",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The members were Khan Abdul Ghaffar Khan, Khan Abdul Samad Khan, and Mehr Chand Khanna. Their chairman's name is not found in the records.",
     },
@@ -164,11 +164,11 @@ const QUIZ_major_committees = {
       q: "Dr. Rajendra Prasad chaired which of the following major committees?",
       options: [
         "Rules of Procedure Committee and Drafting Committee",
-        "Rules of Procedure Committee and Steering Committee",
-        "Steering Committee and States Committee",
         "Advisory Committee and Steering Committee",
+        "Steering Committee and States Committee",
+        "Rules of Procedure Committee and Steering Committee",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Dr. Rajendra Prasad chaired the Rules of Procedure Committee and the Steering Committee. The Drafting Committee was Ambedkar's; the States Committee was Nehru's.",
     },
@@ -176,11 +176,11 @@ const QUIZ_major_committees = {
       q: "The States Committee of the Constituent Assembly was also known as:",
       options: [
         "Committee for Drafting State Constitutions",
-        "Committee for Negotiating with States",
         "Committee for Princely States Integration",
+        "Committee for Negotiating with States",
         "Committee on State Boundaries",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The States Committee was officially also called the 'Committee for Negotiating with States', chaired by Jawaharlal Nehru.",
     },
@@ -194,24 +194,24 @@ const QUIZ_major_committees = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I, III and IV only",
-        "I, II and IV only",
         "I, II, III and IV",
+        "I, II and IV only",
+        "I, III and IV only",
         "II, III and IV only",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Statements I, III, and IV are correct. Statement II is incorrect — Patel chaired 2 committees (Provincial Constitution + Advisory), not 3.",
     },
     {
       q: "Which of the following best distinguishes Dr. Rajendra Prasad's two different roles in the Constituent Assembly?",
       options: [
-        "He was Chairman of the Drafting Committee AND President of the Assembly simultaneously",
         "He was President of the Constituent Assembly overall AND chaired two major committees (Rules of Procedure and Steering)",
+        "He was Chairman of the Drafting Committee AND President of the Assembly simultaneously",
         "He was Chairman of the Advisory Committee AND chaired the Union Constitution Committee",
         "He had no committee chairmanship — only the ceremonial role of President",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Prasad was both the President of the entire Constituent Assembly AND chaired the Rules of Procedure and Steering Committees — three distinct roles.",
     },
@@ -245,20 +245,20 @@ const QUIZ_major_committees = {
     },
     {
       q: "The Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas had how many sub-committees?",
-      options: ["Three", "Four", "Five", "Six"],
-      correct: 2,
+      options: ["Three", "Five", "Four", "Six"],
+      correct: 1,
       explain:
         "The Advisory Committee had exactly five sub-committees covering Fundamental Rights, Minorities, NE Tribal Areas, Excluded Areas (non-Assam), and NW Frontier Tribal Areas.",
     },
     {
       q: "Which of the following best captures the overall division of committee chairmanships among the top leaders of the Constituent Assembly?",
       options: [
-        "Nehru: federal union architecture; Patel: provincial governance and protective provisions; Ambedkar: actual text drafting; Prasad: procedural and administrative oversight",
+        "Nehru chaired only one committee; Ambedkar chaired all substantive committees",
         "Nehru: minority rights; Patel: federal structure; Ambedkar: foreign policy; Prasad: Constitution drafting",
         "All four leaders shared chairmanship of the Drafting Committee equally",
-        "Nehru chaired only one committee; Ambedkar chaired all substantive committees",
+        "Nehru: federal union architecture; Patel: provincial governance and protective provisions; Ambedkar: actual text drafting; Prasad: procedural and administrative oversight",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "This reflects the actual distribution: Nehru (Union architecture + States negotiation), Patel (provincial + protective provisions), Ambedkar (drafting the text), Prasad (procedural/administrative oversight).",
     },
@@ -270,8 +270,8 @@ const QUIZ_major_committees = {
         "III. Dr. B.R. Ambedkar chaired two of them.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Statements I and II are correct. Statement III is wrong — Ambedkar chaired only one major committee (the Drafting Committee).",
     },
@@ -319,12 +319,12 @@ const QUIZ_major_committees = {
     {
       q: "The Sub-Committee on the North-East Frontier Tribal Areas and Assam Excluded Areas was chaired by:",
       options: [
-        "J.B. Kripalani",
-        "H.C. Mukherjee",
         "Gopinath Bardoloi",
+        "H.C. Mukherjee",
+        "J.B. Kripalani",
         "A.V. Thakkar",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "Gopinath Bardoloi chaired the NE Frontier Tribal Areas and Assam Excluded Areas Sub-Committee.",
     },
@@ -332,11 +332,11 @@ const QUIZ_major_committees = {
       q: "Which committee was chaired by Sardar Vallabhbhai Patel?",
       options: [
         "Union Powers Committee",
-        "Provincial Constitution Committee",
-        "States Committee",
         "Steering Committee",
+        "States Committee",
+        "Provincial Constitution Committee",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Sardar Patel chaired the Provincial Constitution Committee (and the Advisory Committee).",
     },
@@ -376,20 +376,20 @@ const QUIZ_major_committees = {
         "III. The States Committee was chaired by Sardar Patel.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is wrong — the States Committee was chaired by Jawaharlal Nehru.",
     },
     {
       q: "Which leader among the following chaired the largest number of major committees of the Constituent Assembly?",
       options: [
-        "Sardar Vallabhbhai Patel",
         "Jawaharlal Nehru",
+        "Sardar Vallabhbhai Patel",
         "Dr. Rajendra Prasad",
         "Dr. B.R. Ambedkar",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Nehru chaired three major committees (Union Powers, Union Constitution, States) — more than any other leader.",
     },

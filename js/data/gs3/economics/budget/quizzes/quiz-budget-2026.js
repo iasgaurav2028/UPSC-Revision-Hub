@@ -17,11 +17,11 @@ const QUIZ_news_budget_2026 = {
       q: "Budget 2026-27 was notable as the first Budget prepared in which newly-named building?",
       options: [
         "North Block",
-        "Kartavya Bhawan",
-        "Rashtrapati Bhavan",
         "South Block",
+        "Rashtrapati Bhavan",
+        "Kartavya Bhawan",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "It was the first Budget prepared in the newly-named 'Kartavya Bhawan', housing Finance Ministry offices.",
     },
@@ -34,12 +34,12 @@ const QUIZ_news_budget_2026 = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I and II only",
+        "III only",
         "II and III only",
         "I, II and III",
-        "III only",
+        "I and II only",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Statements I and II are correct — the third Kartavya was 'ensuring inclusive access' (Sabka Saath, Sabka Vikas), not 'zero fiscal deficit', making Statement III incorrect.",
     },
@@ -59,11 +59,11 @@ const QUIZ_news_budget_2026 = {
       q: "The Income Tax Act, 2025 was planned for implementation from which date?",
       options: [
         "1 February 2026",
-        "1 April 2026",
-        "1 January 2027",
         "1 April 2027",
+        "1 January 2027",
+        "1 April 2026",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Income Tax Act, 2025 was planned to take effect from April 1, 2026, aiming to simplify compliance while retaining existing rates.",
     },
@@ -85,8 +85,8 @@ const QUIZ_news_budget_2026 = {
     },
     {
       q: "The fiscal deficit target for FY27, as per Budget 2026-27, was:",
-      options: ["4.4% of GDP", "4.3% of GDP", "3.5% of GDP", "5.0% of GDP"],
-      correct: 1,
+      options: ["4.3% of GDP", "4.4% of GDP", "3.5% of GDP", "5.0% of GDP"],
+      correct: 0,
       explain:
         "FY27 fiscal deficit was targeted at 4.3% of GDP, a reduction from FY26's revised estimate of 4.4%.",
     },
@@ -144,11 +144,11 @@ const QUIZ_news_budget_2026 = {
       q: "Which of the following was part of the Biopharma SHAKTI scheme announced in Budget 2026-27?",
       options: [
         "1 new NIPER institute only",
-        "3 new NIPER institutes plus 7 upgraded institutes",
-        "Closure of all existing NIPER institutes",
         "Transfer of NIPER institutes to state governments",
+        "Closure of all existing NIPER institutes",
+        "3 new NIPER institutes plus 7 upgraded institutes",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The scheme included establishing 3 new NIPER institutes and upgrading 7 existing ones.",
     },
@@ -204,11 +204,11 @@ const QUIZ_news_budget_2026 = {
       q: "Which new initiative for critical mineral processing was announced in Budget 2026-27, alongside India Semiconductor Mission 2.0?",
       options: [
         "Critical Minerals Fund",
-        "Rare Earth Corridor",
-        "Mineral Security Partnership",
         "National Mining Mission",
+        "Mineral Security Partnership",
+        "Rare Earth Corridor",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A Rare Earth Corridor initiative for critical mineral processing was announced alongside India Semiconductor Mission 2.0.",
     },

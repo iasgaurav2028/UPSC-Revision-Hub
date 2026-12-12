@@ -6,11 +6,11 @@ const QUIZ_ch1_govact1935 = {
       q: "The Government of India Act, 1935 is often described as:",
       options: [
         "The first milestone towards responsible government",
-        "The second milestone towards completely responsible government",
         "The final step of Company rule",
+        "The second milestone towards completely responsible government",
         "The beginning of Crown rule",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "It is described as the SECOND milestone (after the 1919 Act) towards completely responsible government.",
     },
@@ -18,11 +18,11 @@ const QUIZ_ch1_govact1935 = {
       q: "The Government of India Act, 1935 contained how many Sections and Schedules?",
       options: [
         "221 Sections and 8 Schedules",
-        "321 Sections and 10 Schedules",
         "421 Sections and 12 Schedules",
+        "321 Sections and 10 Schedules",
         "150 Sections and 6 Schedules",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "It was a lengthy and detailed document — 321 Sections and 10 Schedules — reflecting its comprehensive scope.",
     },
@@ -77,11 +77,11 @@ const QUIZ_ch1_govact1935 = {
       q: "The Government of India Act, 1935 abolished dyarchy in the provinces and replaced it with:",
       options: [
         "Full independence",
-        "Provincial Autonomy",
         "Central Autonomy",
+        "Provincial Autonomy",
         "Presidential rule",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Provincial dyarchy (introduced in 1919) was abolished and replaced with 'Provincial Autonomy'.",
     },
@@ -100,12 +100,12 @@ const QUIZ_ch1_govact1935 = {
     {
       q: "The dyarchy scheme proposed for the CENTRE under the Government of India Act, 1935:",
       options: [
-        "Was successfully implemented alongside provincial autonomy",
         "Never came into operation at all",
+        "Was successfully implemented alongside provincial autonomy",
         "Was implemented for a trial period of 2 years",
         "Applied only to Bengal and Bombay",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Unlike provincial dyarchy under the 1919 Act, the dyarchy proposed at the CENTRE by the 1935 Act NEVER came into operation — a frequently tested location-based distinction.",
     },
@@ -118,15 +118,15 @@ const QUIZ_ch1_govact1935 = {
     },
     {
       q: "Which of the following provinces did NOT receive a bicameral legislature under the Government of India Act, 1935?",
-      options: ["Bengal", "Madras", "Punjab", "Bihar"],
-      correct: 2,
+      options: ["Bengal", "Madras", "Bihar", "Punjab"],
+      correct: 3,
       explain:
         "Punjab was NOT among the six provinces (Bengal, Bombay, Madras, Bihar, Assam, United Provinces) given bicameral legislatures.",
     },
     {
       q: "Approximately what percentage of the total population received voting rights under the Government of India Act, 1935?",
-      options: ["14%", "25%", "40%", "5%"],
-      correct: 0,
+      options: ["40%", "25%", "14%", "5%"],
+      correct: 2,
       explain:
         "About 14% of the total population got the right to vote — a significant expansion, though still far short of universal suffrage.",
     },
@@ -134,11 +134,11 @@ const QUIZ_ch1_govact1935 = {
       q: "Which financial institution's establishment was provided for by the Government of India Act, 1935?",
       options: [
         "State Bank of India",
-        "Reserve Bank of India",
-        "National Housing Bank",
         "NABARD",
+        "National Housing Bank",
+        "Reserve Bank of India",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act provided for establishing the Reserve Bank of India, to control currency and credit — a lasting institutional legacy.",
     },
@@ -152,12 +152,12 @@ const QUIZ_ch1_govact1935 = {
         "How many of the above pairs are correctly matched?",
       ],
       options: [
-        "Only one pair",
-        "Only two pairs",
         "All three pairs",
+        "Only two pairs",
+        "Only one pair",
         "None of the pairs",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "All three pairs are correctly matched — this dense factual set spans several of the Act's institutional provisions.",
     },
@@ -170,20 +170,20 @@ const QUIZ_ch1_govact1935 = {
     },
     {
       q: "Which territory was separated from India by the Government of India Act, 1935?",
-      options: ["Ceylon", "Burma (now Myanmar)", "Nepal", "Bhutan"],
-      correct: 1,
+      options: ["Burma (now Myanmar)", "Ceylon", "Nepal", "Bhutan"],
+      correct: 0,
       explain:
         "Burma (present-day Myanmar) was separated from India under this Act.",
     },
     {
       q: "Which two new provinces were created by the Government of India Act, 1935?",
       options: [
-        "Bihar and Orissa",
         "Orissa and Sind",
+        "Bihar and Orissa",
         "Punjab and Sindh (as a single unit)",
         "Assam and Bengal",
       ],
-      correct: 1,
+      correct: 0,
       explain: "The Act created two new provinces: Orissa and Sind.",
     },
     {
@@ -191,10 +191,10 @@ const QUIZ_ch1_govact1935 = {
       options: [
         "The Indian Councils Act of 1909's provisions",
         "The Government of India Act of 1919's provisions",
-        "The Council of India",
         "The Indian Independence Act of 1947's provisions",
+        "The Council of India",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Council of India (established in 1858 to assist the Secretary of State) was abolished by the 1935 Act, replaced by a smaller team of advisors for the Secretary of State.",
     },
@@ -202,11 +202,11 @@ const QUIZ_ch1_govact1935 = {
       q: "Which of the following statements best captures why the Government of India Act, 1935 is often regarded as the direct structural template for independent India's Constitution?",
       options: [
         "It was drafted by the same Constituent Assembly that later framed the Constitution",
-        "Its federal scheme, lists (Federal/Provincial/Concurrent), provincial autonomy structure, and institutions like Federal/Provincial Public Service Commissions were substantially retained in the Constitution",
-        "It granted India full independence in 1935",
         "It was identical in every respect to the Constitution of India",
+        "It granted India full independence in 1935",
+        "Its federal scheme, lists (Federal/Provincial/Concurrent), provincial autonomy structure, and institutions like Federal/Provincial Public Service Commissions were substantially retained in the Constitution",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "While NOT drafted by India's Constituent Assembly and certainly not granting independence, many of its structural elements — the three-list scheme, provincial autonomy concepts, and institutions like Public Service Commissions — were substantially retained when the Constitution was framed.",
     },
@@ -230,8 +230,8 @@ const QUIZ_ch1_govact1935 = {
         "III. It introduced separate electorates for the first time.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is wrong — separate electorates were first introduced in 1909.",
     },
@@ -278,24 +278,24 @@ const QUIZ_ch1_govact1935 = {
     {
       q: "The Government of India Act, 1935 abolished dyarchy in the provinces and introduced:",
       options: [
-        "Provincial Autonomy",
-        "Central dyarchy in the provinces",
         "Presidential rule",
+        "Central dyarchy in the provinces",
+        "Provincial Autonomy",
         "Direct Crown administration",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Provincial dyarchy was replaced by Provincial Autonomy, which operated from 1937 to 1939.",
     },
     {
       q: "Under the Government of India Act, 1935, the three legislative lists were the Federal, Provincial, and Concurrent Lists, containing respectively:",
       options: [
-        "59, 54 and 36 items",
+        "59, 36 and 54 items",
         "54, 59 and 36 items",
         "36, 54 and 59 items",
-        "59, 36 and 54 items",
+        "59, 54 and 36 items",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Federal List had 59 items, the Provincial List 54, and the Concurrent List 36.",
     },
@@ -303,11 +303,11 @@ const QUIZ_ch1_govact1935 = {
       q: "Which two new provinces were created by the Government of India Act, 1935?",
       options: [
         "Bihar and Orissa",
-        "Orissa and Sind",
-        "Assam and Sind",
         "Punjab and Orissa",
+        "Assam and Sind",
+        "Orissa and Sind",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act created the new provinces of Orissa and Sind, and also separated Burma from India.",
     },
@@ -323,10 +323,10 @@ const QUIZ_ch1_govact1935 = {
       options: [
         "Provision for the Reserve Bank of India",
         "Separation of Burma from India",
-        "Grant of dominion status to India",
         "Provision for a Federal Court",
+        "Grant of dominion status to India",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The 1935 Act did not grant dominion status; it provided provincial autonomy and a (never-realised) federation.",
     },

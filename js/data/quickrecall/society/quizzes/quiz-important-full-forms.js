@@ -16,12 +16,12 @@ const QUIZ_qr_full_forms = {
     {
       q: "NEET stands for:",
       options: [
-        "National Entrance and Eligibility Test",
         "National Eligibility cum Entrance Test",
+        "National Entrance and Eligibility Test",
         "National Examination for Entry Tests",
         "National Eligibility Evaluation Test",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "NEET is the National Eligibility cum Entrance Test, used for admission to medical courses.",
     },
@@ -29,11 +29,11 @@ const QUIZ_qr_full_forms = {
       q: "IBPS, associated with banking recruitment, stands for:",
       options: [
         "Indian Banking and Personnel Society",
-        "Institute of Banking Personnel Selection",
         "Indian Bureau of Public Services",
+        "Institute of Banking Personnel Selection",
         "Institute of Business and Personnel Studies",
       ],
-      correct: 1,
+      correct: 2,
       explain: "IBPS is the Institute of Banking Personnel Selection.",
     },
     {
@@ -52,18 +52,18 @@ const QUIZ_qr_full_forms = {
       q: "CAPF, which includes forces such as the CRPF and BSF, stands for:",
       options: [
         "Central Auxiliary Police Force",
-        "Central Armed Police Forces",
-        "Combined Armed Paramilitary Forces",
         "Central Area Protection Force",
+        "Combined Armed Paramilitary Forces",
+        "Central Armed Police Forces",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "CAPF stands for Central Armed Police Forces (CRPF, BSF, CISF, ITBP, SSB, etc.).",
     },
     {
       q: "Which body's full form is 'Union Public Service Commission'?",
-      options: ["SSC", "UGC", "UPSC", "RRB"],
-      correct: 2,
+      options: ["UPSC", "UGC", "SSC", "RRB"],
+      correct: 0,
       explain:
         "UPSC — the Union Public Service Commission — is a constitutional body that conducts the Civil Services Examination among others.",
     },
@@ -71,35 +71,35 @@ const QUIZ_qr_full_forms = {
       q: "CBSE correctly expands to:",
       options: [
         "Central Board of School Education",
-        "Central Bureau of Secondary Education",
         "Central Board of Secondary Education",
+        "Central Bureau of Secondary Education",
         "Central Body for School Examinations",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "CBSE stands for the Central Board of Secondary Education — note 'Secondary', not 'School'.",
     },
     {
       q: "UGC stands for:",
       options: [
-        "Union Grants Council",
         "University Grants Commission",
+        "Union Grants Council",
         "United Graduate Council",
         "University General Committee",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "UGC is the University Grants Commission, which regulates higher education and disburses grants.",
     },
     {
       q: "JEE, the engineering entrance examination, expands to:",
       options: [
-        "Junior Engineering Examination",
         "Joint Entrance Examination",
+        "Junior Engineering Examination",
         "Joint Engineering Eligibility",
         "Junior Entrance Evaluation",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "JEE is the Joint Entrance Examination, used for admission to engineering courses.",
     },
@@ -107,34 +107,34 @@ const QUIZ_qr_full_forms = {
       q: "SSC, which recruits for non-gazetted government posts, stands for:",
       options: [
         "State Service Commission",
-        "Staff Selection Commission",
         "Secondary Selection Council",
+        "Staff Selection Commission",
         "Special Services Committee",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "SSC is the Staff Selection Commission, conducting exams for non-gazetted government posts.",
     },
     {
       q: "RRB, in the context of Indian Railways recruitment, stands for:",
       options: [
-        "Railway Recruitment Board",
+        "Railway Regulatory Body",
         "Regional Railway Bureau",
         "Rail Reservation Board",
-        "Railway Regulatory Body",
+        "Railway Recruitment Board",
       ],
-      correct: 0,
+      correct: 3,
       explain: "RRB is the Railway Recruitment Board.",
     },
     {
       q: "CDS, an exam conducted by UPSC for the armed forces, stands for:",
       options: [
         "Central Defence Services",
-        "Combined Defence Services",
         "Combined Defence Selection",
+        "Combined Defence Services",
         "Cadet Defence Scheme",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "CDS is the Combined Defence Services examination, conducted by UPSC to recruit officers for the armed forces.",
     },
@@ -146,8 +146,8 @@ const QUIZ_qr_full_forms = {
         "III. RRB — Railway Recruitment Board",
         "How many of the above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "Only two", "None", "All three"],
+      correct: 3,
       explain:
         "All three are correctly matched: SSC (Staff Selection Commission), UGC (University Grants Commission) and RRB (Railway Recruitment Board).",
     },
@@ -160,8 +160,8 @@ const QUIZ_qr_full_forms = {
     },
     {
       q: "The entrance examinations NEET, JEE (Main) and CUET are conducted by which body?",
-      options: ["CBSE", "National Testing Agency (NTA)", "UGC", "SSC"],
-      correct: 1,
+      options: ["CBSE", "SSC", "UGC", "National Testing Agency (NTA)"],
+      correct: 3,
       explain:
         "The National Testing Agency (NTA) conducts NEET, JEE (Main) and CUET.",
     },
@@ -198,11 +198,11 @@ const QUIZ_qr_full_forms = {
       q: "Which forces are covered under the CAPF?",
       options: [
         "Army, Navy and Air Force",
-        "CRPF, BSF, CISF, ITBP and SSB",
-        "State police forces only",
         "Territorial Army units",
+        "State police forces only",
+        "CRPF, BSF, CISF, ITBP and SSB",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Central Armed Police Forces (CAPF) include CRPF, BSF, CISF, ITBP and SSB, among others.",
     },

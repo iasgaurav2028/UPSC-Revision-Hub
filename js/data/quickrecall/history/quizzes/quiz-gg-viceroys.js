@@ -5,11 +5,11 @@ const QUIZ_qr_gg_viceroys = {
       q: "Who was the first Governor-General of Bengal?",
       options: [
         "Lord Clive",
-        "Warren Hastings",
-        "Lord Cornwallis",
         "Lord William Bentinck",
+        "Lord Cornwallis",
+        "Warren Hastings",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Warren Hastings became the first Governor-General of Bengal under the Regulating Act of 1773.",
     },
@@ -17,11 +17,11 @@ const QUIZ_qr_gg_viceroys = {
       q: "The designation was changed from Governor-General of Bengal to Governor-General of India by which Act, and who was the first to hold this title?",
       options: [
         "Charter Act 1793; Sir John Shore",
-        "Charter Act 1833; Lord William Bentinck",
         "Government of India Act 1858; Lord Canning",
+        "Charter Act 1833; Lord William Bentinck",
         "Regulating Act 1773; Warren Hastings",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Charter Act of 1833 created the office of Governor-General of India; Lord William Bentinck was the first to hold it.",
     },
@@ -76,8 +76,8 @@ const QUIZ_qr_gg_viceroys = {
     },
     {
       q: "The Local Self-Government resolution (1882) that earned the title 'Father of Local Self-Government in India' is associated with:",
-      options: ["Lord Lytton", "Lord Ripon", "Lord Mayo", "Lord Curzon"],
-      correct: 1,
+      options: ["Lord Lytton", "Lord Mayo", "Lord Ripon", "Lord Curzon"],
+      correct: 2,
       explain:
         "Lord Ripon's 1882 resolution on local self-government earned him the title 'Father of Local Self-Government in India'.",
     },
@@ -90,20 +90,20 @@ const QUIZ_qr_gg_viceroys = {
     },
     {
       q: "The Vernacular Press Act (1878) and the Arms Act (1878) were passed under which Viceroy?",
-      options: ["Lord Ripon", "Lord Lytton", "Lord Lansdowne", "Lord Minto II"],
-      correct: 1,
+      options: ["Lord Lytton", "Lord Ripon", "Lord Lansdowne", "Lord Minto II"],
+      correct: 0,
       explain:
         "Both the Vernacular Press Act and the Arms Act (1878) were enacted under Lord Lytton (Ripon later repealed the Vernacular Press Act).",
     },
     {
       q: "The Morley-Minto Reforms (1909), which introduced separate electorates, are associated with which Viceroy?",
       options: [
-        "Lord Minto II",
+        "Lord Hardinge II",
         "Lord Curzon",
         "Lord Chelmsford",
-        "Lord Hardinge II",
+        "Lord Minto II",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Morley-Minto Reforms (Indian Councils Act 1909) were introduced under Lord Minto II and brought in separate electorates.",
     },
@@ -130,35 +130,35 @@ const QUIZ_qr_gg_viceroys = {
       q: "The Quit India Movement (1942) occurred during the tenure of which Viceroy, who was also the longest-serving Viceroy?",
       options: [
         "Lord Willingdon",
-        "Lord Linlithgow",
-        "Lord Wavell",
         "Lord Irwin",
+        "Lord Wavell",
+        "Lord Linlithgow",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Quit India Movement (1942) occurred under Lord Linlithgow, the longest-serving Viceroy (1936–1944).",
     },
     {
       q: "The Permanent Settlement (1793) was introduced by:",
       options: [
-        "Warren Hastings",
         "Lord Cornwallis",
+        "Warren Hastings",
         "Lord Wellesley",
         "Sir John Shore",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Lord Cornwallis introduced the Permanent Settlement of Bengal in 1793.",
     },
     {
       q: "The Subsidiary Alliance system was introduced by which Governor-General?",
       options: [
-        "Lord Wellesley",
         "Lord Hastings",
+        "Lord Wellesley",
         "Lord Cornwallis",
         "Lord Dalhousie",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Lord Wellesley introduced the Subsidiary Alliance system (1798) to expand British control.",
     },
@@ -178,23 +178,23 @@ const QUIZ_qr_gg_viceroys = {
       q: "The Gandhi-Irwin Pact (1931) was signed during the tenure of Viceroy:",
       options: [
         "Lord Reading",
-        "Lord Irwin",
-        "Lord Willingdon",
         "Lord Linlithgow",
+        "Lord Willingdon",
+        "Lord Irwin",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Gandhi-Irwin Pact (1931) was signed during Lord Irwin's tenure, during the Civil Disobedience period.",
     },
     {
       q: "The abolition of Sati (1829) and the suppression of Thuggee are associated with:",
       options: [
-        "Lord William Bentinck",
-        "Lord Cornwallis",
         "Lord Dalhousie",
+        "Lord Cornwallis",
+        "Lord William Bentinck",
         "Warren Hastings",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Lord William Bentinck abolished Sati (1829) and suppressed Thuggee; he was also the first GG of India.",
     },
@@ -209,11 +209,11 @@ const QUIZ_qr_gg_viceroys = {
       q: "Who was the first and only Indian to serve as Governor-General of India (of independent India)?",
       options: [
         "Dr. Rajendra Prasad",
-        "C. Rajagopalachari",
-        "Jawaharlal Nehru",
         "Sardar Vallabhbhai Patel",
+        "Jawaharlal Nehru",
+        "C. Rajagopalachari",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "C. Rajagopalachari was the first and only Indian Governor-General (and the last GG) of independent India.",
     },

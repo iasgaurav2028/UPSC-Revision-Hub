@@ -16,12 +16,12 @@ const QUIZ_qr_advent_europeans = {
     {
       q: "The English East India Company was granted its charter by:",
       options: [
-        "King James I",
         "Queen Elizabeth I",
+        "King James I",
         "Queen Victoria",
         "King George III",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The English East India Company was established in 1600 under a charter granted by Queen Elizabeth I.",
     },
@@ -33,26 +33,26 @@ const QUIZ_qr_advent_europeans = {
         "3. French",
         "Select the correct order (earliest first):",
       ],
-      options: ["2 → 1 → 3", "1 → 2 → 3", "3 → 2 → 1", "2 → 3 → 1"],
-      correct: 0,
+      options: ["2 → 3 → 1", "1 → 2 → 3", "3 → 2 → 1", "2 → 1 → 3"],
+      correct: 3,
       explain: "English EIC (1600) → Dutch VOC (1602) → French (1664).",
     },
     {
       q: "Which battle is regarded as the 'turning point' that laid the foundation of British power in Bengal?",
       options: [
         "Battle of Buxar (1764)",
-        "Battle of Plassey (1757)",
         "Battle of Wandiwash (1760)",
+        "Battle of Plassey (1757)",
         "Third Battle of Panipat (1761)",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Battle of Plassey (1757), where Robert Clive defeated Siraj-ud-Daulah, was the turning point of British power.",
     },
     {
       q: "The Diwani rights of Bengal, Bihar and Odisha were granted to the British in 1765 by:",
-      options: ["Siraj-ud-Daulah", "Mir Jafar", "Shah Alam II", "Tipu Sultan"],
-      correct: 2,
+      options: ["Shah Alam II", "Mir Jafar", "Siraj-ud-Daulah", "Tipu Sultan"],
+      correct: 0,
       explain:
         "After the Battle of Buxar, the Mughal Emperor Shah Alam II granted the Diwani (revenue rights) of Bengal, Bihar and Odisha to the Company in 1765.",
     },
@@ -71,12 +71,12 @@ const QUIZ_qr_advent_europeans = {
     {
       q: "Who is regarded as the real founder of Portuguese power in India, capturing Goa in 1510?",
       options: [
-        "Francisco de Almeida",
         "Alfonso de Albuquerque",
+        "Francisco de Almeida",
         "Vasco da Gama",
         "Pedro Alvarez Cabral",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Alfonso de Albuquerque, who captured Goa in 1510, is considered the real founder of Portuguese power in India.",
     },
@@ -112,12 +112,12 @@ const QUIZ_qr_advent_europeans = {
     {
       q: "The Dutch East India Company (VOC) was primarily interested in:",
       options: [
-        "Christian missionary activity",
         "Spice trade (focused on Indonesia)",
+        "Christian missionary activity",
         "Territorial conquest of North India",
         "Cotton textile manufacturing",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Dutch VOC concentrated on the spice trade, with its main focus on the Indonesian archipelago.",
     },
@@ -125,30 +125,30 @@ const QUIZ_qr_advent_europeans = {
       q: "Which Act of 1858 transferred the governance of India from the East India Company to the British Crown?",
       options: [
         "The Regulating Act",
-        "The Charter Act 1853",
         "The Government of India Act, 1858",
+        "The Charter Act 1853",
         "The Indian Councils Act 1861",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The Government of India Act, 1858 ended Company rule and transferred power to the British Crown after the Revolt of 1857.",
     },
     {
       q: "The Charter Act of 1813 is significant because it:",
       options: [
-        "Ended the Company's trade monopoly (except tea and trade with China)",
         "Established the Supreme Court at Calcutta",
+        "Ended the Company's trade monopoly (except tea and trade with China)",
         "Abolished the Company entirely",
         "Introduced the Permanent Settlement",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "The Charter Act of 1813 ended the Company's trade monopoly, except for the tea trade and trade with China.",
     },
     {
       q: "Sir Thomas Roe visited the court of which Mughal emperor to secure trading rights for the English?",
-      options: ["Akbar", "Jahangir", "Shah Jahan", "Aurangzeb"],
-      correct: 1,
+      options: ["Akbar", "Aurangzeb", "Shah Jahan", "Jahangir"],
+      correct: 3,
       explain:
         "Sir Thomas Roe was an ambassador to the court of Jahangir (1615), following William Hawkins.",
     },
@@ -168,23 +168,23 @@ const QUIZ_qr_advent_europeans = {
       q: "The French lost their political ambitions in India following which battle/treaty?",
       options: [
         "Battle of Plassey / Treaty of Alinagar",
-        "Battle of Wandiwash (1760) / Treaty of Paris (1763)",
-        "Battle of Buxar (1764)",
         "Battle of Bedara (1759)",
+        "Battle of Buxar (1764)",
+        "Battle of Wandiwash (1760) / Treaty of Paris (1763)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The French were defeated at the Battle of Wandiwash (1760) in the Third Carnatic War; the Treaty of Paris (1763) ended their political ambitions.",
     },
     {
       q: "The Regulating Act of 1773 is significant as:",
       options: [
-        "The first step towards British parliamentary control over the Company",
+        "The Act that ended Crown rule",
         "The Act that abolished the Company",
         "The Act that granted Diwani",
-        "The Act that ended Crown rule",
+        "The first step towards British parliamentary control over the Company",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Regulating Act of 1773 was the first step by the British Parliament to control and regulate the affairs of the East India Company.",
     },
@@ -211,11 +211,11 @@ const QUIZ_qr_advent_europeans = {
       q: "The three English presidency capitals were:",
       options: [
         "Delhi, Agra and Lahore",
-        "Madras (Fort St. George), Bombay and Calcutta (Fort William)",
         "Surat, Goa and Pondicherry",
+        "Madras (Fort St. George), Bombay and Calcutta (Fort William)",
         "Tranquebar, Serampore and Chinsurah",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The English presidencies were centred at Madras (Fort St. George), Bombay, and Calcutta (Fort William).",
     },
@@ -223,11 +223,11 @@ const QUIZ_qr_advent_europeans = {
       q: "The Permanent Settlement of 1793 was introduced by:",
       options: [
         "Lord Wellesley",
-        "Lord Cornwallis",
-        "Warren Hastings",
         "Lord Dalhousie",
+        "Warren Hastings",
+        "Lord Cornwallis",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Lord Cornwallis introduced the Permanent Settlement (Zamindari system) in Bengal in 1793.",
     },

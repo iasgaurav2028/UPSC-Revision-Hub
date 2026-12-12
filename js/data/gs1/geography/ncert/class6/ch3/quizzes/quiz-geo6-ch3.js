@@ -23,12 +23,12 @@ const QUIZ_geo6_ch3 = {
     {
       q: "The 'Circle of Illumination' is best defined as:",
       options: [
-        "The equator's path around the Earth",
         "The circle that divides day from night on the globe",
+        "The equator's path around the Earth",
         "Another name for the Earth's axis",
         "The path of the Earth around the Sun",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Circle of Illumination is the circle that divides the day side from the night side on the globe. Critically, it does NOT coincide with the Earth's axis.",
     },
@@ -50,8 +50,8 @@ const QUIZ_geo6_ch3 = {
     },
     {
       q: "The period of one complete rotation of the Earth on its axis is known as:",
-      options: ["Earthyear", "Earthday", "Sidereal day", "Solar month"],
-      correct: 1,
+      options: ["Earthyear", "Sidereal day", "Earthday", "Solar month"],
+      correct: 2,
       explain:
         "The period of rotation (~24 hours) is known as the 'earthday' — the daily motion of the Earth.",
     },
@@ -69,8 +69,8 @@ const QUIZ_geo6_ch3 = {
     },
     {
       q: "The Earth takes approximately how long to complete one revolution around the Sun?",
-      options: ["365 days exactly", "365¼ days", "364 days", "366 days"],
-      correct: 1,
+      options: ["365 days exactly", "364 days", "365¼ days", "366 days"],
+      correct: 2,
       explain:
         "Earth takes 365¼ days (one year) to revolve around the Sun. We consider a year as 365 days for convenience, ignoring the extra 6 hours.",
     },
@@ -88,20 +88,20 @@ const QUIZ_geo6_ch3 = {
     },
     {
       q: "The Earth travels around the Sun in which type of orbit?",
-      options: ["Circular", "Elliptical", "Spiral", "Parabolic"],
-      correct: 1,
+      options: ["Circular", "Parabolic", "Spiral", "Elliptical"],
+      correct: 3,
       explain:
         "The Earth travels around the Sun in an elliptical orbit, as visible in Figure 3.3 showing the Revolution of the Earth and Seasons.",
     },
     {
       q: "On 21 June (Summer Solstice), the Sun's rays fall directly on:",
       options: [
-        "The Equator",
-        "The Tropic of Capricorn (23½°S)",
         "The Tropic of Cancer (23½°N)",
+        "The Tropic of Capricorn (23½°S)",
+        "The Equator",
         "The Arctic Circle (66½°N)",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "On 21 June, the Northern Hemisphere is tilted towards the Sun and the Sun's rays fall directly on the Tropic of Cancer (23½°N).",
     },
@@ -113,8 +113,8 @@ const QUIZ_geo6_ch3 = {
         "III. The Southern Hemisphere experiences winter at this time.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "I, II and III", "II and III only", "I only"],
-      correct: 1,
+      options: ["I and II only", "I only", "II and III only", "I, II and III"],
+      correct: 3,
       explain:
         "All three statements are correct — on 21 June (Summer Solstice), the Northern Hemisphere has its longest day and shortest night, while the Southern Hemisphere simultaneously experiences winter.",
     },
@@ -134,11 +134,11 @@ const QUIZ_geo6_ch3 = {
       q: "Christmas is celebrated in Australia during summer because:",
       options: [
         "Australia is in the Northern Hemisphere and 22 December is the Summer Solstice",
-        "Australia is in the Southern Hemisphere, which experiences summer when the Northern Hemisphere has its winter (December)",
         "Australia follows a different calendar from the rest of the world",
+        "Australia is in the Southern Hemisphere, which experiences summer when the Northern Hemisphere has its winter (December)",
         "The Southern Hemisphere is always warmer than the Northern Hemisphere",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Australia is in the Southern Hemisphere. On 22 December (Northern Hemisphere's winter), the Southern Hemisphere is tilted towards the Sun — hence Australia experiences summer during Christmas.",
     },
@@ -146,11 +146,11 @@ const QUIZ_geo6_ch3 = {
       q: "An equinox occurs when:",
       options: [
         "The Sun is directly over the Tropic of Cancer",
-        "The whole Earth experiences equal days and equal nights, with the Sun falling vertically on the equator",
-        "One pole is tilted completely towards the Sun",
         "The Earth is at its farthest point from the Sun",
+        "One pole is tilted completely towards the Sun",
+        "The whole Earth experiences equal days and equal nights, with the Sun falling vertically on the equator",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "An equinox occurs when neither pole is tilted towards the Sun, the Sun falls on the equator, and the whole Earth experiences equal days and equal nights.",
     },
@@ -166,18 +166,18 @@ const QUIZ_geo6_ch3 = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
-        "Only three pairs",
         "All four pairs",
+        "Only three pairs",
+        "Only two pairs",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Pairs II and IV are correctly matched. Pair I is incorrect (21 March is Spring Equinox for NH). Pair III is incorrect (21 June is Summer Solstice for NH, not winter).",
     },
     {
       q: "On 21 March (Spring Equinox), which of the following is correct for the Southern Hemisphere?",
-      options: ["Summer", "Spring", "Autumn", "Winter"],
-      correct: 2,
+      options: ["Autumn", "Spring", "Summer", "Winter"],
+      correct: 0,
       explain:
         "When the Northern Hemisphere has Spring (21 March), the Southern Hemisphere simultaneously experiences Autumn — the opposite season.",
     },
@@ -209,17 +209,17 @@ const QUIZ_geo6_ch3 = {
       options: [
         "Only one pair",
         "Only two pairs",
-        "Only three pairs",
         "All four pairs",
+        "Only three pairs",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Three pairs are correctly matched — I (21 June → Summer), II (22 December → Winter), and IV (23 September → Autumn) are all correct for the Northern Hemisphere. Pair III is incorrect (21 March is Spring, not Autumn, in the Northern Hemisphere).",
     },
     {
       q: "The ancient Indian astronomer who stated that 'the earth is round and rotates on its own axis' was:",
-      options: ["Brahmagupta", "Varahamihira", "Aryabhata", "Bhaskaracharya"],
-      correct: 2,
+      options: ["Brahmagupta", "Aryabhata", "Varahamihira", "Bhaskaracharya"],
+      correct: 1,
       explain:
         "Aryabhata, the ancient Indian astronomer, had stated that 'the earth is round and rotates on its own axis' — a 'Do You Know' fact from the chapter.",
     },
@@ -242,19 +242,19 @@ const QUIZ_geo6_ch3 = {
     {
       q: "How many equinoxes does the Earth experience in a year, and on approximately which dates?",
       options: [
-        "One equinox — 21 June",
         "Two equinoxes — 21 March and 23 September",
+        "One equinox — 21 June",
         "Two equinoxes — 21 June and 22 December",
         "Four equinoxes — one per season",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "There are two equinoxes per year: the Spring Equinox on 21 March and the Autumn Equinox on 23 September (from the Northern Hemisphere perspective).",
     },
     {
       q: "On which date does the North Pole experience continuous daylight for about six months, as described in the chapter?",
-      options: ["22 December", "23 September", "21 March", "21 June"],
-      correct: 3,
+      options: ["21 June", "23 September", "21 March", "22 December"],
+      correct: 0,
       explain:
         "On 21 June (Summer Solstice), the North Pole is inclined towards the Sun, and places beyond the Arctic Circle experience continuous daylight for about six months.",
     },
@@ -267,8 +267,8 @@ const QUIZ_geo6_ch3 = {
     },
     {
       q: "In a leap year, the extra day is added to which month?",
-      options: ["January", "February", "June", "December"],
-      correct: 1,
+      options: ["January", "December", "June", "February"],
+      correct: 3,
       explain:
         "The saved 6 hours over four years add up to one full day, which is added to February, making it 29 days.",
     },
@@ -276,11 +276,11 @@ const QUIZ_geo6_ch3 = {
       q: "During an equinox, the Sun shines vertically over the:",
       options: [
         "Tropic of Cancer",
-        "Tropic of Capricorn",
         "Equator",
+        "Tropic of Capricorn",
         "Arctic Circle",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "On an equinox (21 March and 23 September), neither pole is tilted towards the Sun, and the Sun's rays fall vertically on the equator.",
     },
@@ -295,18 +295,18 @@ const QUIZ_geo6_ch3 = {
       q: "The daily motion of the Earth refers to its:",
       options: [
         "Revolution around the Sun",
-        "Rotation on its axis",
         "Movement around the Moon",
+        "Rotation on its axis",
         "Tilt on its axis",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Rotation on its axis, completed in about 24 hours (the earthday), is the daily motion of the Earth.",
     },
     {
       q: "For convenience, a year is taken as 365 days by ignoring:",
-      options: ["6 hours", "12 hours", "1 day", "6 days"],
-      correct: 0,
+      options: ["6 days", "12 hours", "1 day", "6 hours"],
+      correct: 3,
       explain:
         "The Earth actually takes 365¼ days to revolve; the extra 6 hours are ignored for convenience and adjusted every four years as a leap day.",
     },
@@ -326,11 +326,11 @@ const QUIZ_geo6_ch3 = {
       q: "The fact that the Earth remains inclined in the same direction throughout its orbit is chiefly responsible for:",
       options: [
         "Day and night",
-        "The occurrence of seasons",
-        "Earthquakes",
         "Ocean tides",
+        "Earthquakes",
+        "The occurrence of seasons",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The constant direction of the axial tilt as the Earth revolves causes the hemispheres to receive varying sunlight through the year, producing the seasons.",
     },
@@ -354,8 +354,8 @@ const QUIZ_geo6_ch3 = {
         "III. 22 December — Winter Solstice",
         "How many of the above pairs are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["All three", "Only two", "Only one", "None"],
+      correct: 0,
       explain:
         "All three are correctly matched — 21 June (Summer Solstice), 21 March (Spring Equinox for NH), and 22 December (Winter Solstice).",
     },

@@ -16,15 +16,15 @@ const QUIZ_ch4_framework = {
     },
     {
       q: "Which Amendment is known as the 'Mini-Constitution'?",
-      options: ["7th", "44th", "73rd", "42nd"],
-      correct: 3,
+      options: ["42nd", "44th", "73rd", "7th"],
+      correct: 0,
       explain:
         "The 42nd Amendment (1976) made large changes across the Constitution.",
     },
     {
       q: "Which Part has been deleted from the Constitution?",
-      options: ["Part IVA", "Part VII", "Part IXB", "Part XIVA"],
-      correct: 1,
+      options: ["Part IVA", "Part XIVA", "Part IXB", "Part VII"],
+      correct: 3,
       explain: "Part VII was deleted. The others were added later.",
     },
     {
@@ -36,25 +36,25 @@ const QUIZ_ch4_framework = {
         "IV. XIVA",
         "How many were added by amendments?",
       ],
-      options: ["Only two", "All four", "Only three", "Only one"],
-      correct: 1,
+      options: ["Only two", "Only one", "Only three", "All four"],
+      correct: 3,
       explain: "All four were added after 1949.",
     },
     {
       q: "In Kesavananda Bharati (1973), the Supreme Court held that Article 368 does not allow Parliament to:",
       options: [
         "Amend any Fundamental Right",
-        "Add new Schedules",
-        "Amend the Preamble at all",
         "Alter the basic structure of the Constitution",
+        "Amend the Preamble at all",
+        "Add new Schedules",
       ],
-      correct: 3,
+      correct: 1,
       explain: "The amending power cannot alter the basic structure.",
     },
     {
       q: "Which is an example of an unwritten Constitution?",
-      options: ["British", "American", "Indian", "South African"],
-      correct: 0,
+      options: ["Indian", "American", "British", "South African"],
+      correct: 2,
       explain: "Britain's constitution is unwritten.",
     },
     {
@@ -71,8 +71,8 @@ const QUIZ_ch4_framework = {
     },
     {
       q: "Till 2019, Jammu and Kashmir had a special status by virtue of:",
-      options: ["Article 356", "Article 368", "Article 371", "Article 370"],
-      correct: 3,
+      options: ["Article 370", "Article 368", "Article 371", "Article 356"],
+      correct: 0,
       explain: "Article 370 gave the special status.",
     },
     {
@@ -91,21 +91,21 @@ const QUIZ_ch4_framework = {
       options: [
         "Jawaharlal Nehru",
         "Rajendra Prasad",
-        "B.R. Ambedkar",
         "Ivor Jennings",
+        "B.R. Ambedkar",
       ],
-      correct: 2,
+      correct: 3,
       explain: "This was Dr. Ambedkar in the Constituent Assembly.",
     },
     {
       q: "The structural part of the Constitution is largely derived from:",
       options: [
-        "Government of India Act, 1935",
         "US Constitution",
+        "Government of India Act, 1935",
         "Irish Constitution",
         "British Constitution",
       ],
-      correct: 0,
+      correct: 1,
       explain: "The 1935 Act is the main source of the structure.",
     },
     {
@@ -116,8 +116,8 @@ const QUIZ_ch4_framework = {
         "III. Cabinet Government: Britain",
         "How many are correctly matched?",
       ],
-      options: ["All three", "Only two", "Only one", "None"],
-      correct: 0,
+      options: ["Only one", "Only two", "All three", "None"],
+      correct: 2,
       explain: "All three are correct.",
     },
     {
@@ -125,10 +125,10 @@ const QUIZ_ch4_framework = {
       options: [
         "Canadian Constitution",
         "French Constitution",
-        "GoI Act, 1935",
         "Japanese Constitution",
+        "GoI Act, 1935",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The 1935 Act supplied the emergency powers. [Added] Suspension of FRs in Emergency is from Germany.",
     },
@@ -140,8 +140,8 @@ const QUIZ_ch4_framework = {
     },
     {
       q: "[Added] The Concurrent List is borrowed from:",
-      options: ["Canada", "South Africa", "Germany", "Australia"],
-      correct: 3,
+      options: ["Canada", "Australia", "Germany", "South Africa"],
+      correct: 1,
       explain: "Australia is the source of the Concurrent List.",
     },
     {
@@ -166,23 +166,23 @@ const QUIZ_ch4_framework = {
     {
       q: "A rigid Constitution is one that:",
       options: [
-        "Requires a special procedure for amendment",
         "Can never be amended",
+        "Requires a special procedure for amendment",
         "Is amended like an ordinary law",
         "Is unwritten",
       ],
-      correct: 0,
+      correct: 1,
       explain: "Rigidity refers to a special amendment procedure.",
     },
     {
       q: "The Indian Constitution is best described as:",
       options: [
         "Fully rigid",
-        "A synthesis of rigidity and flexibility",
         "Fully flexible",
+        "A synthesis of rigidity and flexibility",
         "Unamendable",
       ],
-      correct: 1,
+      correct: 2,
       explain: "It combines both.",
     },
     {
@@ -240,8 +240,8 @@ const QUIZ_ch4_framework = {
     },
     {
       q: "Which of these was added as a new Schedule by amendment?",
-      options: ["7th", "9th", "8th", "5th"],
-      correct: 1,
+      options: ["9th", "7th", "8th", "5th"],
+      correct: 0,
       explain: "Schedules 9, 10, 11 and 12 were added.",
     },
     {
@@ -258,18 +258,18 @@ const QUIZ_ch4_framework = {
     {
       q: "The philosophical part of the Constitution consists of:",
       options: [
-        "Fundamental Rights and Directive Principles",
+        "Public Service Commissions",
         "Federal scheme and Governors",
         "Cabinet system and Legislature",
-        "Public Service Commissions",
+        "Fundamental Rights and Directive Principles",
       ],
-      correct: 0,
+      correct: 3,
       explain: "FRs and DPSPs form the philosophical part.",
     },
     {
       q: "Which is an example of a rigid Constitution as given in the chapter?",
-      options: ["British", "New Zealand", "American", "Israeli"],
-      correct: 2,
+      options: ["American", "New Zealand", "British", "Israeli"],
+      correct: 0,
       explain:
         "The American Constitution requires a special amendment procedure.",
     },

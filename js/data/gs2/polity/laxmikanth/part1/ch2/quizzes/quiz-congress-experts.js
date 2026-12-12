@@ -5,11 +5,11 @@ const QUIZ_congress_experts = {
       q: "The Congress Experts Committee was appointed by the Indian National Congress on:",
       options: [
         "9 December 1946",
-        "8 July 1946",
-        "13 December 1946",
         "15 August 1946",
+        "13 December 1946",
+        "8 July 1946",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Congress Experts Committee was appointed on 8 July 1946, while elections to the Constituent Assembly were still in progress.",
     },
@@ -35,12 +35,12 @@ const QUIZ_congress_experts = {
     {
       q: "The Congress Experts Committee had two sittings. Which of the following correctly identifies both?",
       options: [
-        "First: Bombay, 20–22 July 1946; Second: New Delhi, 15–17 August 1946",
         "First: New Delhi, 20–22 July 1946; Second: Bombay, 15–17 August 1946",
+        "First: Bombay, 20–22 July 1946; Second: New Delhi, 15–17 August 1946",
         "First: Calcutta, 8–10 July 1946; Second: New Delhi, 20–22 July 1946",
         "First: New Delhi, 15–17 August 1946; Second: Bombay, 20–22 July 1946",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "First sitting: New Delhi, 20–22 July 1946. Second sitting: Bombay, 15–17 August 1946.",
     },
@@ -64,11 +64,11 @@ const QUIZ_congress_experts = {
       q: "Granville Austin assessed the Congress Experts Committee's role as:",
       options: [
         "'The committee that replaced the need for a Constituent Assembly'",
-        "'It was the Congress Experts Committee that set India on the road to her present Constitution'",
-        "'A purely academic exercise with no practical impact on constitution-making'",
         "'The committee that drafted the final version of the Objectives Resolution'",
+        "'A purely academic exercise with no practical impact on constitution-making'",
+        "'It was the Congress Experts Committee that set India on the road to her present Constitution'",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Granville Austin stated: 'It was the Congress Experts Committee that set India on the road to her present Constitution.'",
     },
@@ -89,11 +89,11 @@ const QUIZ_congress_experts = {
       q: "Which members of the Congress Experts Committee later became members of the Drafting Committee of the Constituent Assembly?",
       options: [
         "K.T. Shah and D.R. Gadgil",
-        "K.M. Munshi and N. Gopalaswami Ayyangar",
-        "M. Asaf Ali and Humayun Kabir",
         "K. Santhanam and Krishna Kripalani",
+        "M. Asaf Ali and Humayun Kabir",
+        "K.M. Munshi and N. Gopalaswami Ayyangar",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "K.M. Munshi and N. Gopalaswami Ayyangar served on both the Congress Experts Committee and later as members of the Drafting Committee — showing deliberate continuity of expertise.",
     },
@@ -118,10 +118,10 @@ const QUIZ_congress_experts = {
       options: [
         "The committee worked within the Cabinet Mission framework",
         "The committee made suggestions about the amending power",
-        "The committee's draft resolution was identical to the Objectives Resolution",
         "The committee discussed powers of provincial governments and the Centre",
+        "The committee's draft resolution was identical to the Objectives Resolution",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The passage says 'closely resembling' — not 'identical to' — the Objectives Resolution. Saying it was 'identical' would go beyond what the passage states.",
     },
@@ -133,8 +133,8 @@ const QUIZ_congress_experts = {
         "III. It was constituted after the Constituent Assembly's first meeting.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is wrong — it was constituted (8 July 1946) before the Assembly's first meeting (9 December 1946).",
     },
@@ -142,11 +142,11 @@ const QUIZ_congress_experts = {
       q: "Which of the following was an original member of the Congress Experts Committee?",
       options: [
         "Dr. B.R. Ambedkar",
-        "K. Santhanam",
-        "Dr. Rajendra Prasad",
         "Sardar Vallabhbhai Patel",
+        "Dr. Rajendra Prasad",
+        "K. Santhanam",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "K. Santhanam was an original member. Ambedkar, Rajendra Prasad and Patel were not members of this committee.",
     },
@@ -160,12 +160,12 @@ const QUIZ_congress_experts = {
     {
       q: "Krishna Kripalani was associated with the Congress Experts Committee as its:",
       options: [
-        "Chairman",
         "Co-opted member and convener",
+        "Chairman",
         "Constitutional Advisor",
         "Secretary of State",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Krishna Kripalani was later co-opted as a member and convener of the committee.",
     },
@@ -199,8 +199,8 @@ const QUIZ_congress_experts = {
         "III. K.M. Munshi served on both the Congress Experts Committee and the Drafting Committee.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Statements I and III are correct. Statement II is wrong — Nehru was NOT a member of the Drafting Committee.",
     },
@@ -208,11 +208,11 @@ const QUIZ_congress_experts = {
       q: "Granville Austin, who assessed the role of the Congress Experts Committee, was:",
       options: [
         "A British constitutional expert",
-        "An American constitutional expert",
         "An Indian jurist",
+        "An American constitutional expert",
         "A member of the Cabinet Mission",
       ],
-      correct: 1,
+      correct: 2,
       explain: "Granville Austin was an American constitutional expert.",
     },
     {
@@ -231,11 +231,11 @@ const QUIZ_congress_experts = {
       q: "The main purpose of constituting the Congress Experts Committee was to:",
       options: [
         "frame the final Constitution of India",
-        "prepare material for the Constituent Assembly while its elections were still in progress",
         "negotiate with the princely states",
+        "prepare material for the Constituent Assembly while its elections were still in progress",
         "design the National Flag",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "It was constituted to prepare material for the Constituent Assembly while the Assembly's elections were still in progress.",
     },

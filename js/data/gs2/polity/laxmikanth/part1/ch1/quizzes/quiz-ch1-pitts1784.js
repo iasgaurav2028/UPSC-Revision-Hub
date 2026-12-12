@@ -6,11 +6,11 @@ const QUIZ_ch1_pitts1784 = {
       q: "Pitt's India Act of 1784 was introduced in the British Parliament by:",
       options: [
         "Lord Cornwallis",
-        "William Pitt, the British Prime Minister",
-        "Warren Hastings",
         "Lord Canning",
+        "Warren Hastings",
+        "William Pitt, the British Prime Minister",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act was introduced by the then British Prime Minister, William Pitt, hence its name.",
     },
@@ -30,11 +30,11 @@ const QUIZ_ch1_pitts1784 = {
       q: "Under Pitt's India Act of 1784, which body was newly created to manage the Company's political affairs?",
       options: [
         "Council of India",
-        "Board of Control",
-        "Secretary of State's Office",
         "Indian Legislative Council",
+        "Secretary of State's Office",
+        "Board of Control",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Board of Control was newly created by this Act specifically to oversee the Company's political affairs.",
     },
@@ -42,11 +42,11 @@ const QUIZ_ch1_pitts1784 = {
       q: "The arrangement established by Pitt's India Act of 1784, under which the Court of Directors handled commerce while the Board of Control handled politics, is commonly referred to as:",
       options: [
         "Dyarchy",
-        "Double Government",
-        "Diarchy at the Centre",
         "Provincial Autonomy",
+        "Diarchy at the Centre",
+        "Double Government",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This dual arrangement is termed 'Double Government' — distinct from 'dyarchy', which refers to the later provincial/central power-sharing systems of 1919 and 1935.",
     },
@@ -66,11 +66,11 @@ const QUIZ_ch1_pitts1784 = {
       q: "Pitt's India Act of 1784 was the first Act to officially refer to the Company's Indian territories by which term?",
       options: [
         "Crown Colonies of India",
-        "British possessions in India",
         "Indian Empire",
+        "British possessions in India",
         "British Raj",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Act was significant for first officially calling the Company's Indian territories 'British possessions in India'.",
     },
@@ -112,11 +112,11 @@ const QUIZ_ch1_pitts1784 = {
       q: "Which of the following is a correct assessment of Pitt's India Act of 1784's place in India's constitutional evolution?",
       options: [
         "It marked the complete end of Company rule in India",
-        "It deepened British Parliamentary control over the Company's political functions, foreshadowing the eventual full Crown takeover in 1858",
-        "It was the first Act to introduce Indian representation in governance",
         "It returned full autonomy to the Company free of British Government oversight",
+        "It was the first Act to introduce Indian representation in governance",
+        "It deepened British Parliamentary control over the Company's political functions, foreshadowing the eventual full Crown takeover in 1858",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "By separating and asserting authority over the Company's political functions while leaving commerce with the Company, the Act deepened British Parliamentary control — a trajectory that culminated in the Crown's full takeover in 1858.",
     },
@@ -124,11 +124,11 @@ const QUIZ_ch1_pitts1784 = {
       q: "Under Pitt's India Act of 1784, control over the Company's trade and commerce remained with:",
       options: [
         "The Board of Control",
-        "The Court of Directors",
-        "The British Crown directly",
         "The Governor-General-in-Council",
+        "The British Crown directly",
+        "The Court of Directors",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Commercial affairs remained with the Court of Directors, the Company's own governing body — only political oversight shifted to the new Board of Control.",
     },
@@ -159,12 +159,12 @@ const QUIZ_ch1_pitts1784 = {
     {
       q: "A student notes: 'Under Pitt's India Act, the Board of Control effectively subordinated the East India Company's political decisions to the will of the British Government.' Which feature of the Act BEST supports this observation?",
       options: [
-        "The Board's supervisory power over civil, military, and revenue operations",
+        "The retention of the Governor-General of Bengal's title",
         "The naming of Indian territories as 'British possessions'",
         "The continuation of the Court of Directors' commercial role",
-        "The retention of the Governor-General of Bengal's title",
+        "The Board's supervisory power over civil, military, and revenue operations",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Board of Control's power to supervise and direct civil, military, and revenue operations is the clearest mechanism by which British Government oversight was imposed on the Company's political conduct.",
     },
@@ -172,11 +172,11 @@ const QUIZ_ch1_pitts1784 = {
       q: "In which year was Pitt's India Act passed, relative to the Regulating Act of 1773?",
       options: [
         "8 years earlier",
-        "8 years later",
         "11 years later",
+        "8 years later",
         "20 years later",
       ],
-      correct: 2,
+      correct: 1,
       explain: "1784 minus 1773 = 11 years later.",
     },
     {
@@ -206,12 +206,12 @@ const QUIZ_ch1_pitts1784 = {
     {
       q: "Which of the following terms best describes the significance of the 'British possessions in India' terminology introduced in Pitt's India Act of 1784?",
       options: [
-        "A purely symbolic phrase with no legal or administrative consequence",
         "An early linguistic marker of the shift from viewing India as Company property toward viewing it as territory under British political authority",
+        "A purely symbolic phrase with no legal or administrative consequence",
         "A term used exclusively for Bengal, excluding Bombay and Madras",
         "A term that immediately transferred legal ownership to the British Crown",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "While not an immediate legal transfer of ownership (that came later, in 1858), the phrase reflects an early conceptual shift toward treating Indian territories as under British political authority rather than purely Company commercial property.",
     },
@@ -231,11 +231,11 @@ const QUIZ_ch1_pitts1784 = {
       q: "Compared to the Regulating Act of 1773, Pitt's India Act of 1784 represented:",
       options: [
         "A retreat from British Parliamentary control over the Company",
-        "A deepening of British Parliamentary control by explicitly separating and asserting authority over the Company's political functions",
         "The complete abolition of the East India Company",
+        "A deepening of British Parliamentary control by explicitly separating and asserting authority over the Company's political functions",
         "A return to full independence for the Bombay and Madras Presidencies",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Act deepened Parliamentary control by creating a dedicated political oversight body (Board of Control), building on the Regulating Act's earlier, more limited oversight mechanisms.",
     },
@@ -243,11 +243,11 @@ const QUIZ_ch1_pitts1784 = {
       q: "Which of the following is the most accurate characterisation of Pitt's India Act of 1784 within the broader arc of Company Rule (1773–1858)?",
       options: [
         "It was the final Act of the Company Rule period",
-        "It was an intermediate Act that institutionalised dual control, later superseded by full Crown control in 1858",
         "It had no lasting institutional impact",
+        "It was an intermediate Act that institutionalised dual control, later superseded by full Crown control in 1858",
         "It was superseded almost immediately by the Regulating Act's reintroduction",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Pitt's India Act sits in the middle of the Company Rule timeline (1773–1858), institutionalising a dual-control model (Company commerce + Government politics) that persisted until the Crown assumed full control in 1858.",
     },
@@ -271,8 +271,8 @@ const QUIZ_ch1_pitts1784 = {
         "III. It established the system of Double Government.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and III are correct. Statement II is wrong — the Court of Directors was retained to manage commercial affairs.",
     },
@@ -292,12 +292,12 @@ const QUIZ_ch1_pitts1784 = {
     {
       q: "The 'Double Government' created by Pitt's India Act of 1784 refers to the division of authority between:",
       options: [
-        "The Governor-General and the Supreme Court",
         "The Court of Directors (commercial) and the Board of Control (political)",
+        "The Governor-General and the Supreme Court",
         "The British Crown and the British Parliament",
         "Bengal and the other two Presidencies",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Double Government divided authority between the Court of Directors, handling commerce, and the Board of Control, handling political affairs.",
     },
@@ -320,36 +320,36 @@ const QUIZ_ch1_pitts1784 = {
     {
       q: "Which term did Pitt's India Act of 1784 first use officially for the Company's Indian territories?",
       options: [
-        "British Raj",
         "British possessions in India",
+        "British Raj",
         "Crown territories",
         "Indian Empire",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Act was the first to officially refer to the Company's territories as 'British possessions in India'.",
     },
     {
       q: "The Board of Control set up under Pitt's India Act of 1784 was empowered to supervise operations relating to:",
       options: [
-        "Only military matters",
         "Civil, military, and revenue operations",
+        "Only military matters",
         "Only revenue collection",
         "Only trade and commerce",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Board of Control supervised and directed all civil, military, and revenue operations of British possessions in India.",
     },
     {
       q: "Which of the following is a correct cause-effect relationship regarding Pitt's India Act of 1784?",
       options: [
-        "Concerns over Company mismanagement led to greater British Government control over its political affairs",
-        "Indian demands for representation led to the creation of a legislature",
         "The Revolt of 1857 led to the abolition of the Company",
+        "Indian demands for representation led to the creation of a legislature",
+        "Concerns over Company mismanagement led to greater British Government control over its political affairs",
         "Cornwallis's demands led to the override power over the Council",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Anxiety over Company mismanagement prompted the Act, which deepened British Government control over the Company's political functions.",
     },
@@ -357,11 +357,11 @@ const QUIZ_ch1_pitts1784 = {
       q: "Under the system created by Pitt's India Act of 1784, ultimate authority over the Company's political decisions rested with:",
       options: [
         "The Company's shareholders",
-        "The Board of Control, representing the British Government",
-        "The Governor-General alone",
         "The Supreme Court at Calcutta",
+        "The Governor-General alone",
+        "The Board of Control, representing the British Government",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Ultimate political authority lay with the Board of Control on behalf of the British Government, while the Company retained commerce.",
     },

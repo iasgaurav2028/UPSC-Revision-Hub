@@ -4,12 +4,12 @@ const QUIZ_constitutionalism = {
     {
       q: "The key distinction between 'having a constitution' and 'constitutionalism' is that:",
       options: [
-        "A constitution is written while constitutionalism is oral",
         "A country can have a constitution (even a dictatorship) without constitutionalism — constitutionalism requires the constitution to actually impose effective limitations on government power",
+        "A constitution is written while constitutionalism is oral",
         "Constitutionalism means having a constitution that has been in force for more than 50 years",
         "Constitutionalism applies only to federal constitutions, not unitary ones",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The critical distinction: even a dictatorship can have a constitutional document without constitutionalism. Constitutionalism requires the constitution to ACTUALLY LIMIT government power in practice — not just on paper.",
     },
@@ -18,10 +18,10 @@ const QUIZ_constitutionalism = {
       options: [
         "India, where the Constitution has been amended 106+ times through democratic processes",
         "The USA, where the Supreme Court has struck down congressional legislation as unconstitutional",
-        "A dictatorship where the dictator's word is law, even though the country has a formal constitutional document",
         "New Zealand, which has an unwritten constitution but a functioning parliamentary democracy",
+        "A dictatorship where the dictator's word is law, even though the country has a formal constitutional document",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The chapter explicitly uses 'a country with a dictatorship, where the dictator's word is law' as the example of having a 'constitution' but not constitutionalism — the constitutional document exists but does not actually limit power.",
     },
@@ -68,8 +68,8 @@ const QUIZ_constitutionalism = {
         "'A form of government can only be classified as constitutional when the rulers are subject to a body of rules and principles, which limit the exercise of their power. Constitutional government is the antithesis of arbitrary rule.'",
         "This definition was given by:",
       ],
-      options: ["Friedrich", "Roucek", "Wheare", "Ybema"],
-      correct: 3,
+      options: ["Ybema", "Roucek", "Wheare", "Friedrich"],
+      correct: 0,
       explain:
         "This is Ybema's definition — identifiable by: 'rulers subject to a body of rules and principles', 'limit the exercise of their power', 'antithesis of arbitrary RULE'.",
     },
@@ -97,10 +97,10 @@ const QUIZ_constitutionalism = {
       options: [
         "Civilian control of the military",
         "An independent judiciary",
-        "Proportional representation in elections",
         "Police governed by law and judicial control",
+        "Proportional representation in elections",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Proportional representation in elections is NOT among Henkin's 8 elements. The 8 are: Popular sovereignty, Rule of law, Democratic government, Separation of powers, Independent judiciary, Civilian control of military, Police governed by law, Respect for individual rights.",
     },
@@ -115,12 +115,12 @@ const QUIZ_constitutionalism = {
         "How many of the above pairs are correctly matched?",
       ],
       options: [
-        "Only two pairs",
+        "All five pairs",
         "Only three pairs",
         "Only four pairs",
-        "All five pairs",
+        "Only two pairs",
       ],
-      correct: 3,
+      correct: 0,
       explain:
         "All five pairs are correctly matched — each of Henkin's elements maps to specific Indian constitutional provisions, demonstrating India's constitutionalism architecture.",
     },
@@ -144,11 +144,11 @@ const QUIZ_constitutionalism = {
       q: "Constitutionalism is described in the chapter as 'another name for the concept of a limited, and for this reason, a civilized government.' This description implies:",
       options: [
         "Only technologically advanced nations can have constitutionalism",
-        "Limiting government power is the criterion that distinguishes 'civilised' governance from 'uncivilised' or arbitrary rule",
         "A constitution must be written by civilised scholars to qualify as constitutionalism",
+        "Limiting government power is the criterion that distinguishes 'civilised' governance from 'uncivilised' or arbitrary rule",
         "Civilisation requires eliminating all government power, not just limiting it",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The chapter equates 'limited government' with 'civilised government' — the implication is that what distinguishes a 'civilised' political order is precisely the limitation of government power by law, as opposed to arbitrary/despotic rule.",
     },
@@ -162,12 +162,12 @@ const QUIZ_constitutionalism = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I, II and IV only",
-        "I and IV only",
         "I, II, III and IV",
+        "I and IV only",
+        "I, II and IV only",
         "II and III only",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Statements I, II, and IV are correct. Statement III is EXPLICITLY INCORRECT — the chapter states that 'arbitrary power in the hands of any individual or institution — even if conferred by a constitutional document — is a NEGATION of the concept of constitutionalism.' Arbitrary power = negation of constitutionalism.",
     },
@@ -192,12 +192,12 @@ const QUIZ_constitutionalism = {
         "Select the correct answer:",
       ],
       options: [
-        "I and II only",
         "I, II and III",
+        "I and II only",
         "III only",
         "II and III only",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Statements I and II are correct. Statement III is INCORRECT — the Indian military has NO constitutional power to override civilian governments. India has never had a military coup; the Constitution ensures complete civilian control over the armed forces.",
     },
@@ -230,10 +230,10 @@ const QUIZ_constitutionalism = {
       options: [
         "Only democratic republics with elected governments",
         "Any country that has a written constitution",
-        "A political order where government power is constrained by law, regardless of whether it is a republic or a monarchy — as long as power is not arbitrary",
         "Only countries that are members of the United Nations",
+        "A political order where government power is constrained by law, regardless of whether it is a republic or a monarchy — as long as power is not arbitrary",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The definition of constitutionalism focuses on 'limited government and rule of law' rather than the specific form of government (republic vs monarchy, federal vs unitary). A constitutional monarchy (like the UK) qualifies as constitutionalism; an elected government that governs arbitrarily may NOT — the focus is on whether power is actually constrained by law.",
     },
@@ -247,12 +247,12 @@ const QUIZ_constitutionalism = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I, III and IV only",
+        "I, II, III and IV",
         "II and IV only",
         "I and II only",
-        "I, II, III and IV",
+        "I, III and IV only",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Statements I, III, and IV are correct. Statement II is INCORRECT — democratic elections are necessary but NOT sufficient for constitutionalism. An elected government that then governs arbitrarily or concentrates unlimited power (even with popular support) violates constitutionalism. This is the lesson of 'elected autocracies' that undermine constitutional limits after taking power.",
     },
@@ -276,11 +276,11 @@ const QUIZ_constitutionalism = {
       q: "The essence of constitutionalism is best captured by which of the following expressions?",
       options: [
         "Unlimited government",
-        "Limited government",
-        "Majoritarian government",
         "Military government",
+        "Majoritarian government",
+        "Limited government",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Constitutionalism means essentially 'limited government' (Roucek) — government whose powers are restrained by law, as opposed to arbitrary, despotic or unrestrained rule.",
     },
@@ -293,8 +293,8 @@ const QUIZ_constitutionalism = {
         "IV. Respect for individual rights",
         "How many of the above are among Henkin's eight elements?",
       ],
-      options: ["Only two", "Only three", "All four", "Only one"],
-      correct: 2,
+      options: ["All four", "Only three", "Only two", "Only one"],
+      correct: 0,
       explain:
         "All four are among Henkin's eight elements of constitutionalism, along with democratic government, separation of powers, civilian control of the military, and police governed by law and judicial control.",
     },
@@ -302,11 +302,11 @@ const QUIZ_constitutionalism = {
       q: "Which one of the following pairs is correctly matched?",
       options: [
         "Grundnorm — Roucek",
-        "Effective restraints upon governmental action — Friedrich",
-        "Quasi-federal — Louis Henkin",
         "Rigid and flexible classification — Ybema",
+        "Quasi-federal — Louis Henkin",
+        "Effective restraints upon governmental action — Friedrich",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "'Effective restraints upon governmental action' is Friedrich's definition of constitutionalism. Grundnorm is Kelsen's, quasi-federal is Wheare's, and the rigid/flexible classification is Bryce's.",
     },
@@ -329,12 +329,12 @@ const QUIZ_constitutionalism = {
     {
       q: "According to the chapter, a constitutional government is described as a 'civilised' government primarily because it is:",
       options: [
-        "A technologically advanced government",
         "A limited government constrained by law",
+        "A technologically advanced government",
         "A government of the wealthy elite",
         "A government run by legal scholars",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The chapter equates constitutionalism with a 'limited, and for this reason, a civilised government' — the limitation of power by law is what makes governance 'civilised' as opposed to arbitrary or despotic.",
     },
@@ -342,11 +342,11 @@ const QUIZ_constitutionalism = {
       q: "Which Henkin element is MOST directly reflected by India's Fundamental Rights in Part III of the Constitution?",
       options: [
         "Civilian control of the military",
-        "Respect for individual rights",
-        "Popular sovereignty",
         "Separation of powers",
+        "Popular sovereignty",
+        "Respect for individual rights",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Fundamental Rights (Part III) most directly embody Henkin's element of 'respect for individual rights' — guaranteeing enforceable rights that the state cannot violate.",
     },
@@ -359,19 +359,19 @@ const QUIZ_constitutionalism = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I and II only",
-        "II and III only",
         "I and III only",
+        "II and III only",
+        "I and II only",
         "I, II and III",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is incorrect — arbitrary power, even if conferred by a constitutional document, is a NEGATION of constitutionalism, not consistent with it.",
     },
     {
       q: "Who among the following defined constitutionalism as 'essentially limited government... the antithesis of government by the unrestrained will of rulers'?",
-      options: ["Friedrich", "Roucek", "Wheare", "Ybema"],
-      correct: 1,
+      options: ["Roucek", "Friedrich", "Wheare", "Ybema"],
+      correct: 0,
       explain:
         "This is Roucek's definition — identifiable by 'essentially limited government' and 'antithesis of government by the unrestrained will of rulers'.",
     },

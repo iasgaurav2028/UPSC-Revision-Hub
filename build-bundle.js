@@ -78,6 +78,7 @@ const ENGINE_FILES = [
   "js/engine/loader.js",
   "js/engine/sync.js",
   "js/engine/revise.js",
+  "js/engine/tests.js",
   "js/engine/tree.js",
   "js/engine/notes.js",
   "js/engine/practice.js",
@@ -162,7 +163,13 @@ function buildSkeleton(treeData, quizData, idToChunk) {
       notesByChunk[chunk][node.id] = node.notes;
     }
 
-    if (quizData[node.id]) out.hasQuiz = true;
+    if (quizData[node.id]) {
+      out.hasQuiz = true;
+      // number of questions — lets the Tests list show "247 questions"
+      // without having to load every chapter first.
+      const qs = quizData[node.id].questions;
+      if (Array.isArray(qs)) out.qCount = qs.length;
+    }
 
     if (Array.isArray(node.children) && node.children.length) {
       out.children = node.children.map((c) => recur(c));

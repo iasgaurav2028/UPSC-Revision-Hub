@@ -18,10 +18,10 @@ const QUIZ_news_births_deaths = {
       options: [
         "The District Magistrate",
         "The Sub-Divisional Magistrate",
-        "An authorised Executive Magistrate",
         "A Judicial Magistrate First Class",
+        "An authorised Executive Magistrate",
       ],
-      correct: 3,
+      correct: 2,
       explain:
         "For delays exceeding two years, the amendment requires an order of a Judicial Magistrate First Class (JMFC) — escalating from administrative to judicial scrutiny.",
     },
@@ -46,19 +46,19 @@ const QUIZ_news_births_deaths = {
         "Which of the statements given above are correct?",
       ],
       options: [
-        "I and II only",
         "I and III only",
+        "I and II only",
         "II and III only",
         "I, II and III",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Statements I and III are correct. Statement II is wrong — a delay of >1 year but ≤2 years needs a DM/SDM/authorised Executive Magistrate order, not a JMFC (which is required only for delays beyond two years).",
     },
     {
       q: "Which provision of the Registration of Births and Deaths Act, 1969 was amended by the 2026 Act to alter the delayed-registration procedure?",
-      options: ["Section 13(3)", "Section 30", "Section 17A", "Section 44(3)"],
-      correct: 0,
+      options: ["Section 30", "Section 13(3)", "Section 17A", "Section 44(3)"],
+      correct: 1,
       explain:
         "Section 13(3), which governs delayed registration, was amended to introduce graded scrutiny based on the length of delay.",
     },
@@ -66,11 +66,11 @@ const QUIZ_news_births_deaths = {
       q: "Which Ministry is the nodal ministry for the Registration of Births and Deaths Act and the Civil Registration System?",
       options: [
         "Ministry of Health and Family Welfare",
-        "Ministry of Statistics and Programme Implementation",
         "Ministry of Home Affairs",
+        "Ministry of Statistics and Programme Implementation",
         "Ministry of Law and Justice",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The Act and the Civil Registration System (under the Registrar General & Census Commissioner of India) fall under the Ministry of Home Affairs.",
     },
@@ -90,11 +90,11 @@ const QUIZ_news_births_deaths = {
       q: "The 2026 amendment is best described as:",
       options: [
         "A modernisation of civil registration through digital and integrated databases",
-        "A measure making delayed registration more stringent through graded scrutiny",
-        "The creation of a new national population register",
         "A transfer of registration powers exclusively to the Centre",
+        "The creation of a new national population register",
+        "A measure making delayed registration more stringent through graded scrutiny",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The 2026 amendment is narrow — it makes delayed registration more stringent ('1 → 2 → Judicial'). The broader modernisation/integration changes were largely made by the 2023 amendment.",
     },
@@ -106,8 +106,8 @@ const QUIZ_news_births_deaths = {
         "3. Passed by Rajya Sabha",
         "Select the correct order (earliest first):",
       ],
-      options: ["1 → 2 → 3", "2 → 1 → 3", "3 → 2 → 1", "1 → 3 → 2"],
-      correct: 0,
+      options: ["2 → 1 → 3", "1 → 2 → 3", "3 → 2 → 1", "1 → 3 → 2"],
+      correct: 1,
       explain:
         "Introduced in Lok Sabha on 29 July 2026, passed by Lok Sabha on 31 July 2026, and passed by Rajya Sabha on 4 August 2026.",
     },
@@ -130,8 +130,8 @@ const QUIZ_news_births_deaths = {
     },
     {
       q: "Under which section of the 1969 Act do State Governments have rule-making powers to carry out the purposes of the Act?",
-      options: ["Section 13(3)", "Section 30", "Section 17A", "Section 8"],
-      correct: 1,
+      options: ["Section 13(3)", "Section 17A", "Section 30", "Section 8"],
+      correct: 2,
       explain:
         "Section 30 of the Registration of Births and Deaths Act, 1969 gives State Governments rule-making powers — relevant to the federalism dimension.",
     },
@@ -139,11 +139,11 @@ const QUIZ_news_births_deaths = {
       q: "The Civil Registration System (CRS) in India functions under:",
       options: [
         "The National Statistical Office",
-        "The Registrar General & Census Commissioner of India (Ministry of Home Affairs)",
-        "The Ministry of Health and Family Welfare",
         "NITI Aayog",
+        "The Ministry of Health and Family Welfare",
+        "The Registrar General & Census Commissioner of India (Ministry of Home Affairs)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The CRS operates under the Registrar General & Census Commissioner of India, which is under the Ministry of Home Affairs.",
     },
@@ -163,11 +163,11 @@ const QUIZ_news_births_deaths = {
       q: "The earlier (2023) amendment to the Registration of Births and Deaths Act came into force on:",
       options: [
         "1 January 2023",
-        "1 October 2023",
         "26 January 2024",
+        "1 October 2023",
         "1 July 2024",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The 2023 amendment's provisions came into force on 1 October 2023 — distinct from the narrower 2026 amendment on delayed registration.",
     },
@@ -179,8 +179,8 @@ const QUIZ_news_births_deaths = {
         "III. Both delay categories require verification of correctness and payment of the prescribed fee.",
         "How many of the statements are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["All three", "Only two", "Only one", "None"],
+      correct: 0,
       explain:
         "All three are correct — the amendment changes Section 13(3), the MHA is the nodal ministry, and both delay tiers require verification and the prescribed fee.",
     },
@@ -199,12 +199,12 @@ const QUIZ_news_births_deaths = {
     {
       q: "A key distinction the amendment relies upon is that a Judicial Magistrate First Class exercises _____ functions, whereas an Executive Magistrate exercises _____ functions.",
       options: [
-        "judicial; executive/administrative",
+        "administrative; legislative",
         "executive; judicial",
         "legislative; judicial",
-        "administrative; legislative",
+        "judicial; executive/administrative",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The JMFC exercises judicial functions while the Executive Magistrate exercises executive/administrative functions — hence escalation to a JMFC for delays beyond two years signals higher (judicial) scrutiny.",
     },
@@ -212,11 +212,11 @@ const QUIZ_news_births_deaths = {
       q: "Which of the following best captures the guiding principle of the 2026 amendment?",
       options: [
         "Shorter delay = higher scrutiny",
-        "Longer delay = higher scrutiny",
         "All registrations require judicial approval",
+        "Longer delay = higher scrutiny",
         "Registration is optional after two years",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The amendment escalates scrutiny with the length of delay — 'longer delay = higher scrutiny' (administrative for 1-2 years, judicial beyond 2 years).",
     },
@@ -224,11 +224,11 @@ const QUIZ_news_births_deaths = {
       q: "Which of the following is cited as a concern/challenge of the 2026 amendment?",
       options: [
         "It abolishes the Civil Registration System",
-        "Stricter procedures may disadvantage people in remote/tribal areas and add to lower-judiciary workload",
-        "It removes the requirement of a birth certificate entirely",
         "It transfers registration to the private sector",
+        "It removes the requirement of a birth certificate entirely",
+        "Stricter procedures may disadvantage people in remote/tribal areas and add to lower-judiciary workload",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Concerns include reduced accessibility for remote/tribal/disadvantaged groups and added workload on JMFCs, alongside digital-divide, privacy and federalism issues.",
     },
@@ -240,8 +240,8 @@ const QUIZ_news_births_deaths = {
         "III. The CRS can fully replace the Census.",
         "How many of the statements are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct; III is wrong — the CRS is not a substitute for the Census. The two are complementary.",
     },

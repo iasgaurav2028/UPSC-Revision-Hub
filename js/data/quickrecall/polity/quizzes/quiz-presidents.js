@@ -5,35 +5,35 @@ const QUIZ_qr_presidents = {
       q: "Who was the first President of India?",
       options: [
         "Dr. S. Radhakrishnan",
-        "Dr. Rajendra Prasad",
-        "Dr. Zakir Husain",
         "V. V. Giri",
+        "Dr. Zakir Husain",
+        "Dr. Rajendra Prasad",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Dr. Rajendra Prasad was the first President of India (1950–1962) and the only President to serve two full terms.",
     },
     {
       q: "Which President of India was the first to die in office?",
       options: [
-        "Fakhruddin Ali Ahmed",
         "Zakir Husain",
+        "Fakhruddin Ali Ahmed",
         "V. V. Giri",
         "Neelam Sanjiva Reddy",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Dr. Zakir Husain (President 1967–1969) was the first President to die in office. Fakhruddin Ali Ahmed also later died in office (1977).",
     },
     {
       q: "Which President was the only person to be elected to the office as an independent candidate?",
       options: [
-        "Neelam Sanjiva Reddy",
         "V. V. Giri",
+        "Neelam Sanjiva Reddy",
         "R. Venkataraman",
         "K. R. Narayanan",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "V. V. Giri is the only person elected President as an independent candidate (1969). He had earlier served as Acting President.",
     },
@@ -65,11 +65,11 @@ const QUIZ_qr_presidents = {
       q: "Which President of India served two full terms in office?",
       options: [
         "Dr. S. Radhakrishnan",
-        "Dr. Rajendra Prasad",
-        "Dr. A. P. J. Abdul Kalam",
         "R. Venkataraman",
+        "Dr. A. P. J. Abdul Kalam",
+        "Dr. Rajendra Prasad",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Only Dr. Rajendra Prasad served two full terms (1950–1962). No other President has served two terms.",
     },
@@ -96,11 +96,11 @@ const QUIZ_qr_presidents = {
       q: "Which President is popularly known as the 'Missile Man of India' and the 'People's President'?",
       options: [
         "K. R. Narayanan",
-        "Dr. A. P. J. Abdul Kalam",
         "R. Venkataraman",
+        "Dr. A. P. J. Abdul Kalam",
         "Pranab Mukherjee",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Dr. A. P. J. Abdul Kalam (President 2002–2007) is called the 'Missile Man of India' and the 'People's President'.",
     },
@@ -158,11 +158,11 @@ const QUIZ_qr_presidents = {
       q: "Who among the following served as an Acting President of India?",
       options: [
         "Dr. S. Radhakrishnan",
-        "M. Hidayatullah",
-        "R. Venkataraman",
         "Pratibha Patil",
+        "R. Venkataraman",
+        "M. Hidayatullah",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "M. Hidayatullah served as Acting President, as did V. V. Giri and B. D. Jatti at different times.",
     },
@@ -177,11 +177,11 @@ const QUIZ_qr_presidents = {
       q: "Which President immediately preceded Droupadi Murmu in office?",
       options: [
         "Pranab Mukherjee",
-        "Ram Nath Kovind",
-        "Pratibha Patil",
         "Dr. A. P. J. Abdul Kalam",
+        "Pratibha Patil",
+        "Ram Nath Kovind",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Ram Nath Kovind (2017–2022) was the President immediately before Droupadi Murmu (2022–present).",
     },
@@ -201,11 +201,11 @@ const QUIZ_qr_presidents = {
       q: "Who was the third President of India?",
       options: [
         "V. V. Giri",
-        "Dr. Zakir Husain",
-        "Fakhruddin Ali Ahmed",
         "Dr. S. Radhakrishnan",
+        "Fakhruddin Ali Ahmed",
+        "Dr. Zakir Husain",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Dr. Zakir Husain (1967–1969) was the third President of India and the first Muslim to hold the office.",
     },

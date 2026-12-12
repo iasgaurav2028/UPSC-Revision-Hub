@@ -23,15 +23,15 @@ const QUIZ_qr_freedom_journey = {
         "3. Formation of the Muslim League",
         "Select the correct order (earliest first):",
       ],
-      options: ["2 → 3 → 1", "1 → 2 → 3", "3 → 2 → 1", "2 → 1 → 3"],
-      correct: 0,
+      options: ["3 → 2 → 1", "1 → 2 → 3", "2 → 3 → 1", "2 → 1 → 3"],
+      correct: 2,
       explain:
         "Partition of Bengal (1905) → Muslim League (1906) → Surat Split (1907).",
     },
     {
       q: "Gandhi's first Satyagraha in India (1917) was launched at:",
-      options: ["Kheda", "Champaran", "Ahmedabad", "Bardoli"],
-      correct: 1,
+      options: ["Kheda", "Ahmedabad", "Champaran", "Bardoli"],
+      correct: 2,
       explain:
         "The Champaran Satyagraha (1917), on behalf of indigo cultivators in Bihar, was Gandhi's first Satyagraha in India.",
     },
@@ -94,12 +94,12 @@ const QUIZ_qr_freedom_journey = {
     {
       q: "The Poona Pact (1932) was signed between Gandhi and:",
       options: [
-        "Jawaharlal Nehru",
         "B. R. Ambedkar",
+        "Jawaharlal Nehru",
         "Muhammad Ali Jinnah",
         "Subhas Chandra Bose",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Poona Pact (1932) between Gandhi and Ambedkar replaced separate electorates for the Depressed Classes with reserved seats in a joint electorate.",
     },
@@ -108,10 +108,10 @@ const QUIZ_qr_freedom_journey = {
       options: [
         "Non-Cooperation Movement",
         "Civil Disobedience Movement",
-        "Quit India Movement",
         "Swadeshi Movement",
+        "Quit India Movement",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Gandhi gave the 'Do or Die' call during the Quit India Movement of 1942.",
     },
@@ -125,11 +125,11 @@ const QUIZ_qr_freedom_journey = {
       q: "The Azad Hind Fauj (Indian National Army) and the Provisional Government were associated with:",
       options: [
         "Bhagat Singh",
-        "Subhas Chandra Bose",
-        "Bal Gangadhar Tilak",
         "Lala Lajpat Rai",
+        "Bal Gangadhar Tilak",
+        "Subhas Chandra Bose",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Subhas Chandra Bose led the Azad Hind Fauj and set up the Provisional Government of Free India (1943).",
     },
@@ -137,11 +137,11 @@ const QUIZ_qr_freedom_journey = {
       q: "The Lucknow Pact (1916) is significant because it marked:",
       options: [
         "The split between Moderates and Extremists",
-        "Congress–Muslim League unity",
-        "The launch of the Non-Cooperation Movement",
         "The partition of Bengal",
+        "The launch of the Non-Cooperation Movement",
+        "Congress–Muslim League unity",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Lucknow Pact (1916) brought Congress and the Muslim League together, and reunited the Moderates and Extremists within the Congress.",
     },
@@ -167,23 +167,23 @@ const QUIZ_qr_freedom_journey = {
     {
       q: "India attained independence on:",
       options: [
-        "26 January 1947",
         "15 August 1947",
+        "26 January 1947",
         "26 November 1949",
         "15 August 1950",
       ],
-      correct: 1,
+      correct: 0,
       explain: "India became independent on 15 August 1947.",
     },
     {
       q: "The Government of India Act, 1935 is best known for introducing:",
       options: [
         "Separate electorates for the first time",
-        "Provincial autonomy",
-        "Dyarchy at the provincial level",
         "The office of Governor-General",
+        "Dyarchy at the provincial level",
+        "Provincial autonomy",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Government of India Act, 1935 introduced provincial autonomy (replacing provincial dyarchy of 1919) and provided for an all-India federation.",
     },
@@ -195,8 +195,8 @@ const QUIZ_qr_freedom_journey = {
         "III. 1946 — Royal Indian Navy Mutiny",
         "How many of the above pairs are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["All three", "Only two", "Only one", "None"],
+      correct: 0,
       explain:
         "All three are correctly matched — 1937 provincial elections, 1945 INA trials, and the 1946 Royal Indian Navy Mutiny.",
     },

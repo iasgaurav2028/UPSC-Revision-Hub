@@ -3,19 +3,19 @@ const QUIZ_ch5_text = {
   questions: [
     {
       q: "Which Constitution was the first to begin with a Preamble?",
-      options: ["American", "British", "French", "Irish"],
-      correct: 0,
+      options: ["Irish", "British", "French", "American"],
+      correct: 3,
       explain: "Many countries, including India, followed this practice.",
     },
     {
       q: "The Preamble is based on the Objectives Resolution drafted and moved by:",
       options: [
         "Sardar Patel",
-        "B.R. Ambedkar",
-        "Rajendra Prasad",
         "Jawaharlal Nehru",
+        "Rajendra Prasad",
+        "B.R. Ambedkar",
       ],
-      correct: 3,
+      correct: 1,
       explain: "Nehru moved it.",
     },
     {
@@ -54,18 +54,18 @@ const QUIZ_ch5_text = {
     {
       q: "Which three words were added to the Preamble in 1976?",
       options: [
-        "Secular, Republic and Unity",
         "Socialist, Secular and Integrity",
+        "Secular, Republic and Unity",
         "Sovereign, Socialist and Secular",
         "Socialist, Democratic and Integrity",
       ],
-      correct: 1,
+      correct: 0,
       explain: "By the 42nd Amendment.",
     },
     {
       q: "How many ingredients or components does the Preamble reveal?",
-      options: ["Five", "Three", "Six", "Four"],
-      correct: 3,
+      options: ["Five", "Three", "Four", "Six"],
+      correct: 2,
       explain: "Authority, nature, objectives and date.",
     },
     {
@@ -84,21 +84,21 @@ const QUIZ_ch5_text = {
       options: [
         "9 December 1946",
         "26 January 1950",
-        "15 August 1947",
         "26 November 1949",
+        "15 August 1947",
       ],
-      correct: 3,
+      correct: 2,
       explain: "Fourth ingredient.",
     },
     {
       q: "Which are the objectives of the Constitution as per the Preamble?",
       options: [
         "Liberty, property, equality and justice",
-        "Justice, liberty, equality and fraternity",
-        "Sovereignty, socialism, secularism and democracy",
         "Unity, integrity, justice and equality",
+        "Sovereignty, socialism, secularism and democracy",
+        "Justice, liberty, equality and fraternity",
       ],
-      correct: 1,
+      correct: 3,
       explain: "Third ingredient.",
     },
     {
@@ -115,35 +115,35 @@ const QUIZ_ch5_text = {
     {
       q: "In the Preamble, India is described as:",
       options: [
-        "Sovereign Secular Socialist Republic Democratic",
+        "Sovereign Socialist Secular Democratic Republic",
         "Sovereign Democratic Socialist Secular Republic",
         "Socialist Sovereign Secular Democratic Republic",
-        "Sovereign Socialist Secular Democratic Republic",
+        "Sovereign Secular Socialist Republic Democratic",
       ],
-      correct: 3,
+      correct: 0,
       explain: "Correct order of words.",
     },
     {
       q: "Which liberty is NOT mentioned in the Preamble?",
       options: [
-        "Liberty of association",
+        "Liberty of worship",
         "Liberty of expression",
         "Liberty of thought",
-        "Liberty of worship",
+        "Liberty of association",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Preamble lists thought, expression, belief, faith and worship.",
     },
     {
       q: "The Preamble promises equality of:",
       options: [
-        "Status and of opportunity",
+        "Caste and creed",
         "Wealth and income",
         "Birth and place",
-        "Caste and creed",
+        "Status and of opportunity",
       ],
-      correct: 0,
+      correct: 3,
       explain: "As in the text.",
     },
     {
@@ -166,8 +166,8 @@ const QUIZ_ch5_text = {
         "IV. Constitution commenced: 26 November 1949",
         "How many of the above pairs are correctly matched?",
       ],
-      options: ["Only one", "Only two", "Only three", "All four"],
-      correct: 2,
+      options: ["Only one", "Only two", "All four", "Only three"],
+      correct: 3,
       explain: "The Constitution commenced on 26 January 1950.",
     },
     {
@@ -188,23 +188,23 @@ const QUIZ_ch5_text = {
     {
       q: "The Preamble begins with the words:",
       options: [
-        "In the name of God",
-        "India, that is Bharat",
         "We, the People of India",
+        "India, that is Bharat",
+        "In the name of God",
         "We, the Constituent Assembly",
       ],
-      correct: 2,
+      correct: 0,
       explain: "As in the text.",
     },
     {
       q: "Which of these is NOT an ingredient of the Preamble as per the chapter?",
       options: [
-        "Procedure for amendment",
         "Nature of the State",
+        "Procedure for amendment",
         "Objectives",
         "Source of authority",
       ],
-      correct: 0,
+      correct: 1,
       explain: "The four are authority, nature, objectives and date.",
     },
     {

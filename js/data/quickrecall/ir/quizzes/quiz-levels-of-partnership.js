@@ -5,11 +5,11 @@ const QUIZ_qr_levels_partnership = {
       q: "Which of the following represents the LOWEST/basic level of bilateral engagement?",
       options: [
         "Strategic Partnership",
-        "Normal Diplomatic Relations",
-        "Comprehensive Strategic Partnership",
         "Special & Privileged Strategic Partnership",
+        "Comprehensive Strategic Partnership",
+        "Normal Diplomatic Relations",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Normal Diplomatic Relations (embassies, visas, basic trade and cultural exchange) is the lowest level of engagement.",
     },
@@ -17,11 +17,11 @@ const QUIZ_qr_levels_partnership = {
       q: "A partnership focused on long-term cooperation in defence, security, technology and counter-terrorism is typically termed a:",
       options: [
         "Cooperative Partnership",
-        "Strategic Partnership",
-        "Normal Diplomatic Relation",
         "Consular Relation",
+        "Normal Diplomatic Relation",
+        "Strategic Partnership",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A Strategic Partnership denotes high, long-term cooperation on strategic interests such as defence, security and technology.",
     },
@@ -42,23 +42,23 @@ const QUIZ_qr_levels_partnership = {
       q: "The highest tier in the partnership hierarchy, reflecting the deepest trust and priority, is the:",
       options: [
         "Cooperative Partnership",
-        "Strategic Partnership",
-        "Comprehensive Strategic Partnership",
         "Special & Privileged Strategic Partnership",
+        "Comprehensive Strategic Partnership",
+        "Strategic Partnership",
       ],
-      correct: 3,
+      correct: 1,
       explain:
         "The Special & Privileged Strategic Partnership represents the highest level of trust and engagement (e.g. India–Russia).",
     },
     {
       q: "A 'Comprehensive Strategic Partnership' is best described as cooperation that:",
       options: [
-        "Is limited to trade and visas only",
         "Spans almost all sectors — defence, economy, technology and global issues",
+        "Is limited to trade and visas only",
         "Involves no defence cooperation",
         "Exists only between neighbouring countries",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "A Comprehensive Strategic Partnership widens strategic cooperation to almost all sectors — defence, economy, technology and global issues.",
     },
@@ -108,24 +108,24 @@ const QUIZ_qr_levels_partnership = {
         "Select the correct order (lowest first):",
       ],
       options: [
-        "2 → 3 → 1 → 4",
+        "4 → 1 → 3 → 2",
         "3 → 2 → 1 → 4",
         "2 → 1 → 3 → 4",
-        "4 → 1 → 3 → 2",
+        "2 → 3 → 1 → 4",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Rising order: Cooperative Partnership → Strategic Partnership → Comprehensive Strategic Partnership → Special & Privileged Strategic Partnership.",
     },
     {
       q: "India's calibrated hierarchy of partnerships is most closely linked to which strategic doctrine?",
       options: [
-        "Non-alignment (Cold War era only)",
         "Multi-alignment",
+        "Non-alignment (Cold War era only)",
         "Isolationism",
         "Collective security alliance",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The graded architecture of ties reflects India's strategy of 'multi-alignment' — engaging different powers at different depths to maximise autonomy in a multipolar world.",
     },
@@ -145,11 +145,11 @@ const QUIZ_qr_levels_partnership = {
       q: "Which of the following pairs a partnership example correctly as commonly cited for India?",
       options: [
         "India–Russia — Normal Diplomatic Relations",
-        "India–UAE — Comprehensive Strategic Partnership",
         "India–Australia — Cooperative Partnership only",
+        "India–UAE — Comprehensive Strategic Partnership",
         "India–Russia — Cooperative Partnership",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "India–UAE and India–Australia are commonly cited as Comprehensive Strategic Partnerships; India–Russia is a Special & Privileged Strategic Partnership.",
     },
@@ -184,19 +184,19 @@ const QUIZ_qr_levels_partnership = {
     {
       q: "Deep defence cooperation, resilient supply chains and geopolitical alignment are features most associated with a:",
       options: [
-        "Cooperative Partnership",
-        "Normal Diplomatic Relation",
         "Special & Privileged Strategic Partnership",
+        "Normal Diplomatic Relation",
+        "Cooperative Partnership",
         "Consular Relation",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "These deepest-trust features — critical technologies, resilient supply chains and geopolitical alignment — define the Special & Privileged Strategic Partnership tier.",
     },
     {
       q: "How many broad tiers are described in this hierarchy of bilateral engagement (from Normal Diplomatic Relations to Special & Privileged Strategic Partnership)?",
-      options: ["Three", "Four", "Five", "Six"],
-      correct: 2,
+      options: ["Three", "Four", "Six", "Five"],
+      correct: 3,
       explain:
         "Five tiers: Normal Diplomatic Relations, Cooperative Partnership, Strategic Partnership, Comprehensive Strategic Partnership, and Special & Privileged Strategic Partnership.",
     },
@@ -208,20 +208,20 @@ const QUIZ_qr_levels_partnership = {
         "III. The same country's tier is always identical across all its partners.",
         "How many of the statements are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Only I and II are correct. III is wrong — the same country's tier can differ across different partners and can change over time.",
     },
     {
       q: "Which tier sits immediately BELOW the Comprehensive Strategic Partnership in the hierarchy?",
       options: [
-        "Normal Diplomatic Relations",
-        "Cooperative Partnership",
         "Strategic Partnership",
+        "Cooperative Partnership",
+        "Normal Diplomatic Relations",
         "Special & Privileged Strategic Partnership",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "The order is Cooperative → Strategic → Comprehensive Strategic, so the Strategic Partnership sits immediately below the Comprehensive Strategic Partnership.",
     },

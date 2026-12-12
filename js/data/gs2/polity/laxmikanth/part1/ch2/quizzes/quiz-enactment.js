@@ -17,23 +17,23 @@ const QUIZ_enactment = {
       q: "The second reading (clause by clause consideration) of the Draft Constitution:",
       options: [
         "Started 4 November 1948 and ended 9 November 1948",
-        "Started 15 November 1948 and ended 17 October 1949",
         "Started 14 November 1949 and ended 26 November 1949",
+        "Started 15 November 1948 and ended 17 October 1949",
         "Started 15 November 1948 and ended 26 November 1949",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The second reading started on 15 November 1948 and ended on 17 October 1949 — the longest stage of the enactment process.",
     },
     {
       q: "During the second reading of the Draft Constitution, how many amendments were proposed and how many were actually discussed?",
       options: [
-        "7,653 proposed; 7,635 discussed",
-        "2,473 proposed; 7,653 discussed",
         "7,653 proposed; 2,473 discussed",
+        "2,473 proposed; 7,653 discussed",
+        "7,653 proposed; 7,635 discussed",
         "2,473 proposed; 2,473 discussed",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "7,653 amendments were proposed; of these, 2,473 were actually discussed in the Assembly.",
     },
@@ -42,10 +42,10 @@ const QUIZ_enactment = {
       options: [
         "15 November 1948",
         "17 October 1949",
-        "14 November 1949",
         "26 November 1949",
+        "14 November 1949",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The third reading started on 14 November 1949. The motion was declared passed on 26 November 1949.",
     },
@@ -53,11 +53,11 @@ const QUIZ_enactment = {
       q: "The motion moved by Dr. Ambedkar during the third reading was:",
       options: [
         "'The Constitution be adopted by the Assembly'",
-        "'The Constitution as settled by the Assembly be passed'",
         "'The Constitution be enacted and given to the people of India'",
+        "'The Constitution as settled by the Assembly be passed'",
         "'The Draft Constitution be accepted with all amendments'",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Dr. Ambedkar moved: 'the Constitution as settled by the Assembly be passed' — the exact wording is a testable detail.",
     },
@@ -85,11 +85,11 @@ const QUIZ_enactment = {
       q: "The Constitution as originally adopted on 26 November 1949 contained:",
       options: [
         "A Preamble, 395 Articles, and 12 Schedules",
-        "A Preamble, 395 Articles, and 8 Schedules",
-        "A Preamble, 448 Articles, and 12 Schedules",
         "395 Articles and 8 Schedules (no Preamble initially)",
+        "A Preamble, 448 Articles, and 12 Schedules",
+        "A Preamble, 395 Articles, and 8 Schedules",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The original Constitution had a Preamble, 395 Articles, and 8 Schedules. Note: the Preamble was enacted AFTER the rest of the Constitution.",
     },
@@ -154,10 +154,10 @@ const QUIZ_enactment = {
       options: [
         "All 7,653 proposed amendments were incorporated into the Constitution",
         "The first reading lasted exactly 10 days",
-        "The second reading was the longest stage of the drafting process, lasting nearly a year",
         "The Drafting Committee proposed all 7,653 amendments",
+        "The second reading was the longest stage of the drafting process, lasting nearly a year",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The second reading ran from 15 November 1948 to 17 October 1949 — nearly a year — making it the longest stage. The passage says 7,653 were 'proposed' and 2,473 'discussed', not 'incorporated'. The first reading was 5 days (4–9 November), not 10.",
     },
@@ -169,20 +169,20 @@ const QUIZ_enactment = {
         "III. All 299 members of the Assembly signed the Constitution on 26 November 1949.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "II and III only", "I, II and III", "I only"],
-      correct: 0,
+      options: ["I, II and III", "II and III only", "I and II only", "I only"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is incorrect — only 284 of 299 members were present and signed.",
     },
     {
       q: "Which of the following correctly describes the sequence of the three readings of the Draft Constitution?",
       options: [
-        "First: 4 Nov 1948; Second: 15 Nov 1948 – 17 Oct 1949; Third: 14 Nov 1949 – 26 Nov 1949",
+        "First: 9 Nov 1948; Second: 17 Oct 1949; Third: 26 Nov 1949",
         "First: 15 Nov 1948; Second: 4 Nov 1948 – 9 Nov 1948; Third: 14 Nov 1949",
         "First: 4 Nov 1948 – 9 Nov 1948; Second: 15 Nov 1948; Third: 26 Nov 1949",
-        "First: 9 Nov 1948; Second: 17 Oct 1949; Third: 26 Nov 1949",
+        "First: 4 Nov 1948; Second: 15 Nov 1948 – 17 Oct 1949; Third: 14 Nov 1949 – 26 Nov 1949",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "First reading: introduced 4 Nov 1948, discussed till 9 Nov 1948. Second reading: 15 Nov 1948 to 17 Oct 1949 (clause by clause). Third reading: started 14 Nov 1949, passed 26 Nov 1949.",
     },
@@ -194,8 +194,8 @@ const QUIZ_enactment = {
         "III. The second reading ended on 26 November 1949.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is wrong — the second reading ended on 17 October 1949, not 26 November 1949.",
     },
@@ -214,8 +214,8 @@ const QUIZ_enactment = {
         "III. Members who signed on 26 November 1949 — 299",
         "How many of the pairs given above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Pairs I and II are correct. Pair III is wrong — 284 of the 299 members were present and signed on 26 November 1949.",
     },
@@ -239,11 +239,11 @@ const QUIZ_enactment = {
       q: "Every year, 26 November is celebrated in India as:",
       options: [
         "Republic Day",
-        "Constitution Day (Samvidhan Divas)",
         "Independence Day",
+        "Constitution Day (Samvidhan Divas)",
         "National Integration Day",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "26 November is celebrated as Constitution Day (Samvidhan Divas), a decision taken by the Government of India on 19 November 2015.",
     },

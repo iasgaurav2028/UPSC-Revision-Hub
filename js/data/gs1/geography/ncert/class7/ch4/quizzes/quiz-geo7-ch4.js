@@ -28,8 +28,8 @@ const QUIZ_geo7_ch4 = {
     },
     {
       q: "The greenhouse effect is primarily caused by which gas in the atmosphere?",
-      options: ["Nitrogen", "Oxygen", "Argon", "Carbon Dioxide"],
-      correct: 3,
+      options: ["Nitrogen", "Oxygen", "Carbon Dioxide", "Argon"],
+      correct: 2,
       explain:
         "Carbon dioxide (CO₂) creates the greenhouse effect by trapping heat radiated from the Earth — preventing it from escaping into space.",
     },
@@ -52,33 +52,33 @@ const QUIZ_geo7_ch4 = {
     {
       q: "The correct sequence of atmospheric layers from Earth's surface upward is:",
       options: [
-        "Troposphere → Stratosphere → Mesosphere → Thermosphere → Exosphere",
+        "Exosphere → Thermosphere → Mesosphere → Stratosphere → Troposphere",
         "Stratosphere → Troposphere → Mesosphere → Exosphere → Thermosphere",
         "Troposphere → Mesosphere → Stratosphere → Thermosphere → Exosphere",
-        "Exosphere → Thermosphere → Mesosphere → Stratosphere → Troposphere",
+        "Troposphere → Stratosphere → Mesosphere → Thermosphere → Exosphere",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "From Earth's surface upward: Troposphere → Stratosphere → Mesosphere → Thermosphere → Exosphere.",
     },
     {
       q: "Almost all weather phenomena like rainfall, fog and hailstorm occur in which layer of the atmosphere?",
-      options: ["Stratosphere", "Mesosphere", "Troposphere", "Thermosphere"],
-      correct: 2,
+      options: ["Troposphere", "Mesosphere", "Stratosphere", "Thermosphere"],
+      correct: 0,
       explain:
         "The Troposphere (average height 13 km) is the most important layer — we breathe here and almost all weather phenomena occur here.",
     },
     {
       q: "Which layer of the atmosphere is ideal for flying aeroplanes and contains the ozone layer?",
-      options: ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"],
-      correct: 1,
+      options: ["Troposphere", "Mesosphere", "Stratosphere", "Thermosphere"],
+      correct: 2,
       explain:
         "The Stratosphere (up to 50 km) is almost free from clouds and weather — making it ideal for aeroplanes. It also contains the ozone layer that protects us from harmful sun rays.",
     },
     {
       q: "Meteorites burn up on entering which layer of the atmosphere?",
-      options: ["Troposphere", "Stratosphere", "Mesosphere", "Exosphere"],
-      correct: 2,
+      options: ["Troposphere", "Mesosphere", "Stratosphere", "Exosphere"],
+      correct: 1,
       explain:
         "Meteorites burn up in the Mesosphere (up to 80 km) on entering from space.",
     },
@@ -87,10 +87,10 @@ const QUIZ_geo7_ch4 = {
       options: [
         "Stratosphere",
         "Ozone layer",
-        "Ionosphere (part of Thermosphere)",
         "Exosphere",
+        "Ionosphere (part of Thermosphere)",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Ionosphere, which is a part of the Thermosphere (80–400 km), helps in radio transmission by reflecting radio waves back to the Earth.",
     },
@@ -98,11 +98,11 @@ const QUIZ_geo7_ch4 = {
       q: "Which of the following correctly distinguishes 'weather' from 'climate'?",
       options: [
         "Weather is the long-term average atmospheric condition; Climate is the daily condition",
-        "Weather is the hour-to-hour, day-to-day atmospheric condition; Climate is the average weather condition over a longer period",
-        "Weather and climate refer to the same concept",
         "Weather refers only to temperature; Climate refers only to rainfall",
+        "Weather and climate refer to the same concept",
+        "Weather is the hour-to-hour, day-to-day atmospheric condition; Climate is the average weather condition over a longer period",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Weather is the day-to-day/hour-to-hour condition of the atmosphere; Climate is the average weather condition of a place over a longer period of time.",
     },
@@ -122,11 +122,11 @@ const QUIZ_geo7_ch4 = {
       q: "The amount of insolation decreases from the equator towards the poles. This explains why:",
       options: [
         "The equator receives less heat than the poles",
-        "The poles are colder than the equatorial regions",
-        "The equator has more rainfall than the poles",
         "The poles have more daylight than the equator",
+        "The equator has more rainfall than the poles",
+        "The poles are colder than the equatorial regions",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Since insolation (incoming solar energy) decreases from the equator to the poles, equatorial regions are warmer and polar regions are colder — also explaining why poles are covered with snow.",
     },
@@ -134,11 +134,11 @@ const QUIZ_geo7_ch4 = {
       q: "Air pressure is highest at:",
       options: [
         "The top of the atmosphere",
-        "Mountain peaks",
         "Sea level",
+        "Mountain peaks",
         "The equator",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Air pressure is highest at sea level and decreases as we go up the layers of the atmosphere — because there is more air above pushing down at lower altitudes.",
     },
@@ -147,17 +147,17 @@ const QUIZ_geo7_ch4 = {
       options: [
         "High pressure → cloudy skies and wet weather",
         "Low pressure → clear and sunny skies",
-        "High pressure → clear and sunny skies; Low pressure → cloudy and wet weather",
         "Low pressure → clear and sunny skies; High pressure → cloudy and wet weather",
+        "High pressure → clear and sunny skies; Low pressure → cloudy and wet weather",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "High temperature → air rises → low pressure → cloudy/wet. Low temperature → air sinks → high pressure → clear/sunny. This is a frequently tested pairing.",
     },
     {
       q: "The movement of air from high pressure area to low pressure area is called:",
-      options: ["Rain", "Tide", "Wind", "Precipitation"],
-      correct: 2,
+      options: ["Wind", "Tide", "Rain", "Precipitation"],
+      correct: 0,
       explain:
         "Wind is the movement of air from a high pressure area to a low pressure area.",
     },
@@ -178,18 +178,18 @@ const QUIZ_geo7_ch4 = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
         "All three pairs",
+        "Only two pairs",
         "None of the pairs",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "All three pairs are correctly matched — trade winds/westerlies/easterlies are permanent; monsoons are seasonal; loo and land/sea breeze are local winds.",
     },
     {
       q: "Which instrument is used to measure atmospheric pressure?",
-      options: ["Thermometer", "Rain gauge", "Barometer", "Wind vane"],
-      correct: 2,
+      options: ["Thermometer", "Barometer", "Rain gauge", "Wind vane"],
+      correct: 1,
       explain:
         "A Barometer (Barometre) measures atmospheric pressure. A Thermometer measures temperature, a Rain gauge measures rainfall, and a Wind vane shows wind direction.",
     },
@@ -209,11 +209,11 @@ const QUIZ_geo7_ch4 = {
       q: "The Odisha supercyclone of October 1999 is significant as a case study because it illustrates:",
       options: [
         "A purely geological event with no atmospheric factors",
-        "The devastating combination of wind velocity, heavy rain and tidal surge causing widespread destruction in a coastal state",
         "A volcanic eruption causing climate change",
+        "The devastating combination of wind velocity, heavy rain and tidal surge causing widespread destruction in a coastal state",
         "The formation of a tsunami in the Bay of Bengal",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Odisha supercyclone (winds up to 260 km/hr, lasting 36+ hours) shows how cyclones cause damage through three factors: wind velocity, heavy rain, and tidal surge — directly relevant to GS-3 Disaster Management.",
     },
@@ -221,11 +221,11 @@ const QUIZ_geo7_ch4 = {
       q: "Which of the following statements about oxygen in the atmosphere is correct?",
       options: [
         "It is the most plentiful gas in the atmosphere",
-        "It is the second most plentiful gas; animals breathe it and plants produce it during photosynthesis",
-        "It makes up 78% of the atmosphere",
         "Only bacteria can use it directly",
+        "It makes up 78% of the atmosphere",
+        "It is the second most plentiful gas; animals breathe it and plants produce it during photosynthesis",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Oxygen (21%) is the second most plentiful gas after nitrogen. Humans and animals breathe it, and green plants produce it during photosynthesis.",
     },
@@ -238,8 +238,8 @@ const QUIZ_geo7_ch4 = {
     },
     {
       q: "In which layer of the atmosphere do light gases like helium and hydrogen float off into space?",
-      options: ["Stratosphere", "Mesosphere", "Thermosphere", "Exosphere"],
-      correct: 3,
+      options: ["Stratosphere", "Mesosphere", "Exosphere", "Thermosphere"],
+      correct: 2,
       explain:
         "The Exosphere is the uppermost layer with very thin air, from where light gases like helium and hydrogen float into space.",
     },
@@ -251,20 +251,20 @@ const QUIZ_geo7_ch4 = {
         "III. Extinction of some plants and animals",
         "How many of the above are mentioned as consequences of global warming?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 1,
       explain:
         "All three are consequences of global warming mentioned in the chapter — melting snow, rising sea levels with coastal flooding, drastic climate changes, and extinction of some species.",
     },
     {
       q: "A wind is named after:",
       options: [
-        "The direction towards which it blows",
         "The direction from which it blows",
+        "The direction towards which it blows",
         "The season in which it blows",
         "The speed at which it blows",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "A wind is named after the direction FROM which it blows — for example, a wind blowing from the west is called a westerly.",
     },
@@ -284,11 +284,11 @@ const QUIZ_geo7_ch4 = {
       q: "Cyclonic rainfall is caused when:",
       options: [
         "Warm moist air is pushed up the windward side of hills",
-        "Cold air and warm air meet, with the warm air rising over the cold air",
-        "The ground heats up strongly during summer afternoons",
         "Winds blow constantly from high to low pressure",
+        "The ground heats up strongly during summer afternoons",
+        "Cold air and warm air meet, with the warm air rising over the cold air",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Cyclonic rainfall occurs when a mass of cold air and a mass of warm air meet; the lighter warm air rises over the cold air and cools, producing rainfall.",
     },
@@ -309,11 +309,11 @@ const QUIZ_geo7_ch4 = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
         "All three pairs",
+        "Only two pairs",
         "None of the pairs",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "All three pairs are correctly matched — thermometer (temperature), rain gauge (rainfall amount), and wind vane (wind direction). A barometer measures atmospheric pressure.",
     },

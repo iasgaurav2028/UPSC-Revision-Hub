@@ -18,11 +18,11 @@ const QUIZ_changes_independence_act = {
       q: "The Mountbatten Plan for the partition of India was announced on:",
       options: [
         "28 April 1947",
-        "3 June 1947",
         "15 August 1947",
+        "3 June 1947",
         "22 January 1947",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Mountbatten Plan (June 3 Plan) was announced on 3 June 1947, after which most princely states sent their representatives to the Assembly.",
     },
@@ -34,8 +34,8 @@ const QUIZ_changes_independence_act = {
         "III. It increased the total membership of the Assembly from 299 to 389.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "I, II and III", "II and III only", "I only"],
-      correct: 0,
+      options: ["I only", "I, II and III", "II and III only", "I and II only"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is incorrect — membership DECREASED from 389 to 299 (not increased), due to Muslim League members from Pakistan areas withdrawing.",
     },
@@ -44,10 +44,10 @@ const QUIZ_changes_independence_act = {
       options: [
         "Dr. Rajendra Prasad",
         "Jawaharlal Nehru",
-        "G.V. Mavalankar",
         "Dr. B.R. Ambedkar",
+        "G.V. Mavalankar",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "G.V. Mavalankar presided over the Assembly when it met as the Dominion Legislature. Dr. Rajendra Prasad chaired it when it met as the Constituent body.",
     },
@@ -83,11 +83,11 @@ const QUIZ_changes_independence_act = {
       q: "Which of the following areas that went to Pakistan caused a reduction in the Constituent Assembly's membership?",
       options: [
         "Baroda, Bikaner, Jaipur, Patiala, Rewa, Udaipur",
-        "West Punjab, East Bengal, NWFP, Sindh, Baluchistan, and Sylhet District of Assam",
         "Hyderabad, Kashmir, Travancore, Cochin, Mysore, Bhopal",
+        "West Punjab, East Bengal, NWFP, Sindh, Baluchistan, and Sylhet District of Assam",
         "Madras, Bombay, United Provinces, Bihar, Bengal, Assam",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The six areas whose representatives withdrew were West Punjab, East Bengal, NWFP, Sindh, Baluchistan, and Sylhet District of Assam — all included in Pakistan.",
     },
@@ -137,8 +137,8 @@ const QUIZ_changes_independence_act = {
         "III. National Flag adopted — 24 January 1950",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "II and III only", "I, II and III", "I only"],
-      correct: 0,
+      options: ["I only", "II and III only", "I, II and III", "I and II only"],
+      correct: 3,
       explain:
         "Statements I and II are correct — both the Anthem and Song were adopted on 24 January 1950. Statement III is incorrect — the National Flag was adopted much earlier, on 22 July 1947.",
     },
@@ -147,10 +147,10 @@ const QUIZ_changes_independence_act = {
       options: [
         "26 November 1949",
         "26 January 1950",
-        "24 January 1950",
         "15 August 1947",
+        "24 January 1950",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Dr. Rajendra Prasad was elected as the first President of India on 24 January 1950, just before the Constitution came into force on 26 January 1950.",
     },
@@ -158,11 +158,11 @@ const QUIZ_changes_independence_act = {
       q: "The final session of the Constituent Assembly was held on:",
       options: [
         "26 November 1949",
-        "24 January 1950",
         "26 January 1950",
+        "24 January 1950",
         "17 April 1952",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Constituent Assembly held its final session on 24 January 1950, after which it continued as the Provisional Parliament from 26 January 1950.",
     },
@@ -180,8 +180,8 @@ const QUIZ_changes_independence_act = {
     },
     {
       q: "How many sessions did the Constituent Assembly hold in total while drafting the Constitution?",
-      options: ["9 sessions", "11 sessions", "13 sessions", "7 sessions"],
-      correct: 1,
+      options: ["9 sessions", "7 sessions", "13 sessions", "11 sessions"],
+      correct: 3,
       explain:
         "The Constituent Assembly had 11 sessions in all, spread over 2 years, 11 months, and 18 days.",
     },
@@ -201,24 +201,24 @@ const QUIZ_changes_independence_act = {
     {
       q: "Which of the following correctly pairs an 'Other Function' of the Constituent Assembly with its correct date?",
       options: [
-        "National Anthem adopted — 22 July 1947",
-        "National Flag adopted — 24 January 1950",
         "First President elected — 24 January 1950",
+        "National Flag adopted — 24 January 1950",
+        "National Anthem adopted — 22 July 1947",
         "Commonwealth membership ratified — August 1947",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "Dr. Rajendra Prasad was elected first President on 24 January 1950 — the only correctly matched pair. The Anthem was adopted on 24 January 1950 (not 22 July), the Flag on 22 July 1947 (not January 1950), and Commonwealth membership was ratified in May 1949 (not August 1947).",
     },
     {
       q: "Which of the following best distinguishes the dual role of the Constituent Assembly after the Indian Independence Act, 1947?",
       options: [
-        "It simultaneously debated the Constitution and foreign policy on the same days",
         "On separate days: it met as the Constituent body (chaired by Rajendra Prasad) to draft the Constitution, and as the Dominion Legislature (chaired by G.V. Mavalankar) to enact ordinary laws",
+        "It simultaneously debated the Constitution and foreign policy on the same days",
         "It drafted the Constitution in the mornings and enacted laws in the afternoons of the same days",
         "One half of the Assembly drafted the Constitution while the other half enacted laws simultaneously",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The two functions were performed on completely separate days with separate presiding officers — this structural distinction is the key testable detail of this section.",
     },
@@ -226,11 +226,11 @@ const QUIZ_changes_independence_act = {
       q: "The dual role of the Constituent Assembly (as a constituent body and a legislative body) continued until:",
       options: [
         "15 August 1947",
-        "26 November 1949",
-        "26 January 1950",
         "17 April 1952",
+        "26 January 1950",
+        "26 November 1949",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The dual function continued until 26 November 1949, when the work of constitution-making was completed.",
     },
@@ -308,8 +308,8 @@ const QUIZ_changes_independence_act = {
         "III. National Anthem adopted — 22 July 1947",
         "How many of the pairs given above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Pairs I and II are correct. Pair III is wrong — the National Anthem was adopted on 24 January 1950, not 22 July 1947.",
     },
@@ -317,11 +317,11 @@ const QUIZ_changes_independence_act = {
       q: "After its final session, the Constituent Assembly did not dissolve but continued as the Provisional Parliament of India from:",
       options: [
         "24 January 1950",
-        "26 January 1950",
         "17 April 1952",
+        "26 January 1950",
         "15 August 1947",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Assembly continued as the Provisional Parliament of India from 26 January 1950 until 17 April 1952.",
     },
@@ -340,8 +340,8 @@ const QUIZ_changes_independence_act = {
     },
     {
       q: "Which of the following was NOT among the six princely states whose representatives joined the Constituent Assembly on 28 April 1947?",
-      options: ["Baroda", "Bikaner", "Hyderabad", "Udaipur"],
-      correct: 2,
+      options: ["Baroda", "Bikaner", "Udaipur", "Hyderabad"],
+      correct: 3,
       explain:
         "The six states were Baroda, Bikaner, Jaipur, Patiala, Rewa and Udaipur. Hyderabad was not among them.",
     },

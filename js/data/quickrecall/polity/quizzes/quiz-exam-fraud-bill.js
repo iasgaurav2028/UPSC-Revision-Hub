@@ -6,11 +6,11 @@ const QUIZ_qr_exam_fraud = {
       q: "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026 is a revised version of which law?",
       options: [
         "The Right to Education Act, 2009",
-        "The Public Examinations (Prevention of Unfair Means) Act, 2024",
-        "The National Testing Agency Act, 2017",
         "The University Grants Commission Act, 1956",
+        "The National Testing Agency Act, 2017",
+        "The Public Examinations (Prevention of Unfair Means) Act, 2024",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The 2026 Bill amends and revises the Public Examinations (Prevention of Unfair Means) Act, 2024.",
     },
@@ -29,12 +29,12 @@ const QUIZ_qr_exam_fraud = {
     {
       q: "A major criticism of the 2024 Act, motivating the 2026 revision, was that it:",
       options: [
-        "Was struck down by the Supreme Court",
         "Did not secure a single conviction in about two years of operation",
+        "Was struck down by the Supreme Court",
         "Applied only to private examinations",
         "Had no penalty provisions",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The 2024 Act failed to secure even a single conviction over roughly two years, exposing an enforcement gap.",
     },
@@ -73,20 +73,20 @@ const QUIZ_qr_exam_fraud = {
     },
     {
       q: "The maximum fine for service providers under the enhanced anti-cheating provisions is:",
-      options: ["₹10 lakh", "₹25 lakh", "₹50 lakh", "₹1 crore"],
-      correct: 2,
+      options: ["₹10 lakh", "₹25 lakh", "₹1 crore", "₹50 lakh"],
+      correct: 3,
       explain:
         "The fine for service providers is raised to up to ₹50 lakh (from up to ₹10 lakh under the 2024 Act).",
     },
     {
       q: "Trials under the Bill are to be conducted in:",
       options: [
-        "Ordinary district courts",
         "Designated special fast-track courts",
+        "Ordinary district courts",
         "The Supreme Court directly",
         "Consumer courts",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Bill provides for trials in designated special fast-track courts to ensure speedy adjudication.",
     },
@@ -123,12 +123,12 @@ const QUIZ_qr_exam_fraud = {
     {
       q: "Which Ministry is the nodal ministry for the Bill?",
       options: [
-        "Ministry of Home Affairs",
         "Ministry of Education",
+        "Ministry of Home Affairs",
         "Ministry of Law and Justice",
         "Ministry of Personnel",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Ministry of Education is the nodal ministry; the Union Education Minister piloted the Bill.",
     },
@@ -148,11 +148,11 @@ const QUIZ_qr_exam_fraud = {
       q: "According to the Law Commission, common ground-level bottlenecks delaying such trials include all EXCEPT:",
       options: [
         "Absence of the accused",
-        "Non-attendance of police",
-        "Deficiencies in judicial case management and court/staff strength",
         "Excessive number of acquittals ordered by the Supreme Court",
+        "Deficiencies in judicial case management and court/staff strength",
+        "Non-attendance of police",
       ],
-      correct: 3,
+      correct: 1,
       explain:
         "The bottlenecks cited are absence of the accused, non-attendance of police, and weak judicial case management/court strength — not Supreme Court acquittals.",
     },
@@ -160,23 +160,23 @@ const QUIZ_qr_exam_fraud = {
       q: "The Bill was passed by Parliament and then sent to whom for assent?",
       options: [
         "The Chief Justice of India",
-        "The President of India",
         "The Attorney General",
+        "The President of India",
         "The Election Commission",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "After passage by both Houses, the Bill was sent to the President of India for assent to become law.",
     },
     {
       q: "The primary purpose of the 2026 Bill is to:",
       options: [
-        "Abolish national entrance examinations",
         "Ensure time-bound investigations, speedy trials, and stronger deterrence against organised exam-fraud",
+        "Abolish national entrance examinations",
         "Transfer all exams to state governments",
         "Reduce the number of public examinations",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Its primary purpose is to ensure time-bound investigations and speedy trials and to create stronger deterrence against organised crime groups involved in exam malpractice.",
     },
@@ -184,11 +184,11 @@ const QUIZ_qr_exam_fraud = {
       q: "The wide variation in fast-track court trial durations (e.g. ~257 days in Andhra Pradesh vs ~1,717 days in Delhi) was cited in the context of:",
       options: [
         "NEET result declaration",
-        "POCSO special courts, to illustrate systemic pendency challenges",
-        "Election petitions",
         "Income-tax appeals",
+        "Election petitions",
+        "POCSO special courts, to illustrate systemic pendency challenges",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The example of POCSO special courts' widely varying trial times was used to illustrate the systemic pendency challenge that fast-track courts face.",
     },
@@ -208,11 +208,11 @@ const QUIZ_qr_exam_fraud = {
       q: "Which of the following best captures the core governance lesson of the exam-fraud law debate?",
       options: [
         "Stringent penalties automatically eliminate malpractice",
-        "Effective deterrence requires investigative capacity, prosecutorial competence and judicial case-management, not just harsher penalties",
-        "Public examinations should be discontinued",
         "Only state governments can prevent exam fraud",
+        "Public examinations should be discontinued",
+        "Effective deterrence requires investigative capacity, prosecutorial competence and judicial case-management, not just harsher penalties",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The debate shows that deterrence depends on enforcement capacity and speedy, competent adjudication — harsher penalties alone are insufficient (as the 2024 Act's record demonstrates).",
     },

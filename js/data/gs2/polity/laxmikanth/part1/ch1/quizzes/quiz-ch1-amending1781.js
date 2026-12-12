@@ -6,11 +6,11 @@ const QUIZ_ch1_amending1781 = {
       q: "The Amending Act of 1781 is also known by which of the following names?",
       options: [
         "Act of Union",
-        "Act of Settlement",
         "Regulating Act",
+        "Act of Settlement",
         "Pitt's India Act",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Amending Act of 1781 is also known as the Act of Settlement.",
     },
@@ -30,11 +30,11 @@ const QUIZ_ch1_amending1781 = {
       q: "Under the Amending Act of 1781, the Governor-General and Council were exempted from the Supreme Court's jurisdiction with respect to:",
       options: [
         "All personal financial dealings, without exception",
-        "Acts carried out in their official capacity only",
         "Only matters relating to trade",
+        "Acts carried out in their official capacity only",
         "Actions taken after their retirement from office",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The exemption applied strictly to acts performed in an official capacity, not to personal conduct.",
     },
@@ -42,11 +42,11 @@ const QUIZ_ch1_amending1781 = {
       q: "Which of the following categories of disputes were excluded from the jurisdiction of the Supreme Court at Calcutta by the Amending Act of 1781?",
       options: [
         "Criminal disputes",
-        "Revenue matters and revenue-collection disputes",
-        "Disputes involving Europeans only",
         "Disputes involving the Governor-General personally",
+        "Disputes involving Europeans only",
+        "Revenue matters and revenue-collection disputes",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Revenue matters and disputes arising from revenue collection were specifically excluded from the Supreme Court's jurisdiction under this Act.",
     },
@@ -54,11 +54,11 @@ const QUIZ_ch1_amending1781 = {
       q: "As per the Amending Act of 1781, the Supreme Court at Calcutta was to apply personal law as follows:",
       options: [
         "English Common Law uniformly to all litigants",
-        "Hindu law to Hindus and Mohammedan law to Muslims",
-        "Company regulations to all litigants regardless of religion",
         "Personal law was abolished entirely by this Act",
+        "Company regulations to all litigants regardless of religion",
+        "Hindu law to Hindus and Mohammedan law to Muslims",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act required the Court to apply the litigant's own personal law — Hindu law for Hindus, Mohammedan law for Muslims.",
     },
@@ -66,11 +66,11 @@ const QUIZ_ch1_amending1781 = {
       q: "Under the Amending Act of 1781, appeals from Provincial Courts were to be directed to:",
       options: [
         "The Supreme Court at Calcutta directly",
-        "The Privy Council in London",
         "The Governor-General-in-Council",
+        "The Privy Council in London",
         "The Board of Control",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Appeals from Provincial Courts went to the Governor-General-in-Council, NOT to the Supreme Court — a frequently tested distinction from the 1773 arrangement.",
     },
@@ -95,10 +95,10 @@ const QUIZ_ch1_amending1781 = {
       options: [
         "The Supreme Court",
         "The Board of Control",
-        "The Governor-General-in-Council",
         "The Court of Directors",
+        "The Governor-General-in-Council",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Governor-General-in-Council was empowered to frame regulations governing the Provincial Courts and Councils.",
     },
@@ -117,12 +117,12 @@ const QUIZ_ch1_amending1781 = {
     {
       q: "Over which of the following did the Supreme Court retain jurisdiction under the Amending Act of 1781?",
       options: [
-        "All inhabitants of Calcutta",
-        "Only Company servants",
         "Only British subjects across India",
+        "Only Company servants",
+        "All inhabitants of Calcutta",
         "Only Provincial Court judges",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "The Supreme Court's jurisdiction was defined as covering all inhabitants of Calcutta.",
     },
@@ -159,12 +159,12 @@ const QUIZ_ch1_amending1781 = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I and II only",
+        "III only",
         "II and III only",
         "I, II and III",
-        "III only",
+        "I and II only",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III directly contradicts I and is incorrect — revenue disputes were EXCLUDED from, not transferred to, the Supreme Court.",
     },
@@ -172,11 +172,11 @@ const QUIZ_ch1_amending1781 = {
       q: "The Amending Act of 1781 is significant in the constitutional history of British India primarily because it:",
       options: [
         "Established the first Supreme Court in India",
-        "Curtailed judicial oversight over the executive administration and revenue matters",
-        "Introduced representative institutions for Indians",
         "Ended the East India Company's trade monopoly",
+        "Introduced representative institutions for Indians",
+        "Curtailed judicial oversight over the executive administration and revenue matters",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Its central significance lies in restricting the Supreme Court's jurisdiction over the executive and over revenue matters — the Supreme Court itself was established earlier (1773), and Indian representation and trade monopoly changes came much later.",
     },
@@ -195,12 +195,12 @@ const QUIZ_ch1_amending1781 = {
     {
       q: "Which of the following is an example of a matter that the Supreme Court, post-1781, could NOT adjudicate?",
       options: [
-        "A civil dispute between two inhabitants of Calcutta",
         "A dispute arising from the collection of land revenue",
+        "A civil dispute between two inhabitants of Calcutta",
         "A criminal matter involving a Calcutta resident",
         "A personal law matter between two Hindu litigants in Calcutta",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Revenue-collection disputes were specifically excluded from the Supreme Court's jurisdiction by the 1781 Act.",
     },
@@ -226,11 +226,11 @@ const QUIZ_ch1_amending1781 = {
       q: "The requirement under the Amending Act of 1781 that Hindus be tried by Hindu law and Muslims by Mohammedan law reflects which broader colonial administrative principle?",
       options: [
         "Uniform codification of law across British India",
-        "Accommodation of personal/religious law within a colonial judicial framework",
         "Complete replacement of Indian legal traditions with English Common Law",
+        "Accommodation of personal/religious law within a colonial judicial framework",
         "Abolition of religious distinctions in judicial matters",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "This reflects the colonial administration's early approach of accommodating existing personal/religious laws rather than imposing a uniform code — a pattern that persisted in various forms through much of British rule.",
     },
@@ -239,22 +239,22 @@ const QUIZ_ch1_amending1781 = {
       options: [
         "It is also known as the Act of Settlement",
         "It was passed to correct defects in the Regulating Act of 1773",
-        "It expanded the Supreme Court's jurisdiction to cover revenue disputes",
         "It empowered the Governor-General-in-Council to frame regulations for Provincial Courts",
+        "It expanded the Supreme Court's jurisdiction to cover revenue disputes",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "This statement is incorrect and thus the answer — the Act EXCLUDED revenue disputes from the Supreme Court's jurisdiction rather than expanding it to cover them.",
     },
     {
       q: "The Amending Act of 1781 settled the question of jurisdiction between which two institutions?",
       options: [
-        "The Board of Control and the Court of Directors",
         "The Supreme Court and the Governor-General-in-Council",
+        "The Board of Control and the Court of Directors",
         "The British Parliament and the British Crown",
         "The Governor of Bombay and the Governor of Madras",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Act settled the conflict between the Supreme Court and the executive (Governor-General-in-Council), which is why it is called the Act of Settlement.",
     },
@@ -300,11 +300,11 @@ const QUIZ_ch1_amending1781 = {
       q: "Which of the following best explains WHY the Amending Act of 1781 was necessary?",
       options: [
         "To establish the East India Company as a trading body",
-        "To resolve conflicts arising from ambiguities in the Regulating Act of 1773",
-        "To transfer power to the British Crown",
         "To introduce Indian representation in the legislature",
+        "To transfer power to the British Crown",
+        "To resolve conflicts arising from ambiguities in the Regulating Act of 1773",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act was passed to rectify the defects and ambiguities of the Regulating Act, 1773, chiefly regarding the Supreme Court's jurisdiction.",
     },
@@ -312,11 +312,11 @@ const QUIZ_ch1_amending1781 = {
       q: "Under the Amending Act of 1781, in personal matters the Supreme Court was required to apply:",
       options: [
         "English law to all litigants",
-        "Hindu law to Hindus and Mohammedan law to Muslims",
         "Company regulations to all litigants",
+        "Hindu law to Hindus and Mohammedan law to Muslims",
         "A single uniform civil code",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Act directed that Hindus be governed by Hindu law and Muslims by Mohammedan law within the Court's jurisdiction.",
     },
@@ -340,23 +340,23 @@ const QUIZ_ch1_amending1781 = {
       q: "The exemption of Company servants from the Supreme Court's jurisdiction under the Amending Act of 1781 applied to:",
       options: [
         "All their actions, personal and official",
-        "Only their official actions",
         "Only their personal actions",
+        "Only their official actions",
         "Only actions taken after retirement",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The exemption covered acts done in an official capacity, mirroring the exemption granted to the Governor-General and Council.",
     },
     {
       q: "Which of the following pairs is correctly matched with respect to the Amending Act of 1781?",
       options: [
-        "Revenue disputes — within Supreme Court jurisdiction",
         "Provincial Court appeals — Governor-General-in-Council",
+        "Revenue disputes — within Supreme Court jurisdiction",
         "Personal law — abolished",
         "Regulation-framing — Court of Directors",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Appeals from Provincial Courts lay to the Governor-General-in-Council; the other pairs are incorrectly matched.",
     },
@@ -364,11 +364,11 @@ const QUIZ_ch1_amending1781 = {
       q: "The Amending Act of 1781 reflects an early colonial tension between which two principles?",
       options: [
         "Free trade versus monopoly",
-        "Judicial oversight versus executive convenience",
-        "Centralisation versus decentralisation",
         "Communal versus joint electorates",
+        "Centralisation versus decentralisation",
+        "Judicial oversight versus executive convenience",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act resolved the tension between judicial oversight and executive convenience in favour of executive immunity for official acts.",
     },

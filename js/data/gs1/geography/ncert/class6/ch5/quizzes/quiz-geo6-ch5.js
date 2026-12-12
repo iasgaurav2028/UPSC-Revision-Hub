@@ -24,11 +24,11 @@ const QUIZ_geo6_ch5 = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
-        "Only three pairs",
         "All four pairs",
+        "Only three pairs",
+        "Only two pairs",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Pairs I and II are correctly matched. Pair III is incorrect — Hudor means Water (not Life). Pair IV is incorrect — Bios means Life (not Water).",
     },
@@ -36,11 +36,11 @@ const QUIZ_geo6_ch5 = {
       q: "The Earth is called the 'Blue Planet' because:",
       options: [
         "It appears blue due to its gaseous atmosphere",
-        "More than 71% of its surface is covered by water",
-        "The sky appears blue when viewed from space",
         "It has the most number of water bodies among all planets",
+        "The sky appears blue when viewed from space",
+        "More than 71% of its surface is covered by water",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Earth is called the 'Blue Planet' because more than 71% of its surface is covered with water, making it appear blue from space.",
     },
@@ -61,10 +61,10 @@ const QUIZ_geo6_ch5 = {
       options: [
         "Atlantic Ocean",
         "Indian Ocean",
-        "Pacific Ocean",
         "Arctic Ocean",
+        "Pacific Ocean",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Mariana Trench, the deepest point on Earth at 11,022 metres, is located in the Pacific Ocean.",
     },
@@ -85,19 +85,19 @@ const QUIZ_geo6_ch5 = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I, II and III only",
         "I and III only",
+        "I, II and III only",
         "I, II, III and IV",
         "II and IV only",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Statements I, II, and III are correct. Statement IV is incorrect — while a large part of Africa lies in the Northern Hemisphere, the Equator and Tropic of Capricorn also pass through it, meaning it extends into the Southern Hemisphere.",
     },
     {
       q: "The combined landmass of Europe and Asia is called:",
-      options: ["Pangaea", "Gondwana", "Eurasia", "Laurasia"],
-      correct: 2,
+      options: ["Eurasia", "Gondwana", "Pangaea", "Laurasia"],
+      correct: 0,
       explain: "The combined landmass of Europe and Asia is called Eurasia.",
     },
     {
@@ -105,10 +105,10 @@ const QUIZ_geo6_ch5 = {
       options: [
         "Himalayan Mountains",
         "Alps Mountains",
-        "Ural Mountains",
         "Caucasus Mountains",
+        "Ural Mountains",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Asia is separated from Europe by the Ural Mountains on the west.",
     },
@@ -162,12 +162,12 @@ const QUIZ_geo6_ch5 = {
     {
       q: "The five major oceans in order of their size (largest to smallest) are:",
       options: [
-        "Pacific, Atlantic, Indian, Southern, Arctic",
-        "Atlantic, Pacific, Indian, Arctic, Southern",
         "Pacific, Indian, Atlantic, Southern, Arctic",
+        "Atlantic, Pacific, Indian, Arctic, Southern",
+        "Pacific, Atlantic, Indian, Southern, Arctic",
         "Pacific, Atlantic, Southern, Indian, Arctic",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "In order of size: Pacific > Atlantic > Indian > Southern > Arctic.",
     },
@@ -175,35 +175,35 @@ const QUIZ_geo6_ch5 = {
       q: "Which ocean is described as 'S' shaped and is considered the busiest from the point of view of commerce?",
       options: [
         "Pacific Ocean",
-        "Atlantic Ocean",
         "Indian Ocean",
+        "Atlantic Ocean",
         "Southern Ocean",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Atlantic Ocean is 'S' shaped, flanked by North/South America on the west and Europe/Africa on the east, with a highly indented coastline that provides ideal natural harbours — making it the busiest ocean for commerce.",
     },
     {
       q: "Which is the only ocean named after a country?",
       options: [
-        "Atlantic Ocean",
-        "Pacific Ocean",
         "Indian Ocean",
+        "Pacific Ocean",
+        "Atlantic Ocean",
         "Southern Ocean",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "The Indian Ocean is the only ocean in the world named after a country — India.",
     },
     {
       q: "The Arctic Ocean is connected with the Pacific Ocean by:",
       options: [
-        "Strait of Malacca",
         "Bering Strait",
+        "Strait of Malacca",
         "Strait of Gibraltar",
         "Strait of Hormuz",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Arctic Ocean is connected with the Pacific Ocean by the Bering Strait, a narrow stretch of shallow water.",
     },
@@ -217,12 +217,12 @@ const QUIZ_geo6_ch5 = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I, II and III only",
-        "I, II, III and IV",
         "IV only",
+        "I, II, III and IV",
+        "I, II and III only",
         "I and III only",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Statements I, II, and III are correct. Statement IV is incorrect — temperature DECREASES as we go upward, not increases.",
     },
@@ -230,11 +230,11 @@ const QUIZ_geo6_ch5 = {
       q: "The five layers of the atmosphere, from Earth's surface upward, are:",
       options: [
         "Stratosphere, Troposphere, Mesosphere, Thermosphere, Exosphere",
-        "Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere",
-        "Exosphere, Thermosphere, Mesosphere, Stratosphere, Troposphere",
         "Troposphere, Mesosphere, Stratosphere, Thermosphere, Exosphere",
+        "Exosphere, Thermosphere, Mesosphere, Stratosphere, Troposphere",
+        "Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "From Earth's surface upward: Troposphere → Stratosphere → Mesosphere → Thermosphere → Exosphere.",
     },
@@ -246,8 +246,8 @@ const QUIZ_geo6_ch5 = {
         "III. It constitutes 21% of clean, dry air.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "I, II and III", "II and III only", "I only"],
-      correct: 0,
+      options: ["I only", "I, II and III", "II and III only", "I and II only"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is incorrect — CO₂ is a trace gas comprising only about 1% of the atmosphere (along with other gases). Oxygen comprises 21%, not CO₂.",
     },
@@ -270,12 +270,12 @@ const QUIZ_geo6_ch5 = {
     {
       q: "Which of the following pairs (Continent — Key Feature) is NOT correctly matched?",
       options: [
-        "Africa — World's longest river (Nile)",
+        "Australia — Lies entirely in the Northern Hemisphere",
         "South America — World's longest mountain range (Andes)",
         "North America — Linked to South America by Isthmus of Panama",
-        "Australia — Lies entirely in the Northern Hemisphere",
+        "Africa — World's longest river (Nile)",
       ],
-      correct: 3,
+      correct: 0,
       explain:
         "Australia lies entirely in the SOUTHERN Hemisphere, not the Northern Hemisphere — this is the incorrectly matched pair.",
     },
@@ -317,12 +317,12 @@ const QUIZ_geo6_ch5 = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I, II and III only",
-        "II and IV only",
         "I, II, III and IV",
+        "II and IV only",
+        "I, II and III only",
         "I and III only",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Statements I, II, and III are correct. Statement IV is incorrect — the Southern Ocean encircles ANTARCTICA, not Africa.",
     },
@@ -340,8 +340,8 @@ const QUIZ_geo6_ch5 = {
     },
     {
       q: "Which is the largest continent, covering about one-third of the total land area of the Earth?",
-      options: ["Africa", "Asia", "North America", "Europe"],
-      correct: 1,
+      options: ["Africa", "Europe", "North America", "Asia"],
+      correct: 3,
       explain:
         "Asia is the largest continent, covering about one-third of the total land area of the Earth.",
     },
@@ -350,10 +350,10 @@ const QUIZ_geo6_ch5 = {
       options: [
         "Arctic Ocean",
         "Indian Ocean",
-        "Southern Ocean",
         "Atlantic Ocean",
+        "Southern Ocean",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Southern Ocean encircles Antarctica and extends northward to 60° south latitude.",
     },
@@ -396,19 +396,19 @@ const QUIZ_geo6_ch5 = {
     {
       q: "In the atmosphere, nitrogen is important chiefly because it:",
       options: [
-        "Absorbs heat and keeps the planet warm",
         "Helps in the growth of living organisms",
+        "Absorbs heat and keeps the planet warm",
         "Is the gas we breathe to live",
         "Protects the Earth from harmful sun rays",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Nitrogen helps in the growth of living organisms; oxygen is the gas we breathe, and carbon dioxide absorbs heat.",
     },
     {
       q: "Approximately what percentage of the Earth's water is fresh water?",
-      options: ["21%", "29%", "2.5%", "71%"],
-      correct: 2,
+      options: ["2.5%", "29%", "21%", "71%"],
+      correct: 0,
       explain:
         "Only about 2.5% of the Earth's water is fresh water; more than 97% is salty ocean water.",
     },
@@ -416,18 +416,18 @@ const QUIZ_geo6_ch5 = {
       q: "Which of the following lines of latitude passes through Europe?",
       options: [
         "Equator",
-        "Tropic of Cancer",
         "Arctic Circle",
+        "Tropic of Cancer",
         "Tropic of Capricorn",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The Arctic Circle passes through Europe, which lies to the west of Asia and is bound by water on three sides.",
     },
     {
       q: "The Andes, the world's longest mountain range, runs from north to south through which continent?",
-      options: ["North America", "South America", "Africa", "Australia"],
-      correct: 1,
+      options: ["South America", "North America", "Africa", "Australia"],
+      correct: 0,
       explain:
         "The Andes, the world's longest mountain range, runs north-south through South America; the Amazon, the largest river by volume, also flows through it.",
     },

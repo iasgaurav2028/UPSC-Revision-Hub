@@ -5,11 +5,11 @@ const QUIZ_qr_types_of_mining = {
       q: "Which type of mining involves extracting minerals from the surface by removing soil and rock, and is generally the cheapest and safest?",
       options: [
         "Underground mining",
-        "Surface (open-cast) mining",
         "Placer mining",
+        "Surface (open-cast) mining",
         "In-situ mining",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Surface or open-cast mining removes overlying soil/rock to extract minerals near the surface — it is comparatively cheap, safe and high-yielding.",
     },
@@ -17,30 +17,30 @@ const QUIZ_qr_types_of_mining = {
       q: "Rat-hole mining, associated with coal extraction in Meghalaya, is a form of:",
       options: [
         "Surface mining",
-        "Underground mining",
-        "Placer mining",
         "In-situ mining",
+        "Placer mining",
+        "Underground mining",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Rat-hole mining is a hazardous form of underground mining involving narrow tunnels, notably used for coal in Meghalaya.",
     },
     {
       q: "Mining of valuable minerals from river beds, sand or beach deposits is called:",
       options: [
-        "Placer mining",
+        "Drilling",
         "Solution mining",
         "Open-cast mining",
-        "Drilling",
+        "Placer mining",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Placer mining recovers minerals such as gold and monazite from alluvial/placer deposits on river beds and beaches.",
     },
     {
       q: "In-situ (solution) mining, in which a solution is injected to dissolve the mineral which is then pumped to the surface, is commonly used for:",
-      options: ["Coal", "Uranium", "Iron ore", "Bauxite"],
-      correct: 1,
+      options: ["Uranium", "Coal", "Iron ore", "Bauxite"],
+      correct: 0,
       explain:
         "In-situ leaching/solution mining is used for minerals like uranium — a solution dissolves the ore underground and it is pumped up through pipes.",
     },
@@ -71,12 +71,12 @@ const QUIZ_qr_types_of_mining = {
     {
       q: "Monazite, a source of thorium, is typically recovered by which mining method?",
       options: [
-        "Placer mining",
         "In-situ mining",
+        "Placer mining",
         "Underground mining",
         "Drilling",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Monazite is recovered from beach and river sands (e.g. Kerala's coast) through placer mining.",
     },
@@ -88,8 +88,8 @@ const QUIZ_qr_types_of_mining = {
         "III. Rat-hole mining — Coal",
         "How many of the above pairs are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 1,
       explain:
         "All three are correct — drilling for hydrocarbons, in-situ leaching for uranium, and rat-hole mining for coal in Meghalaya.",
     },
@@ -104,11 +104,11 @@ const QUIZ_qr_types_of_mining = {
       q: "The NGT banned rat-hole mining primarily because of concerns over:",
       options: [
         "High profits to miners",
-        "Safety and environmental hazards",
-        "Low coal quality",
         "Excessive mechanisation",
+        "Low coal quality",
+        "Safety and environmental hazards",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Rat-hole mining was banned owing to worker-safety risks and environmental damage.",
     },
@@ -127,24 +127,24 @@ const QUIZ_qr_types_of_mining = {
     {
       q: "Which mining method is most associated with the risk of GROUNDWATER contamination?",
       options: [
-        "Surface mining",
-        "Placer mining",
         "In-situ (solution) mining",
+        "Placer mining",
+        "Surface mining",
         "Quarrying",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "In-situ leaching injects solutions underground, creating a risk of groundwater contamination.",
     },
     {
       q: "Which mining method generally involves the LARGEST land footprint and overburden dumps?",
       options: [
-        "Surface (open-cast) mining",
         "Underground mining",
+        "Surface (open-cast) mining",
         "In-situ mining",
         "Placer mining",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Surface mining removes large volumes of overburden, creating a big land footprint and waste dumps.",
     },
@@ -163,19 +163,19 @@ const QUIZ_qr_types_of_mining = {
     {
       q: "Which of the following is a recognised hazard specific to underground mining?",
       options: [
-        "Roof collapse, gas and flooding",
+        "Overburden dumping",
         "Loss of beach sand",
         "Solution leakage into aquifers",
-        "Overburden dumping",
+        "Roof collapse, gas and flooding",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Underground mining carries higher accident risks such as roof collapse, gas build-up and flooding.",
     },
     {
       q: "Petroleum and natural gas are extracted by which method?",
-      options: ["Drilling", "Placer mining", "Quarrying", "Glory-hole mining"],
-      correct: 0,
+      options: ["Quarrying", "Placer mining", "Drilling", "Glory-hole mining"],
+      correct: 2,
       explain:
         "Hydrocarbons like petroleum and natural gas are obtained by drilling wells, a form of extraction under the underground category.",
     },
@@ -193,19 +193,19 @@ const QUIZ_qr_types_of_mining = {
     },
     {
       q: "Rat-hole mining for coal is most associated with which Indian state?",
-      options: ["Rajasthan", "Meghalaya", "Kerala", "Goa"],
-      correct: 1,
+      options: ["Rajasthan", "Goa", "Kerala", "Meghalaya"],
+      correct: 3,
       explain: "Rat-hole coal mining is traditionally practised in Meghalaya.",
     },
     {
       q: "Which mining method is described as the cheapest, safest and highest-output among the four types?",
       options: [
-        "Underground mining",
         "Surface (open-cast) mining",
+        "Underground mining",
         "In-situ mining",
         "Placer mining",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Surface/open-cast mining is the cheapest, safest and most productive method.",
     },

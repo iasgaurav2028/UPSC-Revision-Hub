@@ -11,11 +11,70 @@
 // ╚══════════════════════════════════════════════════════════╝
 let quizState = { index: 0, answers: [], questions: [] };
 let currentPracticeNodeId = null;
+// "topic" = one topic's quiz;  "test" = random chapter test (see tests.js)
+let quizSession = { mode: "topic", unitId: null, size: 0 };
+
+// ── Per-question countdown (like an online MCQ exam) ──────────────
+// Every question gets QUIZ_SECONDS_PER_QUESTION seconds (a single
+// question can override it with a `seconds: N` field). When time runs
+// out the question is locked as "timed out" (counts as not correct),
+// the right answer + explanation are shown, and Next is enabled.
+const QUIZ_SECONDS_PER_QUESTION = 60;
+let quizTimer = null; // { id, deadline, total, index }
+
+function fmtClock(s) {
+  return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+}
+function quizLimitFor(q) {
+  return (q && q.seconds) || QUIZ_SECONDS_PER_QUESTION;
+}
+function stopQuestionTimer() {
+  if (quizTimer) {
+    clearInterval(quizTimer.id);
+    quizTimer = null;
+  }
+}
+function startQuestionTimer() {
+  stopQuestionTimer();
+  const q = quizState.questions[quizState.index];
+  if (!q) return;
+  const total = quizLimitFor(q);
+  quizTimer = {
+    total,
+    index: quizState.index,
+    deadline: Date.now() + total * 1000,
+    id: setInterval(tickQuestionTimer, 250),
+  };
+  tickQuestionTimer();
+}
+function tickQuestionTimer() {
+  if (!quizTimer) return;
+  const left = Math.max(0, quizTimer.deadline - Date.now());
+  const secs = Math.ceil(left / 1000);
+  const box = document.getElementById("quizTimer");
+  const txt = document.getElementById("quizTimerText");
+  const fill = document.getElementById("quizTimerFill");
+  if (txt) txt.textContent = "⏱ " + fmtClock(secs);
+  if (fill) fill.style.width = (left / (quizTimer.total * 1000)) * 100 + "%";
+  if (box) {
+    box.classList.toggle("warn", secs <= 20 && secs > 10);
+    box.classList.toggle("danger", secs <= 10);
+  }
+  if (left <= 0) {
+    const i = quizTimer.index;
+    stopQuestionTimer();
+    if (quizState.index === i && quizState.answers[i] === null) {
+      quizState.answers[i] = -1; // -1 = timed out
+      renderQuizQuestion();
+    }
+  }
+}
 
 function openQuiz(nodeId) {
   const quiz = QUIZ_DATA[nodeId];
   if (!quiz || !quiz.questions || quiz.questions.length === 0) return;
   currentPracticeNodeId = nodeId;
+  quizSession = { mode: "topic", unitId: null, size: 0 };
   quizState = {
     index: 0,
     answers: new Array(quiz.questions.length).fill(null),
@@ -27,7 +86,24 @@ function openQuiz(nodeId) {
   renderQuizQuestion();
 }
 
+// Start a quiz from a ready-made list of questions (used by random
+// chapter tests). opts: { mode, unitId, size, title, questions }
+function openQuizSession(opts) {
+  quizSession = { mode: opts.mode, unitId: opts.unitId, size: opts.size };
+  currentPracticeNodeId = null;
+  quizState = {
+    index: 0,
+    answers: new Array(opts.questions.length).fill(null),
+    questions: opts.questions,
+  };
+  document.getElementById("quizTitle").textContent = opts.title.toUpperCase();
+  document.getElementById("quizOverlay").classList.add("active");
+  document.getElementById("quizFooter").style.display = "flex";
+  renderQuizQuestion();
+}
+
 function closeQuiz() {
+  stopQuestionTimer();
   document.getElementById("quizOverlay").classList.remove("active");
 }
 
@@ -49,11 +125,18 @@ function renderQuizQuestion() {
   const letters = ["A", "B", "C", "D"];
 
   let html = `<div class="quiz-qnum">QUESTION ${index + 1} OF ${questions.length}</div>`;
+  if (selected === null) {
+    html += `<div class="quiz-timer" id="quizTimer" role="timer" aria-label="Time left for this question">
+      <span class="quiz-timer-text" id="quizTimerText">⏱ ${fmtClock(quizLimitFor(q))}</span>
+      <div class="quiz-timer-bar"><div class="quiz-timer-fill" id="quizTimerFill"></div></div>
+    </div>`;
+  }
 
   const questionText = Array.isArray(q.q)
     ? q.q.map((line) => esc(line)).join("<br>")
     : esc(q.q);
 
+  if (q.__src) html += `<div class="quiz-src">📘 ${esc(q.__src)}</div>`;
   html += `<div class="quiz-question">${questionText}</div>`;
   q.options.forEach((opt, i) => {
     let cls = "quiz-option";
@@ -69,10 +152,12 @@ function renderQuizQuestion() {
     </div>`;
   });
   if (selected !== null) {
-    html += `<div class="quiz-explain active">💡 ${esc(q.explain)}</div>`;
+    html += `<div class="quiz-explain active">💡 ${selected === -1 ? "<b>Time’s up</b> — the correct answer is highlighted. " : ""}${esc(q.explain)}</div>`;
   }
 
   document.getElementById("quizBody").innerHTML = html;
+  if (selected === null) startQuestionTimer();
+  else stopQuestionTimer();
 
   document.querySelectorAll(".quiz-option").forEach((opt) => {
     opt.addEventListener("click", () => {
@@ -94,10 +179,12 @@ function renderQuizQuestion() {
 }
 
 function renderQuizResult() {
+  stopQuestionTimer();
   const { questions, answers } = quizState;
   const total = questions.length;
   const score = answers.filter((a, i) => a === questions[i].correct).length;
-  const wrong = total - score; // unanswered count as wrong
+  const timedOut = answers.filter((a) => a === -1).length;
+  const wrong = total - score - timedOut; // timed-out questions are shown separately
   const pct = Math.round((score / total) * 100);
   document.getElementById("quizProgressFill").style.width = "100%";
   document.getElementById("quizFooter").style.display = "none";
@@ -119,23 +206,36 @@ function renderQuizResult() {
       <div class="quiz-result-breakdown">
         <div class="qr-stat qr-correct"><span class="qr-num">${score}</span><span class="qr-cap">Correct</span></div>
         <div class="qr-stat qr-wrong"><span class="qr-num">${wrong}</span><span class="qr-cap">Incorrect</span></div>
+        ${timedOut ? `<div class="qr-stat"><span class="qr-num">${timedOut}</span><span class="qr-cap">Timed out</span></div>` : ""}
         <div class="qr-stat"><span class="qr-num">${total}</span><span class="qr-cap">Total</span></div>
       </div>
+      ${quizSession.mode === "test" ? testBreakdownHtml(questions, answers) : ""}
       <div class="quiz-result-actions">
         <button class="quiz-retry-btn" id="quizReviewBtn">Review answers</button>
-        <button class="quiz-retry-btn primary" id="quizRetryBtn">Retry quiz</button>
+        <button class="quiz-retry-btn primary" id="quizRetryBtn">${quizSession.mode === "test" ? "New random test" : "Retry quiz"}</button>
       </div>
     </div>`;
 
   document.getElementById("quizRetryBtn").addEventListener("click", () => {
-    openQuiz(currentPracticeNodeId);
+    if (quizSession.mode === "test")
+      startChapterTest(quizSession.unitId, quizSession.size);
+    else openQuiz(currentPracticeNodeId);
   });
+  if (quizSession.mode === "test") bindTestBreakdown();
   document.getElementById("quizReviewBtn").addEventListener("click", () => {
     quizState.index = 0;
     document.getElementById("quizFooter").style.display = "flex";
     renderQuizQuestion();
   });
 
+  // Record the result once per attempt (opening "Review answers" and
+  // finishing again must not count as another attempt).
+  if (quizState.recorded) return;
+  quizState.recorded = true;
+  if (quizSession.mode === "test") {
+    finishChapterTest(quizSession.unitId, questions, answers);
+    return;
+  }
   const node = findNode(TREE_DATA, currentPracticeNodeId);
   if (node) {
     recordQuizResult(currentPracticeNodeId, score, total);

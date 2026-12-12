@@ -3,20 +3,20 @@ const QUIZ_qr_siliguri_corridor = {
   questions: [
     {
       q: "The Siliguri Corridor, or 'Chicken's Neck', is located in which state?",
-      options: ["Assam", "Sikkim", "West Bengal", "Bihar"],
-      correct: 2,
+      options: ["West Bengal", "Sikkim", "Assam", "Bihar"],
+      correct: 0,
       explain:
         "The Siliguri Corridor lies in West Bengal (Jalpaiguri/Darjeeling belt).",
     },
     {
       q: "The Siliguri Corridor connects the rest of India with:",
       options: [
-        "The eight North-Eastern states",
         "Nepal and Bhutan",
+        "The eight North-Eastern states",
         "The Andaman Islands",
         "Jammu & Kashmir",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "It is the only major land link between mainland India and the eight North-Eastern states.",
     },
@@ -34,8 +34,8 @@ const QUIZ_qr_siliguri_corridor = {
         "III. Bangladesh",
         "How many of the above border the corridor?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "Only two", "None", "All three"],
+      correct: 3,
       explain:
         "All three — Nepal (west), Bhutan (north) and Bangladesh (south) — flank the corridor.",
     },
@@ -49,24 +49,24 @@ const QUIZ_qr_siliguri_corridor = {
     {
       q: "The Siliguri Corridor is often described as India's:",
       options: [
-        "Golden Quadrilateral",
         "Strategic Lifeline",
+        "Golden Quadrilateral",
         "Silicon Valley",
         "Spice Route",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Because it is the sole land link to the North-East, the corridor is called India's 'Strategic Lifeline'.",
     },
     {
       q: "The nickname 'Chicken's Neck' for the Siliguri Corridor derives from:",
       options: [
-        "The shape of a chicken's neck joining the mainland (body) to the North-East (head)",
+        "The shape of the Teesta river",
         "A large poultry industry in Siliguri",
         "A colonial military code name",
-        "The shape of the Teesta river",
+        "The shape of a chicken's neck joining the mainland (body) to the North-East (head)",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The narrow strip resembles a chicken's neck linking the body (mainland) to the head (North-East).",
     },
@@ -79,8 +79,8 @@ const QUIZ_qr_siliguri_corridor = {
     },
     {
       q: "Which country lies to the WEST of the Siliguri Corridor?",
-      options: ["Nepal", "Bhutan", "Bangladesh", "China"],
-      correct: 0,
+      options: ["Bhutan", "Nepal", "Bangladesh", "China"],
+      correct: 1,
       explain:
         "Nepal borders the corridor to the west; Bhutan is to the north and Bangladesh to the south.",
     },
@@ -99,26 +99,26 @@ const QUIZ_qr_siliguri_corridor = {
     {
       q: "The Siliguri Corridor lies close to which strategically sensitive valley near the India-China frontier?",
       options: [
-        "Nubra Valley",
         "Chumbi Valley",
+        "Nubra Valley",
         "Galwan Valley",
         "Spiti Valley",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The corridor lies near China's Chumbi Valley (the Doklam region), heightening its strategic sensitivity.",
     },
     {
       q: "The 2017 standoff that underscored the strategic sensitivity of the Siliguri Corridor region occurred at:",
-      options: ["Galwan", "Doklam", "Pangong Tso", "Nathu La"],
-      correct: 1,
+      options: ["Galwan", "Nathu La", "Pangong Tso", "Doklam"],
+      correct: 3,
       explain:
         "The 2017 Doklam standoff, near the tri-junction close to the corridor, highlighted its strategic vulnerability.",
     },
     {
       q: "The commercial hub town of the corridor region, after which the corridor is named, is:",
-      options: ["Jalpaiguri", "Siliguri", "Cooch Behar", "Alipurduar"],
-      correct: 1,
+      options: ["Siliguri", "Jalpaiguri", "Cooch Behar", "Alipurduar"],
+      correct: 0,
       explain:
         "Siliguri, in the Jalpaiguri/Darjeeling belt of West Bengal, is the commercial hub and gives the corridor its name.",
     },
@@ -150,11 +150,11 @@ const QUIZ_qr_siliguri_corridor = {
       q: "The eight states connected to the rest of India through the Siliguri Corridor are collectively known as the:",
       options: [
         "Seven Sisters only",
-        "North-Eastern states",
         "Eastern Ghats states",
+        "North-Eastern states",
         "Trans-Himalayan states",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The corridor links the eight North-Eastern states (the 'Seven Sisters' plus Sikkim) to mainland India.",
     },
@@ -169,11 +169,11 @@ const QUIZ_qr_siliguri_corridor = {
       q: "The heavy concentration of international borders around the Siliguri Corridor primarily makes it:",
       options: [
         "Economically prosperous and self-sufficient",
-        "Strategically vulnerable",
         "Immune to blockades",
+        "Strategically vulnerable",
         "A free-trade zone",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Being flanked by three countries and near China makes the narrow corridor highly vulnerable strategically.",
     },
@@ -193,11 +193,11 @@ const QUIZ_qr_siliguri_corridor = {
       q: "The Siliguri Corridor is situated primarily in which belt of West Bengal?",
       options: [
         "Sundarbans delta",
-        "Jalpaiguri / Darjeeling belt",
-        "Purulia plateau",
         "Kolkata metropolitan region",
+        "Purulia plateau",
+        "Jalpaiguri / Darjeeling belt",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The corridor lies in the Jalpaiguri/Darjeeling belt of northern West Bengal.",
     },

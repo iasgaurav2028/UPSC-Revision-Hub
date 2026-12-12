@@ -5,24 +5,24 @@ const QUIZ_qr_rti_act = {
       q: "The Right to Information Act came into force on:",
       options: [
         "15 August 2005",
-        "12 October 2005",
-        "26 January 2006",
         "1 April 2005",
+        "26 January 2006",
+        "12 October 2005",
       ],
-      correct: 1,
+      correct: 3,
       explain: "The RTI Act came into force on 12 October 2005.",
     },
     {
       q: "Under the RTI Act, information in normal cases must be provided within:",
-      options: ["48 hours", "15 days", "30 days", "90 days"],
-      correct: 2,
+      options: ["48 hours", "30 days", "15 days", "90 days"],
+      correct: 1,
       explain:
         "In normal cases, information must be provided within 30 days of the application.",
     },
     {
       q: "If the information sought concerns the life or liberty of a person, it must be provided within:",
-      options: ["24 hours", "48 hours", "7 days", "30 days"],
-      correct: 1,
+      options: ["48 hours", "24 hours", "7 days", "30 days"],
+      correct: 0,
       explain:
         "Where the information relates to the life or liberty of a person, it must be provided within 48 hours.",
     },
@@ -84,20 +84,20 @@ const QUIZ_qr_rti_act = {
         "III. To strengthen democracy",
         "How many of the above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "Only two", "None", "All three"],
+      correct: 3,
       explain:
         "All three — empowering citizens, checking corruption, and strengthening democracy (along with promoting transparency) — are objectives of the Act.",
     },
     {
       q: "Which category of applicants is exempted from paying the RTI application fee (on proof)?",
       options: [
-        "Senior citizens",
         "Below Poverty Line (BPL) applicants",
+        "Senior citizens",
         "Government employees",
         "Journalists",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "BPL (Below Poverty Line) applicants are exempted from the fee on furnishing proof.",
     },
@@ -129,18 +129,18 @@ const QUIZ_qr_rti_act = {
       q: "The RTI Act primarily promotes which of the following?",
       options: [
         "Judicial independence",
-        "Transparency, accountability and good governance",
         "Fiscal federalism",
+        "Transparency, accountability and good governance",
         "National security",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Act aims to promote transparency, accountability and good governance by giving citizens access to information.",
     },
     {
       q: "If an application is submitted through an Assistant PIO or relates to another public authority, the time limit is:",
-      options: ["30 days", "35 days", "48 hours", "45 days"],
-      correct: 1,
+      options: ["35 days", "30 days", "48 hours", "45 days"],
+      correct: 0,
       explain:
         "An additional 5 days is added (making 35 days) when the application is routed via an Assistant PIO or another public authority.",
     },
@@ -148,11 +148,11 @@ const QUIZ_qr_rti_act = {
       q: "The apex appellate authority under the RTI framework at the Union level is the:",
       options: [
         "Central Vigilance Commission",
-        "Central Information Commission",
-        "Comptroller and Auditor General",
         "Lokpal",
+        "Comptroller and Auditor General",
+        "Central Information Commission",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Central Information Commission (with State Information Commissions at the state level) is the apex appellate body for the Second Appeal.",
     },
@@ -179,11 +179,11 @@ const QUIZ_qr_rti_act = {
       q: "Which of the following best states a key feature of the RTI Act?",
       options: [
         "Only journalists can apply",
-        "Any citizen can file an application, with information normally provided within 30 days",
-        "Applications must be filed in the High Court",
         "Reasons for seeking information are mandatory",
+        "Applications must be filed in the High Court",
+        "Any citizen can file an application, with information normally provided within 30 days",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Any citizen can file an RTI application (no reason needed), and information is normally provided within 30 days.",
     },
@@ -191,18 +191,18 @@ const QUIZ_qr_rti_act = {
       q: "Besides a monetary penalty, what other action can be recommended against an erring PIO?",
       options: [
         "Imprisonment for 6 months",
-        "Disciplinary action",
-        "Cancellation of citizenship",
         "A permanent ban from government service",
+        "Cancellation of citizenship",
+        "Disciplinary action",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "In addition to the fine, disciplinary action against the PIO can be recommended for non-compliance.",
     },
     {
       q: "Match List-I (Stage) with List-II (Time limit) and select the correct answer:\nA. First Appeal  B. Second Appeal\n1. Within 90 days  2. Within 30 days",
-      options: ["A-2, B-1", "A-1, B-2", "A-2, B-2", "A-1, B-1"],
-      correct: 0,
+      options: ["A-2, B-2", "A-1, B-2", "A-2, B-1", "A-1, B-1"],
+      correct: 2,
       explain:
         "The First Appeal must be filed within 30 days (to the First Appellate Authority) and the Second Appeal within 90 days (to the Information Commission). Hence A-2, B-1.",
     },

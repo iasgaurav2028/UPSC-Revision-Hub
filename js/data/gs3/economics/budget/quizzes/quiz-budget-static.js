@@ -6,11 +6,11 @@ const QUIZ_news_budget_static = {
       q: "Fiscal Deficit is best defined as:",
       options: [
         "Revenue Expenditure minus Revenue Receipts",
-        "Total Expenditure minus Total Receipts (excluding borrowings)",
-        "Fiscal Deficit minus Interest Payments",
         "Capital Expenditure minus Capital Receipts",
+        "Fiscal Deficit minus Interest Payments",
+        "Total Expenditure minus Total Receipts (excluding borrowings)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Fiscal Deficit = Total Expenditure − Total Receipts (excluding borrowings). It indicates how much the government needs to borrow.",
     },
@@ -30,11 +30,11 @@ const QUIZ_news_budget_static = {
       q: "Which of the following is an example of Revenue Expenditure?",
       options: [
         "Building a new highway",
-        "Payment of government employee pensions",
-        "Constructing an irrigation canal",
         "Purchasing land for a new port",
+        "Constructing an irrigation canal",
+        "Payment of government employee pensions",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Pension payments are recurring and create no asset — a classic example of Revenue Expenditure.",
     },
@@ -42,11 +42,11 @@ const QUIZ_news_budget_static = {
       q: "Which of the following is an example of Capital Expenditure?",
       options: [
         "Interest payment on public debt",
-        "Subsidy disbursement",
         "Construction of a new railway line",
+        "Subsidy disbursement",
         "Salary payments to government staff",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Constructing a railway line creates a long-term asset — a Capital Expenditure example, as opposed to the recurring, non-asset-creating options listed.",
     },
@@ -77,11 +77,11 @@ const QUIZ_news_budget_static = {
       q: "The primary purpose of the FRBM Act is to:",
       options: [
         "Regulate foreign exchange reserves",
-        "Mandate reduction of fiscal deficit and revenue deficit to sustainable levels",
         "Set minimum wages across states",
+        "Mandate reduction of fiscal deficit and revenue deficit to sustainable levels",
         "Regulate the stock market",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The FRBM Act mandates the government to reduce fiscal and revenue deficits to sustainable levels over a defined timeframe.",
     },
@@ -108,23 +108,23 @@ const QUIZ_news_budget_static = {
       q: "Withdrawal of money from the Consolidated Fund of India requires:",
       options: [
         "No approval — the executive can withdraw freely",
-        "Parliament's authorisation",
         "Only the President's personal approval",
+        "Parliament's authorisation",
         "State legislature's approval",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "No money can be withdrawn from the Consolidated Fund without Parliament's authorisation — a core principle of Parliamentary control over public finance.",
     },
     {
       q: "The Contingency Fund of India is established under which Article, and is placed at whose disposal?",
       options: [
-        "Article 266; Parliament's disposal",
         "Article 267; the President's disposal",
+        "Article 266; Parliament's disposal",
         "Article 280; the Finance Commission's disposal",
         "Article 265; the Prime Minister's disposal",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Contingency Fund is established under Article 267 and placed at the disposal of the President, for unforeseen/urgent expenditure pending Parliamentary approval.",
     },
@@ -132,18 +132,18 @@ const QUIZ_news_budget_static = {
       q: "Which fund is used by the government for unforeseen or urgent expenditure, pending subsequent Parliamentary approval?",
       options: [
         "Consolidated Fund",
-        "Contingency Fund",
         "Public Account",
+        "Contingency Fund",
         "National Investment Fund",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Contingency Fund exists precisely for urgent, unforeseen expenditure before Parliament formally approves it.",
     },
     {
       q: "The Public Account of India is used for transactions in which the government essentially acts as a:",
-      options: ["Regulator", "Banker", "Employer", "Judge"],
-      correct: 1,
+      options: ["Regulator", "Judge", "Employer", "Banker"],
+      correct: 3,
       explain:
         "The Public Account holds funds like provident funds and small savings, where government acts as a banker for depositors' money.",
     },
@@ -227,11 +227,11 @@ const QUIZ_news_budget_static = {
       q: "Which of the following statements best captures the core tension addressed by the FRBM Act and the revenue-versus-capital-expenditure distinction together?",
       options: [
         "There is no meaningful relationship between the two concepts",
-        "Governments often face a trade-off between meeting fiscal deficit targets (under FRBM) and sustaining growth-oriented capital expenditure, especially during slowdowns",
-        "The FRBM Act mandates that all government expenditure must be capital expenditure",
         "Revenue expenditure is always preferable to capital expenditure under the FRBM framework",
+        "The FRBM Act mandates that all government expenditure must be capital expenditure",
+        "Governments often face a trade-off between meeting fiscal deficit targets (under FRBM) and sustaining growth-oriented capital expenditure, especially during slowdowns",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This trade-off — between fiscal discipline (FRBM targets) and growth-oriented capital spending — is the central, recurring tension in India's fiscal policy debates, especially during economic downturns.",
     },

@@ -5,30 +5,30 @@ const QUIZ_geo7_ch2 = {
       q: "The Earth is made up of several concentric layers. Which of the following correctly lists them from outermost to innermost?",
       options: [
         "Core → Mantle → Crust",
-        "Crust → Mantle → Core",
-        "Mantle → Crust → Core",
         "Crust → Core → Mantle",
+        "Mantle → Crust → Core",
+        "Crust → Mantle → Core",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "From outermost to innermost: Crust → Mantle → Core. The Crust is at the surface, Core is at the centre.",
     },
     {
       q: "Which layer of the Earth is called the THINNEST of all layers?",
-      options: ["Core", "Inner Core", "Mantle", "Crust"],
-      correct: 3,
+      options: ["Crust", "Inner Core", "Mantle", "Core"],
+      correct: 0,
       explain:
         "The Crust is the thinnest of all layers — about 35 km on continental masses and only 5 km on ocean floors.",
     },
     {
       q: "The continental crust is called 'SIAL' because:",
       options: [
-        "It contains silicon and aluminium as main mineral constituents",
-        "It contains silicon and magnesium",
         "It contains nickel and iron",
+        "It contains silicon and magnesium",
+        "It contains silicon and aluminium as main mineral constituents",
         "It contains sodium and aluminium",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "SIAL = Si (silica) + Al (alumina) — the main mineral constituents of the continental mass.",
     },
@@ -43,10 +43,10 @@ const QUIZ_geo7_ch2 = {
       options: [
         "Only one pair",
         "Only two pairs",
-        "All three pairs",
         "None of the pairs",
+        "All three pairs",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "All three pairs are correctly matched — SIAL (continental crust), SIMA (oceanic crust), and NIFE (core) are each correctly paired with their compositions.",
     },
@@ -59,8 +59,8 @@ const QUIZ_geo7_ch2 = {
     },
     {
       q: "What percentage of the Earth's total volume does the crust constitute?",
-      options: ["1%", "15%", "84%", "50%"],
-      correct: 0,
+      options: ["15%", "1%", "84%", "50%"],
+      correct: 1,
       explain:
         "The crust forms only 1% of the volume of the Earth. The mantle constitutes 84% and the core 15%.",
     },
@@ -73,12 +73,12 @@ const QUIZ_geo7_ch2 = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I and II only",
-        "I, II and III",
         "I and III only",
+        "I, II and III",
+        "I and II only",
         "II and III only",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is incorrect — the Core constitutes 15% (not 84%) of Earth's volume. The Mantle is the largest by volume at 84%.",
     },
@@ -87,10 +87,10 @@ const QUIZ_geo7_ch2 = {
       options: [
         "Sedimentary rocks",
         "Metamorphic rocks",
-        "Igneous rocks",
         "Primary rocks only",
+        "Igneous rocks",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Igneous rocks (also called primary rocks) are formed when molten magma cools and solidifies. There are two types: extrusive (surface) and intrusive (underground).",
     },
@@ -114,11 +114,11 @@ const QUIZ_geo7_ch2 = {
       q: "The Deccan Plateau is made up of which type of rock?",
       options: [
         "Granite (intrusive igneous)",
-        "Basalt (extrusive igneous)",
-        "Marble (metamorphic)",
         "Sandstone (sedimentary)",
+        "Marble (metamorphic)",
+        "Basalt (extrusive igneous)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Deccan Plateau is made up of basalt rocks — extrusive igneous rocks formed by rapid cooling of lava on the Earth's surface.",
     },
@@ -138,11 +138,11 @@ const QUIZ_geo7_ch2 = {
       q: "Sedimentary rocks may contain fossils. Fossils are best defined as:",
       options: [
         "Minerals with definite chemical composition",
-        "Remains of dead plants and animals trapped in layers of rocks",
-        "Rocks formed under great heat and pressure",
         "Molten material inside the Earth",
+        "Rocks formed under great heat and pressure",
+        "Remains of dead plants and animals trapped in layers of rocks",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Fossils are the remains of dead plants and animals (and other micro-organisms) that were trapped in the layers of rocks when the sediments were being compressed and hardened.",
     },
@@ -156,12 +156,12 @@ const QUIZ_geo7_ch2 = {
         "How many of the above pairs are correctly matched?",
       ],
       options: [
-        "Only two pairs",
         "Only three pairs",
+        "Only two pairs",
         "All four pairs",
         "Only one pair",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Pairs I, II, and IV are correctly matched. Pair III is incorrect — Granite is an INTRUSIVE IGNEOUS rock, not a metamorphic rock.",
     },
@@ -170,10 +170,10 @@ const QUIZ_geo7_ch2 = {
       options: [
         "Another igneous rock",
         "Sedimentary rock",
-        "Metamorphic rock",
         "Fossil rock",
+        "Metamorphic rock",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Metamorphic rocks are formed when existing igneous or sedimentary rocks undergo great heat and pressure, changing their form. Example: Clay → Slate; Limestone → Marble.",
     },
@@ -185,27 +185,27 @@ const QUIZ_geo7_ch2 = {
         "III. Sandstone → Granite",
         "Which of the above are correct examples of rock transformations into metamorphic rocks?",
       ],
-      options: ["I and II only", "I, II and III", "II and III only", "I only"],
-      correct: 0,
+      options: ["I, II and III", "I and II only", "II and III only", "I only"],
+      correct: 1,
       explain:
         "Transformations I and II are correct. Transformation III is incorrect — Sandstone does NOT change into Granite (Granite is an intrusive igneous rock). Sandstone can change into quartzite.",
     },
     {
       q: "The Red Fort in Delhi is made of which material?",
-      options: ["White marble", "Red sandstone", "Basalt", "Granite"],
-      correct: 1,
+      options: ["Red sandstone", "White marble", "Basalt", "Granite"],
+      correct: 0,
       explain:
         "The Red Fort is made of RED SANDSTONE — a sedimentary rock. The Taj Mahal is made of white marble (metamorphic rock).",
     },
     {
       q: "The Taj Mahal is made of which type of rock, and what category does it belong to?",
       options: [
-        "Red sandstone — sedimentary",
-        "Granite — intrusive igneous",
         "White marble — metamorphic",
+        "Granite — intrusive igneous",
+        "Red sandstone — sedimentary",
         "Basalt — extrusive igneous",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "The Taj Mahal is made of white marble — a metamorphic rock (limestone transformed under heat and pressure).",
     },
@@ -224,12 +224,12 @@ const QUIZ_geo7_ch2 = {
     {
       q: "Which of the following correctly sequences the rock cycle?",
       options: [
-        "Magma → Igneous → Sediments → Sedimentary → Metamorphic → Magma",
-        "Sedimentary → Metamorphic → Igneous → Magma → Sediments",
         "Metamorphic → Sedimentary → Igneous → Sediments → Magma",
+        "Sedimentary → Metamorphic → Igneous → Magma → Sediments",
+        "Magma → Igneous → Sediments → Sedimentary → Metamorphic → Magma",
         "Magma → Metamorphic → Igneous → Sedimentary → Magma",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "The correct rock cycle sequence is: Magma cools → Igneous rocks → weathered/eroded → Sediments → compressed/hardened → Sedimentary rocks → heat and pressure → Metamorphic rocks → melted → Magma again.",
     },
@@ -242,12 +242,12 @@ const QUIZ_geo7_ch2 = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "II and III only",
-        "I and II only",
         "I, II and III",
+        "I and II only",
+        "II and III only",
         "III only",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Statements II and III are correct. Statement I is incorrect — the OPPOSITE is true: the crust is ~35 km thick under continental masses but only ~5 km thick on ocean floors.",
     },
@@ -260,8 +260,8 @@ const QUIZ_geo7_ch2 = {
     },
     {
       q: "The radius of the Earth is approximately:",
-      options: ["3,500 km", "2,900 km", "6,371 km", "8,540 km"],
-      correct: 2,
+      options: ["3,500 km", "6,371 km", "2,900 km", "8,540 km"],
+      correct: 1,
       explain:
         "The radius of the Earth is about 6,371 km. The core alone has a radius of about 3,500 km.",
     },
@@ -269,11 +269,11 @@ const QUIZ_geo7_ch2 = {
       q: "The oceanic crust is called 'SIMA' because it is mainly composed of:",
       options: [
         "Silica and alumina",
-        "Silica and magnesium",
-        "Nickel and iron",
         "Sodium and magnesium",
+        "Nickel and iron",
+        "Silica and magnesium",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "SIMA = Si (silica) + Ma (magnesium). This is the composition of the oceanic crust, in contrast to the continental crust (SIAL — silica and alumina).",
     },
@@ -286,12 +286,12 @@ const QUIZ_geo7_ch2 = {
         "How many of the above pairs are correctly matched?",
       ],
       options: [
-        "Only one pair",
-        "Only two pairs",
         "All three pairs",
+        "Only two pairs",
+        "Only one pair",
         "None of the pairs",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "All three pairs are correctly matched — the names of the three rock types come directly from these word origins.",
     },
@@ -299,11 +299,11 @@ const QUIZ_geo7_ch2 = {
       q: "A rock is best defined as:",
       options: [
         "Any naturally occurring substance with a definite chemical composition",
-        "Any natural mass of mineral matter that makes up the Earth's crust",
-        "Only the molten material found inside the Earth",
         "The remains of dead plants and animals in layers",
+        "Only the molten material found inside the Earth",
+        "Any natural mass of mineral matter that makes up the Earth's crust",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A rock is any natural mass of mineral matter that makes up the Earth's crust. Rocks can be of different colour, size and texture.",
     },
@@ -315,8 +315,8 @@ const QUIZ_geo7_ch2 = {
         "III. Loose sediments are compressed and hardened to form layers of rock",
         "Which is the correct sequence?",
       ],
-      options: ["I → II → III", "III → II → I", "II → I → III", "I → III → II"],
-      correct: 0,
+      options: ["II → I → III", "III → II → I", "I → II → III", "I → III → II"],
+      correct: 2,
       explain:
         "Sedimentary rocks form in this order: rocks break into sediments → sediments transported and deposited → loose sediments compressed and hardened into layers of rock.",
     },
@@ -358,8 +358,8 @@ const QUIZ_geo7_ch2 = {
     },
     {
       q: "Which of the following is an example of a metamorphic rock formed from limestone?",
-      options: ["Slate", "Marble", "Sandstone", "Basalt"],
-      correct: 1,
+      options: ["Marble", "Slate", "Sandstone", "Basalt"],
+      correct: 0,
       explain:
         "Marble is a metamorphic rock formed when limestone is subjected to great heat and pressure. Clay similarly changes into slate.",
     },

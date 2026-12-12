@@ -54,11 +54,11 @@ const QUIZ_qualities = {
       q: "The quality of 'Stability' requires that the constitution should NOT allow easy tampering. In India, this is primarily achieved through:",
       options: [
         "A complete prohibition on constitutional amendments after adoption",
-        "The three-tier amendment procedure under Article 368 — with some provisions requiring special majority and state ratification",
-        "The President's absolute veto power over all constitutional amendments",
         "The requirement that all amendments be approved by the Supreme Court",
+        "The President's absolute veto power over all constitutional amendments",
+        "The three-tier amendment procedure under Article 368 — with some provisions requiring special majority and state ratification",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "India's Article 368 provides a graduated (three-tier) amendment procedure: (1) simple majority for some schedules, (2) special majority for most provisions, (3) special majority + ratification by at least half the State legislatures for specific provisions — providing stability without total rigidity.",
     },
@@ -72,12 +72,12 @@ const QUIZ_qualities = {
         "How many of the above pairs are correctly matched?",
       ],
       options: [
-        "Only two pairs",
         "Only three pairs",
+        "Only two pairs",
         "All four pairs",
         "Only one pair",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Pairs I, II, and III are correctly matched. Pair IV is INCORRECT — Definiteness's absence increases judicial discretion; Stability (not Definiteness) strengthens citizens' obedience to the constitution.",
     },
@@ -85,11 +85,11 @@ const QUIZ_qualities = {
       q: "The 'living document' concept, associated with the quality of Adaptability, is best exemplified in Indian constitutional history by:",
       options: [
         "The adoption of the original Constitution text in 1949, which has never been interpreted beyond its literal meaning",
-        "The Supreme Court's progressive expansion of Article 21 to include rights like privacy, livelihood, clean environment, and speedy trial over decades",
-        "The rigidity of the Basic Structure Doctrine which prevents all constitutional change",
         "The Constitution's specific enumeration of all future rights in Article 13",
+        "The rigidity of the Basic Structure Doctrine which prevents all constitutional change",
+        "The Supreme Court's progressive expansion of Article 21 to include rights like privacy, livelihood, clean environment, and speedy trial over decades",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Supreme Court's progressive expansion of Article 21 (Right to Life) — to include right to privacy (K.S. Puttaswamy, 2017), right to livelihood (Olga Tellis), right to education, right to clean environment, right to speedy trial — is the clearest 'living document' example.",
     },
@@ -97,11 +97,11 @@ const QUIZ_qualities = {
       q: "Which of the following statements about the qualities of a good constitution is INCORRECT?",
       options: [
         "Brevity requires a constitution to be precise and avoid unwanted provisions",
-        "Comprehensiveness reduces the scope for controversies and litigations by covering all major areas",
         "Adaptability means the constitution should be rigid to prevent arbitrary changes",
+        "Comprehensiveness reduces the scope for controversies and litigations by covering all major areas",
         "Suitability requires the constitution to reflect the historical and socio-cultural conditions of the nation",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "This is incorrect — Adaptability means the constitution should be DYNAMIC (not rigid). Rigidity preventing arbitrary change is the description of STABILITY, not Adaptability. The two are distinct and complementary qualities.",
     },
@@ -125,15 +125,15 @@ const QUIZ_qualities = {
         "III. The USA adopted a detailed, comprehensive constitution while India adopted a brief one.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I only", "I and II only", "II and III only", "I, II and III"],
-      correct: 1,
+      options: ["I only", "II and III only", "I and II only", "I, II and III"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is INCORRECT — it is the OPPOSITE: USA adopted a BRIEF constitution (7 Articles + 27 Amendments); India adopted a COMPREHENSIVE/DETAILED constitution (originally 395 Articles, 8 Schedules — world's longest written constitution).",
     },
     {
       q: "The correct mnemonic/memory aid for the 7 qualities of a good constitution (Brevity, Clarity, Definiteness, Comprehensiveness, Suitability, Stability, Adaptability) can be represented as:",
-      options: ["BC DCS A", "ABS CDC", "CDS BAC", "SAB CDA"],
-      correct: 0,
+      options: ["CDS BAC", "ABS CDC", "BC DCS A", "SAB CDA"],
+      correct: 2,
       explain:
         "'BC DCS A' — Brevity, Clarity | Definiteness, Comprehensiveness, Suitability | Stability, Adaptability — represents the 7 qualities in the order given in the chapter.",
     },
@@ -174,24 +174,24 @@ const QUIZ_qualities = {
         "Select the correct answer:",
       ],
       options: [
-        "I and II only",
+        "II and IV only",
         "I, II and IV only",
         "I, II, III and IV",
-        "II and IV only",
+        "I and II only",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The chapter specifically states comprehensiveness means covering: 'the powers of the government as well as the rights and duties of the citizens.' Foreign policy positions and amendment procedures may be included in a constitution but are NOT part of the chapter's definition of comprehensiveness.",
     },
     {
       q: "According to the chapter, a lengthy constitution with too many details is undesirable because it:",
       options: [
-        "Makes the constitution more democratic",
         "Creates confusion in the interpretation of its clauses",
+        "Makes the constitution more democratic",
         "Automatically becomes a living document",
         "Reduces the discretion of judges to zero",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The quality of Brevity requires precision — a lengthy constitution with too many details creates confusion in the interpretation of its clauses.",
     },
@@ -216,8 +216,8 @@ const QUIZ_qualities = {
         "IV. Adaptability",
         "How many of the above are among the seven qualities discussed in the chapter?",
       ],
-      options: ["Only two", "Only three", "All four", "Only one"],
-      correct: 2,
+      options: ["Only two", "Only three", "Only one", "All four"],
+      correct: 3,
       explain:
         "All four are among the seven qualities — Brevity, Clarity, Definiteness, Comprehensiveness, Suitability, Stability and Adaptability.",
     },
@@ -239,15 +239,15 @@ const QUIZ_qualities = {
     },
     {
       q: "The concept of a constitution being a 'living document' is directly associated with which quality?",
-      options: ["Stability", "Adaptability", "Brevity", "Definiteness"],
-      correct: 1,
+      options: ["Stability", "Definiteness", "Brevity", "Adaptability"],
+      correct: 3,
       explain:
         "The 'living document' concept is directly associated with Adaptability — the constitution should be dynamic and able to adapt to changing situations rather than remaining static.",
     },
     {
       q: "Which quality of a good constitution is concerned with facilitating political stability and strengthening citizens' obedience to the constitution?",
-      options: ["Suitability", "Stability", "Clarity", "Comprehensiveness"],
-      correct: 1,
+      options: ["Suitability", "Clarity", "Stability", "Comprehensiveness"],
+      correct: 2,
       explain:
         "Stability is the quality that facilitates political stability and resists easy tampering, thereby strengthening the obedience of citizens to the constitution.",
     },
@@ -260,12 +260,12 @@ const QUIZ_qualities = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I and II only",
         "II and III only",
+        "I and II only",
         "I and III only",
         "I, II and III",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Statements I and II are correct. Statement III is incorrect — Adaptability requires the constitution to be dynamic and capable of change, not unchangeable; unchangeability would contradict the 'living document' idea.",
     },
@@ -283,8 +283,8 @@ const QUIZ_qualities = {
     },
     {
       q: "The USA's adoption of a very short constitution, with gaps later filled by judicial interpretation, illustrates a prioritisation of which quality?",
-      options: ["Comprehensiveness", "Brevity", "Suitability", "Stability"],
-      correct: 1,
+      options: ["Comprehensiveness", "Stability", "Suitability", "Brevity"],
+      correct: 3,
       explain:
         "The USA prioritised Brevity — adopting a short constitution (7 Articles + 27 Amendments) whose gaps have been filled through judicial interpretation, in contrast to India's comprehensive approach.",
     },
@@ -308,11 +308,11 @@ const QUIZ_qualities = {
       q: "Which of the following correctly explains why 'Clarity' is listed as a separate quality from 'Definiteness'?",
       options: [
         "They are actually the same quality mentioned twice",
-        "Clarity relates to LANGUAGE (clear terms vs complicated language); Definiteness relates to MEANING (one definite meaning vs ambiguous interpretations)",
         "Clarity is for courts; Definiteness is for citizens",
+        "Clarity relates to LANGUAGE (clear terms vs complicated language); Definiteness relates to MEANING (one definite meaning vs ambiguous interpretations)",
         "Clarity applies to rights provisions; Definiteness applies to institutional provisions",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Clarity and Definiteness are distinct: Clarity is about the LANGUAGE being simple and clear (vs complicated), so citizens can understand it. Definiteness is about MEANING being unambiguous (vs ambiguous), so judges have limited discretion in interpretation. One is about language; the other is about meaning.",
     },

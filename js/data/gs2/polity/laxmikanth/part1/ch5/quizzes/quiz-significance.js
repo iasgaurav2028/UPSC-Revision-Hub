@@ -26,51 +26,51 @@ const QUIZ_ch5_significance = {
     {
       q: "Who described the Preamble as the 'soul' of the Constitution, a 'key' and a 'jewel'?",
       options: [
-        "Pandit Thakur Das Bhargava",
-        "Alladi Krishnaswami Iyer",
         "Ernest Barker",
+        "Alladi Krishnaswami Iyer",
+        "Pandit Thakur Das Bhargava",
         "K.M. Munshi",
       ],
-      correct: 0,
+      correct: 2,
       explain: "Bhargava.",
     },
     {
       q: "Who said the Preamble resembles the US Declaration of Independence but is more than a declaration?",
       options: [
         "Ernest Barker",
-        "M. Hidayatullah",
         "N.A. Palkhivala",
+        "M. Hidayatullah",
         "K.M. Munshi",
       ],
-      correct: 1,
+      correct: 2,
       explain: "Hidayatullah, former CJI.",
     },
     {
       q: "Who said the Preamble expresses 'what we had thought or dreamt so long'?",
       options: [
-        "B.R. Ambedkar",
         "Alladi Krishnaswami Iyer",
+        "B.R. Ambedkar",
         "K.M. Munshi",
         "Thakur Das Bhargava",
       ],
-      correct: 1,
+      correct: 0,
       explain: "Alladi.",
     },
     {
       q: "Sir Ernest Barker quoted the Preamble at the opening of his book:",
       options: [
         "The Framing of India's Constitution",
-        "Some Characteristics of the Indian Constitution",
         "Principles of Social and Political Theory (1951)",
+        "Some Characteristics of the Indian Constitution",
         "Constitutional Law of India",
       ],
-      correct: 2,
+      correct: 1,
       explain: "As stated in the chapter.",
     },
     {
       q: "Who called the Preamble the 'identity card of the Constitution'?",
-      options: ["Munshi", "N.A. Palkhivala", "Hidayatullah", "Ernest Barker"],
-      correct: 1,
+      options: ["Munshi", "Ernest Barker", "Hidayatullah", "N.A. Palkhivala"],
+      correct: 3,
       explain: "Palkhivala.",
     },
     {
@@ -123,12 +123,12 @@ const QUIZ_ch5_significance = {
     {
       q: "Who described the Preamble as a 'solemn resolve' that only a revolution can alter?",
       options: [
-        "M. Hidayatullah",
         "Thakur Das Bhargava",
+        "M. Hidayatullah",
         "K.M. Munshi",
         "Alladi Krishnaswami Iyer",
       ],
-      correct: 0,
+      correct: 1,
       explain: "Hidayatullah.",
     },
     {
@@ -150,11 +150,11 @@ const QUIZ_ch5_significance = {
       q: "Which of these describes the Preamble as a 'jewel'?",
       options: [
         "Ernest Barker",
-        "K.M. Munshi",
         "Thakur Das Bhargava",
+        "K.M. Munshi",
         "Hidayatullah",
       ],
-      correct: 2,
+      correct: 1,
       explain: "He also called it a yardstick.",
     },
     {

@@ -6,11 +6,11 @@ const QUIZ_ch1_charter1813 = {
       q: "The Charter Act of 1813 asserted, for the first time, the sovereignty of which entity over the Company's territories in India?",
       options: [
         "The Governor-General personally",
-        "The British Crown",
-        "The Board of Control",
         "The Supreme Court",
+        "The Board of Control",
+        "The British Crown",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This Act was the first to assert British Crown sovereignty over the Company's Indian territories — an important precursor to full Crown takeover in 1858.",
     },
@@ -42,11 +42,11 @@ const QUIZ_ch1_charter1813 = {
       q: "The Charter Act of 1813 permitted which group to travel to India, previously restricted, for the stated purpose of 'enlightening the people'?",
       options: [
         "European settlers seeking agricultural land",
-        "Christian missionaries",
         "Foreign merchants from France and Holland",
+        "Christian missionaries",
         "Journalists and publishers",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Act allowed Christian missionaries into India — a significant social policy shift with long-term consequences for colonial society.",
     },
@@ -70,11 +70,11 @@ const QUIZ_ch1_charter1813 = {
       q: "Under the Charter Act of 1813, Local Governments in India were authorised to:",
       options: [
         "Print their own currency independent of the Company",
-        "Impose taxes on persons and punish non-payment",
-        "Declare war on neighbouring princely states",
         "Appoint judges to the Supreme Court at Calcutta",
+        "Declare war on neighbouring princely states",
+        "Impose taxes on persons and punish non-payment",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Local Governments were authorised to impose taxes on persons and to punish those who failed to pay — an early expansion of local administrative/fiscal power.",
     },
@@ -82,11 +82,11 @@ const QUIZ_ch1_charter1813 = {
       q: "Which of the following statements correctly captures the trade policy of the Charter Act of 1813?",
       options: [
         "It ended the Company's tea trade monopoly while retaining its general Indian trade monopoly",
-        "It ended the Company's general Indian trade monopoly while retaining its tea trade and China trade monopoly",
-        "It ended all Company trade monopolies without exception",
         "It retained all Company trade monopolies without exception",
+        "It ended all Company trade monopolies without exception",
+        "It ended the Company's general Indian trade monopoly while retaining its tea trade and China trade monopoly",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "General Indian trade was opened to all British merchants; tea trade and trade with China remained Company monopolies — the reverse pairing is a common examination trap.",
     },
@@ -106,35 +106,35 @@ const QUIZ_ch1_charter1813 = {
       q: "The assertion of Crown sovereignty in the Charter Act of 1813, though largely symbolic at the time, is significant because it:",
       options: [
         "Immediately transferred administrative control from the Company to the Crown",
-        "Was the first legal step toward the eventual full Crown control completed in 1858",
-        "Gave Indians voting rights in local elections",
         "Established the Federal Court of India",
+        "Gave Indians voting rights in local elections",
+        "Was the first legal step toward the eventual full Crown control completed in 1858",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Though the Company continued administering India in practice, this Act legally planted the seed of Crown sovereignty, a process completed only with the Government of India Act, 1858.",
     },
     {
       q: "Which of the following best explains why the Company retained its tea trade and China trade monopoly even as its general Indian trade monopoly was abolished in 1813?",
       options: [
-        "Tea and China trade were considered strategically and financially significant enough to warrant continued exclusive control",
-        "Tea was not considered valuable enough to open to competition",
         "China refused to trade with any entity other than the Company",
+        "Tea was not considered valuable enough to open to competition",
+        "Tea and China trade were considered strategically and financially significant enough to warrant continued exclusive control",
         "There is no historical basis for this distinction",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "The tea trade and China trade were highly lucrative and strategically important, which is why Parliament chose to retain the Company's exclusive control over them even while liberalising general Indian trade.",
     },
     {
       q: "Which of the following pairs is correctly matched with respect to the Charter Act of 1813?",
       options: [
-        "Crown sovereignty — first asserted",
-        "General trade monopoly — retained",
         "Tea trade monopoly — abolished",
+        "General trade monopoly — retained",
+        "Crown sovereignty — first asserted",
         "Christian missionaries — banned",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Crown sovereignty over Company territories was indeed first asserted by this Act — the other three pairs each state the opposite of what actually happened.",
     },
@@ -178,11 +178,11 @@ const QUIZ_ch1_charter1813 = {
       q: "The Charter Act of 1813 opened British Indian territories to which two influences previously restricted?",
       options: [
         "Foreign armies and mercenaries",
-        "Christian missionaries and Western education",
         "French and Dutch traders",
+        "Christian missionaries and Western education",
         "Indian moneylenders and zamindars",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Act allowed Christian missionaries into India and provided for the spread of Western education.",
     },
@@ -214,12 +214,12 @@ const QUIZ_ch1_charter1813 = {
     {
       q: "The Charter Act of 1813 was the FIRST Act to do which of the following?",
       options: [
-        "Assert Crown sovereignty over the Company's Indian territories",
+        "Abolish the East India Company",
         "Create the office of Viceroy",
         "Introduce separate electorates",
-        "Abolish the East India Company",
+        "Assert Crown sovereignty over the Company's Indian territories",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "It was the first Act to assert the sovereignty of the British Crown over the Company's territories in India.",
     },
@@ -255,23 +255,23 @@ const QUIZ_ch1_charter1813 = {
       q: "Which trade monopolies did the Company retain even after the Charter Act of 1813?",
       options: [
         "Monopoly over cotton and indigo",
-        "Monopoly over tea trade and trade with China",
         "Monopoly over salt and opium",
+        "Monopoly over tea trade and trade with China",
         "Monopoly over all Indian trade",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Company retained its monopoly over the tea trade and trade with China.",
     },
     {
       q: "The authorisation of local governments to impose taxes and punish non-payers under the Charter Act of 1813 represents an early expansion of:",
       options: [
-        "Judicial power",
         "Local fiscal and administrative power",
+        "Judicial power",
         "Legislative power of Indians",
         "Military authority",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "It marked an early expansion of local fiscal/administrative power to levy and enforce taxes.",
     },
@@ -279,11 +279,11 @@ const QUIZ_ch1_charter1813 = {
       q: "Which of the following pairs relating to the Charter Act of 1813 is correctly matched?",
       options: [
         "Tea trade monopoly — abolished",
-        "Crown sovereignty — first asserted",
-        "Missionaries — banned",
         "General trade monopoly — retained",
+        "Missionaries — banned",
+        "Crown sovereignty — first asserted",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Crown sovereignty over Company territories was first asserted by this Act; the other pairs state the opposite of the facts.",
     },

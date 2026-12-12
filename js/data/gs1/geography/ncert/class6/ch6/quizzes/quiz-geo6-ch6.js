@@ -27,12 +27,12 @@ const QUIZ_geo6_ch6 = {
     {
       q: "India's latitudinal and longitudinal extents are respectively:",
       options: [
-        "8°4'N to 37°6'N and 68°7'E to 97°25'E",
         "6°4'N to 35°6'N and 70°7'E to 95°25'E",
+        "8°4'N to 37°6'N and 68°7'E to 97°25'E",
         "10°N to 40°N and 70°E to 100°E",
         "8°4'S to 37°6'N and 68°7'E to 97°25'E",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "India's precise extents are: Latitude 8°4'N to 37°6'N, Longitude 68°7'E to 97°25'E.",
     },
@@ -40,18 +40,18 @@ const QUIZ_geo6_ch6 = {
       q: "India's Standard Meridian (82°30'E) is used because:",
       options: [
         "It passes through the capital, New Delhi",
-        "The longitudinal extent of ~29° creates a ~2-hour time difference — a single meridian provides a uniform standard time",
         "It is the most central longitude in the world",
+        "The longitudinal extent of ~29° creates a ~2-hour time difference — a single meridian provides a uniform standard time",
         "It was chosen by British surveyors during colonial rule",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "India's ~29° longitudinal extent creates about 2 hours of difference in local time. A uniform IST based on 82°30'E avoids confusion — the sun rises ~2 hours earlier in Arunachal Pradesh (east) than Gujarat (west).",
     },
     {
       q: "How many countries share land boundaries with India?",
-      options: ["Five", "Six", "Seven", "Nine"],
-      correct: 2,
+      options: ["Five", "Six", "Nine", "Seven"],
+      correct: 3,
       explain:
         "Seven countries share land boundaries with India: Pakistan, Afghanistan, China, Nepal, Bhutan, Bangladesh, and Myanmar.",
     },
@@ -65,43 +65,43 @@ const QUIZ_geo6_ch6 = {
         "How many of the above pairs are correctly matched?",
       ],
       options: [
-        "Only one pair",
-        "Only two pairs",
         "Only three pairs",
+        "Only two pairs",
+        "Only one pair",
         "All four pairs",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "Pairs I, II, and IV are correctly matched. Pair III is incorrect — Bangladesh lies to the EAST of India, not the west.",
     },
     {
       q: "Which of the following is NOT a land neighbour of India?",
-      options: ["Bhutan", "Nepal", "Sri Lanka", "Myanmar"],
-      correct: 2,
+      options: ["Bhutan", "Sri Lanka", "Nepal", "Myanmar"],
+      correct: 1,
       explain:
         "Sri Lanka is an island neighbour separated from India by the Palk Strait — it does NOT share a land boundary with India.",
     },
     {
       q: "The five major physical divisions of India are:",
       options: [
-        "Himalayas, Northern Plains, Peninsular Plateau, Coastal Plains, Islands",
-        "Himalayas, Deccan Plateau, Thar Desert, Coastal Plains, Islands",
         "Mountains, Rivers, Deserts, Coasts, Plateaus",
+        "Himalayas, Deccan Plateau, Thar Desert, Coastal Plains, Islands",
+        "Himalayas, Northern Plains, Peninsular Plateau, Coastal Plains, Islands",
         "Great Plains, Peninsular Plateau, Western Ghats, Eastern Ghats, Islands",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "The five major physical divisions are: The Great Mountains of the North (Himalayas), The Northern Plains, The Peninsular Plateau, The Coastal Plains, and The Islands.",
     },
     {
       q: "The three parallel ranges of the Himalayas, from north to south, are:",
       options: [
-        "Shiwalik, Himachal, Himadri",
         "Himadri, Himachal, Shiwalik",
+        "Shiwalik, Himachal, Himadri",
         "Himachal, Himadri, Shiwalik",
         "Himadri, Shiwalik, Himachal",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "From north to south: Himadri (Great Himalaya — northernmost) → Himachal (Middle Himalaya) → Shiwalik (southernmost).",
     },
@@ -123,8 +123,8 @@ const QUIZ_geo6_ch6 = {
     },
     {
       q: "The Aravalli hills, one of the oldest mountain ranges in the world, border the Peninsular Plateau on which side?",
-      options: ["East", "West", "South", "Northwest"],
-      correct: 3,
+      options: ["East", "West", "Northwest", "South"],
+      correct: 2,
       explain:
         "The Aravalli hills border the Peninsular Plateau on the northwest side.",
     },
@@ -150,12 +150,12 @@ const QUIZ_geo6_ch6 = {
         "How many of the above pairs are correctly matched?",
       ],
       options: [
-        "Only one pair",
-        "Only two pairs",
         "Only three pairs",
+        "Only two pairs",
+        "Only one pair",
         "All four pairs",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "Pairs I, III, and IV are correctly matched. Pair II is incorrect — Krishna flows into the BAY OF BENGAL (not the Arabian Sea).",
     },
@@ -164,34 +164,34 @@ const QUIZ_geo6_ch6 = {
       options: [
         "Godavari and Krishna",
         "Narmada and Tapi",
-        "Ganga and Brahmaputra",
         "Mahanadi and Godavari",
+        "Ganga and Brahmaputra",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Sunderban delta is formed where the Ganga and Brahmaputra flow into the Bay of Bengal — it is the world's largest delta.",
     },
     {
       q: "Which of the following best describes the Western Ghats (Sahyadris)?",
       options: [
-        "Broken and uneven; border the plateau on the east",
         "Almost continuous; border the plateau on the west; rich in minerals",
+        "Broken and uneven; border the plateau on the east",
         "Parallel to the Himalayas in the north",
         "Found along the eastern coast; rich in coal deposits",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Western Ghats (Sahyadris) are almost continuous, border the Peninsular Plateau on the west, and are rich in minerals. The Eastern Ghats are broken and uneven.",
     },
     {
       q: "Lakshadweep Islands are located in which water body and what type of islands are they?",
       options: [
-        "Bay of Bengal; volcanic islands",
         "Arabian Sea; coral islands (off the coast of Kerala)",
+        "Bay of Bengal; volcanic islands",
         "Indian Ocean; sedimentary islands",
         "Arabian Sea; mangrove islands",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Lakshadweep Islands are located in the Arabian Sea and are coral islands (formed from skeletons of tiny marine animals called Polyps), located off the coast of Kerala.",
     },
@@ -200,10 +200,10 @@ const QUIZ_geo6_ch6 = {
       options: [
         "Northwest; Arabian Sea",
         "Southwest; Indian Ocean",
-        "Southeast; Bay of Bengal",
         "Northeast; Bay of Bengal",
+        "Southeast; Bay of Bengal",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Andaman and Nicobar Islands lie to the southeast of the Indian mainland, in the Bay of Bengal.",
     },
@@ -238,8 +238,8 @@ const QUIZ_geo6_ch6 = {
         "III. Tropic of Cancer passes through the northernmost part of India.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["II only", "I and II only", "I, II and III", "II and III only"],
-      correct: 0,
+      options: ["I, II and III", "I and II only", "II only", "II and III only"],
+      correct: 2,
       explain:
         "Only Statement II is correct. Statement I is incorrect — N-S (~3,200 km) is greater than E-W (~2,900 km). Statement III is incorrect — Tropic of Cancer passes ALMOST HALFWAY through India, not through its northernmost part.",
     },
@@ -262,12 +262,12 @@ const QUIZ_geo6_ch6 = {
     {
       q: "Corals are formed from:",
       options: [
-        "Deposits of sand and silt carried by rivers",
         "Skeletons of tiny marine animals called Polyps",
+        "Deposits of sand and silt carried by rivers",
         "Volcanic rock formations underwater",
         "Compressed layers of calcium from sea shells",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Corals are skeletons of tiny marine animals called Polyps. When Polyps die, their skeletons are left; other Polyps grow on top of these skeletons, building up higher and higher to form coral islands.",
     },
@@ -276,10 +276,10 @@ const QUIZ_geo6_ch6 = {
       options: [
         "Bounded by Aravalli hills on the northwest",
         "Western Ghats border it on the west",
-        "It is highly fertile and level, similar to the Northern Plains",
         "Rivers Narmada and Tapi flow westward from it into the Arabian Sea",
+        "It is highly fertile and level, similar to the Northern Plains",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "This statement is incorrect — the Peninsular Plateau is highly UNEVEN (not level), unlike the Northern Plains which are generally level and flat.",
     },
@@ -287,11 +287,11 @@ const QUIZ_geo6_ch6 = {
       q: "Which of the following rivers have formed fertile DELTAS at their mouths as they drain into the Bay of Bengal?",
       options: [
         "Narmada, Tapi, Indus",
-        "Mahanadi, Godavari, Krishna, Kaveri",
-        "Ganga, Yamuna, Brahmaputra",
         "Indus, Jhelum, Chenab",
+        "Ganga, Yamuna, Brahmaputra",
+        "Mahanadi, Godavari, Krishna, Kaveri",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Mahanadi, Godavari, Krishna, and Kaveri flow eastward from the Peninsular Plateau into the Bay of Bengal, forming fertile deltas at their mouths.",
     },
@@ -321,8 +321,8 @@ const QUIZ_geo6_ch6 = {
     },
     {
       q: "Which country lies to the northwest of India?",
-      options: ["Nepal", "Afghanistan", "Bhutan", "Myanmar"],
-      correct: 1,
+      options: ["Nepal", "Myanmar", "Bhutan", "Afghanistan"],
+      correct: 3,
       explain:
         "Afghanistan lies to the northwest of India among its seven land neighbours.",
     },
@@ -342,30 +342,30 @@ const QUIZ_geo6_ch6 = {
       q: "The Great Indian Desert lies in which part of the country?",
       options: [
         "East of the peninsula",
-        "West of the peninsula",
         "North of the Himalayas",
+        "West of the peninsula",
         "South of Kanyakumari",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Great Indian Desert — dry, hot and sandy with little vegetation — lies to the west of the peninsula.",
     },
     {
       q: "Indian Standard Time (IST) is ahead of Greenwich Mean Time by:",
       options: [
-        "4 hours 30 minutes",
-        "5 hours",
         "5 hours 30 minutes",
+        "5 hours",
+        "4 hours 30 minutes",
         "6 hours",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "IST, based on the Standard Meridian of 82°30'E, is 5 hours 30 minutes ahead of GMT.",
     },
     {
       q: "The north-south extent of India (Ladakh to Kanyakumari) is approximately:",
-      options: ["2,900 km", "3,200 km", "3,600 km", "2,500 km"],
-      correct: 1,
+      options: ["2,900 km", "2,500 km", "3,600 km", "3,200 km"],
+      correct: 3,
       explain:
         "India's north-south extent is about 3,200 km, while its east-west extent is about 2,900 km.",
     },
@@ -381,17 +381,17 @@ const QUIZ_geo6_ch6 = {
       options: [
         "The Himalayas",
         "The Northern Plains",
-        "The Peninsular Plateau",
         "The Coastal Plains",
+        "The Peninsular Plateau",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Vindhyas and Satpuras are important ranges of the Peninsular Plateau.",
     },
     {
       q: "India is the second most populous country in the world after:",
-      options: ["USA", "Indonesia", "China", "Russia"],
-      correct: 2,
+      options: ["USA", "Indonesia", "Russia", "China"],
+      correct: 3,
       explain:
         "With more than 120 crore people (since 2011), India is the second most populous country after China.",
     },
@@ -403,8 +403,8 @@ const QUIZ_geo6_ch6 = {
         "III. South — Indian Ocean",
         "How many of the above pairs are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["All three", "Only two", "Only one", "None"],
+      correct: 0,
       explain:
         "All three are correctly matched — the Arabian Sea lies to the west, the Bay of Bengal to the east, and the Indian Ocean to the south of India.",
     },

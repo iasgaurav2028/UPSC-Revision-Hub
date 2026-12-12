@@ -5,11 +5,11 @@ const QUIZ_geo7_ch3 = {
       q: "Lithospheric plates move very slowly because of:",
       options: [
         "The gravitational pull of the Moon",
-        "The movement of molten magma inside the Earth in a circular manner",
         "The rotation of the Earth on its axis",
+        "The movement of molten magma inside the Earth in a circular manner",
         "The tidal forces of the oceans",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The movement of molten magma inside the Earth in a circular manner drives the movement of lithospheric plates — just a few millimetres each year.",
     },
@@ -24,19 +24,19 @@ const QUIZ_geo7_ch3 = {
         "How many of the above pairs are correctly matched?",
       ],
       options: [
-        "Only two pairs",
         "Only three pairs",
+        "Only two pairs",
         "All four pairs",
         "Only one pair",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Pairs I, III, and IV are correctly matched. Pair II is incorrect — River erosion is an EXOGENIC force (working on the surface), not endogenic.",
     },
     {
       q: "Which of the following is NOT an exogenic force?",
-      options: ["River", "Wind", "Volcano", "Glaciers"],
-      correct: 2,
+      options: ["Volcano", "Wind", "River", "Glaciers"],
+      correct: 0,
       explain:
         "A Volcano is an ENDOGENIC force — it originates from the interior of the Earth. Rivers, wind, and glaciers are all exogenic forces working on the Earth's surface.",
     },
@@ -72,11 +72,11 @@ const QUIZ_geo7_ch3 = {
       q: "A seismograph is used to:",
       options: [
         "Predict the exact location and time of future earthquakes",
-        "Measure the magnitude of earthquakes on the Richter Scale",
-        "Create artificial earthquakes for research",
         "Control tectonic plate movements",
+        "Create artificial earthquakes for research",
+        "Measure the magnitude of earthquakes on the Richter Scale",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A seismograph is the machine used to measure and record earthquakes, and the magnitude is measured on the Richter Scale.",
     },
@@ -84,11 +84,11 @@ const QUIZ_geo7_ch3 = {
       q: "According to the chapter, an earthquake measuring 7.0 on the Richter Scale is classified as:",
       options: [
         "Barely felt",
-        "Minor damage",
-        "Very strong",
         "A major earthquake",
+        "Very strong",
+        "Minor damage",
       ],
-      correct: 3,
+      correct: 1,
       explain:
         "7.0 on the Richter Scale is classified as a MAJOR earthquake. 6.0 or higher is considered 'very strong'; over 5.0 can cause damage.",
     },
@@ -107,8 +107,8 @@ const QUIZ_geo7_ch3 = {
         "III. L waves are also called surface waves.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "II and III only", "I, II and III", "I only"],
-      correct: 2,
+      options: ["I and II only", "II and III only", "I only", "I, II and III"],
+      correct: 3,
       explain:
         "All three statements are correct — P (Primary/Longitudinal), S (Secondary/Transverse), and L (Surface) waves are the three types of earthquake waves.",
     },
@@ -116,11 +116,11 @@ const QUIZ_geo7_ch3 = {
       q: "A volcano is defined as:",
       options: [
         "A sudden movement of the tectonic plates",
-        "A vent (opening) in the Earth's crust through which molten material erupts suddenly",
-        "A type of sedimentary rock formed by lava",
         "The epicentre of an earthquake on the ocean floor",
+        "A type of sedimentary rock formed by lava",
+        "A vent (opening) in the Earth's crust through which molten material erupts suddenly",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A volcano is a vent (opening) in the Earth's crust through which molten material (lava, gases, ash) erupts suddenly.",
     },
@@ -138,8 +138,8 @@ const QUIZ_geo7_ch3 = {
     },
     {
       q: "When a river enters a plain and twists and turns, the large bends formed are called:",
-      options: ["Levees", "Deltas", "Meanders", "Ox-bow lakes"],
-      correct: 2,
+      options: ["Meanders", "Deltas", "Levees", "Ox-bow lakes"],
+      correct: 0,
       explain:
         "When the river enters the plain, it twists and turns, forming large bends known as MEANDERS.",
     },
@@ -167,10 +167,10 @@ const QUIZ_geo7_ch3 = {
       options: [
         "A river enters a mountain and creates a waterfall",
         "A meander loop cuts off from the river",
-        "As the river approaches the sea, it slows and breaks into distributaries, depositing sediment that accumulates at the mouths",
         "A glacier deposits moraines at its base",
+        "As the river approaches the sea, it slows and breaks into distributaries, depositing sediment that accumulates at the mouths",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "A delta forms as the river slows near the sea, breaks into distributaries, and the sediment deposited at all the mouths accumulates to form a delta.",
     },
@@ -184,19 +184,19 @@ const QUIZ_geo7_ch3 = {
         "Which sequence is correctly ordered?",
       ],
       options: [
-        "I → II → IV → III",
         "I → II → III, and IV separately (depositional)",
+        "I → II → IV → III",
         "II → I → III → IV",
         "IV → III → II → I",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The correct sequence for erosional features is: Sea caves → Sea arches → Stacks. Beach is a separate DEPOSITIONAL feature of sea waves, not part of the erosional sequence.",
     },
     {
       q: "Which of the following is a depositional feature of sea waves?",
-      options: ["Sea cave", "Sea arch", "Stack", "Beach"],
-      correct: 3,
+      options: ["Sea cave", "Sea arch", "Beach", "Stack"],
+      correct: 2,
       explain:
         "Beach is a DEPOSITIONAL feature — formed where sea waves deposit sediments along the shores. Sea caves, arches, and stacks are all EROSIONAL features.",
     },
@@ -204,11 +204,11 @@ const QUIZ_geo7_ch3 = {
       q: "Glacial moraines are formed by:",
       options: [
         "The erosion of the glacier cutting deep hollows",
-        "Deposition of material carried by the glacier (rocks, sand, silt)",
         "The melting of glaciers forming mountain lakes",
+        "Deposition of material carried by the glacier (rocks, sand, silt)",
         "Wind depositing sand near glacial areas",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Glacial moraines are DEPOSITIONAL features — the material (rocks, sand, silt) carried by a glacier gets deposited, forming moraines.",
     },
@@ -226,8 +226,8 @@ const QUIZ_geo7_ch3 = {
     },
     {
       q: "Large deposits of 'loess' — fine sand carried by wind over very long distances — are found in:",
-      options: ["India", "USA", "China", "Australia"],
-      correct: 2,
+      options: ["India", "China", "USA", "Australia"],
+      correct: 1,
       explain:
         "Large deposits of loess are found in China — when fine, light sand grains are carried over very long distances by wind and deposited in large areas.",
     },
@@ -235,11 +235,11 @@ const QUIZ_geo7_ch3 = {
       q: "Forces that build mountains through the movement of the Earth's interior are classified as:",
       options: [
         "Exogenic depositional forces",
-        "Endogenic diastrophic forces",
-        "Exogenic erosional forces",
         "Sudden surface forces",
+        "Exogenic erosional forces",
+        "Endogenic diastrophic forces",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Mountain-building forces are endogenic diastrophic forces — they act slowly from the interior of the Earth, unlike the sudden endogenic forces (earthquakes, volcanoes).",
     },
@@ -247,11 +247,11 @@ const QUIZ_geo7_ch3 = {
       q: "Lithospheric plates move at a rate of approximately:",
       options: [
         "A few centimetres each day",
-        "A few millimetres each year",
         "A few metres each year",
+        "A few millimetres each year",
         "A few kilometres each century",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The lithospheric plates move very slowly — just a few millimetres each year — driven by the circular movement of molten magma inside the Earth.",
     },
@@ -282,12 +282,12 @@ const QUIZ_geo7_ch3 = {
     {
       q: "Which of the following is mentioned as a traditional method of predicting an approaching earthquake?",
       options: [
-        "Measuring changes in air pressure",
         "Observing animal behaviour, such as fish getting agitated or snakes coming to the surface",
+        "Measuring changes in air pressure",
         "Tracking the movement of clouds",
         "Recording changes in ocean salinity",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The chapter notes that studying animal behaviour — fish in ponds getting agitated and snakes coming to the surface — is a traditional way of anticipating an earthquake.",
     },
@@ -307,11 +307,11 @@ const QUIZ_geo7_ch3 = {
       q: "Sand dunes — low hill-like structures found in deserts — are formed by:",
       options: [
         "Erosion of rocks by glaciers",
-        "Deposition of sand by wind",
         "Deposition of sediment by rivers",
+        "Deposition of sand by wind",
         "Erosion of coasts by sea waves",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Sand dunes are depositional landforms — they form when wind deposits sand as low hill-like structures in deserts.",
     },
@@ -319,11 +319,11 @@ const QUIZ_geo7_ch3 = {
       q: "Glaciers are often described as 'rivers of ice' because they:",
       options: [
         "Are frozen rivers that flow only in winter",
-        "Erode the landscape by bulldozing soil and stones, exposing the solid rock below",
         "Deposit loess over large areas like China",
+        "Erode the landscape by bulldozing soil and stones, exposing the solid rock below",
         "Form only in coastal regions",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Glaciers are 'rivers of ice' that erode the landscape by bulldozing soil and stones to expose the solid rock beneath, and carve out deep hollows that later become mountain lakes.",
     },
@@ -338,10 +338,10 @@ const QUIZ_geo7_ch3 = {
       options: [
         "Only one pair",
         "Only two pairs",
-        "All three pairs",
         "None of the pairs",
+        "All three pairs",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "All three pairs are correctly matched — Angel Falls (Venezuela) is the highest waterfall, Niagara Falls lies on the Canada-USA border, and Victoria Falls on the Zambia-Zimbabwe border.",
     },

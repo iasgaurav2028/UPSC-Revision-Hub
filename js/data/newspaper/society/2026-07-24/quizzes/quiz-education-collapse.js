@@ -99,11 +99,11 @@ const QUIZ_news_education_collapse = {
       q: "The University Grants Commission (UGC) is:",
       options: [
         "A constitutional body under Article 280",
-        "A statutory body established under the UGC Act, 1956",
-        "A registered society with no legal statute",
         "A body created by NEP 2020",
+        "A registered society with no legal statute",
+        "A statutory body established under the UGC Act, 1956",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The UGC is a statutory body established under the UGC Act, 1956, functioning under the Ministry of Education.",
     },
@@ -116,8 +116,8 @@ const QUIZ_news_education_collapse = {
     },
     {
       q: "The school structure introduced by NEP 2020 is:",
-      options: ["10+2", "5+3+3+4", "8+4", "6+4+2"],
-      correct: 1,
+      options: ["10+2", "6+4+2", "8+4", "5+3+3+4"],
+      correct: 3,
       explain:
         "NEP 2020 introduced the 5+3+3+4 curricular and pedagogical structure, replacing the older 10+2 system.",
     },
@@ -129,8 +129,8 @@ const QUIZ_news_education_collapse = {
         "III. It is described in the article as chronically understaffed and reliant on private contractors.",
         "How many of the statements are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements II and III are correct. Statement I is wrong — the NTA was set up by the Union Cabinet in 2017, NOT by an Act of Parliament.",
     },
@@ -182,12 +182,12 @@ const QUIZ_news_education_collapse = {
     {
       q: "The centralisation of examinations under the NTA is presented in the article as an example of:",
       options: [
-        "Strengthening state universities' autonomy",
         "Replacing university/state-set exams with centrally conducted ones, weakening accountability",
+        "Strengthening state universities' autonomy",
         "Expanding parliamentary oversight of education",
         "Reducing the role of private contractors in exams",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The article argues the traditional practice of universities/states setting their own exams was replaced by centralised NTA exams, with no accountability mechanism — weakening accountability.",
     },

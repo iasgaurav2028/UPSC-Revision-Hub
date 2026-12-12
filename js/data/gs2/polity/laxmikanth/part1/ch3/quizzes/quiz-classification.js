@@ -5,11 +5,11 @@ const QUIZ_classification = {
       q: "The classification of constitutions into 'Rigid' and 'Flexible' was given by:",
       options: [
         "K.C. Wheare",
-        "Lord James Bryce",
         "Elliot Bulmer",
+        "Lord James Bryce",
         "A.V. Dicey",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Rigid/Flexible classification was given by LORD JAMES BRYCE — a British jurist, historian, and statesman (1838-1922), famous for his work 'The American Commonwealth' (1888).",
     },
@@ -21,11 +21,11 @@ const QUIZ_classification = {
       ],
       options: [
         "Evolved = Conventional; Flexible = Inelastic",
-        "Evolved = Cumulative; Flexible = Elastic",
         "Evolved = Codified; Flexible = Cumulative",
+        "Evolved = Cumulative; Flexible = Elastic",
         "Evolved = Documentary; Flexible = Inelastic",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "EVOLVED = CUMULATIVE (accumulates gradually through conventions and practices). FLEXIBLE = ELASTIC (can be stretched/amended like ordinary law). These are the chapter's explicit alternative names.",
     },
@@ -66,10 +66,10 @@ const QUIZ_classification = {
       options: [
         "II only",
         "I and III only",
-        "II and III only",
         "I, II and III",
+        "II and III only",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Statements II and III are correct. Statement I is incorrect — having an unwritten constitution does NOT mean having no laws; it means the constitutional framework is found in multiple sources rather than one document. Israel has ongoing constitutional debates since 1948.",
     },
@@ -77,11 +77,11 @@ const QUIZ_classification = {
       q: "A RIGID constitution requires a special procedure for amendment because:",
       options: [
         "Its provisions are too complex to be amended by ordinary procedures",
-        "It distinguishes between constitutional law (higher) and ordinary law — constitutional changes need higher levels of consent",
         "The framers were too conservative to allow any change",
+        "It distinguishes between constitutional law (higher) and ordinary law — constitutional changes need higher levels of consent",
         "International law prohibits easy amendment of constitutions",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "A rigid constitution distinguishes between constitutional law (higher, supreme) and ordinary law — this distinction requires that changes to the higher law (constitution) need a more demanding procedure than changes to ordinary law, reflecting the constitution's supreme status.",
     },
@@ -89,11 +89,11 @@ const QUIZ_classification = {
       q: "The Constitution of India is described as 'neither rigid nor flexible but a synthesis of both.' Which provision BEST demonstrates this synthesis?",
       options: [
         "The Preamble's commitment to Justice, Liberty, Equality and Fraternity",
-        "Article 368 which provides three different levels of amendment procedure depending on the provision being amended",
         "The Basic Structure Doctrine which makes the constitution permanently rigid",
+        "Article 368 which provides three different levels of amendment procedure depending on the provision being amended",
         "Article 13 which makes all inconsistent laws void",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Article 368's three-tier amendment procedure is the synthesis: (1) some provisions by simple majority (flexible), (2) most provisions by special majority (moderately rigid), (3) certain provisions by special majority + state ratification (rigid). This graduated approach is the 'synthesis' the chapter refers to.",
     },
@@ -126,12 +126,12 @@ const QUIZ_classification = {
     {
       q: "The chapter states that the distinction between a 'written constitution' and an 'unwritten constitution' is 'more or less the same' as the distinction between which other pair?",
       options: [
-        "Rigid and Flexible constitutions",
-        "Federal and Unitary constitutions",
         "Evolved and Enacted constitutions",
+        "Federal and Unitary constitutions",
+        "Rigid and Flexible constitutions",
         "Procedural and Prescriptive constitutions",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "The chapter explicitly states: 'The distinction between a written constitution and an unwritten constitution is more or less the same as is between an evolved constitution and an enacted constitution.' Written ≈ Enacted; Unwritten ≈ Evolved.",
     },
@@ -140,10 +140,10 @@ const QUIZ_classification = {
       options: [
         "The total length of the constitutional document",
         "Whether the constitution is written or unwritten",
-        "The division of powers between national and regional governments (who can operate independently in their respective jurisdictions)",
         "Whether the constitution can be amended by a simple majority",
+        "The division of powers between national and regional governments (who can operate independently in their respective jurisdictions)",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The defining feature of a federal constitution is DIVISION OF POWERS between national and regional governments, with each operating independently in their jurisdictions. A unitary constitution concentrates power in the national government, making regional governments subordinate agencies.",
     },
@@ -169,12 +169,12 @@ const QUIZ_classification = {
     {
       q: "Elliot Bulmer's distinction between PROCEDURAL and PRESCRIPTIVE constitutions relates to:",
       options: [
-        "Whether the constitution uses procedural law or substantive law",
         "The nature and purposes of the constitutional document — whether it only sets up structures and limits (procedural) or also commits to societal goals (prescriptive)",
+        "Whether the constitution uses procedural law or substantive law",
         "Whether the constitution requires special amendment procedures (procedural) or not (prescriptive)",
         "Whether the constitution was enacted by a procedure (procedural) or evolved organically (prescriptive)",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Bulmer's distinction: a PROCEDURAL constitution defines government structures and limits government power to protect democratic processes. A PRESCRIPTIVE constitution goes further — it assumes or imposes a consensus on common societal goals that government must achieve. The difference is whether the constitution goes beyond structure to mandate outcomes.",
     },
@@ -188,12 +188,12 @@ const QUIZ_classification = {
         "Select the correct answer:",
       ],
       options: [
-        "I, II and III only",
+        "III and IV only",
         "I and III only",
         "I, II, III and IV",
-        "III and IV only",
+        "I, II and III only",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Statements I, II, and III are correct. Statement IV is incorrect — declaring borders is a PROCEDURAL (boundary-defining) function, not prescriptive. India's prescriptive character is embodied in DPSPs committing to social-economic goals.",
     },
@@ -209,10 +209,10 @@ const QUIZ_classification = {
       options: [
         "I and II only",
         "III and IV only",
-        "I, II and III only",
         "I, II, III and IV",
+        "I, II and III only",
       ],
-      correct: 3,
+      correct: 2,
       explain:
         "All four are correct: (I) Written = enacted (consciously formulated); (II) Evolved = unwritten (product of historical evolution); (III) India is the prime example of a constitution that is rigid (special majority + state ratification for some) and more flexible (simple majority for others); (IV) India's Article 368 explicitly demonstrates this.",
     },
@@ -260,11 +260,11 @@ const QUIZ_classification = {
       q: "An 'evolved' constitution is best described as one that:",
       options: [
         "Is deliberately made by a constituent assembly at a single point in time",
-        "Is the outcome of a slow and gradual evolutionary process, expressed through conventions, practices and judicial decisions",
         "Is promulgated by a king or parliament in the form of a single book",
+        "Is the outcome of a slow and gradual evolutionary process, expressed through conventions, practices and judicial decisions",
         "Divides power between a national government and regional governments",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "An evolved constitution (e.g. the British Constitution) is the outcome of a slow, gradual evolutionary process, with its provisions found in conventions, practices, principles and judicial decisions rather than a single deliberately drafted document.",
     },
@@ -290,11 +290,11 @@ const QUIZ_classification = {
       q: "Which of the following is an example of an ENACTED constitution?",
       options: [
         "The British Constitution",
-        "The Indian Constitution",
         "The New Zealand Constitution",
+        "The Indian Constitution",
         "The Israeli Constitution",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Indian (and American) Constitution is enacted — deliberately made by a constituent body. The British, New Zealand and Israeli constitutions are evolved/unwritten in character.",
     },
@@ -308,11 +308,11 @@ const QUIZ_classification = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
-        "All three pairs",
         "None of the pairs",
+        "All three pairs",
+        "Only two pairs",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Pairs I and II are correctly matched — Canada is federal, France is unitary. Pair III is incorrect — Brazil is FEDERAL, not unitary.",
     },
@@ -320,11 +320,11 @@ const QUIZ_classification = {
       q: "A RIGID constitution is also known as:",
       options: [
         "An elastic constitution",
-        "An inelastic constitution",
-        "A cumulative constitution",
         "A conventional constitution",
+        "A cumulative constitution",
+        "An inelastic constitution",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A rigid constitution is also called an 'inelastic' constitution — it cannot be stretched or amended like ordinary law and requires a special amendment procedure. A flexible constitution is 'elastic'.",
     },
@@ -347,12 +347,12 @@ const QUIZ_classification = {
     {
       q: "The 'Procedural vs Prescriptive' classification of constitutions was given by:",
       options: [
-        "Lord James Bryce",
-        "K.C. Wheare",
         "Elliot Bulmer",
+        "K.C. Wheare",
+        "Lord James Bryce",
         "A.V. Dicey",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "Elliot Bulmer gave the Procedural vs Prescriptive classification. A procedural constitution defines structures and limits on power; a prescriptive one additionally commits the state to common societal goals.",
     },
@@ -360,11 +360,11 @@ const QUIZ_classification = {
       q: "Which classification of constitutions did K.C. Wheare use when he described India as 'quasi-federal'?",
       options: [
         "Written vs Unwritten",
-        "Rigid vs Flexible",
         "Federal vs Unitary",
+        "Rigid vs Flexible",
         "Procedural vs Prescriptive",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Wheare's 'quasi-federal' description of India belongs to the Federal vs Unitary classification — he found India's Centre stronger than the States, departing from a true (coordinate) federation.",
     },

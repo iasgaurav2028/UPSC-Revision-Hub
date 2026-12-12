@@ -31,10 +31,10 @@ const QUIZ_obj_resolution = {
       options: [
         "Dr. B.R. Ambedkar",
         "Dr. Rajendra Prasad",
-        "Jawaharlal Nehru",
         "Sardar Vallabhbhai Patel",
+        "Jawaharlal Nehru",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Jawaharlal Nehru moved the Objectives Resolution. Dr. Rajendra Prasad was President of the Constituent Assembly; Dr. Ambedkar became Chairman of the Drafting Committee only later, in August 1947.",
     },
@@ -74,8 +74,8 @@ const QUIZ_obj_resolution = {
         "III. Its verbatim text forms the Preamble of the Constitution.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "I, II and III", "II and III only", "I only"],
-      correct: 0,
+      options: ["I, II and III", "I and II only", "II and III only", "I only"],
+      correct: 1,
       explain:
         "Statements I and II are correct. Statement III is incorrect — it is a MODIFIED version, not a verbatim reproduction, that forms the Preamble.",
     },
@@ -83,11 +83,11 @@ const QUIZ_obj_resolution = {
       q: "Clause 1 of the Objectives Resolution resolved to proclaim India as a/an:",
       options: [
         "Independent Sovereign Democratic Republic",
-        "Independent Sovereign Republic",
-        "Independent Federal Republic",
         "Sovereign Socialist Republic",
+        "Independent Federal Republic",
+        "Independent Sovereign Republic",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Clause 1 proclaimed India as an 'Independent Sovereign Republic' — the words 'Socialist' and 'Democratic' were not in the original Resolution (they were added to the Preamble by the 42nd Constitutional Amendment, 1976).",
     },
@@ -106,8 +106,8 @@ const QUIZ_obj_resolution = {
         "III. Freedom of thought, expression, belief, faith, worship, vocation, association, and action",
         "Select the correct answer using the code given below:",
       ],
-      options: ["I and II only", "II and III only", "I, II and III", "I only"],
-      correct: 2,
+      options: ["I, II and III", "II and III only", "I and II only", "I only"],
+      correct: 0,
       explain:
         "Clause 5 guaranteed all three — justice, equality, and freedom — subject to law and public morality. These directly influenced the Fundamental Rights chapter.",
     },
@@ -115,11 +115,11 @@ const QUIZ_obj_resolution = {
       q: "Clause 6 of the Objectives Resolution provided for adequate safeguards for which groups?",
       options: [
         "Only religious minorities",
-        "Minorities, backward and tribal areas, and depressed and other backward classes",
-        "Only Scheduled Castes and Scheduled Tribes",
         "Only linguistic minorities",
+        "Only Scheduled Castes and Scheduled Tribes",
+        "Minorities, backward and tribal areas, and depressed and other backward classes",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Clause 6 specifically covered minorities, backward and tribal areas, and depressed and other backward classes — a broader category than just Scheduled Castes/Tribes.",
     },
@@ -162,23 +162,23 @@ const QUIZ_obj_resolution = {
       q: "Clause 7 of the Objectives Resolution dealt with:",
       options: [
         "Safeguards for minorities",
-        "Maintenance of territorial integrity and sovereign rights on land, sea, and air",
-        "Fundamental freedoms for citizens",
         "Power being derived from the people",
+        "Fundamental freedoms for citizens",
+        "Maintenance of territorial integrity and sovereign rights on land, sea, and air",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Clause 7 specifically addressed maintaining the integrity of the Republic's territory and its sovereign rights on land, sea, and air according to justice and the law of civilised nations.",
     },
     {
       q: "The ideals contained in the Objectives Resolution were later reflected in which parts of the Constitution?",
       options: [
-        "Only the Preamble",
-        "The Preamble and Fundamental Rights only",
         "The Preamble, Fundamental Rights, and Directive Principles of State Policy (DPSPs)",
+        "The Preamble and Fundamental Rights only",
+        "Only the Preamble",
         "Only the DPSPs",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "The Resolution's ideals permeated the Preamble, Fundamental Rights (Part III), and Directive Principles of State Policy (Part IV) — three foundational parts of the Constitution.",
     },
@@ -193,11 +193,11 @@ const QUIZ_obj_resolution = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
         "All three pairs",
+        "Only two pairs",
         "None of the pairs",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Pairs I and II are correctly matched. Pair III is incorrect — territorial integrity is addressed in Clause 7, not Clause 8 (which deals with India's role in the world).",
     },
@@ -205,23 +205,23 @@ const QUIZ_obj_resolution = {
       q: "Freedom of thought, expression, belief, faith, worship, vocation, association, and action was guaranteed under the Objectives Resolution, but 'subject to' which conditions?",
       options: [
         "Subject to national security and defence only",
-        "Subject to law and public morality",
-        "Subject to the President's approval",
         "Subject to parliamentary approval each year",
+        "Subject to the President's approval",
+        "Subject to law and public morality",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Clause 5 guaranteed these freedoms 'subject to law and public morality' — an important qualifier that foreshadowed the reasonable restrictions placed on Fundamental Rights in the Constitution.",
     },
     {
       q: "Which of the following best describes the relationship between the Objectives Resolution and the Preamble of the Constitution?",
       options: [
-        "The Preamble is a verbatim reproduction of the Objectives Resolution",
-        "The Objectives Resolution was replaced by the Preamble and has no relevance once the Constitution was adopted",
         "A modified version of the Objectives Resolution forms the Preamble",
+        "The Objectives Resolution was replaced by the Preamble and has no relevance once the Constitution was adopted",
+        "The Preamble is a verbatim reproduction of the Objectives Resolution",
         "The Objectives Resolution was adopted as an Appendix to the Constitution",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "A modified (not verbatim) version of the Objectives Resolution forms the Preamble — understanding this distinction is essential since UPSC has tested it both ways.",
     },
@@ -257,8 +257,8 @@ const QUIZ_obj_resolution = {
         "III. It was adopted on 26 January 1947.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is wrong — the Resolution was adopted on 22 January 1947, not 26 January 1947.",
     },
@@ -312,12 +312,12 @@ const QUIZ_obj_resolution = {
         "IV. Drafting Committee set up",
       ],
       options: [
-        "III → II → I → IV",
-        "II → III → I → IV",
         "III → I → II → IV",
+        "II → III → I → IV",
+        "III → II → I → IV",
         "II → I → III → IV",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Order: first meeting (9 Dec 1946) → Resolution moved (13 Dec 1946) → Resolution adopted (22 Jan 1947) → Drafting Committee set up (29 Aug 1947).",
     },
@@ -325,11 +325,11 @@ const QUIZ_obj_resolution = {
       q: "The words 'Socialist' and 'Secular' were:",
       options: [
         "part of the original Objectives Resolution",
-        "not in the original Resolution and added to the Preamble by the 42nd Amendment, 1976",
         "added by the Objectives Resolution in 1947",
+        "not in the original Resolution and added to the Preamble by the 42nd Amendment, 1976",
         "never added to the Constitution at all",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "'Socialist' and 'Secular' were not in the original Objectives Resolution; they were added to the Preamble by the 42nd Constitutional Amendment, 1976.",
     },
@@ -348,12 +348,12 @@ const QUIZ_obj_resolution = {
     {
       q: "Clause 3 of the Objectives Resolution proposed that residuary powers would rest with the States, but the final Constitution:",
       options: [
-        "retained this and gave residuary powers to the States",
         "reversed it and gave residuary powers to the Centre",
+        "retained this and gave residuary powers to the States",
         "abolished residuary powers altogether",
         "gave residuary powers to the President",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The final Constitution reversed Clause 3's intent and vested residuary powers with the Centre.",
     },
@@ -365,20 +365,20 @@ const QUIZ_obj_resolution = {
         "III. The Resolution was moved after the Drafting Committee was set up.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is wrong — the Resolution was moved in December 1946, well before the Drafting Committee was set up (August 1947).",
     },
     {
       q: "The Objectives Resolution was moved in the Constituent Assembly by Jawaharlal Nehru and was unanimously adopted after:",
       options: [
-        "no debate at all",
         "an extensive debate",
+        "no debate at all",
         "a single day's sitting",
         "a nationwide referendum",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Objectives Resolution was unanimously adopted on 22 January 1947 after extensive debate in the Assembly.",
     },

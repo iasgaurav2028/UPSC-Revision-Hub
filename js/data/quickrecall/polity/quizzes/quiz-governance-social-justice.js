@@ -40,8 +40,8 @@ const QUIZ_qr_governance_sj = {
         "III. Participation",
         "How many of the above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "Only two", "None", "All three"],
+      correct: 3,
       explain:
         "All three — Transparency, Accountability and Participation — are core pillars of good governance.",
     },
@@ -49,11 +49,11 @@ const QUIZ_qr_governance_sj = {
       q: "Which words in the Preamble most directly embody the idea of social justice?",
       options: [
         "Sovereign, Socialist, Secular",
-        "Justice, Equality and Liberty",
-        "Fraternity and Integrity",
         "Republic and Democratic",
+        "Fraternity and Integrity",
+        "Justice, Equality and Liberty",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Justice, Equality and Liberty in the Preamble form the constitutional foundation of social justice.",
     },
@@ -102,12 +102,12 @@ const QUIZ_qr_governance_sj = {
     {
       q: "PM Jan Dhan Yojana is primarily associated with:",
       options: [
-        "Financial inclusion",
+        "Skill development",
         "Health insurance",
         "Rural roads",
-        "Skill development",
+        "Financial inclusion",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Pradhan Mantri Jan Dhan Yojana is a financial-inclusion scheme providing bank accounts to the unbanked.",
     },
@@ -127,18 +127,18 @@ const QUIZ_qr_governance_sj = {
       q: "The National Commission for Women (NCW) is a:",
       options: [
         "Constitutional body under Article 338",
-        "Statutory body under the NCW Act, 1990",
-        "Body created by the 73rd Amendment",
         "Non-governmental organisation",
+        "Body created by the 73rd Amendment",
+        "Statutory body under the NCW Act, 1990",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The NCW is a statutory body established under the National Commission for Women Act, 1990.",
     },
     {
       q: "Which Part of the Constitution contains the Directive Principles of State Policy, seen as embodying social-justice goals?",
-      options: ["Part III", "Part IV", "Part IVA", "Part IX"],
-      correct: 1,
+      options: ["Part IV", "Part III", "Part IVA", "Part IX"],
+      correct: 0,
       explain:
         "The Directive Principles are in Part IV (Articles 36–51); Part III has Fundamental Rights and Part IVA has Fundamental Duties.",
     },
@@ -146,11 +146,11 @@ const QUIZ_qr_governance_sj = {
       q: "Which of the following best captures the relationship between governance and social justice?",
       options: [
         "They are unrelated concepts",
-        "Governance is the process/means through which social-justice goals are realised",
         "Social justice must precede any governance",
+        "Governance is the process/means through which social-justice goals are realised",
         "Governance opposes social justice",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Good governance is the vehicle/means through which constitutional social-justice goals (equality, dignity) are translated into reality.",
     },
@@ -201,12 +201,12 @@ const QUIZ_qr_governance_sj = {
     {
       q: "Which of the following is the correct 'equation' for social justice as summarised in the notes?",
       options: [
-        "Transparency + Accountability + Participation",
         "Equality + Dignity + Welfare",
+        "Transparency + Accountability + Participation",
         "Liberty + Property + Trade",
         "Sovereignty + Integrity + Fraternity",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The notes summarise Social Justice = Equality + Dignity + Welfare (while Governance = Transparency + Accountability + Participation).",
     },
@@ -214,11 +214,11 @@ const QUIZ_qr_governance_sj = {
       q: "Which institutions represent grassroots (local) governance in India?",
       options: [
         "NHRC and NCW",
-        "Panchayati Raj Institutions and Urban Local Bodies",
-        "Supreme Court and High Courts",
         "UPSC and SSC",
+        "Supreme Court and High Courts",
+        "Panchayati Raj Institutions and Urban Local Bodies",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Panchayati Raj Institutions (rural) and Urban Local Bodies (urban) are the grassroots institutions of local self-governance.",
     },

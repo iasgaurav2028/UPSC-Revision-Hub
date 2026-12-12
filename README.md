@@ -8,11 +8,14 @@ Static revision site (GitHub Pages): notes, quizzes, progress tracker, spaced re
 - **☁ Sync** — progress is saved to a private GitHub Gist (classic token, `gist` scope) so every browser shows the same data. Top-bar dot shows sync status.
 - **📥 Offline** — installable (PWA); _Sync tab → Save all notes offline_ caches everything.
 - **Search filters** — All / Not done / Done / Has quiz / Due; multi-word search.
+- **🎲 Random chapter tests** — 10/15/20/30 random questions from any chapter's existing quizzes (Tests tab, dashboard button, or the "Chapter test" button on a topic page). Spread across topics, unseen questions first.
+- **⏱ Quiz timer** — every question (topic quizzes and chapter tests) has a 60-second countdown; when time is up the question is locked as "timed out" and the answer is shown. Change `QUIZ_SECONDS_PER_QUESTION` in `js/engine/practice.js` (or add `seconds: 90` to one question) to adjust.
+- **Balanced answers** — the correct option is A/B/C/D about 25% each (`rebalance-quiz-answers.js`, already applied).
 
 ## Folder layout
 
 ```
-js/data/<subject>/.../<chapter>/data/      notes   (DATA_* files)
+js/data/<subject>/.../<chapter>/data/      notes   (one DATA_* file per topic / Act)
 js/data/<subject>/.../<chapter>/quizzes/   quizzes (quiz-*.js, QUIZ_* files)
 js/engine/                                 app code (edit these, never bundle.js)
 js/bundle.js, js/content/                  GENERATED — do not edit

@@ -74,11 +74,11 @@ const QUIZ_news_ls_543 = {
       q: "According to the article, a population-based enlargement of the Lok Sabha would primarily benefit:",
       options: [
         "Southern states like Tamil Nadu and Kerala",
-        "Populous northern states like Uttar Pradesh and Bihar",
-        "Union Territories",
         "North-eastern states",
+        "Union Territories",
+        "Populous northern states like Uttar Pradesh and Bihar",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Populous northern states (e.g. UP, Bihar) would gain seats, while southern states that curbed population growth would see their relative weight fall.",
     },
@@ -111,34 +111,34 @@ const QUIZ_news_ls_543 = {
       options: [
         "Attorney General of India",
         "Comptroller and Auditor General",
-        "Chief Election Commissioner",
         "Chairman of the Finance Commission",
+        "Chief Election Commissioner",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "S.Y. Quraishi is a former Chief Election Commissioner of India.",
     },
     {
       q: "Which of the following is the author's central recommendation?",
       options: [
-        "Double the size of the Lok Sabha to reflect population growth",
         "Retain 543 seats, redistribute constituencies within states, and expand State Assemblies instead",
+        "Double the size of the Lok Sabha to reflect population growth",
         "Abolish delimitation altogether",
         "Freeze seats permanently and end all Censuses",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The author argues for keeping 543, undertaking internal redistribution within states using updated figures, implementing women's reservation within this structure, and expanding Vidhan Sabhas.",
     },
     {
       q: "The author argues that enlarging the Lok Sabha would harm which core parliamentary function?",
       options: [
-        "Tax collection",
         "The quality of deliberation and debate",
+        "Tax collection",
         "Judicial review",
         "Election scheduling",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "A much larger House would give each MP less time to speak and enlarge constituencies, weakening the quality of deliberation — Parliament's most important function.",
     },
@@ -150,32 +150,32 @@ const QUIZ_news_ls_543 = {
         "III. Article 82 links delimitation to the Census.",
         "How many of the statements are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "Only two", "None", "All three"],
+      correct: 3,
       explain:
         "All three are correct — delimitation is done by a Delimitation Commission, the last exercise used the 2001 Census (87th Amendment), and Article 82 links it to the Census.",
     },
     {
       q: "In the article's illustration, Tamil Nadu's seats might rise from 39 to about 59 while UP rises from 80 to about 120. This example is used to show that:",
       options: [
-        "Proportionality would be violated",
         "Even if proportionality is preserved, the ABSOLUTE gap in seats between states widens",
+        "Proportionality would be violated",
         "Tamil Nadu would gain more than UP",
         "The total House size would remain unchanged",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The example shows that population-based enlargement keeps proportions similar but widens the absolute seat gap, shifting the balance of power towards larger states.",
     },
     {
       q: "The Lok Sabha and Rajya Sabha were adjourned sine die and the session prorogued around which date mentioned in the article?",
       options: [
-        "13 August 2026",
+        "26 January 2026",
         "15 August 2026",
         "1 September 2026",
-        "26 January 2026",
+        "13 August 2026",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The article notes both Houses were adjourned sine die on 13 August 2026, with the monsoon session subsequently prorogued.",
     },
@@ -188,12 +188,12 @@ const QUIZ_news_ls_543 = {
         "Which of the statements given above are correct?",
       ],
       options: [
-        "I and II only",
         "II and III only",
+        "I and II only",
         "I and III only",
         "I, II and III",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Statements I and II are correct. III is wrong — the freeze only paused seat REALLOCATION among states; delimitation of constituencies within states continued (e.g. based on 2001 Census).",
     },
@@ -212,12 +212,12 @@ const QUIZ_news_ls_543 = {
     {
       q: "Which principle BEST captures the tension in the delimitation debate as framed by the article?",
       options: [
-        "Separation of powers vs judicial review",
         "'One person, one vote, one value' (democratic equality) vs protecting states that controlled population (federal fairness)",
+        "Separation of powers vs judicial review",
         "Fundamental rights vs directive principles",
         "Centre's power vs the judiciary's power",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The debate pits the democratic principle of equal value of each vote against the federal principle of not penalising states that succeeded in population stabilisation.",
     },
@@ -225,11 +225,11 @@ const QUIZ_news_ls_543 = {
       q: "Which Census is expected to provide the basis for the next delimitation/redistribution referred to in the article?",
       options: [
         "The 2011 Census",
-        "The 2021 Census",
         "The Census taken after 2026 (e.g. 2027)",
+        "The 2021 Census",
         "No Census is needed",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The freeze ends after the first Census taken post-2026; the article refers to the 2027 Census providing the basis for reforming constituencies within each state.",
     },

@@ -5,23 +5,23 @@ const QUIZ_news_sugar = {
       q: "The Centre's new sugar allocation system replaces the monthly quota with a:",
       options: [
         "Weekly allocation",
-        "Fortnightly allocation",
         "Quarterly allocation",
+        "Fortnightly allocation",
         "Annual allocation",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The government is introducing a fortnightly sugar allocation system from September, replacing the existing monthly quota system.",
     },
     {
       q: "Under the new system, what proportion of the allocation must mills sell in the first week?",
       options: [
-        "At least 25%",
         "At least 40%",
+        "At least 25%",
         "At least 50%",
         "The entire allocation",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Mills must sell at least 40% of the allocation in the first week and the balance in the succeeding week.",
     },
@@ -33,8 +33,8 @@ const QUIZ_news_sugar = {
         "III. Curb price volatility from bunched sales at month-start/end.",
         "How many of the above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 1,
       explain:
         "All three are stated objectives — the finer fortnightly cycle addresses under-selling, enables close monitoring, and smooths market release.",
     },
@@ -46,8 +46,8 @@ const QUIZ_news_sugar = {
     },
     {
       q: "The crushing of sugarcane for the new season is expected to commence around:",
-      options: ["1 September", "15 October", "1 December", "1 January"],
-      correct: 1,
+      options: ["1 September", "1 January", "1 December", "15 October"],
+      correct: 3,
       explain:
         "Crushing is expected to commence around 15 October, marking the start of the new sugar season.",
     },
@@ -103,23 +103,23 @@ const QUIZ_news_sugar = {
       q: "During physical verification, some mills were found:",
       options: [
         "To have no stock at all",
-        "Holding more stock than declared, and some short",
-        "Exporting without permission",
         "Producing ethanol only",
+        "Exporting without permission",
+        "Holding more stock than declared, and some short",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Physical verification found some mills holding more stock than they had declared, and some found short.",
     },
     {
       q: "A 'State Advised Price' (SAP) for sugarcane is:",
       options: [
-        "A price lower than the FRP set by the Centre",
         "A price some states announce that is higher than the Centre's FRP",
+        "A price lower than the FRP set by the Centre",
         "The retail price of sugar fixed by states",
         "The export price of sugar",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Some sugarcane-growing states announce a State Advised Price (SAP) that is higher than the Centre's FRP.",
     },
@@ -127,11 +127,11 @@ const QUIZ_news_sugar = {
       q: "The nodal ministry that issues sugar release/allocation orders is the:",
       options: [
         "Ministry of Agriculture and Farmers' Welfare",
-        "Ministry of Consumer Affairs, Food and Public Distribution",
         "Ministry of Commerce and Industry",
+        "Ministry of Consumer Affairs, Food and Public Distribution",
         "Ministry of Finance",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Department of Food and Public Distribution, under the Ministry of Consumer Affairs, Food and Public Distribution, regulates sugar release.",
     },
@@ -139,11 +139,11 @@ const QUIZ_news_sugar = {
       q: "Under the monthly system, 'artificial shortages' arose primarily because some mills:",
       options: [
         "Sold MORE than their allocated quota",
-        "Sold LESS than their allocated quota",
         "Exported all their sugar",
+        "Sold LESS than their allocated quota",
         "Converted all sugar to ethanol",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "When mills sold less than the monthly quota allocated, less sugar reached the market than intended, creating artificial shortages.",
     },
@@ -163,23 +163,23 @@ const QUIZ_news_sugar = {
       q: "The Ethanol Blended Petrol (EBP) programme is relevant to sugar policy because it:",
       options: [
         "Fixes the retail price of sugar",
-        "Diverts sugarcane/sugar towards ethanol production, affecting sugar availability",
-        "Bans the export of sugar",
         "Sets the FRP",
+        "Bans the export of sugar",
+        "Diverts sugarcane/sugar towards ethanol production, affecting sugar availability",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Diversion of cane/sugar to ethanol under the EBP programme affects the quantity of sugar available for the market, interacting with release management.",
     },
     {
       q: "The crushing season for sugar in India typically runs approximately from:",
       options: [
-        "January to June",
         "October to April/May",
+        "January to June",
         "June to September",
         "March to August",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The sugar crushing season generally runs from around October to April/May; the new season's crushing begins around 15 October.",
     },
@@ -187,11 +187,11 @@ const QUIZ_news_sugar = {
       q: "For October, the article states that mills can:",
       options: [
         "Sell only 40% of production",
-        "Sell sugar without any restriction",
-        "Not sell any sugar",
         "Only export sugar",
+        "Not sell any sugar",
+        "Sell sugar without any restriction",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The release stated that mills can sell October sugar without any restriction.",
     },
@@ -199,11 +199,11 @@ const QUIZ_news_sugar = {
       q: "The primary consumer-side benefit of the fortnightly release mechanism is:",
       options: [
         "Higher sugar prices",
-        "More stable retail sugar prices with fewer artificial shortages",
-        "Reduced sugar production",
         "Higher FRP for farmers",
+        "Reduced sugar production",
+        "More stable retail sugar prices with fewer artificial shortages",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "By smoothing supply into the market, the mechanism aims to keep retail prices stable and prevent artificial shortages.",
     },
@@ -222,12 +222,12 @@ const QUIZ_news_sugar = {
     {
       q: "Which of the following best describes the overall purpose of the release/allocation mechanism for sugar?",
       options: [
-        "To maximise mill profits",
         "To balance supply and demand and stabilise sugar prices in the market",
+        "To maximise mill profits",
         "To ban private sugar trade",
         "To fix farmers' cane prices",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The release mechanism regulates how much sugar mills sell in the open market over a period, balancing supply-demand and stabilising prices.",
     },

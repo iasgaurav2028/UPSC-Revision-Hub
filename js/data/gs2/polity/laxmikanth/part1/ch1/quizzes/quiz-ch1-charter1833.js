@@ -6,11 +6,11 @@ const QUIZ_ch1_charter1833 = {
       q: "The Charter Act of 1833 converted the Governor-General of Bengal into the:",
       options: [
         "Viceroy of India",
-        "Governor-General of India",
-        "President of the Board of Control",
         "Secretary of State for India",
+        "President of the Board of Control",
+        "Governor-General of India",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This Act created the office of Governor-General of INDIA, vesting authority over the entire British Indian territory for the first time.",
     },
@@ -40,8 +40,8 @@ const QUIZ_ch1_charter1833 = {
     },
     {
       q: "Under the Charter Act of 1833, laws made by the Governor-General of India came to be known as:",
-      options: ["Regulations", "Ordinances", "Acts", "Statutes"],
-      correct: 2,
+      options: ["Regulations", "Ordinances", "Statutes", "Acts"],
+      correct: 3,
       explain:
         "Post-1833 laws were termed 'Acts', while pre-1833 laws under earlier legislation were called 'Regulations' — a frequently tested terminology distinction.",
     },
@@ -68,11 +68,11 @@ const QUIZ_ch1_charter1833 = {
       q: "After the Charter Act of 1833, the Company held its Indian territories:",
       options: [
         "As sovereign owner in perpetuity",
-        "In trust for His Majesty, His heirs and successors",
         "As a private commercial asset",
+        "In trust for His Majesty, His heirs and successors",
         "Jointly with the Board of Control as co-owner",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Act specified the territories were now held 'in trust for His Majesty, His heirs and successors' — a conceptual step toward eventual Crown ownership, completed in 1858.",
     },
@@ -96,11 +96,11 @@ const QUIZ_ch1_charter1833 = {
       q: "The Charter Act of 1833 is often described in constitutional histories as:",
       options: [
         "The first step toward decentralisation of British Indian administration",
-        "The final step in the centralising trend that began with the Regulating Act of 1773",
-        "The beginning of provincial autonomy",
         "The end of British rule in India",
+        "The beginning of provincial autonomy",
+        "The final step in the centralising trend that began with the Regulating Act of 1773",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "It represents the culmination of the centralising trend running from the Regulating Act (1773) through to 1833 — after which the trend actually began to REVERSE via the Indian Councils Act of 1861.",
     },
@@ -109,10 +109,10 @@ const QUIZ_ch1_charter1833 = {
       options: [
         "It created the post of Governor-General of India",
         "It caused Bombay and Madras to lose their legislative powers",
-        "It successfully introduced open competition for civil services in practice",
         "It converted the East India Company into a purely administrative body",
+        "It successfully introduced open competition for civil services in practice",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "This is the incorrect statement, and thus the answer — the open competition clause was PROPOSED but ultimately NEGATED, never actually implemented in 1833.",
     },
@@ -126,12 +126,12 @@ const QUIZ_ch1_charter1833 = {
         "How many of the above pairs are correctly matched?",
       ],
       options: [
-        "Only one pair",
         "Only two pairs",
+        "Only one pair",
         "All three pairs",
         "None of the pairs",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Pairs II and III are correct. Pair I is incorrect — open competition was proposed but negated, not successfully implemented.",
     },
@@ -187,11 +187,11 @@ const QUIZ_ch1_charter1833 = {
       q: "Which of the following correctly captures the significance of the Charter Act of 1833's provision on holding Indian territories 'in trust for His Majesty'?",
       options: [
         "It immediately transferred all administrative control to the Crown",
-        "It was a conceptual step reflecting an evolving notion of Crown ownership, though full legal transfer came only later, in 1858",
-        "It gave the Company permanent, irrevocable ownership of Indian territory",
         "It had no connection to later developments in Crown-Company relations",
+        "It gave the Company permanent, irrevocable ownership of Indian territory",
+        "It was a conceptual step reflecting an evolving notion of Crown ownership, though full legal transfer came only later, in 1858",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This 'in trust' language was conceptually significant but did NOT immediately transfer control — full legal and administrative transfer to the Crown came only with the Government of India Act, 1858.",
     },
@@ -211,11 +211,11 @@ const QUIZ_ch1_charter1833 = {
       q: "The Charter Act of 1833 is best characterised, in relation to the East India Company's historical trajectory, as marking the point where the Company:",
       options: [
         "Was first established as a trading enterprise",
-        "Completed its transformation from a hybrid commercial-political entity into a purely administrative trustee of the Crown's interests",
-        "Was formally dissolved and ceased to exist",
         "Regained full independence from British Parliamentary oversight",
+        "Was formally dissolved and ceased to exist",
+        "Completed its transformation from a hybrid commercial-political entity into a purely administrative trustee of the Crown's interests",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "1833 marks the Company's transformation into a purely administrative trustee — full dissolution came only in 1858, and independence from oversight never returned after 1773.",
     },
@@ -235,11 +235,11 @@ const QUIZ_ch1_charter1833 = {
       q: "Which of the following is a correct evaluation of the practical impact of the Charter Act of 1833's civil service provision?",
       options: [
         "It had immediate and full effect, opening the civil services to Indians from 1833",
-        "It remained a dead letter due to opposition, with real reform coming only two decades later",
-        "It applied only to Bengal, not to other Presidencies",
         "It was reversed by the very next Charter Act in 1853",
+        "It applied only to Bengal, not to other Presidencies",
+        "It remained a dead letter due to opposition, with real reform coming only two decades later",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The provision was negated in practice due to Court of Directors' opposition; genuine open competition for civil services was introduced only by the Charter Act of 1853, two decades later.",
     },
@@ -247,11 +247,11 @@ const QUIZ_ch1_charter1833 = {
       q: "The Charter Act of 1833 was the FIRST to vest the Government of India with authority over:",
       options: [
         "Only Bengal",
-        "All British territory in India",
         "Only the three Presidencies",
+        "All British territory in India",
         "The princely states",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "It was the first Act to give the Government of India authority over the whole of British territory in India.",
     },
@@ -263,8 +263,8 @@ const QUIZ_ch1_charter1833 = {
         "III. It introduced separate electorates.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is wrong — separate electorates were introduced by the Indian Councils Act of 1909.",
     },
@@ -283,12 +283,12 @@ const QUIZ_ch1_charter1833 = {
     {
       q: "The Charter Act of 1833 is regarded as the final step towards which trend in British Indian administration?",
       options: [
-        "Decentralisation",
         "Centralisation",
+        "Decentralisation",
         "Federalism",
         "Provincial autonomy",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "It was the final step towards centralisation, concentrating legislative and administrative power at the Centre.",
     },
@@ -310,32 +310,32 @@ const QUIZ_ch1_charter1833 = {
     },
     {
       q: "After the Charter Act of 1833, laws made were called 'Acts'. What were laws made before 1833 called?",
-      options: ["Ordinances", "Regulations", "Statutes", "Bills"],
-      correct: 1,
+      options: ["Ordinances", "Bills", "Statutes", "Regulations"],
+      correct: 3,
       explain:
         "Pre-1833 laws were called 'Regulations'; post-1833 laws were called 'Acts'.",
     },
     {
       q: "The open competition provision for civil services in the Charter Act of 1833 was:",
       options: [
-        "Successfully implemented from 1833",
         "Proposed but negated after opposition from the Court of Directors",
+        "Successfully implemented from 1833",
         "Never included in the Act",
         "Restricted to British candidates only from the start",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The provision was proposed and stated Indians should not be debarred from office, but it was negated after the Court of Directors' opposition.",
     },
     {
       q: "After the Charter Act of 1833, the East India Company held its Indian territories:",
       options: [
-        "As absolute sovereign owner",
         "In trust for His Majesty, His heirs and successors",
+        "As absolute sovereign owner",
         "As a leasehold from the princely states",
         "Jointly with the British Parliament",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The territories were held 'in trust for His Majesty, His heirs and successors', a step towards Crown ownership completed in 1858.",
     },
@@ -354,12 +354,12 @@ const QUIZ_ch1_charter1833 = {
     {
       q: "Which of the following was the first Governor-General of India, as distinct from the first Governor-General of Bengal?",
       options: [
-        "Warren Hastings",
         "Lord William Bentinck",
+        "Warren Hastings",
         "Lord Canning",
         "Lord Cornwallis",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Lord William Bentinck was the first Governor-General of India (1833); Warren Hastings had been the first Governor-General of Bengal (1773).",
     },

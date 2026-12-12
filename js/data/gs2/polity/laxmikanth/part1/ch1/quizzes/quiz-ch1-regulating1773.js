@@ -13,8 +13,8 @@ const QUIZ_ch1_regulating1773 = {
         "III. It laid the foundation of central administration in British India.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and III only", "II only", "I, II and III", "I only"],
-      correct: 0,
+      options: ["I, II and III", "II only", "I and III only", "I only"],
+      correct: 2,
       explain:
         "Statement II is incorrect — the Act made Bombay and Madras SUBORDINATE to Bengal, the opposite of independence. Statements I and III are correct.",
     },
@@ -22,11 +22,11 @@ const QUIZ_ch1_regulating1773 = {
       q: "The Governor of Bengal was designated as the 'Governor-General of Bengal' under which Act?",
       options: [
         "Pitt's India Act, 1784",
-        "Regulating Act, 1773",
         "Charter Act, 1833",
+        "Regulating Act, 1773",
         "Charter Act, 1793",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Regulating Act of 1773 first created the office of Governor-General of Bengal.",
     },
@@ -40,12 +40,12 @@ const QUIZ_ch1_regulating1773 = {
         "How many of the above pairs are correctly matched?",
       ],
       options: [
-        "Only one pair",
+        "None of the pairs",
         "Only two pairs",
         "All three pairs",
-        "None of the pairs",
+        "Only one pair",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Only pair I is correct. Pair II is wrong (Lord William Bentinck was the first Governor-General of India, not Canning). Pair III is wrong (Lord Canning was the first Viceroy, not Bentinck).",
     },
@@ -76,11 +76,11 @@ const QUIZ_ch1_regulating1773 = {
       q: "Prior to the Regulating Act of 1773, the relationship among the Bengal, Bombay, and Madras Presidencies could best be described as:",
       options: [
         "Bengal exercised supreme control over the other two",
-        "All three Presidencies functioned independently of one another",
-        "Madras exercised control over Bengal and Bombay",
         "They were governed jointly by a single Governor-General",
+        "Madras exercised control over Bengal and Bombay",
+        "All three Presidencies functioned independently of one another",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Before 1773, the three Presidencies operated independently. The Act subordinated Bombay and Madras to Bengal for the first time.",
     },
@@ -117,12 +117,12 @@ const QUIZ_ch1_regulating1773 = {
         "Select the correct answer using the code given below:",
       ],
       options: [
-        "I and II only",
+        "I, II and III",
         "II and III only",
         "I and III only",
-        "I, II and III",
+        "I and II only",
       ],
-      correct: 3,
+      correct: 0,
       explain:
         "The Act required the Court of Directors to report on revenue, civil, AND military affairs — all three.",
     },
@@ -165,12 +165,12 @@ const QUIZ_ch1_regulating1773 = {
     {
       q: "Which of the following correctly lists the Presidencies made subordinate to Bengal under the Regulating Act, 1773?",
       options: [
-        "Bombay and Madras",
         "Bombay and Agra",
+        "Bombay and Madras",
         "Madras and Punjab",
         "Bombay, Madras, and Agra",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "The Act subordinated the Bombay and Madras Presidencies to Bengal.",
     },
@@ -209,11 +209,11 @@ const QUIZ_ch1_regulating1773 = {
       q: "The Regulating Act of 1773 is best understood, in the context of India's constitutional evolution, as:",
       options: [
         "The final act of British parliamentary control over the East India Company",
-        "The first in a series of Acts progressively increasing British Parliamentary control over the Company",
-        "An act primarily concerned with granting Indians representation in governance",
         "An act that ended the East India Company's presence in Bengal",
+        "An act primarily concerned with granting Indians representation in governance",
+        "The first in a series of Acts progressively increasing British Parliamentary control over the Company",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Regulating Act was the FIRST of a long series of Acts (1781, 1784, 1793...1858) that progressively tightened British Parliamentary control over the Company.",
     },
@@ -263,11 +263,11 @@ const QUIZ_ch1_regulating1773 = {
       q: "Who among the following was the first Governor-General of Bengal under the Regulating Act, 1773?",
       options: [
         "Lord William Bentinck",
-        "Warren Hastings",
-        "Lord Cornwallis",
         "Lord Canning",
+        "Lord Cornwallis",
+        "Warren Hastings",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Warren Hastings was the first Governor-General of Bengal, the office created by the Regulating Act, 1773.",
     },
@@ -287,12 +287,12 @@ const QUIZ_ch1_regulating1773 = {
     {
       q: "The Regulating Act of 1773 is best described as which step in the chain of British parliamentary intervention in the Company's affairs?",
       options: [
-        "The first step",
         "The final step",
+        "The first step",
         "An intermediate step after Pitt's India Act",
         "A step taken after the Crown assumed direct control",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "The Regulating Act, 1773 was the FIRST step by the British Government to control and regulate the affairs of the East India Company.",
     },
@@ -313,11 +313,11 @@ const QUIZ_ch1_regulating1773 = {
       q: "The term 'Governor-General-in-Council' as introduced by the Regulating Act, 1773 signifies:",
       options: [
         "The Governor-General acting independently of any advisory body",
-        "The Governor-General acting jointly with his 4-member Executive Council",
-        "The Governor-General acting with the Supreme Court judges",
         "The Governor-General acting under the Court of Directors",
+        "The Governor-General acting with the Supreme Court judges",
+        "The Governor-General acting jointly with his 4-member Executive Council",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "It refers to the Governor-General exercising authority together with his four-member Executive Council.",
     },
@@ -341,23 +341,23 @@ const QUIZ_ch1_regulating1773 = {
       q: "Which of the following was a direct consequence of the Regulating Act, 1773 regarding the three Presidencies?",
       options: [
         "Bengal was made subordinate to Bombay",
-        "Bombay and Madras were made subordinate to Bengal",
-        "All three became equally independent",
         "Madras was merged with Bengal",
+        "All three became equally independent",
+        "Bombay and Madras were made subordinate to Bengal",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act subordinated the Bombay and Madras Presidencies to Bengal, reversing their earlier independent status.",
     },
     {
       q: "The Supreme Court established under the Regulating Act, 1773 consisted of:",
       options: [
-        "One Chief Justice and three other judges",
+        "One Chief Justice and five other judges",
         "One Chief Justice and two other judges",
         "Two Chief Justices and four other judges",
-        "One Chief Justice and five other judges",
+        "One Chief Justice and three other judges",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Supreme Court at Calcutta comprised one Chief Justice and three other judges.",
     },
@@ -365,11 +365,11 @@ const QUIZ_ch1_regulating1773 = {
       q: "The prohibition on Company servants engaging in private trade and accepting bribes under the Regulating Act, 1773 was primarily aimed at:",
       options: [
         "Increasing the Company's dividends",
-        "Curbing corruption and the abuse of office by Company officials",
         "Encouraging Indian participation in trade",
+        "Curbing corruption and the abuse of office by Company officials",
         "Ending the Company's monopoly over trade",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The prohibition was a measure against the rampant corruption and private profiteering by Company servants.",
     },
@@ -377,11 +377,11 @@ const QUIZ_ch1_regulating1773 = {
       q: "Which of the following statements about the reporting requirement under the Regulating Act, 1773 is correct?",
       options: [
         "The Court of Directors had to report only military affairs to the British Government",
-        "The Court of Directors had to report revenue, civil, and military affairs to the British Government",
-        "The Governor-General reported directly to the British Crown",
         "No reporting to the British Government was required",
+        "The Governor-General reported directly to the British Crown",
+        "The Court of Directors had to report revenue, civil, and military affairs to the British Government",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Court of Directors was required to report on revenue, civil, and military affairs to the British Government, establishing parliamentary oversight.",
     },

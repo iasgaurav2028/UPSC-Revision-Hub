@@ -5,12 +5,12 @@ const QUIZ_ch1_ica1909 = {
     {
       q: "The Indian Councils Act of 1909 is popularly known as the:",
       options: [
-        "Montford Reforms",
         "Morley-Minto Reforms",
+        "Montford Reforms",
         "Simon Reforms",
         "Ripon Reforms",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "It is known as the Morley-Minto Reforms, after Lord Morley (Secretary of State) and Lord Minto (Viceroy).",
     },
@@ -18,11 +18,11 @@ const QUIZ_ch1_ica1909 = {
       q: "In the context of the Morley-Minto Reforms of 1909, which office did Lord Morley hold?",
       options: [
         "Viceroy of India",
-        "Secretary of State for India",
         "Governor-General of Bengal",
+        "Secretary of State for India",
         "President of the Board of Control",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Lord Morley was the Secretary of State for India; Lord Minto was the Viceroy — a frequently confused pairing.",
     },
@@ -54,11 +54,11 @@ const QUIZ_ch1_ica1909 = {
       q: "Who became the first Indian to join the Viceroy's Executive Council under the Indian Councils Act, 1909?",
       options: [
         "Sir Dinkar Rao",
-        "Satyendra Prasad Sinha",
-        "Dr. B.R. Ambedkar",
         "C. Rajagopalachari",
+        "Dr. B.R. Ambedkar",
+        "Satyendra Prasad Sinha",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Satyendra Prasad Sinha was appointed as the Law Member, becoming the first Indian in the Viceroy's Executive Council.",
     },
@@ -82,23 +82,23 @@ const QUIZ_ch1_ica1909 = {
       q: "Lord Minto is popularly referred to in Indian constitutional history as the:",
       options: [
         "Father of Indian Federalism",
-        "Father of Communal Electorate",
         "Father of the Indian Civil Service",
+        "Father of Communal Electorate",
         "Father of Provincial Autonomy",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Due to introducing separate electorates for Muslims, Lord Minto — not Morley — earned the epithet 'Father of Communal Electorate'.",
     },
     {
       q: "Besides Muslims, which of the following also received separate representation under the Indian Councils Act, 1909?",
       options: [
-        "Presidency corporations, chambers of commerce, universities and zamindars",
+        "Only the depressed classes",
         "Only Anglo-Indians",
         "Only Sikhs and Christians",
-        "Only the depressed classes",
+        "Presidency corporations, chambers of commerce, universities and zamindars",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Separate representation extended beyond Muslims to presidency corporations, chambers of commerce, universities, and zamindars.",
     },
@@ -123,12 +123,12 @@ const QUIZ_ch1_ica1909 = {
     {
       q: "Which deliberative powers were enlarged for council members under the Indian Councils Act, 1909?",
       options: [
-        "Powers to ask supplementary questions and move budget resolutions",
+        "Powers to impeach judges of the Supreme Court",
         "Powers to declare war",
         "Powers to appoint the Viceroy",
-        "Powers to impeach judges of the Supreme Court",
+        "Powers to ask supplementary questions and move budget resolutions",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Act enlarged deliberative functions by allowing members to ask supplementary questions and move resolutions on the budget.",
     },
@@ -136,11 +136,11 @@ const QUIZ_ch1_ica1909 = {
       q: "Satyendra Prasad Sinha was appointed to the Viceroy's Executive Council specifically as the:",
       options: [
         "Finance Member",
-        "Law Member",
         "Home Member",
+        "Law Member",
         "Defence Member",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "He was specifically appointed as the Law Member of the Viceroy's Executive Council — the specific portfolio detail is often tested.",
     },
@@ -149,10 +149,10 @@ const QUIZ_ch1_ica1909 = {
       options: [
         "It raised Central Legislative Council membership from 16 to 60",
         "It introduced separate electorates for Muslims",
-        "It gave the Central Legislative Council a non-official majority",
         "It allowed the first Indian association with the Viceroy's Executive Council",
+        "It gave the Central Legislative Council a non-official majority",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "This is the incorrect statement, and thus the answer — the Central council RETAINED official majority; only provincial councils gained non-official majority.",
     },
@@ -160,23 +160,23 @@ const QUIZ_ch1_ica1909 = {
       q: "The introduction of separate electorates under the Indian Councils Act, 1909 is widely regarded by historians as having:",
       options: [
         "Strengthened national political unity",
-        "Legalised and institutionalised communal representation in Indian politics",
         "Ended religious representation debates permanently",
+        "Legalised and institutionalised communal representation in Indian politics",
         "Reduced overall British control over elections",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "This is a widely-used historical characterisation of the Act's most consequential and controversial legacy.",
     },
     {
       q: "A UPSC question notes that the Morley-Minto Reforms allowed 'first-time association of Indians' with certain bodies. Which bodies does this refer to?",
       options: [
-        "The Supreme Court and High Courts",
         "The Viceroy's and Governors' Executive Councils",
+        "The Supreme Court and High Courts",
         "The Board of Control and Court of Directors",
         "The Federal Court and Privy Council",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "This refers specifically to the first-time inclusion of Indians (like S.P. Sinha) in the Viceroy's and Governors' EXECUTIVE Councils — a step beyond earlier, purely legislative-council nominations.",
     },
@@ -207,24 +207,24 @@ const QUIZ_ch1_ica1909 = {
     {
       q: "The Indian Councils Act, 1909 can be considered a turning point in Indian constitutional history primarily because it:",
       options: [
-        "Was the first Act to introduce the principle of communal representation through separate electorates",
         "Was the first Act to introduce any legislative council in India",
+        "Was the first Act to introduce the principle of communal representation through separate electorates",
         "Ended British rule in India",
         "Introduced universal adult suffrage",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Its status as a turning point rests specifically on being the FIRST Act to introduce communal representation via separate electorates — legislative councils themselves existed since 1861.",
     },
     {
       q: "Which of the following best explains why provincial councils, but not the Central council, were given a non-official majority under the 1909 Act?",
       options: [
-        "The British Government sought to retain firm central control while allowing more local flexibility",
+        "There is no discernible logic; it was an arbitrary distinction",
         "Provincial councils had no British officials at all",
         "The Central council was entirely abolished",
-        "There is no discernible logic; it was an arbitrary distinction",
+        "The British Government sought to retain firm central control while allowing more local flexibility",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "This differential treatment reflects a calculated approach — retaining firm control at the centre (where overall imperial policy was set) while allowing somewhat greater local voice at the provincial level.",
     },
@@ -243,12 +243,12 @@ const QUIZ_ch1_ica1909 = {
     {
       q: "In evaluating the overall legacy of the Indian Councils Act, 1909, which of the following captures the central tension historians identify?",
       options: [
-        "The Act expanded Indian participation in governance while simultaneously institutionalising religious division through separate electorates",
-        "The Act had purely positive consequences with no lasting controversy",
         "The Act had no lasting impact on subsequent constitutional developments",
+        "The Act had purely positive consequences with no lasting controversy",
+        "The Act expanded Indian participation in governance while simultaneously institutionalising religious division through separate electorates",
         "The Act eliminated all forms of communal representation",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "This central tension — genuine expansion of participation alongside the institutionalisation of communal division — is the defining historiographical debate surrounding the 1909 Act.",
     },
@@ -267,8 +267,8 @@ const QUIZ_ch1_ica1909 = {
         "III. It abolished the office of Secretary of State.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Statements I and II are correct. Statement III is wrong — the Secretary of State was not abolished (that happened in 1947).",
     },
@@ -316,23 +316,23 @@ const QUIZ_ch1_ica1909 = {
       q: "Which majority arrangement did the 1909 Act establish in the Central Legislative Council?",
       options: [
         "Non-official majority",
-        "Official majority",
-        "Equal official and non-official members",
         "Entirely elected members",
+        "Equal official and non-official members",
+        "Official majority",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Central council retained an official majority, while provincial councils were allowed non-official majorities.",
     },
     {
       q: "Lord Minto is described in constitutional history as the 'Father of' which of the following?",
       options: [
-        "Provincial Autonomy",
         "Communal Electorate",
+        "Provincial Autonomy",
         "Indian Federalism",
         "Local Self-Government",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Lord Minto is called the 'Father of Communal Electorate' for introducing separate electorates for Muslims.",
     },
@@ -351,12 +351,12 @@ const QUIZ_ch1_ica1909 = {
     {
       q: "Besides Muslims, separate representation under the 1909 Act was extended to which of the following?",
       options: [
-        "Presidency corporations, chambers of commerce, universities and zamindars",
+        "Only labour unions",
         "Only the depressed classes",
         "Only women",
-        "Only labour unions",
+        "Presidency corporations, chambers of commerce, universities and zamindars",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "Separate representation extended to presidency corporations, chambers of commerce, universities, and zamindars.",
     },

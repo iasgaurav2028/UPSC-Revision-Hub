@@ -5,12 +5,12 @@ const QUIZ_ch1_ica1892 = {
     {
       q: "The Indian Councils Act of 1892 increased the number of non-official members in legislative councils while:",
       options: [
-        "Also granting non-official majority",
         "Maintaining official majority",
+        "Also granting non-official majority",
         "Abolishing the Central Legislative Council",
         "Removing all non-official members entirely",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Despite increasing non-official members, the Act maintained an OFFICIAL majority in both Central and Provincial legislative councils.",
     },
@@ -53,11 +53,11 @@ const QUIZ_ch1_ica1892 = {
       q: "Under the Indian Councils Act of 1892, Central Legislative Council members were nominated by the Viceroy on the recommendation of:",
       options: [
         "Direct public ballot",
-        "Provincial legislative councils and the Bengal Chamber of Commerce",
-        "The Board of Control",
         "The British Parliament directly",
+        "The Board of Control",
+        "Provincial legislative councils and the Bengal Chamber of Commerce",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Nomination was based on recommendations from provincial legislative councils and the Bengal Chamber of Commerce — an indirect, institution-mediated process.",
     },
@@ -77,11 +77,11 @@ const QUIZ_ch1_ica1892 = {
       q: "Did the Indian Councils Act of 1892 explicitly use the word 'election' anywhere in its text?",
       options: [
         "Yes, it introduced direct elections openly",
-        "No — despite making limited, indirect provision resembling election, the word 'election' itself was never used",
-        "Yes, but only for the Bombay Presidency",
         "No, because the Act made no electoral provision of any kind",
+        "Yes, but only for the Bombay Presidency",
+        "No — despite making limited, indirect provision resembling election, the word 'election' itself was never used",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This is a classic and frequently tested UPSC trap — the Act's process resembled election in substance but was formally termed 'nomination on recommendation of certain bodies', deliberately avoiding the word 'election'.",
     },
@@ -89,11 +89,11 @@ const QUIZ_ch1_ica1892 = {
       q: "Which of the following best characterises the Indian Councils Act of 1892's overall approach to political representation?",
       options: [
         "Bold and immediate full democratisation",
-        "Cautious, indirect, and incremental expansion of representation",
-        "Complete rejection of any form of representation",
         "Introduction of full adult franchise",
+        "Complete rejection of any form of representation",
+        "Cautious, indirect, and incremental expansion of representation",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act's approach was deliberately cautious and incremental — expanding representation in substance while avoiding the formal language and full implications of genuine elections.",
     },
@@ -112,24 +112,24 @@ const QUIZ_ch1_ica1892 = {
     {
       q: "The Indian Councils Act of 1892 was primarily aimed at expanding which specific aspect of legislative councils' functioning?",
       options: [
-        "Judicial powers over criminal cases",
         "Deliberative and consultative functions, particularly regarding the budget",
+        "Judicial powers over criminal cases",
         "Executive powers over the military",
         "Financial autonomy from the British Treasury",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Act's core aim was expanding councils' deliberative functions — specifically budget discussion and the ability to question the executive.",
     },
     {
       q: "Which body's recommendation could specifically lead to the nomination of a Central Legislative Council member under the 1892 Act?",
       options: [
-        "Bengal Chamber of Commerce",
         "Indian National Congress",
+        "Bengal Chamber of Commerce",
         "All-India Muslim League",
         "Zamindari Association of Bengal",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "The Bengal Chamber of Commerce was specifically one of the bodies whose recommendation could result in a nomination to the Central Legislative Council.",
     },
@@ -148,12 +148,12 @@ const QUIZ_ch1_ica1892 = {
     {
       q: "How did the deliberative powers granted by the Indian Councils Act of 1892 compare to those existing before the Act?",
       options: [
-        "They were reduced compared to the pre-1892 position",
         "They were enlarged, allowing budget discussion and executive questioning for the first time in this form",
+        "They were reduced compared to the pre-1892 position",
         "There was no change at all",
         "They were transferred entirely to the judiciary",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Act genuinely enlarged deliberative powers by allowing councils to discuss the budget and pose questions to the executive — a real, if limited, expansion of council functions.",
     },
@@ -173,11 +173,11 @@ const QUIZ_ch1_ica1892 = {
       q: "In the sequence of the three Councils Acts (1861, 1892, 1909), the Indian Councils Act of 1892 is best positioned as:",
       options: [
         "The first, introducing nomination for the first time",
-        "The middle Act, expanding deliberative powers and introducing limited indirect election-like mechanisms without full electoral language",
         "The last, introducing separate electorates",
+        "The middle Act, expanding deliberative powers and introducing limited indirect election-like mechanisms without full electoral language",
         "An isolated Act unrelated to the other two",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The 1892 Act sits between the 1861 Act (which introduced pure nomination) and the 1909 Act (which introduced separate electorates and non-official majority in provinces) — expanding deliberative functions and introducing indirect, election-resembling mechanisms as an intermediate step.",
     },
@@ -185,11 +185,11 @@ const QUIZ_ch1_ica1892 = {
       q: "The Indian Councils Act of 1892 gave legislative councils the power to:",
       options: [
         "Reject the budget entirely",
-        "Discuss the budget and address questions to the executive",
-        "Elect the Viceroy",
         "Appoint judges",
+        "Elect the Viceroy",
+        "Discuss the budget and address questions to the executive",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act enlarged deliberative functions — allowing councils to discuss the budget and to put questions to the executive.",
     },
@@ -257,23 +257,23 @@ const QUIZ_ch1_ica1892 = {
       q: "Under the 1892 Act, Central Legislative Council members were nominated by the Viceroy on the recommendation of:",
       options: [
         "The Indian National Congress",
-        "Provincial councils and the Bengal Chamber of Commerce",
-        "District boards only",
         "The British Parliament",
+        "District boards only",
+        "Provincial councils and the Bengal Chamber of Commerce",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Central council members were nominated on the recommendation of provincial councils and the Bengal Chamber of Commerce.",
     },
     {
       q: "Which of the following recommending bodies was associated with provincial council nominations under the 1892 Act?",
       options: [
-        "Universities and trade associations",
-        "The Muslim League",
         "The Chamber of Princes",
+        "The Muslim League",
+        "Universities and trade associations",
         "The Federal Court",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Provincial nominations drew on recommendations from district boards, municipalities, universities, trade associations, and zamindars.",
     },
@@ -281,23 +281,23 @@ const QUIZ_ch1_ica1892 = {
       q: "The overall approach of the Indian Councils Act of 1892 to representation is best described as:",
       options: [
         "Bold and fully democratic",
-        "Cautious, incremental, and indirect",
-        "A complete rejection of representation",
         "Focused on judicial reform",
+        "A complete rejection of representation",
+        "Cautious, incremental, and indirect",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act reflected cautious incrementalism — expanding representation in substance while avoiding formal electoral language.",
     },
     {
       q: "Which of the following statements about the Indian Councils Act of 1892 is INCORRECT?",
       options: [
-        "It increased non-official members",
         "It granted a non-official majority in provincial councils",
+        "It increased non-official members",
         "It maintained official majority",
         "It allowed budget discussion",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Non-official majority in provincial councils came only with the Act of 1909, not 1892 — official majority was maintained in 1892.",
     },

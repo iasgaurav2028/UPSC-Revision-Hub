@@ -6,11 +6,11 @@ const QUIZ_ch1_indep1947 = {
       q: "British Prime Minister Clement Attlee's declaration of February 20, 1947 announced that British rule in India would end by:",
       options: [
         "August 15, 1947",
-        "June 30, 1948",
         "December 31, 1947",
+        "June 30, 1948",
         "January 26, 1950",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Attlee declared British rule would end by June 30, 1948 — though independence actually came earlier, on August 15, 1947.",
     },
@@ -41,12 +41,12 @@ const QUIZ_ch1_indep1947 = {
     {
       q: "The Indian Independence Act, 1947 came into force on:",
       options: [
-        "July 18, 1947",
         "August 15, 1947",
+        "July 18, 1947",
         "January 26, 1950",
         "November 26, 1949",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Act came into force on August 15, 1947, the date of India's independence.",
     },
@@ -70,11 +70,11 @@ const QUIZ_ch1_indep1947 = {
       q: "Who became the first Governor-General of independent India under the Indian Independence Act, 1947?",
       options: [
         "Jawaharlal Nehru",
-        "Lord Mountbatten",
         "C. Rajagopalachari",
+        "Lord Mountbatten",
         "Dr. Rajendra Prasad",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Lord Mountbatten, the last Viceroy, became the first Governor-General of independent India.",
     },
@@ -82,35 +82,35 @@ const QUIZ_ch1_indep1947 = {
       q: "Who became the first Prime Minister of independent India, sworn in by Mountbatten?",
       options: [
         "Sardar Vallabhbhai Patel",
-        "Jawaharlal Nehru",
         "Dr. Rajendra Prasad",
+        "Jawaharlal Nehru",
         "C. Rajagopalachari",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Jawaharlal Nehru was sworn in as the first Prime Minister of independent India.",
     },
     {
       q: "Which office was abolished by the Indian Independence Act, 1947, with its functions transferred to the Secretary of State for Commonwealth Affairs?",
       options: [
-        "Secretary of State for India",
+        "High Commissioner for India",
         "Viceroy of India",
         "Governor-General of Bengal",
-        "High Commissioner for India",
+        "Secretary of State for India",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Act abolished the office of Secretary of State for India, transferring its functions to the Secretary of State for Commonwealth Affairs.",
     },
     {
       q: "Under the Indian Independence Act, 1947, British paramountcy over princely states:",
       options: [
-        "Continued indefinitely under a new treaty",
         "Lapsed from August 15, 1947",
+        "Continued indefinitely under a new treaty",
         "Was transferred to the United Nations",
         "Was extended by 5 years by mutual agreement",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "British paramountcy over princely states and treaty relations with tribal areas lapsed automatically from August 15, 1947.",
     },
@@ -119,10 +119,10 @@ const QUIZ_ch1_indep1947 = {
       options: [
         "Only join India",
         "Only join Pakistan",
-        "Join India, join Pakistan, or remain independent",
         "Remain permanently under British protection",
+        "Join India, join Pakistan, or remain independent",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "Princely states had the freedom to join India, join Pakistan, or remain independent — though remaining fully independent proved practically unsustainable for most states.",
     },
@@ -130,11 +130,11 @@ const QUIZ_ch1_indep1947 = {
       q: "Until new constitutions were framed, India and Pakistan were to be governed under the provisions of which prior Act?",
       options: [
         "The Indian Independence Act itself, with no reference to earlier legislation",
-        "The Government of India Act, 1935",
         "The Government of India Act, 1919",
+        "The Government of India Act, 1935",
         "The Indian Councils Act, 1909",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Each dominion and its provinces were to be governed by the Government of India Act, 1935 (with dominion-authorised modifications), until new constitutions were framed.",
     },
@@ -166,11 +166,11 @@ const QUIZ_ch1_indep1947 = {
       q: "The Indian Independence Act, 1947 dropped which title from the British King's set of royal titles?",
       options: [
         "King of England",
-        "Emperor of India",
-        "Head of the Commonwealth",
         "Defender of the Faith",
+        "Head of the Commonwealth",
+        "Emperor of India",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The title 'Emperor of India' was formally dropped from the British King's royal titles following Indian independence.",
     },
@@ -178,22 +178,22 @@ const QUIZ_ch1_indep1947 = {
       q: "The Boundary Commission that determined the boundaries between India and Pakistan following partition was headed by:",
       options: [
         "Lord Mountbatten",
-        "Sir Cyril Radcliffe",
-        "Sir John Simon",
         "Lord Wavell",
+        "Sir John Simon",
+        "Sir Cyril Radcliffe",
       ],
-      correct: 1,
+      correct: 3,
       explain: "The Boundary Commission was headed by Sir Cyril Radcliffe.",
     },
     {
       q: "Which of the following areas was included in Pakistan following the partition arrangements associated with the Indian Independence Act, 1947?",
       options: [
-        "West Bengal and Bihar",
         "West Punjab, Sind, Baluchistan, East Bengal, NWFP, and Sylhet (Assam)",
+        "West Bengal and Bihar",
         "Delhi and Punjab (East)",
         "Kashmir and Jammu",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Pakistan included West Punjab, Sind, Baluchistan, East Bengal, North-Western Frontier Province, and the district of Sylhet in Assam.",
     },
@@ -211,24 +211,24 @@ const QUIZ_ch1_indep1947 = {
     {
       q: "Which of the following powers did the Constituent Assemblies of India and Pakistan receive under the Indian Independence Act, 1947?",
       options: [
-        "Power to frame and adopt any constitution, including the power to repeal the Indian Independence Act itself",
+        "Power limited exclusively to matters of foreign affairs",
         "Power only to amend the Government of India Act, 1935, with no broader constitution-making authority",
         "No legislative powers until formal independence was later re-confirmed in 1950",
-        "Power limited exclusively to matters of foreign affairs",
+        "Power to frame and adopt any constitution, including the power to repeal the Indian Independence Act itself",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Constituent Assemblies were given the extraordinarily broad power to frame and adopt any constitution, and could even repeal the Indian Independence Act itself — reflecting complete legislative sovereignty.",
     },
     {
       q: "Which of the following correctly orders the key dates leading to India's independence under the Indian Independence Act, 1947?",
       options: [
-        "Attlee's declaration (Feb 20) → Mountbatten Plan (June 3) → Bill introduced (July 4) → Royal Assent (July 18) → Act in force (Aug 15)",
+        "Act in force → Royal Assent → Bill introduced → Mountbatten Plan → Attlee's declaration",
         "Mountbatten Plan → Attlee's declaration → Royal Assent → Bill introduced → Act in force",
         "Bill introduced → Royal Assent → Attlee's declaration → Mountbatten Plan → Act in force",
-        "Act in force → Royal Assent → Bill introduced → Mountbatten Plan → Attlee's declaration",
+        "Attlee's declaration (Feb 20) → Mountbatten Plan (June 3) → Bill introduced (July 4) → Royal Assent (July 18) → Act in force (Aug 15)",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "This is the correct chronological sequence of 1947's key constitutional milestones, all occurring within roughly six months.",
     },
@@ -259,8 +259,8 @@ const QUIZ_ch1_indep1947 = {
         "III. It abolished the office of Prime Minister.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is wrong — the office of Prime Minister was not abolished; Nehru became India's first PM.",
     },
@@ -281,11 +281,11 @@ const QUIZ_ch1_indep1947 = {
       q: "The Indian Independence Act, 1947 came into force on:",
       options: [
         "July 18, 1947",
-        "August 15, 1947",
         "January 26, 1950",
+        "August 15, 1947",
         "June 30, 1948",
       ],
-      correct: 1,
+      correct: 2,
       explain: "The Act came into force on August 15, 1947.",
     },
     {
@@ -319,12 +319,12 @@ const QUIZ_ch1_indep1947 = {
     {
       q: "Until new constitutions were framed, the two dominions were to be governed under the provisions of which Act?",
       options: [
-        "Government of India Act, 1919",
         "Government of India Act, 1935",
+        "Government of India Act, 1919",
         "Indian Councils Act, 1909",
         "The Indian Independence Act itself",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The dominions were to be governed under the Government of India Act, 1935 (with modifications) until new constitutions were framed.",
     },
@@ -332,11 +332,11 @@ const QUIZ_ch1_indep1947 = {
       q: "Which royal title was dropped from the British King's titles under the Indian Independence Act, 1947?",
       options: [
         "Head of the Commonwealth",
-        "Emperor of India",
-        "Defender of the Faith",
         "King of England",
+        "Defender of the Faith",
+        "Emperor of India",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The title 'Emperor of India' was dropped from the British King's royal titles.",
     },
@@ -344,22 +344,22 @@ const QUIZ_ch1_indep1947 = {
       q: "The Boundary Commission that demarcated the India-Pakistan border was headed by:",
       options: [
         "Lord Mountbatten",
-        "Sir Cyril Radcliffe",
         "Sir Stafford Cripps",
+        "Sir Cyril Radcliffe",
         "Sir John Simon",
       ],
-      correct: 1,
+      correct: 2,
       explain: "Sir Cyril Radcliffe headed the Boundary Commission.",
     },
     {
       q: "Which of the following powers was granted to the Constituent Assemblies by the Indian Independence Act, 1947?",
       options: [
-        "Power to frame any constitution and even repeal the Independence Act itself",
-        "Power only to amend the 1935 Act",
         "Power limited to foreign affairs",
+        "Power only to amend the 1935 Act",
+        "Power to frame any constitution and even repeal the Independence Act itself",
         "No legislative power until 1950",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "The Constituent Assemblies were empowered to frame and adopt any constitution and could even repeal the Indian Independence Act itself.",
     },

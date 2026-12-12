@@ -58,6 +58,7 @@ function renderDashboard() {
     </div>
     <div class="dash-section-label">Revise today</div>
     <div class="due-card" id="dueCardHost"></div>
+    <button class="test-cta" id="openTestsBtn"><span class="test-cta-title">🎲 Random chapter test</span><span class="test-cta-sub">10–30 random questions from any chapter’s quizzes</span></button>
     <div class="dash-section-label">Subjects</div>
     <div class="dash-grid">`;
   let cardIndex = 0;
@@ -77,6 +78,8 @@ function renderDashboard() {
   html += `</div>`;
   document.getElementById("notesContent").innerHTML = html;
   renderDueInto(document.getElementById("dueCardHost"), 6);
+  const testsBtn = document.getElementById("openTestsBtn");
+  if (testsBtn) testsBtn.addEventListener("click", openTestsView);
 
   document.querySelectorAll(".dash-card").forEach((card) => {
     card.addEventListener("click", () => {
@@ -657,6 +660,7 @@ function renderStandardNote(node) {
   html += `<button class="mark-done-btn ${isDone ? "is-done" : ""}" id="markDoneBtn">${isDone ? "✓ Completed" : "Mark as Done"}</button>`;
   if (hasQuiz)
     html += `<button class="quiz-cta-btn" id="startQuizBtn">🎯 Practice Hub</button>`;
+  html += chapterTestBtnHtml(node.id);
   html += `</div></div></div>`;
 
   if (Array.isArray(n.sections)) {
@@ -764,6 +768,7 @@ function renderStandardNote(node) {
   if (quizBtn) {
     quizBtn.addEventListener("click", () => openQuiz(node.id));
   }
+  bindChapterTestBtn();
 }
 
 // ╔══════════════════════════════════════════════════════════╗
@@ -811,6 +816,7 @@ function renderNewsArticleNote(node) {
   html += `<button class="mark-done-btn ${isDone ? "is-done" : ""}" id="markDoneBtn">${isDone ? "✓ Reviewed" : "Mark as Reviewed"}</button>`;
   if (QUIZ_DATA[node.id])
     html += `<button class="quiz-cta-btn" id="startQuizBtn">🎯 Practice Hub</button>`;
+  html += chapterTestBtnHtml(node.id);
   html += `</div></div></div>`;
 
   if (n.summary) {
@@ -918,6 +924,7 @@ function renderNewsArticleNote(node) {
   if (quizBtn) {
     quizBtn.addEventListener("click", () => openQuiz(node.id));
   }
+  bindChapterTestBtn();
 }
 
 // ╔══════════════════════════════════════════════════════════╗

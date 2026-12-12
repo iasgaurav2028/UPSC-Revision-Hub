@@ -4,12 +4,12 @@ const QUIZ_news_strategic_fuel = {
     {
       q: "Which of the following does India currently NOT have an operating facility for?",
       options: [
-        "Underground strategic crude-oil storage",
         "Underground natural-gas storage",
+        "Underground strategic crude-oil storage",
         "LPG cavern storage",
         "Crude-oil imports",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "India operates underground strategic crude-oil caverns and some LPG caverns, but has NO operating underground natural-gas storage facility.",
     },
@@ -28,12 +28,12 @@ const QUIZ_news_strategic_fuel = {
     {
       q: "The proposed decade-long strategic-fuel programme aims to add approximately:",
       options: [
-        "28 MT crude, 9 MT LNG, 4 MT LPG",
         "9 MT crude, 28 MT LNG, 4 MT LPG",
+        "28 MT crude, 9 MT LNG, 4 MT LPG",
         "4 MT crude, 9 MT LNG, 28 MT LPG",
         "50 MT crude, 20 MT LNG, 10 MT LPG",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "The programme proposes about 28 MT of crude storage, 9 MT of LNG and 4 MT of LPG.",
     },
@@ -60,11 +60,11 @@ const QUIZ_news_strategic_fuel = {
       q: "The central argument of the Explainer is that:",
       options: [
         "Building storage reserves alone guarantees energy security",
-        "Reserves matter only if India can also transport and replenish fuel via ships, pipelines and distribution networks",
-        "India should stop importing crude oil",
         "Natural gas cannot be stored underground anywhere",
+        "India should stop importing crude oil",
+        "Reserves matter only if India can also transport and replenish fuel via ships, pipelines and distribution networks",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Explainer stresses that reserves alone do not guarantee security — the system works only if fuel can be moved and replenished, with clear ownership, financing and replenishment rules.",
     },
@@ -72,11 +72,11 @@ const QUIZ_news_strategic_fuel = {
       q: "Which type of underground formation, used by the US Strategic Petroleum Reserve, allows faster injection/withdrawal and frequent cycling of stored fuel?",
       options: [
         "Coal seams",
-        "Salt caverns",
-        "Granite intrusions",
         "Basalt flows",
+        "Granite intrusions",
+        "Salt caverns",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Salt caverns (created by solution mining) allow faster injection and withdrawal; the US SPR stores crude in salt caverns.",
     },
@@ -88,8 +88,8 @@ const QUIZ_news_strategic_fuel = {
         "III. Kutch",
         "How many of the above are mentioned?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 1,
       explain:
         "All three — Krishna-Godavari, Cambay and Kutch — are among the basins (with Mumbai Offshore and Rajasthan) cited as having geological potential.",
     },
@@ -108,12 +108,12 @@ const QUIZ_news_strategic_fuel = {
     {
       q: "India's Strategic Petroleum Reserves are managed by which entity?",
       options: [
-        "ONGC",
         "Indian Strategic Petroleum Reserves Ltd (ISPRL)",
+        "ONGC",
         "GAIL",
         "Food Corporation of India",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "ISPRL (Indian Strategic Petroleum Reserves Ltd) manages India's crude SPRs.",
     },
@@ -139,12 +139,12 @@ const QUIZ_news_strategic_fuel = {
     {
       q: "To reduce reliance on foreign vessels, State-run refiners and which entity are reported to form a joint venture to acquire about 59 ships?",
       options: [
-        "The Shipping Corporation of India",
+        "Cochin Shipyard alone",
         "The Airports Authority of India",
         "Container Corporation of India",
-        "Cochin Shipyard alone",
+        "The Shipping Corporation of India",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "A joint venture involving State-run refiners and the Shipping Corporation of India is reported to acquire about 59 ships to secure control over the supply chain.",
     },
@@ -189,12 +189,12 @@ const QUIZ_news_strategic_fuel = {
     {
       q: "The proposed reserves are intended to cover roughly:",
       options: [
-        "One week of crude and LNG demand",
         "Two months of crude and LNG demand, and about six weeks of LPG",
+        "One week of crude and LNG demand",
         "One year of all fuels",
         "Only strategic military fuel needs",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Reuters reports the reserves are intended to provide about two months of crude and LNG demand and about six weeks of LPG.",
     },
@@ -202,11 +202,11 @@ const QUIZ_news_strategic_fuel = {
       q: "Which of the following is a NEW crude/LNG supply diversification measure mentioned in the article?",
       options: [
         "Ending all imports from West Asia immediately",
-        "Supply agreements with Algeria from 2027 and increased US purchases",
-        "Banning Very Large Gas Carriers",
         "Nationalising all foreign tankers",
+        "Banning Very Large Gas Carriers",
+        "Supply agreements with Algeria from 2027 and increased US purchases",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The article cites new agreements (e.g. Algeria from 2027), increased US purchases, and use of Very Large Gas Carriers as diversification measures.",
     },

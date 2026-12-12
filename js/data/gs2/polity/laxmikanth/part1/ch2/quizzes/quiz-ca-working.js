@@ -5,12 +5,12 @@ const QUIZ_ca_working = {
     {
       q: "On which date did the Constituent Assembly hold its first meeting?",
       options: [
-        "9 December 1946",
+        "15 August 1947",
         "11 December 1946",
         "26 November 1949",
-        "15 August 1947",
+        "9 December 1946",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Constituent Assembly held its first meeting on 9 December 1946.",
     },
@@ -25,11 +25,11 @@ const QUIZ_ca_working = {
       q: "Why did only 207 members attend the first meeting of the Constituent Assembly?",
       options: [
         "The princely states refused to send representatives",
-        "The Muslim League boycotted, demanding a separate state of Pakistan",
         "Elections for the remaining seats were incomplete",
+        "The Muslim League boycotted, demanding a separate state of Pakistan",
         "Travel restrictions during World War II",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Muslim League boycotted the meeting and insisted on a separate state of Pakistan, so only 207 members attended.",
     },
@@ -73,11 +73,11 @@ const QUIZ_ca_working = {
       q: "On which date was Dr. Rajendra Prasad elected as the permanent President (Chairman) of the Constituent Assembly?",
       options: [
         "9 December 1946",
-        "11 December 1946",
-        "25 January 1947",
         "16 July 1947",
+        "25 January 1947",
+        "11 December 1946",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Dr. Rajendra Prasad was unanimously elected permanent President on 11 December 1946.",
     },
@@ -96,12 +96,12 @@ const QUIZ_ca_working = {
     {
       q: "Who was elected as the second Vice-President of the Constituent Assembly on 16 July 1947?",
       options: [
-        "H.C. Mukherjee",
-        "G.V. Mavlankar",
         "V.T. Krishnamachari",
+        "G.V. Mavlankar",
+        "H.C. Mukherjee",
         "Dr. Rajendra Prasad",
       ],
-      correct: 2,
+      correct: 0,
       explain:
         "After the Assembly resolved to have two Vice-Presidents, V.T. Krishnamachari was elected the second Vice-President on 16 July 1947.",
     },
@@ -126,20 +126,20 @@ const QUIZ_ca_working = {
     },
     {
       q: "After 15 August 1947, the Constituent Assembly performed how many separate functions?",
-      options: ["One", "Two", "Three", "Four"],
-      correct: 1,
+      options: ["Two", "One", "Three", "Four"],
+      correct: 0,
       explain:
         "It performed two separate functions — constitution-making and acting as the Dominion Legislature.",
     },
     {
       q: "When the Assembly functioned as the constitution-making body, who presided over it?",
       options: [
-        "G.V. Mavlankar",
         "Dr. Rajendra Prasad",
+        "G.V. Mavlankar",
         "H.C. Mukherjee",
         "Jawaharlal Nehru",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "As the Constituent Assembly (constitution-making body), it worked under the presidentship of Dr. Rajendra Prasad.",
     },
@@ -148,10 +148,10 @@ const QUIZ_ca_working = {
       options: [
         "Dr. Rajendra Prasad",
         "Dr. Sachchidananda Sinha",
-        "G.V. Mavlankar",
         "V.T. Krishnamachari",
+        "G.V. Mavlankar",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "As the Dominion Legislature (law-making body), it functioned under the presidentship of G.V. Mavlankar.",
     },
@@ -192,12 +192,12 @@ const QUIZ_ca_working = {
         "IV. Election of V.T. Krishnamachari as second Vice-President",
       ],
       options: [
-        "II → I → III → IV",
         "I → II → III → IV",
+        "II → I → III → IV",
         "II → III → I → IV",
         "II → I → IV → III",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Order: first meeting (9 Dec 1946) → Rajendra Prasad as President (11 Dec 1946) → H.C. Mukherjee VP (25 Jan 1947) → V.T. Krishnamachari 2nd VP (16 July 1947).",
     },
@@ -205,11 +205,11 @@ const QUIZ_ca_working = {
       q: "Which party boycotted the first meeting of the Constituent Assembly?",
       options: [
         "The Indian National Congress",
-        "The Muslim League",
-        "The Hindu Mahasabha",
         "The Communist Party of India",
+        "The Hindu Mahasabha",
+        "The Muslim League",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Muslim League boycotted the first meeting, insisting on a separate state of Pakistan.",
     },
@@ -221,15 +221,15 @@ const QUIZ_ca_working = {
         "III. The Muslim League boycotted it.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and III are correct. Statement II is wrong — only 207 members (not 211) attended the first sitting.",
     },
     {
       q: "The practice of electing the oldest member as the temporary/provisional Chairman, followed by the Constituent Assembly, was borrowed from which country's practice?",
-      options: ["British", "American", "French", "Irish"],
-      correct: 2,
+      options: ["British", "French", "American", "Irish"],
+      correct: 1,
       explain:
         "Following the French practice, the oldest member, Dr. Sachchidananda Sinha, was elected temporary Chairman.",
     },
@@ -241,8 +241,8 @@ const QUIZ_ca_working = {
         "III. First Vice-President — V.T. Krishnamachari",
         "How many of the pairs given above are correctly matched?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Pairs I and II are correct. Pair III is wrong — the first Vice-President was H.C. Mukherjee; V.T. Krishnamachari was the second Vice-President.",
     },
@@ -266,11 +266,11 @@ const QUIZ_ca_working = {
       q: "Which of the following statements about the sovereign status of the Constituent Assembly is correct?",
       options: [
         "It was fully sovereign from its very first meeting",
-        "It became a fully sovereign body after the Indian Independence Act, 1947",
         "It never became a fully sovereign body",
+        "It became a fully sovereign body after the Indian Independence Act, 1947",
         "It became sovereign in November 1946",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Assembly became a fully sovereign body only after the Indian Independence Act, 1947 came into force.",
     },
@@ -293,12 +293,12 @@ const QUIZ_ca_working = {
     {
       q: "The two Vice-Presidents of the Constituent Assembly were:",
       options: [
-        "H.C. Mukherjee and V.T. Krishnamachari",
+        "V.T. Krishnamachari and G.V. Mavlankar",
         "Dr. Sachchidananda Sinha and G.V. Mavlankar",
         "Dr. Rajendra Prasad and H.C. Mukherjee",
-        "V.T. Krishnamachari and G.V. Mavlankar",
+        "H.C. Mukherjee and V.T. Krishnamachari",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Assembly had two Vice-Presidents — H.C. Mukherjee (25 Jan 1947) and V.T. Krishnamachari (16 July 1947).",
     },
@@ -340,8 +340,8 @@ const QUIZ_ca_working = {
         "III. H.C. Mukherjee was elected Vice-President on 16 July 1947.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only two", "Only one", "All three", "None"],
+      correct: 0,
       explain:
         "Statements I and II are correct. Statement III is wrong — H.C. Mukherjee was elected on 25 January 1947; 16 July 1947 was V.T. Krishnamachari's election.",
     },

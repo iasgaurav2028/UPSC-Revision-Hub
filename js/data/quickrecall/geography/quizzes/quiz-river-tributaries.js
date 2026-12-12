@@ -5,11 +5,11 @@ const QUIZ_qr_river_tributaries = {
       q: "A 'tributary' is best defined as:",
       options: [
         "A river that flows directly into the sea",
-        "A smaller river or stream that flows into a larger main river",
-        "The mouth of a river where it meets the ocean",
         "A canal built to divert river water",
+        "The mouth of a river where it meets the ocean",
+        "A smaller river or stream that flows into a larger main river",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A tributary is a smaller river/stream that flows into a larger river, increasing its water volume.",
     },
@@ -22,15 +22,15 @@ const QUIZ_qr_river_tributaries = {
     },
     {
       q: "Chambal, Betwa and Ken are tributaries of which river?",
-      options: ["Ganga", "Yamuna", "Narmada", "Godavari"],
-      correct: 1,
+      options: ["Yamuna", "Ganga", "Narmada", "Godavari"],
+      correct: 0,
       explain:
         "Chambal, Betwa, Ken, Sindh and Tons are tributaries of the Yamuna.",
     },
     {
       q: "The five rivers that give Punjab its name are tributaries of which river system?",
-      options: ["Ganga", "Brahmaputra", "Indus", "Godavari"],
-      correct: 2,
+      options: ["Ganga", "Brahmaputra", "Godavari", "Indus"],
+      correct: 3,
       explain:
         "Jhelum, Chenab, Ravi, Beas and Sutlej — the five rivers of Punjab — belong to the Indus system.",
     },
@@ -42,15 +42,15 @@ const QUIZ_qr_river_tributaries = {
         "III. Teesta",
         "How many of the above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 1,
       explain:
         "All three — Subansiri, Manas and Teesta (along with Dibang and Lohit) — are tributaries of the Brahmaputra.",
     },
     {
       q: "Tungabhadra is a major tributary of which river?",
-      options: ["Godavari", "Krishna", "Kaveri", "Narmada"],
-      correct: 1,
+      options: ["Godavari", "Kaveri", "Krishna", "Narmada"],
+      correct: 2,
       explain:
         "The Tungabhadra is a major tributary of the Krishna (along with Bhima, Koyna, Ghataprabha and Malaprabha).",
     },
@@ -87,11 +87,11 @@ const QUIZ_qr_river_tributaries = {
       q: "The Damodar, a tributary of the Ganga, is popularly known as the:",
       options: [
         "Sorrow of Bihar",
-        "Sorrow of Bengal",
         "Ganga of the South",
+        "Sorrow of Bengal",
         "Blue River",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Damodar was historically called the 'Sorrow of Bengal' due to its recurrent flooding.",
     },
@@ -103,15 +103,15 @@ const QUIZ_qr_river_tributaries = {
         "III. Chambal",
         "How many of the above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Sutlej and Beas are Indus tributaries; Chambal is a tributary of the Yamuna — so only two are correct.",
     },
     {
       q: "Koyna and Bhima are tributaries of which river?",
-      options: ["Godavari", "Krishna", "Kaveri", "Tapi"],
-      correct: 1,
+      options: ["Godavari", "Tapi", "Kaveri", "Krishna"],
+      correct: 3,
       explain: "Koyna and Bhima are tributaries of the Krishna.",
     },
     {
@@ -128,8 +128,8 @@ const QUIZ_qr_river_tributaries = {
     },
     {
       q: "Dibang and Lohit are associated with which river?",
-      options: ["Ganga", "Indus", "Brahmaputra", "Krishna"],
-      correct: 2,
+      options: ["Ganga", "Indus", "Krishna", "Brahmaputra"],
+      correct: 3,
       explain:
         "Dibang and Lohit are tributaries of the Brahmaputra in the northeast.",
     },
@@ -153,8 +153,8 @@ const QUIZ_qr_river_tributaries = {
     },
     {
       q: "Ghataprabha and Malaprabha are tributaries of which river?",
-      options: ["Godavari", "Krishna", "Kaveri", "Narmada"],
-      correct: 1,
+      options: ["Krishna", "Godavari", "Kaveri", "Narmada"],
+      correct: 0,
       explain: "Ghataprabha and Malaprabha are tributaries of the Krishna.",
     },
     {
@@ -185,11 +185,11 @@ const QUIZ_qr_river_tributaries = {
       q: "Which of the following correctly pairs a river with one of its tributaries?",
       options: [
         "Ganga — Tungabhadra",
-        "Krishna — Bhima",
         "Indus — Betwa",
+        "Krishna — Bhima",
         "Brahmaputra — Chambal",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Bhima is a tributary of the Krishna. Tungabhadra→Krishna, Betwa→Yamuna, and Chambal→Yamuna make the other pairs wrong.",
     },

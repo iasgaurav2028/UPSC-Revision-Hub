@@ -12,11 +12,11 @@ const QUIZ_news_rti_corruption = {
       q: "Section 17A of the Prevention of Corruption Act (added in 2018) requires:",
       options: [
         "Mandatory jail term for all corruption convictions",
-        "Prior government sanction/permission before police can investigate a public servant for corruption",
-        "Mandatory confiscation of assets of all convicted corrupt officials",
         "Whistleblower protection for those reporting corruption",
+        "Mandatory confiscation of assets of all convicted corrupt officials",
+        "Prior government sanction/permission before police can investigate a public servant for corruption",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Section 17A (added in 2018) requires prior sanction from a competent government authority before any police officer can investigate corruption charges against a public servant — critics argue this shields officials.",
     },
@@ -24,11 +24,11 @@ const QUIZ_news_rti_corruption = {
       q: "The DPDP Act 2023's amendment to the RTI Act is controversial because:",
       options: [
         "It makes all government documents secret",
-        "Section 44(3) allows information relating to corruption to be denied by classifying it as 'personal information'",
-        "It abolished the Central Information Commission entirely",
         "It increased RTI filing fees by 500%",
+        "It abolished the Central Information Commission entirely",
+        "Section 44(3) allows information relating to corruption to be denied by classifying it as 'personal information'",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "DPDP Act 2023's Section 44(3) amends the RTI Act to allow denial of information on personal information grounds — critics argue this can be used to deny corruption-related disclosures, inverting the RTI's purpose.",
     },
@@ -101,12 +101,12 @@ const QUIZ_news_rti_corruption = {
     {
       q: "The Girish Ramchandra Deshpande judgment is significant in RTI jurisprudence because it:",
       options: [
-        "Expanded the scope of the 'personal information' exemption, allowing more information to be withheld",
         "Abolished the Central Information Commission",
+        "Expanded the scope of the 'personal information' exemption, allowing more information to be withheld",
         "Made all cabinet papers public",
         "Reduced the RTI response time to 7 days",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "The Deshpande judgment broadened the 'personal information' exemption, which critics say enabled wider denial of information — weakening the RTI's transparency purpose.",
     },
@@ -114,11 +114,11 @@ const QUIZ_news_rti_corruption = {
       q: "Which fundamental right did the Puttaswamy judgment recognise, with later implications for RTI disclosures?",
       options: [
         "Right to property",
-        "Right to privacy as part of Article 21",
-        "Right to education",
         "Right to freedom of religion",
+        "Right to education",
+        "Right to privacy as part of Article 21",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Puttaswamy (2017) recognised privacy as a fundamental right under Article 21; the article notes this created a basis for governments to refuse sharing personal data.",
     },
@@ -130,8 +130,8 @@ const QUIZ_news_rti_corruption = {
         "III. It establishes a Data Protection Board of India.",
         "How many of the statements are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 1,
       explain:
         "All three are correct. The DPDP Act 2023 is India's first comprehensive data-protection law, amends the RTI Act via Section 44(3), and creates the Data Protection Board of India.",
     },
@@ -174,11 +174,11 @@ const QUIZ_news_rti_corruption = {
       q: "The Rule of Law Index is published by:",
       options: [
         "The World Bank",
-        "The World Justice Project",
-        "Transparency International",
         "The United Nations Development Programme",
+        "Transparency International",
+        "The World Justice Project",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Rule of Law Index is published annually by the World Justice Project, covering factors including absence of corruption and open government.",
     },
@@ -186,11 +186,11 @@ const QUIZ_news_rti_corruption = {
       q: "Which body is the quasi-judicial appellate authority at the apex of the RTI appeal structure at the Union level?",
       options: [
         "The Central Vigilance Commission",
-        "The Central Information Commission",
         "The Comptroller and Auditor General",
+        "The Central Information Commission",
         "The Lokpal",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Central Information Commission (with State Information Commissions at the state level) is the quasi-judicial appellate body under the RTI Act.",
     },
@@ -198,11 +198,11 @@ const QUIZ_news_rti_corruption = {
       q: "The article's central concern about Information Commissioner appointments is that:",
       options: [
         "They are made too frequently",
-        "They have been made in a non-transparent manner, sometimes only after Supreme Court intervention",
-        "Only judges can be appointed",
         "The posts were abolished in 2014",
+        "Only judges can be appointed",
+        "They have been made in a non-transparent manner, sometimes only after Supreme Court intervention",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The article criticises the non-transparent appointment of Information Commissioners — noting that since 2014 appointments to the central commission followed only after people approached the Supreme Court.",
     },

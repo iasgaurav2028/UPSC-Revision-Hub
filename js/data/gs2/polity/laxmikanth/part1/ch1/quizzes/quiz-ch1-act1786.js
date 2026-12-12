@@ -7,11 +7,11 @@ const QUIZ_ch1_act1786 = {
       q: "The Act of 1786 was enacted primarily to satisfy the personal conditions laid down by which incoming official before accepting office?",
       options: [
         "Warren Hastings",
-        "Lord Cornwallis",
         "Lord William Bentinck",
+        "Lord Cornwallis",
         "Lord Canning",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Lord Cornwallis placed two personal conditions before accepting the post of Governor-General of Bengal, leading directly to this Act.",
     },
@@ -31,11 +31,11 @@ const QUIZ_ch1_act1786 = {
       q: "Prior to the Act of 1786, did the Governor-General of Bengal possess the power to override decisions of his Executive Council?",
       options: [
         "Yes, this power had existed since the Regulating Act of 1773",
-        "No, this override power was a new provision introduced specifically by the 1786 Act",
-        "Yes, but only during wartime emergencies",
         "No such power was ever granted to any Governor-General",
+        "Yes, but only during wartime emergencies",
+        "No, this override power was a new provision introduced specifically by the 1786 Act",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This override power did not exist prior to 1786 — it was newly introduced as a personal concession to Cornwallis.",
     },
@@ -96,22 +96,22 @@ const QUIZ_ch1_act1786 = {
       options: [
         "It abolished the office of Governor-General's Executive Council",
         "It was a broad constitutional reform applicable immediately to all future officials",
-        "It was narrowly enacted to satisfy Cornwallis's specific personal conditions",
         "It introduced the Board of Control",
+        "It was narrowly enacted to satisfy Cornwallis's specific personal conditions",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The Act was narrow and person-specific in its original scope — later Acts (notably 1793) generalised its provisions.",
     },
     {
       q: "The dual demand made by Cornwallis — combining Governor-General with Commander-in-Chief — reflects a desire for which kind of authority?",
       options: [
-        "Purely ceremonial authority",
         "Combined civil-military authority",
+        "Purely ceremonial authority",
         "Purely judicial authority",
         "Authority delegated entirely to the Council",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "By seeking both offices simultaneously, Cornwallis sought combined civil and military command under one person.",
     },
@@ -126,11 +126,11 @@ const QUIZ_ch1_act1786 = {
       q: "Under the Act of 1786, the Governor-General was permitted to override the decisions of his Council:",
       options: [
         "In all matters routinely",
-        "In special cases",
-        "Never",
         "Only with prior approval of the Court of Directors",
+        "Never",
+        "In special cases",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Act gave the Governor-General power to override his Council's decisions in special cases.",
     },
@@ -142,8 +142,8 @@ const QUIZ_ch1_act1786 = {
         "III. It introduced the Board of Control.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "All three", "Only two", "None"],
+      correct: 2,
       explain:
         "Statements I and II are correct. Statement III is wrong — the Board of Control was created by Pitt's India Act of 1784.",
     },
@@ -164,11 +164,11 @@ const QUIZ_ch1_act1786 = {
       q: "Which of the following correctly captures the significance of the Act of 1786?",
       options: [
         "It introduced representative government",
-        "It shows how an individual administrator's personal conditions were institutionalised as powers of an office",
         "It transferred power to the Crown",
+        "It shows how an individual administrator's personal conditions were institutionalised as powers of an office",
         "It established the Supreme Court",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Act illustrates the personalisation of institutional power — Cornwallis's personal demands became formal powers of the Governor-General's office.",
     },
@@ -204,11 +204,11 @@ const QUIZ_ch1_act1786 = {
       q: "The Act of 1786 combined civil and military authority in one person by allowing the Governor-General to also be the:",
       options: [
         "Chief Justice",
-        "Commander-in-Chief",
-        "President of the Board of Control",
         "Secretary of State",
+        "President of the Board of Control",
+        "Commander-in-Chief",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "It allowed the Governor-General to simultaneously hold the post of Commander-in-Chief, combining civil and military command.",
     },
@@ -228,11 +228,11 @@ const QUIZ_ch1_act1786 = {
       q: "Which of the following was NOT a feature of the Act of 1786?",
       options: [
         "Power to override the Council in special cases",
-        "Combining the office of Commander-in-Chief with Governor-General",
         "Introduction of separate electorates",
+        "Combining the office of Commander-in-Chief with Governor-General",
         "Fulfilment of Cornwallis's conditions",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Separate electorates were introduced much later (1909); they had nothing to do with the Act of 1786.",
     },

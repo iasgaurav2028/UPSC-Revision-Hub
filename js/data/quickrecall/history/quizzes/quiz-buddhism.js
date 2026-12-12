@@ -3,8 +3,8 @@ const QUIZ_qr_buddhism = {
   questions: [
     {
       q: "Gautama Buddha was born in 563 BCE at:",
-      options: ["Kushinagar", "Lumbini", "Bodh Gaya", "Sarnath"],
-      correct: 1,
+      options: ["Kushinagar", "Bodh Gaya", "Lumbini", "Sarnath"],
+      correct: 2,
       explain:
         "Gautama Buddha was born in 563 BCE at Lumbini (in present-day Nepal).",
     },
@@ -17,15 +17,15 @@ const QUIZ_qr_buddhism = {
     },
     {
       q: "Buddha attained enlightenment (Nirvana) at:",
-      options: ["Sarnath", "Bodh Gaya", "Kushinagar", "Vaishali"],
-      correct: 1,
+      options: ["Bodh Gaya", "Sarnath", "Kushinagar", "Vaishali"],
+      correct: 0,
       explain:
         "Buddha attained enlightenment under a peepal (Bodhi) tree at Bodh Gaya.",
     },
     {
       q: "Buddha delivered his first sermon (Dharmachakra Pravartana) at:",
-      options: ["Lumbini", "Sarnath", "Rajgriha", "Pataliputra"],
-      correct: 1,
+      options: ["Lumbini", "Pataliputra", "Rajgriha", "Sarnath"],
+      correct: 3,
       explain: "Buddha delivered his first sermon at Sarnath (near Varanasi).",
     },
     {
@@ -42,22 +42,22 @@ const QUIZ_qr_buddhism = {
     },
     {
       q: "How many Noble Truths (Arya Satya) form the core of Buddha's teaching?",
-      options: ["Three", "Four", "Five", "Eight"],
-      correct: 1,
+      options: ["Three", "Five", "Four", "Eight"],
+      correct: 2,
       explain:
         "There are Four Noble Truths, the last of which points to the Eightfold Path.",
     },
     {
       q: "According to the Four Noble Truths, the cause of suffering is:",
-      options: ["Ignorance", "Desire/craving (Trishna)", "Bad karma", "Fate"],
-      correct: 1,
+      options: ["Ignorance", "Fate", "Bad karma", "Desire/craving (Trishna)"],
+      correct: 3,
       explain:
         "The second Noble Truth identifies desire/craving (Trishna) as the cause of suffering.",
     },
     {
       q: "The Eightfold Path consists of how many components?",
-      options: ["Four", "Six", "Eight", "Ten"],
-      correct: 2,
+      options: ["Four", "Eight", "Six", "Ten"],
+      correct: 1,
       explain:
         "The Ashtangika Marg (Eightfold Path) has eight components, e.g. Right View, Right Speech, Right Action, Right Concentration.",
     },
@@ -82,19 +82,19 @@ const QUIZ_qr_buddhism = {
     {
       q: "At which Buddhist Council did Buddhism split into the Hinayana and Mahayana schools?",
       options: [
-        "First Council (Rajgriha)",
+        "Fourth Council (Kashmir, under Kanishka)",
         "Second Council (Vaishali)",
         "Third Council (Pataliputra)",
-        "Fourth Council (Kashmir, under Kanishka)",
+        "First Council (Rajgriha)",
       ],
-      correct: 3,
+      correct: 0,
       explain:
         "The split into Hinayana and Mahayana is associated with the Fourth Council, held in Kashmir under Kanishka.",
     },
     {
       q: "The Tripitaka, the sacred texts of Buddhism, were composed in which language?",
-      options: ["Sanskrit", "Prakrit", "Pali", "Magadhi"],
-      correct: 2,
+      options: ["Sanskrit", "Prakrit", "Magadhi", "Pali"],
+      correct: 3,
       explain:
         "The Tripitaka (Vinaya, Sutta and Abhidhamma Pitakas) were composed in Pali.",
     },
@@ -132,8 +132,8 @@ const QUIZ_qr_buddhism = {
         "IV. An ascetic",
         "How many of the above are correct?",
       ],
-      options: ["Two", "Three", "Four", "One"],
-      correct: 2,
+      options: ["Two", "Three", "One", "Four"],
+      correct: 3,
       explain:
         "All four — an old man, a sick man, a dead man, and an ascetic — are the sights that deeply influenced Siddhartha.",
     },
@@ -170,19 +170,19 @@ const QUIZ_qr_buddhism = {
     {
       q: "The three 'Jewels' (Triratna) of Buddhism are:",
       options: [
-        "Buddha, Dhamma and Sangha",
         "Ahimsa, Satya and Aparigraha",
+        "Buddha, Dhamma and Sangha",
         "Vinaya, Sutta and Abhidhamma",
         "Lumbini, Bodh Gaya and Sarnath",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "The Triratna (Three Jewels) are the Buddha, the Dhamma (teaching), and the Sangha (community of monks).",
     },
     {
       q: "The foster-mother who raised Gautama Buddha was:",
-      options: ["Mahamaya", "Yashodhara", "Mahaprajapati Gautami", "Trishala"],
-      correct: 2,
+      options: ["Mahamaya", "Yashodhara", "Trishala", "Mahaprajapati Gautami"],
+      correct: 3,
       explain:
         "After his mother Mahamaya died, Siddhartha was raised by his foster-mother Mahaprajapati Gautami.",
     },

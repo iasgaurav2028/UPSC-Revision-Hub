@@ -11,11 +11,11 @@ const QUIZ_qr_indus_water_treaty = {
       q: "The Indus Waters Treaty was brokered by:",
       options: [
         "The United Nations",
-        "The World Bank",
-        "The USA",
         "The Commonwealth",
+        "The USA",
+        "The World Bank",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The World Bank brokered the Indus Waters Treaty between India and Pakistan.",
     },
@@ -78,11 +78,11 @@ const QUIZ_qr_indus_water_treaty = {
       q: "The permanent bilateral body set up to implement the treaty is the:",
       options: [
         "Indus River Authority",
-        "Permanent Indus Commission (PIC)",
-        "World Bank Water Council",
         "Joint Rivers Commission",
+        "World Bank Water Council",
+        "Permanent Indus Commission (PIC)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Permanent Indus Commission (PIC), with a commissioner from each country, implements the treaty and helps resolve issues.",
     },
@@ -101,12 +101,12 @@ const QUIZ_qr_indus_water_treaty = {
     {
       q: "The Indus Waters Treaty was signed by Jawaharlal Nehru and which Pakistani leader?",
       options: [
-        "Liaquat Ali Khan",
         "Ayub Khan",
+        "Liaquat Ali Khan",
         "Zulfikar Ali Bhutto",
         "Muhammad Ali Jinnah",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The treaty was signed by PM Jawaharlal Nehru (India) and President Ayub Khan (Pakistan) at Karachi in 1960.",
     },
@@ -136,8 +136,8 @@ const QUIZ_qr_indus_water_treaty = {
     },
     {
       q: "The Indus Waters Treaty was signed at:",
-      options: ["New Delhi", "Karachi", "Lahore", "Washington D.C."],
-      correct: 1,
+      options: ["New Delhi", "Washington D.C.", "Lahore", "Karachi"],
+      correct: 3,
       explain:
         "The treaty was signed at Karachi, Pakistan, on 19 September 1960.",
     },
@@ -156,12 +156,12 @@ const QUIZ_qr_indus_water_treaty = {
     {
       q: "The primary purpose of the Indus Waters Treaty is to:",
       options: [
-        "Demarcate the India–Pakistan land border",
         "Regulate the use of the waters of the Indus River System between the two countries",
+        "Demarcate the India–Pakistan land border",
         "Set up joint hydropower plants",
         "Manage fisheries in the Arabian Sea",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The treaty regulates the sharing and use of the waters of the Indus River System between India and Pakistan.",
     },
@@ -179,8 +179,8 @@ const QUIZ_qr_indus_water_treaty = {
     },
     {
       q: "Which of the following rivers is NOT part of the Indus system covered by the treaty?",
-      options: ["Chenab", "Beas", "Yamuna", "Sutlej"],
-      correct: 2,
+      options: ["Chenab", "Beas", "Sutlej", "Yamuna"],
+      correct: 3,
       explain:
         "The Yamuna is part of the Ganga system, not the Indus system. The treaty covers Indus, Jhelum, Chenab, Ravi, Beas and Sutlej.",
     },
@@ -212,11 +212,11 @@ const QUIZ_qr_indus_water_treaty = {
       q: "Which institution provides the two commissioners who oversee the treaty's implementation?",
       options: [
         "The United Nations",
-        "The Permanent Indus Commission (one from each country)",
-        "The World Bank",
         "The International Court of Justice",
+        "The World Bank",
+        "The Permanent Indus Commission (one from each country)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Permanent Indus Commission comprises a commissioner from India and one from Pakistan to oversee implementation.",
     },

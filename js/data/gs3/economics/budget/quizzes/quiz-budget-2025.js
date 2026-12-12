@@ -5,12 +5,12 @@ const QUIZ_news_budget_2025 = {
     {
       q: "Union Budget 2025-26 was presented on:",
       options: [
-        "1 February 2025",
         "1 March 2025",
+        "1 February 2025",
         "31 January 2025",
         "5 February 2025",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "The Budget was presented on 1 February 2025, continuing the tradition (since 2017) of presenting it on the first day of February.",
     },
@@ -29,12 +29,12 @@ const QUIZ_news_budget_2025 = {
     {
       q: "Which of the following correctly lists the '4 engines of growth' identified in Budget 2025-26?",
       options: [
-        "Agriculture, MSMEs, Investment, Exports",
+        "Infrastructure, Health, Education, Defence",
         "Industry, Services, Agriculture, IT",
         "Manufacturing, Trade, Finance, Technology",
-        "Infrastructure, Health, Education, Defence",
+        "Agriculture, MSMEs, Investment, Exports",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Budget identified Agriculture, MSMEs, Investment, and Exports as its four engines of growth.",
     },
@@ -78,11 +78,11 @@ const QUIZ_news_budget_2025 = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
-        "All three pairs",
         "None of the pairs",
+        "All three pairs",
+        "Only two pairs",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Pairs I and II are correctly matched. Pair III is incorrect — ₹34.96 lakh crore was the TOTAL RECEIPTS (excl. borrowings) figure, not total expenditure (which was ₹50.65 lakh crore).",
     },
@@ -112,15 +112,15 @@ const QUIZ_news_budget_2025 = {
     },
     {
       q: "Approximately how many farmers were expected to benefit from the PM Dhan-Dhaanya Krishi Yojana, as announced in Budget 2025-26?",
-      options: ["50 lakh", "1 crore", "1.7 crore", "2.5 crore"],
-      correct: 2,
+      options: ["50 lakh", "1.7 crore", "1 crore", "2.5 crore"],
+      correct: 1,
       explain:
         "The scheme was expected to benefit approximately 1.7 crore farmers.",
     },
     {
       q: "Budget 2025-26 launched a National Manufacturing Mission with a dedicated scheme to make India a global hub for which specific product category?",
-      options: ["Automobiles", "Toys", "Textiles", "Pharmaceuticals"],
-      correct: 1,
+      options: ["Automobiles", "Textiles", "Toys", "Pharmaceuticals"],
+      correct: 2,
       explain:
         "A dedicated scheme was announced specifically to make India a global toy-manufacturing hub, as part of the broader National Manufacturing Mission.",
     },
@@ -128,11 +128,11 @@ const QUIZ_news_budget_2025 = {
       q: "Which of the following best describes 'BharatTradeNet', announced as part of the Export Promotion Mission in Budget 2025-26?",
       options: [
         "A new export tax levied on MSMEs",
-        "A unified digital platform for trade documentation and financing",
-        "A bilateral trade agreement with China",
         "A dedicated fund exclusively for large corporate exporters",
+        "A bilateral trade agreement with China",
+        "A unified digital platform for trade documentation and financing",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "BharatTradeNet (BTN) is a unified digital platform for trade documentation and financing, designed to help MSMEs access export markets.",
     },
@@ -140,11 +140,11 @@ const QUIZ_news_budget_2025 = {
       q: "The Export Promotion Mission announced in Budget 2025-26 is jointly driven by which combination of Ministries?",
       options: [
         "Home, Defence, and External Affairs",
-        "Commerce, MSME, and Finance",
-        "Railways, Shipping, and Commerce",
         "Agriculture, Rural Development, and Finance",
+        "Railways, Shipping, and Commerce",
+        "Commerce, MSME, and Finance",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Export Promotion Mission is jointly driven by the Commerce, MSME, and Finance Ministries.",
     },
@@ -158,12 +158,12 @@ const QUIZ_news_budget_2025 = {
     {
       q: "Which of the following statements about Budget 2025-26's education-related announcements is correct?",
       options: [
-        "The Bharatiya Bhasha Pustak Scheme aims to provide digital-form textbooks in Indian languages",
-        "Bharatnet broadband was withdrawn from rural government institutions",
         "Atal Tinkering Labs were discontinued under this Budget",
+        "Bharatnet broadband was withdrawn from rural government institutions",
+        "The Bharatiya Bhasha Pustak Scheme aims to provide digital-form textbooks in Indian languages",
         "The scheme applies only to private schools",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "The Bharatiya Bhasha Pustak Scheme specifically aims to provide digital-form textbooks in Indian languages, extending educational access.",
     },
@@ -171,11 +171,11 @@ const QUIZ_news_budget_2025 = {
       q: "Budget 2025-26 proposed a National Framework to promote which of the following in emerging tier-2 cities?",
       options: [
         "Special Economic Zones",
-        "Global Capability Centres (GCCs)",
         "Smart City Missions",
+        "Global Capability Centres (GCCs)",
         "Export Processing Zones",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "A National Framework was proposed specifically to promote Global Capability Centres (GCCs) in emerging tier-2 cities.",
     },
@@ -208,11 +208,11 @@ const QUIZ_news_budget_2025 = {
       q: "Which of the following statements about the overall approach of Budget 2025-26 is the MOST accurate assessment?",
       options: [
         "It relied purely on increased public borrowing with no structural reform",
-        "It combined middle-class tax relief (a demand-side measure) with targeted agricultural and MSME structural schemes (supply-side measures)",
-        "It focused exclusively on defence expenditure",
         "It eliminated all forms of taxation for the fiscal year",
+        "It focused exclusively on defence expenditure",
+        "It combined middle-class tax relief (a demand-side measure) with targeted agricultural and MSME structural schemes (supply-side measures)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "This dual demand-supply approach — tax relief to boost consumption alongside targeted structural schemes — is the Budget's defining strategic characteristic.",
     },

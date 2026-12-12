@@ -27,8 +27,8 @@ const QUIZ_geo7_ch1 = {
     },
     {
       q: "Which of the following is correctly classified as a component of the 'Natural' environment?",
-      options: ["Roads", "Bridges", "Atmosphere", "Monuments"],
-      correct: 2,
+      options: ["Roads", "Atmosphere", "Bridges", "Monuments"],
+      correct: 1,
       explain:
         "The Atmosphere (air) is a natural component. Roads, bridges, and monuments are human-made components of the environment.",
     },
@@ -53,8 +53,8 @@ const QUIZ_geo7_ch1 = {
     },
     {
       q: "Which of the following is NOT a component of the human environment?",
-      options: ["Family", "Religion", "Land", "Political situation"],
-      correct: 2,
+      options: ["Land", "Religion", "Family", "Political situation"],
+      correct: 0,
       explain:
         "Land is a component of the NATURAL environment (Lithosphere). The human environment includes: individual, family, community, religion, educational, economic, and political situation.",
     },
@@ -78,11 +78,11 @@ const QUIZ_geo7_ch1 = {
       q: "The Atmosphere protects us from the sun's harmful rays because:",
       options: [
         "It is made entirely of oxygen which absorbs all radiation",
-        "The gravitational force of the Earth holds a layer of gases, dust and water vapour that provides protection",
         "It has no gas at all and acts as a vacuum barrier",
+        "The gravitational force of the Earth holds a layer of gases, dust and water vapour that provides protection",
         "It is the same as the Hydrosphere",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The atmosphere is a thin layer of air (gases, dust and water vapour) held around the Earth by gravitational force, and it protects us from harmful solar rays and scorching heat.",
     },
@@ -90,30 +90,30 @@ const QUIZ_geo7_ch1 = {
       q: "The Biosphere is best described as:",
       options: [
         "The entire solid portion of the Earth",
-        "All the water bodies on Earth",
         "The narrow zone where land, water and air interact to support life",
+        "All the water bodies on Earth",
         "The gaseous envelope surrounding the Earth",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The Biosphere (or living world) is the narrow zone where land, water and air interact with each other to support life — comprising the plant and animal kingdoms.",
     },
     {
       q: "An ecosystem is best defined as:",
       options: [
-        "Only the physical environment in which organisms live",
         "A system formed by the interaction of all living organisms with each other and with the physical and chemical factors of the environment, linked by transfer of energy and material",
+        "Only the physical environment in which organisms live",
         "A human-made structure for housing plants and animals",
         "Only the water bodies and their living organisms",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "An ecosystem encompasses all living organisms interacting with each other and with their physical/chemical environment, all linked by the transfer of energy and material.",
     },
     {
       q: "Which of the following is NOT a natural ecosystem?",
-      options: ["Desert", "Aquarium", "Forest", "Lake"],
-      correct: 1,
+      options: ["Desert", "Lake", "Forest", "Aquarium"],
+      correct: 3,
       explain:
         "An aquarium is NOT a natural ecosystem — it is artificially created and maintained. Deserts, forests, and lakes are natural ecosystems.",
     },
@@ -127,12 +127,12 @@ const QUIZ_geo7_ch1 = {
         "Which of the above are natural ecosystems?",
       ],
       options: [
-        "I, II and IV only",
         "I, II, III and IV",
+        "I, II and IV only",
         "II and IV only",
         "I and IV only",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Large rain forests, small ponds and oceans are all natural ecosystems mentioned in the chapter. A shopping mall is a human-made environment, not a natural ecosystem.",
     },
@@ -152,18 +152,18 @@ const QUIZ_geo7_ch1 = {
       q: "A 'Barter System' is defined as:",
       options: [
         "A system of taxation in early civilisations",
-        "A trade in which goods are exchanged without the use of money",
-        "A form of agricultural land distribution",
         "A system of counting in early human societies",
+        "A form of agricultural land distribution",
+        "A trade in which goods are exchanged without the use of money",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Barter System is a trade in which goods are exchanged without the use of money — defined in the chapter's glossary.",
     },
     {
       q: "World Environment Day is celebrated on:",
-      options: ["22 April", "5 June", "16 September", "21 March"],
-      correct: 1,
+      options: ["22 April", "16 September", "5 June", "21 March"],
+      correct: 2,
       explain:
         "World Environment Day is celebrated on 5 June every year. (22 April is Earth Day — a common confusion.)",
     },
@@ -171,11 +171,11 @@ const QUIZ_geo7_ch1 = {
       q: "Which of the following is identified as a THREAT to the environment in the chapter's exercise?",
       options: [
         "Growing plants",
-        "Growing population",
         "Growing crops",
+        "Growing population",
         "Growing trees",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Growing population is identified as a threat to the environment — increasing needs lead to greater modification and destruction of natural surroundings.",
     },
@@ -215,8 +215,8 @@ const QUIZ_geo7_ch1 = {
         "III. The natural environment refers only to abiotic (non-living) elements.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and II only", "I, II and III", "I only", "II and III only"],
-      correct: 0,
+      options: ["II and III only", "I, II and III", "I only", "I and II only"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is incorrect — natural environment refers to BOTH biotic (living: plants, animals) AND abiotic (non-living: land, air, water) elements.",
     },
@@ -234,8 +234,8 @@ const QUIZ_geo7_ch1 = {
     },
     {
       q: "The domain of water, comprising rivers, lakes, seas and oceans, is called the:",
-      options: ["Lithosphere", "Atmosphere", "Biosphere", "Hydrosphere"],
-      correct: 3,
+      options: ["Lithosphere", "Hydrosphere", "Biosphere", "Atmosphere"],
+      correct: 1,
       explain:
         "The Hydrosphere is the domain of water, comprising all sources and types of water bodies — rivers, lakes, seas and oceans — and is essential for all living organisms.",
     },
@@ -243,11 +243,11 @@ const QUIZ_geo7_ch1 = {
       q: "In the study of the environment, the term 'abiotic' refers to:",
       options: [
         "The world of living organisms such as plants and animals",
-        "The world of non-living elements such as land",
-        "Only human-made structures like buildings and roads",
         "The interaction between organisms and energy transfer",
+        "Only human-made structures like buildings and roads",
+        "The world of non-living elements such as land",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Abiotic refers to the world of non-living elements (for example, land). Biotic refers to the world of living organisms such as plants and animals.",
     },
@@ -260,8 +260,8 @@ const QUIZ_geo7_ch1 = {
         "IV. Industries",
         "How many of the above are classified as 'Human-made' components?",
       ],
-      options: ["Only two", "Only three", "All four", "Only one"],
-      correct: 2,
+      options: ["Only two", "Only three", "Only one", "All four"],
+      correct: 3,
       explain:
         "All four — buildings, roads, monuments and industries — are human-made components of the environment.",
     },
@@ -301,8 +301,8 @@ const QUIZ_geo7_ch1 = {
     },
     {
       q: "Which of the following is a human-made component of the environment?",
-      options: ["Atmosphere", "Biosphere", "Bridges", "Hydrosphere"],
-      correct: 2,
+      options: ["Atmosphere", "Biosphere", "Hydrosphere", "Bridges"],
+      correct: 3,
       explain:
         "Bridges are a human-made component. Atmosphere, biosphere and hydrosphere are all part of the natural environment.",
     },
@@ -327,10 +327,10 @@ const QUIZ_geo7_ch1 = {
       options: [
         "Forests and grasslands for grazing",
         "Land for agriculture and human settlements",
-        "A source of mineral wealth",
         "The gases we breathe",
+        "A source of mineral wealth",
       ],
-      correct: 3,
+      correct: 2,
       explain:
         "The gases we breathe are provided by the atmosphere, not the lithosphere. The lithosphere provides forests, grasslands, agricultural land, settlements and mineral wealth.",
     },
@@ -338,11 +338,11 @@ const QUIZ_geo7_ch1 = {
       q: "The environment is often called our 'basic life support system' because it provides:",
       options: [
         "Only the buildings and roads humans construct",
-        "Air to breathe, water to drink, food to eat, and land to live on",
-        "Only mineral wealth for industries",
         "Only the political and economic situation of humans",
+        "Only mineral wealth for industries",
+        "Air to breathe, water to drink, food to eat, and land to live on",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The environment is the basic life support system because it provides the air we breathe, the water we drink, the food we eat and the land where we live.",
     },

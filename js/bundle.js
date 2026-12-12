@@ -6,7 +6,7 @@
 // source under js/data/ or js/engine/, then re-run: node build-bundle.js
 // ═══════════════════════════════════════════════════════════
 
-const TREE_DATA = [{"id":"syllabus","title":"UPSC Syllabus","subtitle":"Overview & Structure","icon":"📋","isLeaf":true},{"id":"gs1","title":"GS-1","subtitle":"History, Geography, Society, Culture","icon":"🏛","children":[{"id":"gs1-history","title":"History","icon":"📜","children":[{"id":"gs1-history-ancient","title":"Ancient History","icon":"🏺"},{"id":"gs1-history-medieval","title":"Medieval History","icon":"🕌"},{"id":"gs1-history-modern","title":"Modern History","icon":"🇮🇳"}]},{"id":"gs1-geography","title":"Geography","icon":"🌍","children":[{"id":"gs1-geography-ncert","title":"NCERT","icon":"📗","children":[{"id":"gs1-geo-class6","title":"Class 6","icon":"📘","children":[{"id":"geo6-ch1","title":"The Earth in the Solar System","subtitle":"NCERT Class 6, Chapter 1","icon":"🌍","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch1/ch1","hasQuiz":true},{"id":"geo6-ch2","title":"Globe: Latitudes and Longitudes","subtitle":"NCERT Class 6, Chapter 2","icon":"🌐","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch2/ch2","hasQuiz":true},{"id":"geo6-ch3","title":"Motions of the Earth","subtitle":"NCERT Class 6, Chapter 3","icon":"🌍","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch3/ch3","hasQuiz":true},{"id":"geo6-ch4","title":"Maps","subtitle":"NCERT Class 6, Chapter 4","icon":"🗺","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch4/ch4","hasQuiz":true},{"id":"geo6-ch5","title":"Major Domains of the Earth","subtitle":"NCERT Class 6, Chapter 5","icon":"🌏","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch5/ch5","hasQuiz":true},{"id":"geo6-ch6","title":"Our Country – India","subtitle":"NCERT Class 6, Chapter 6","icon":"🇮🇳","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch6/ch6","hasQuiz":true}]},{"id":"gs1-geo-class7","title":"Class 7","icon":"📘","children":[{"id":"geo7-ch1","title":"Environment","subtitle":"NCERT Class 7, Chapter 1","icon":"🌿","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch1/ch1","hasQuiz":true},{"id":"geo7-ch2","title":"Inside Our Earth","subtitle":"NCERT Class 7, Chapter 2","icon":"🌋","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch2/ch2","hasQuiz":true},{"id":"geo7-ch3","title":"Our Changing Earth","subtitle":"NCERT Class 7, Chapter 3","icon":"🌊","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch3/ch3","hasQuiz":true},{"id":"geo7-ch4","title":"Air","subtitle":"NCERT Class 7, Chapter 4","icon":"💨","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch4/ch4","hasQuiz":true},{"id":"geo7-ch5","title":"Water","subtitle":"NCERT Class 7, Chapter 5","icon":"🌊","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch5/ch5","hasQuiz":true},{"id":"geo7-ch6","title":"Human Environment Interactions: The Tropical and Subtropical Region","subtitle":"NCERT Class 7, Chapter 6","icon":"🌴","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch6/ch6","hasQuiz":true},{"id":"geo7-ch7","title":"Life in the Deserts","subtitle":"NCERT Class 7, Chapter 7","icon":"🏜","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch7/ch7","hasQuiz":true}]},{"id":"gs1-geo-class8","title":"Class 8","icon":"📘"},{"id":"gs1-geo-class9","title":"Class 9","icon":"📘"},{"id":"gs1-geo-class10","title":"Class 10","icon":"📘"},{"id":"gs1-geo-class11","title":"Class 11","subtitle":"Physical Geography — critical","icon":"📘"},{"id":"gs1-geo-class12","title":"Class 12","icon":"📘"}]}]},{"id":"gs1-society","title":"Indian Society","icon":"👥"},{"id":"gs1-culture","title":"Art & Culture","icon":"🎭"}]},{"id":"gs2","title":"GS-2","subtitle":"Polity, Governance, IR","icon":"⚖","children":[{"id":"gs2-polity","title":"Polity","icon":"🏛","children":[{"id":"gs2-polity-ncert","title":"NCERT","icon":"📗","children":[{"id":"gs2-polity-ncert-class9","title":"Class 9","icon":"📘"},{"id":"gs2-polity-ncert-class10","title":"Class 10","icon":"📘"},{"id":"gs2-polity-ncert-class11","title":"Class 11","icon":"📘"},{"id":"gs2-polity-ncert-class12","title":"Class 12","icon":"📘"}]},{"id":"gs2-polity-laxmikanth","title":"Laxmikanth","icon":"📕","children":[{"id":"lax-part1","title":"Part I","subtitle":"Constitutional Framework","icon":"📖","children":[{"id":"ch1","title":"Chapter 1","subtitle":"Historical Background","icon":"📚","isChapter":true,"children":[{"id":"ch1-company","title":"Company Rule","subtitle":"1773 – 1858","icon":"🏛","children":[{"id":"ch1-regulating1773","title":"Regulating Act of 1773","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-amending1781","title":"Amending Act of 1781","icon":"⚖","pageRef":"Act of Settlement","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-pitts1784","title":"Pitt's India Act of 1784","icon":"⚖","pageRef":"By PM William Pitt","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-act1786","title":"Act of 1786","icon":"⚖","pageRef":"Lord Cornwallis's demands","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-charter1793","title":"Charter Act of 1793","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-charter1813","title":"Charter Act of 1813","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-charter1833","title":"Charter Act of 1833","icon":"⚖","pageRef":"Final step to centralisation","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true},{"id":"ch1-charter1853","title":"Charter Act of 1853","icon":"⚖","pageRef":"Last of the Charter Acts","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/company-rule","hasQuiz":true}]},{"id":"ch1-crown","title":"Crown Rule","subtitle":"1858 – 1947","icon":"👑","children":[{"id":"ch1-govact1858","title":"Government of India Act, 1858","icon":"⚖","pageRef":"Post Revolt of 1857","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-ica1861","title":"Indian Councils Act, 1861","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-ica1892","title":"Indian Councils Act, 1892","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-ica1909","title":"Indian Councils Act, 1909","subtitle":"Morley-Minto Reforms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-govact1919","title":"Government of India Act, 1919","subtitle":"Montagu-Chelmsford Reforms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-simon","title":"Simon Commission (1927)","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-communalaward","title":"Communal Award (1932)","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-govact1935","title":"Government of India Act, 1935","subtitle":"321 Sections, 10 Schedules","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true},{"id":"ch1-indep1947","title":"Indian Independence Act, 1947","icon":"🇮🇳","pageRef":"In force: Aug 15, 1947","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/crown-rule","hasQuiz":true}]}]},{"id":"ch2","title":"Chapter 2","subtitle":"Making of the Constitution","icon":"📚","isChapter":true,"children":[{"id":"ch2-ca-demand","title":"Demand for a Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-demand","hasQuiz":true},{"id":"ch2-ca-composition","title":"Composition of the Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-composition","hasQuiz":true},{"id":"ch2-ca-working","title":"Working of the Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-working","hasQuiz":true},{"id":"ch2-obj-resolution","title":"Objectives Resolution","icon":"📜","pageRef":"Objectives Resolution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/objectives-resolution","hasQuiz":true},{"id":"ch2-changes-independence-act","title":"Changes by the Independence Act","subtitle":"Sovereignty, Dual Role & Other Functions","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/changes-independence-act","hasQuiz":true},{"id":"ch2-committees-major","title":"Major Committees","subtitle":"8 Major Committees of the Constituent Assembly","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/major-committees","hasQuiz":true},{"id":"ch2-committees-minor","title":"Minor Committees","subtitle":"13 Minor Committees of the Constituent Assembly","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/minor-committees","hasQuiz":true},{"id":"ch2-committees-drafting","title":"Drafting Committee","subtitle":"The Most Important Committee","icon":"✍","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/drafting-committees","hasQuiz":true},{"id":"ch2-criticism","title":"Criticism of the Constituent Assembly","subtitle":"6 Major Criticisms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/criticism-constituent-assembly","hasQuiz":true},{"id":"ch2-important-facts","title":"Important Facts About the Constituent Assembly","subtitle":"Symbol, Officials, Calligraphy & Hindi Text","icon":"📌","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/important-facts","hasQuiz":true},{"id":"ch2-enactment","title":"Enactment of the Constitution","subtitle":"Three Readings & Ambedkar's Role","icon":"📝","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/enactment-constitution","hasQuiz":true},{"id":"ch2-enforcement","title":"Enforcement of the Constitution","subtitle":"26 Nov 1949 vs 26 Jan 1950 — Key Distinctions","icon":"⚡","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/enforcement-constitution","hasQuiz":true},{"id":"ch2-congress-experts","title":"Congress Experts Committee","subtitle":"The Committee That Set India on the Road to Its Constitution","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/congress-experts-committee","hasQuiz":true}]},{"id":"ch3","title":"Chapter 3","subtitle":"Concept of the Constitution","icon":"📜","isChapter":true,"children":[{"id":"ch3-meaning","title":"Meaning of Constitution","subtitle":"Etymology, Definitions & Descriptions","icon":"📖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/meaning","hasQuiz":true},{"id":"ch3-functions","title":"Functions of a Constitution","subtitle":"Elliot Bulmer's 8-Point Framework","icon":"⚙","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/functions","hasQuiz":true},{"id":"ch3-qualities","title":"Qualities of a Good Constitution","subtitle":"7 Essential Characteristics","icon":"⭐","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/qualities","hasQuiz":true},{"id":"ch3-classification","title":"Classification of Constitutions","subtitle":"5 Types with Examples","icon":"🗂","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/classification","hasQuiz":true},{"id":"ch3-constitutionalism","title":"Constitutionalism and Constitutional Government","subtitle":"Meaning, Definitions & 8 Elements (Louis Henkin)","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/constitutionalism","hasQuiz":true}]},{"id":"ch4","title":"Chapter 4","subtitle":"Salient Features of the Constitution","icon":"🌟","isChapter":true,"children":[{"id":"ch4-framework","title":"Size, Sources and Amendability","subtitle":"Features 1–3: Lengthiest, Borrowed, Rigid + Flexible","icon":"📜","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/framework","hasQuiz":true},{"id":"ch4-government","title":"Federalism, Parliament and Judiciary","subtitle":"Features 4–7","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/government","hasQuiz":true},{"id":"ch4-rights","title":"Rights, Directives, Duties and Secularism","subtitle":"Features 8–11","icon":"🕊","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/rights","hasQuiz":true},{"id":"ch4-democracy","title":"Franchise, Institutions and Governance","subtitle":"Features 12–17","icon":"🗳","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/democracy","hasQuiz":true},{"id":"ch4-criticism","title":"Criticism of the Constitution","subtitle":"Six Criticisms, Who Said What, Ambedkar's Reply","icon":"💬","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/criticism","hasQuiz":true}]},{"id":"ch5","title":"Chapter 5","subtitle":"Preamble of the Constitution","icon":"📜","isChapter":true,"children":[{"id":"ch5-text","title":"Text and Ingredients of the Preamble","subtitle":"Origin, Full Text, Four Ingredients","icon":"📖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/text","hasQuiz":true},{"id":"ch5-keywords","title":"Key Words in the Preamble","subtitle":"Sovereign to Fraternity: Full Detail","icon":"🔑","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/keywords","hasQuiz":true},{"id":"ch5-significance","title":"Significance of the Preamble","subtitle":"Who Said What","icon":"✨","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/significance","hasQuiz":true},{"id":"ch5-partOfTheConstitution","title":"Preamble as Part of the Constitution","subtitle":"Berubari to LIC","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/part-of-constitution","hasQuiz":true},{"id":"ch5-amendability","title":"Amendment of the Preamble and Key Cases","subtitle":"Article 368 and Basic Structure","icon":"🛠","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/amendability","hasQuiz":true}]}]},{"id":"lax-part2","title":"Part II","subtitle":"System of Government","icon":"📖"},{"id":"lax-part3","title":"Part III","subtitle":"Central Government","icon":"📖"},{"id":"lax-part4","title":"Part IV","subtitle":"State Government","icon":"📖"},{"id":"lax-part5","title":"Part V","subtitle":"Local Government","icon":"📖"},{"id":"lax-part6","title":"Part VI","subtitle":"UTs and Special Areas","icon":"📖"},{"id":"lax-part7","title":"Part VII","subtitle":"Constitutional Bodies","icon":"📖"},{"id":"lax-part8","title":"Part VIII","subtitle":"Non-Constitutional Bodies","icon":"📖"},{"id":"lax-part9","title":"Part IX","subtitle":"Other Constitution Dimensions","icon":"📖"},{"id":"lax-part10","title":"Part X","subtitle":"Political Dynamics","icon":"📖"},{"id":"lax-part11","title":"Part XI","subtitle":"Working of the Constitution","icon":"📖"},{"id":"lax-part12","title":"Part XII","subtitle":"Judgements and Doctrines","icon":"📖"},{"id":"lax-part13","title":"Part XIII","subtitle":"Comparison of the Constitution","icon":"📖"}]}]},{"id":"gs2-ir","title":"International Relations","icon":"🌐"}]},{"id":"gs3","title":"GS-3","subtitle":"Economy, Security, S&T, Environment","icon":"📊","children":[{"id":"gs3-economics","title":"Economics","icon":"💰","children":[{"id":"gs3-economics-budget","title":"Union Budget","subtitle":"Yearly Budget Coverage","icon":"💰","isChapter":true,"children":[{"id":"news-budget-static","title":"Budget — Static Concepts","subtitle":"FRBM, Funds, Process, Rev vs Cap Exp","icon":"📘","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-static-concepts","hasQuiz":true},{"id":"news-budget-priority-groups","title":"4 Priority Groups & MSME Stats","subtitle":"Garib, Yuva, Annadata, Nari + MSME figures","icon":"👥","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/priority-groups-msme-stats","hasQuiz":true},{"id":"news-budget-2025","title":"Union Budget 2025-26","subtitle":"1 Feb 2025","icon":"📰","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-2025","newsType":true,"hasQuiz":true},{"id":"news-budget-2026","title":"Union Budget 2026-27","subtitle":"1 Feb 2026","icon":"📰","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-2026","newsType":true,"hasQuiz":true}]}]},{"id":"gs3-security","title":"Internal Security & Challenges","icon":"🛡"},{"id":"gs3-scitech","title":"Science & Technology","icon":"🔬"},{"id":"gs3-environment","title":"Environment","icon":"🌱"},{"id":"gs3-disaster","title":"Disaster Management","icon":"🌊"}]},{"id":"gs4","title":"GS-4","subtitle":"Ethics, Integrity, Aptitude","icon":"🧭","children":[{"id":"gs4-ethics","title":"Ethics","icon":"⚖"},{"id":"gs4-integrity","title":"Integrity","icon":"🤝"},{"id":"gs4-attitude","title":"Attitude","icon":"🧠"}]},{"id":"essay","title":"Essay","subtitle":"Essay Paper","icon":"✍"},{"id":"newspaper","title":"Daily Newspaper","subtitle":"The Hindu — Curated for UPSC","icon":"📰","children":[{"id":"news-history","title":"History","icon":"📜"},{"id":"news-geography","title":"Geography","icon":"🌍"},{"id":"news-society","title":"Society","icon":"👥","children":[{"id":"news-2026-07-24-education-collapse","title":"An Education System's Collapse, Young India's Trauma","subtitle":"The Hindu, 24 July 2026 — Sonia Gandhi, Chairperson, Congress Parliamentary Party","icon":"🎓","isLeaf":true,"hasNotes":true,"chunk":"newspaper/society/2026-07-24/education-collapse","newsType":true,"hasQuiz":true}]},{"id":"news-culture","title":"Art & Culture","icon":"🎭"},{"id":"news-polity","title":"Polity & Governance","icon":"⚖","children":[{"id":"news-2026-08-28-lok-sabha-543","title":"Why 543 Should Remain 543 (Delimitation Debate)","subtitle":"Editorial by S.Y. Quraishi, 28 Aug 2026","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-28/lok-sabha-543","newsType":true,"hasQuiz":true},{"id":"news-2026-08-28-obc-creamy-layer","title":"OBC Creamy Layer Income Test — Stuck Between Ministries","subtitle":"Parliamentary panel flags inconsistency, 28 Aug 2026","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-28/obc-creamy-layer","newsType":true,"hasQuiz":true},{"id":"news-2026-08-04-births-deaths","title":"Registration of Births and Deaths (Amendment) Act, 2026","subtitle":"Parliament, 4 Aug 2026 — Stricter rules for delayed registration","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-04/births-deaths-amendment","newsType":true,"hasQuiz":true},{"id":"news-2026-07-24-rti-corruption","title":"Is Corruption the Biggest Threat to India's Future?","subtitle":"The Hindu, 24 July 2026 — Parley with Shailesh Gandhi & Anjali Bhardwaj","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-07-24/rti-corruption","newsType":true,"hasQuiz":true},{"id":"news-2026-07-24-right-to-protest","title":"The Right to Protest and the Limits of Police Power","subtitle":"The Hindu, 24 July 2026","icon":"✊","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-07-24/right-to-protest","newsType":true,"hasQuiz":true}]},{"id":"news-ir","title":"International Relations","icon":"🌐"},{"id":"news-economics","title":"Economics","icon":"💰","children":[{"id":"news-2026-08-28-strategic-fuel","title":"Can India Build a Strategic Fuel System?","subtitle":"Explainer on energy security, 28 Aug 2026","icon":"🛢","isLeaf":true,"hasNotes":true,"chunk":"newspaper/economics/2026-08-28/strategic-fuel-system","newsType":true,"hasQuiz":true},{"id":"news-2026-08-28-sugar-allocation","title":"Government to Introduce Fortnightly Sugar Allocation","subtitle":"New quota system from September, 28 Aug 2026","icon":"💰","isLeaf":true,"hasNotes":true,"chunk":"newspaper/economics/2026-08-28/fortnightly-sugar-allocation","newsType":true,"hasQuiz":true}]},{"id":"news-security","title":"Internal Security","icon":"🛡"},{"id":"news-scitech","title":"Science & Technology","icon":"🔬","children":[{"id":"news-2026-07-26-ondevice-ai","title":"Are Smartphones Becoming Smarter with On-Device AI?","subtitle":"The Hindu, 26 July 2026","icon":"📱","isLeaf":true,"hasNotes":true,"chunk":"newspaper/scitech/26_07_2026/ondevice-ai","newsType":true,"hasQuiz":true}]},{"id":"news-environment","title":"Environment","icon":"🌱","children":[{"id":"news-2026-07-26-rice-methane","title":"India's Rice Fields Rank Among World's Top Methane Sources","subtitle":"The Hindu, 26 July 2026","icon":"🌾","isLeaf":true,"hasNotes":true,"chunk":"newspaper/environment/26_07_2026/rice-methane","hasQuiz":true}]},{"id":"news-disaster","title":"Disaster Management","icon":"🌊"},{"id":"news-ethics","title":"Ethics","icon":"🧭"},{"id":"news-misc","title":"Miscellaneous / Schemes","icon":"📌"}]},{"id":"quickrecall","title":"Quick Recall","subtitle":"Rapid revision — every UPSC subject","icon":"⚡","children":[{"id":"qr-history","title":"History","icon":"📜","children":[{"id":"qr-ancient-india-overview","title":"Ancient Indian History (Overview)","subtitle":"Stone Age to Harshavardhana","icon":"🏺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/ancient-india-overview","hasQuiz":true},{"id":"qr-buddhism","title":"Buddhism (Bauddha Dharma)","subtitle":"Buddha, Teachings, Councils & Schools","icon":"☸","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/buddhism","hasQuiz":true},{"id":"qr-jagir-mansab","title":"Jagir & Mansab System","subtitle":"Mughal Administration","icon":"🏯","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/jagir-mansab","hasQuiz":true},{"id":"qr-advent-europeans","title":"Advent of Europeans & British Consolidation","subtitle":"Arrival of Trading Companies to Crown Rule","icon":"⛵","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/advent-europeans","hasQuiz":true},{"id":"qr-gg-viceroys","title":"Governors-General & Viceroys of India","subtitle":"1773–1947 — With Major Events","icon":"👑","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/gg-viceroys","hasQuiz":true},{"id":"qr-freedom-journey","title":"India's Freedom Journey (1857–1947)","subtitle":"Timeline of the Freedom Struggle","icon":"🇮🇳","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/freedom-journey","hasQuiz":true}]},{"id":"qr-geography","title":"Geography","icon":"🌏","children":[{"id":"qr-state-nicknames","title":"Indian States & Their Nicknames","subtitle":"States & UTs — Popular Sobriquets","icon":"🗺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/state-nicknames","hasQuiz":true},{"id":"qr-siliguri-corridor","title":"Chicken's Neck (Siliguri Corridor)","subtitle":"India's Strategic Lifeline to the North-East","icon":"🗺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/siliguri-corridor","hasQuiz":true},{"id":"qr-types-of-mining","title":"Types of Mining","subtitle":"Surface, Underground, Placer & In-Situ","icon":"⛏","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/types-of-mining","hasQuiz":true},{"id":"qr-river-tributaries","title":"Tributaries of Major Indian Rivers","subtitle":"Ganga, Yamuna, Brahmaputra, Indus, Peninsular","icon":"🌊","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/river-tributaries","hasQuiz":true},{"id":"qr-brahmaputra-system","title":"Brahmaputra River System","subtitle":"Source, Course, Tributaries & Dams","icon":"🏔","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/brahmaputra-system","hasQuiz":true},{"id":"qr-indus-water-treaty","title":"Indus Waters Treaty (1960)","subtitle":"India–Pakistan Water-Sharing Agreement","icon":"🌊","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/indus-waters-treaty","hasQuiz":true}]},{"id":"qr-polity","title":"Polity & Governance","icon":"⚖","children":[{"id":"qr-presidents","title":"Presidents of India (Full List)","subtitle":"1st to 15th — Order, Tenure & Firsts","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/presidents","hasQuiz":true},{"id":"qr-anti-defection","title":"Anti-Defection Law","subtitle":"10th Schedule — Grounds, Exceptions & Case Law","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/anti-defection","hasQuiz":true},{"id":"qr-original-constitution","title":"The Original Constitution","subtitle":"Calligraphy, Artwork & Preservation Facts","icon":"📜","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/original-constitution","hasQuiz":true},{"id":"qr-governance-social-justice","title":"Governance & Social Justice","subtitle":"Concepts, Constitutional Basis & Institutions","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/governance-social-justice","hasQuiz":true},{"id":"qr-rti-act","title":"Right to Information (RTI) Act, 2005","subtitle":"Objectives, Features, Time Limits & Appeals","icon":"📄","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/rti-act","hasQuiz":true},{"id":"qr-exam-fraud-bill","title":"Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026","subtitle":"Anti-Exam-Fraud Law — Governance","icon":"📝","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/exam-fraud-bill","hasQuiz":true}]},{"id":"qr-economics","title":"Economy","icon":"💰"},{"id":"qr-society","title":"Society","icon":"👥","children":[{"id":"qr-important-full-forms","title":"Important Full Forms","subtitle":"Education & Recruitment Bodies / Exams","icon":"🔤","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/society/important-full-forms","hasQuiz":true}]},{"id":"qr-culture","title":"Art & Culture","icon":"🎭"},{"id":"qr-ir","title":"International Relations","icon":"🌐","children":[{"id":"qr-levels-of-partnership","title":"Levels of Partnership (Bilateral Relations)","subtitle":"The Hierarchy of Diplomatic Engagement","icon":"🤝","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/ir/levels-of-partnership","hasQuiz":true}]},{"id":"qr-scitech","title":"Science & Technology","icon":"🔬"},{"id":"qr-environment","title":"Environment & Ecology","icon":"🌱"},{"id":"qr-security","title":"Internal Security","icon":"🛡"},{"id":"qr-disaster","title":"Disaster Management","icon":"🌪"},{"id":"qr-ethics","title":"Ethics (GS-4)","icon":"🧭"}]}];
+const TREE_DATA = [{"id":"syllabus","title":"UPSC Syllabus","subtitle":"Overview & Structure","icon":"📋","isLeaf":true},{"id":"gs1","title":"GS-1","subtitle":"History, Geography, Society, Culture","icon":"🏛","children":[{"id":"gs1-history","title":"History","icon":"📜","children":[{"id":"gs1-history-ancient","title":"Ancient History","icon":"🏺"},{"id":"gs1-history-medieval","title":"Medieval History","icon":"🕌"},{"id":"gs1-history-modern","title":"Modern History","icon":"🇮🇳"}]},{"id":"gs1-geography","title":"Geography","icon":"🌍","children":[{"id":"gs1-geography-ncert","title":"NCERT","icon":"📗","children":[{"id":"gs1-geo-class6","title":"Class 6","icon":"📘","children":[{"id":"geo6-ch1","title":"The Earth in the Solar System","subtitle":"NCERT Class 6, Chapter 1","icon":"🌍","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch1/ch1","hasQuiz":true,"qCount":50},{"id":"geo6-ch2","title":"Globe: Latitudes and Longitudes","subtitle":"NCERT Class 6, Chapter 2","icon":"🌐","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch2/ch2","hasQuiz":true,"qCount":56},{"id":"geo6-ch3","title":"Motions of the Earth","subtitle":"NCERT Class 6, Chapter 3","icon":"🌍","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch3/ch3","hasQuiz":true,"qCount":32},{"id":"geo6-ch4","title":"Maps","subtitle":"NCERT Class 6, Chapter 4","icon":"🗺","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch4/ch4","hasQuiz":true,"qCount":32},{"id":"geo6-ch5","title":"Major Domains of the Earth","subtitle":"NCERT Class 6, Chapter 5","icon":"🌏","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch5/ch5","hasQuiz":true,"qCount":36},{"id":"geo6-ch6","title":"Our Country – India","subtitle":"NCERT Class 6, Chapter 6","icon":"🇮🇳","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch6/ch6","hasQuiz":true,"qCount":35}]},{"id":"gs1-geo-class7","title":"Class 7","icon":"📘","children":[{"id":"geo7-ch1","title":"Environment","subtitle":"NCERT Class 7, Chapter 1","icon":"🌿","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch1/ch1","hasQuiz":true,"qCount":30},{"id":"geo7-ch2","title":"Inside Our Earth","subtitle":"NCERT Class 7, Chapter 2","icon":"🌋","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch2/ch2","hasQuiz":true,"qCount":30},{"id":"geo7-ch3","title":"Our Changing Earth","subtitle":"NCERT Class 7, Chapter 3","icon":"🌊","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch3/ch3","hasQuiz":true,"qCount":30},{"id":"geo7-ch4","title":"Air","subtitle":"NCERT Class 7, Chapter 4","icon":"💨","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch4/ch4","hasQuiz":true,"qCount":30},{"id":"geo7-ch5","title":"Water","subtitle":"NCERT Class 7, Chapter 5","icon":"🌊","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch5/ch5","hasQuiz":true,"qCount":30},{"id":"geo7-ch6","title":"Human Environment Interactions: The Tropical and Subtropical Region","subtitle":"NCERT Class 7, Chapter 6","icon":"🌴","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch6/ch6","hasQuiz":true,"qCount":30},{"id":"geo7-ch7","title":"Life in the Deserts","subtitle":"NCERT Class 7, Chapter 7","icon":"🏜","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch7/ch7","hasQuiz":true,"qCount":30}]},{"id":"gs1-geo-class8","title":"Class 8","icon":"📘"},{"id":"gs1-geo-class9","title":"Class 9","icon":"📘"},{"id":"gs1-geo-class10","title":"Class 10","icon":"📘"},{"id":"gs1-geo-class11","title":"Class 11","subtitle":"Physical Geography — critical","icon":"📘"},{"id":"gs1-geo-class12","title":"Class 12","icon":"📘"}]}]},{"id":"gs1-society","title":"Indian Society","icon":"👥"},{"id":"gs1-culture","title":"Art & Culture","icon":"🎭"}]},{"id":"gs2","title":"GS-2","subtitle":"Polity, Governance, IR","icon":"⚖","children":[{"id":"gs2-polity","title":"Polity","icon":"🏛","children":[{"id":"gs2-polity-ncert","title":"NCERT","icon":"📗","children":[{"id":"gs2-polity-ncert-class9","title":"Class 9","icon":"📘"},{"id":"gs2-polity-ncert-class10","title":"Class 10","icon":"📘"},{"id":"gs2-polity-ncert-class11","title":"Class 11","icon":"📘"},{"id":"gs2-polity-ncert-class12","title":"Class 12","icon":"📘"}]},{"id":"gs2-polity-laxmikanth","title":"Laxmikanth","icon":"📕","children":[{"id":"lax-part1","title":"Part I","subtitle":"Constitutional Framework","icon":"📖","children":[{"id":"ch1","title":"Chapter 1","subtitle":"Historical Background","icon":"📚","isChapter":true,"children":[{"id":"ch1-company","title":"Company Rule","subtitle":"1773 – 1858","icon":"🏛","children":[{"id":"ch1-regulating1773","title":"Regulating Act of 1773","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-regulating1773","hasQuiz":true,"qCount":30},{"id":"ch1-amending1781","title":"Amending Act of 1781","icon":"⚖","pageRef":"Act of Settlement","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-amending1781","hasQuiz":true,"qCount":30},{"id":"ch1-pitts1784","title":"Pitt's India Act of 1784","icon":"⚖","pageRef":"By PM William Pitt","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-pitts1784","hasQuiz":true,"qCount":30},{"id":"ch1-act1786","title":"Act of 1786","icon":"⚖","pageRef":"Lord Cornwallis's demands","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-act1786","hasQuiz":true,"qCount":20},{"id":"ch1-charter1793","title":"Charter Act of 1793","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-charter1793","hasQuiz":true,"qCount":23},{"id":"ch1-charter1813","title":"Charter Act of 1813","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-charter1813","hasQuiz":true,"qCount":24},{"id":"ch1-charter1833","title":"Charter Act of 1833","icon":"⚖","pageRef":"Final step to centralisation","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-charter1833","hasQuiz":true,"qCount":30},{"id":"ch1-charter1853","title":"Charter Act of 1853","icon":"⚖","pageRef":"Last of the Charter Acts","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-charter1853","hasQuiz":true,"qCount":28}]},{"id":"ch1-crown","title":"Crown Rule","subtitle":"1858 – 1947","icon":"👑","children":[{"id":"ch1-govact1858","title":"Government of India Act, 1858","icon":"⚖","pageRef":"Post Revolt of 1857","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-govact1858","hasQuiz":true,"qCount":30},{"id":"ch1-ica1861","title":"Indian Councils Act, 1861","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-ica1861","hasQuiz":true,"qCount":30},{"id":"ch1-ica1892","title":"Indian Councils Act, 1892","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-ica1892","hasQuiz":true,"qCount":25},{"id":"ch1-ica1909","title":"Indian Councils Act, 1909","subtitle":"Morley-Minto Reforms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-ica1909","hasQuiz":true,"qCount":30},{"id":"ch1-govact1919","title":"Government of India Act, 1919","subtitle":"Montagu-Chelmsford Reforms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-govact1919","hasQuiz":true,"qCount":30},{"id":"ch1-simon","title":"Simon Commission (1927)","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-simon","hasQuiz":true,"qCount":24},{"id":"ch1-communalaward","title":"Communal Award (1932)","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-communalaward","hasQuiz":true,"qCount":30},{"id":"ch1-govact1935","title":"Government of India Act, 1935","subtitle":"321 Sections, 10 Schedules","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-govact1935","hasQuiz":true,"qCount":30},{"id":"ch1-indep1947","title":"Indian Independence Act, 1947","icon":"🇮🇳","pageRef":"In force: Aug 15, 1947","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-indep1947","hasQuiz":true,"qCount":30}]}]},{"id":"ch2","title":"Chapter 2","subtitle":"Making of the Constitution","icon":"📚","isChapter":true,"children":[{"id":"ch2-ca-demand","title":"Demand for a Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-demand","hasQuiz":true,"qCount":37},{"id":"ch2-ca-composition","title":"Composition of the Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-composition","hasQuiz":true,"qCount":40},{"id":"ch2-ca-working","title":"Working of the Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-working","hasQuiz":true,"qCount":28},{"id":"ch2-obj-resolution","title":"Objectives Resolution","icon":"📜","pageRef":"Objectives Resolution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/objectives-resolution","hasQuiz":true,"qCount":30},{"id":"ch2-changes-independence-act","title":"Changes by the Independence Act","subtitle":"Sovereignty, Dual Role & Other Functions","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/changes-independence-act","hasQuiz":true,"qCount":30},{"id":"ch2-committees-major","title":"Major Committees","subtitle":"8 Major Committees of the Constituent Assembly","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/major-committees","hasQuiz":true,"qCount":30},{"id":"ch2-committees-minor","title":"Minor Committees","subtitle":"13 Minor Committees of the Constituent Assembly","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/minor-committees","hasQuiz":true,"qCount":30},{"id":"ch2-committees-drafting","title":"Drafting Committee","subtitle":"The Most Important Committee","icon":"✍","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/drafting-committees","hasQuiz":true,"qCount":30},{"id":"ch2-criticism","title":"Criticism of the Constituent Assembly","subtitle":"6 Major Criticisms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/criticism-constituent-assembly","hasQuiz":true,"qCount":30},{"id":"ch2-important-facts","title":"Important Facts About the Constituent Assembly","subtitle":"Symbol, Officials, Calligraphy & Hindi Text","icon":"📌","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/important-facts","hasQuiz":true,"qCount":30},{"id":"ch2-enactment","title":"Enactment of the Constitution","subtitle":"Three Readings & Ambedkar's Role","icon":"📝","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/enactment-constitution","hasQuiz":true,"qCount":25},{"id":"ch2-enforcement","title":"Enforcement of the Constitution","subtitle":"26 Nov 1949 vs 26 Jan 1950 — Key Distinctions","icon":"⚡","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/enforcement-constitution","hasQuiz":true,"qCount":22},{"id":"ch2-congress-experts","title":"Congress Experts Committee","subtitle":"The Committee That Set India on the Road to Its Constitution","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/congress-experts-committee","hasQuiz":true,"qCount":20}]},{"id":"ch3","title":"Chapter 3","subtitle":"Concept of the Constitution","icon":"📜","isChapter":true,"children":[{"id":"ch3-meaning","title":"Meaning of Constitution","subtitle":"Etymology, Definitions & Descriptions","icon":"📖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/meaning","hasQuiz":true,"qCount":30},{"id":"ch3-functions","title":"Functions of a Constitution","subtitle":"Elliot Bulmer's 8-Point Framework","icon":"⚙","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/functions","hasQuiz":true,"qCount":25},{"id":"ch3-qualities","title":"Qualities of a Good Constitution","subtitle":"7 Essential Characteristics","icon":"⭐","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/qualities","hasQuiz":true,"qCount":27},{"id":"ch3-classification","title":"Classification of Constitutions","subtitle":"5 Types with Examples","icon":"🗂","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/classification","hasQuiz":true,"qCount":28},{"id":"ch3-constitutionalism","title":"Constitutionalism and Constitutional Government","subtitle":"Meaning, Definitions & 8 Elements (Louis Henkin)","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/constitutionalism","hasQuiz":true,"qCount":30}]},{"id":"ch4","title":"Chapter 4","subtitle":"Salient Features of the Constitution","icon":"🌟","isChapter":true,"children":[{"id":"ch4-framework","title":"Size, Sources and Amendability","subtitle":"Features 1–3: Lengthiest, Borrowed, Rigid + Flexible","icon":"📜","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/framework","hasQuiz":true,"qCount":30},{"id":"ch4-government","title":"Federalism, Parliament and Judiciary","subtitle":"Features 4–7","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/government","hasQuiz":true,"qCount":30},{"id":"ch4-rights","title":"Rights, Directives, Duties and Secularism","subtitle":"Features 8–11","icon":"🕊","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/rights","hasQuiz":true,"qCount":30},{"id":"ch4-democracy","title":"Franchise, Institutions and Governance","subtitle":"Features 12–17","icon":"🗳","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/democracy","hasQuiz":true,"qCount":30},{"id":"ch4-criticism","title":"Criticism of the Constitution","subtitle":"Six Criticisms, Who Said What, Ambedkar's Reply","icon":"💬","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/criticism","hasQuiz":true,"qCount":24}]},{"id":"ch5","title":"Chapter 5","subtitle":"Preamble of the Constitution","icon":"📜","isChapter":true,"children":[{"id":"ch5-text","title":"Text and Ingredients of the Preamble","subtitle":"Origin, Full Text, Four Ingredients","icon":"📖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/text","hasQuiz":true,"qCount":21},{"id":"ch5-keywords","title":"Key Words in the Preamble","subtitle":"Sovereign to Fraternity: Full Detail","icon":"🔑","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/keywords","hasQuiz":true,"qCount":74},{"id":"ch5-significance","title":"Significance of the Preamble","subtitle":"Who Said What","icon":"✨","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/significance","hasQuiz":true,"qCount":15},{"id":"ch5-partOfTheConstitution","title":"Preamble as Part of the Constitution","subtitle":"Berubari to LIC","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/part-of-constitution","hasQuiz":true,"qCount":18},{"id":"ch5-amendability","title":"Amendment of the Preamble and Key Cases","subtitle":"Article 368 and Basic Structure","icon":"🛠","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/amendability","hasQuiz":true,"qCount":23}]}]},{"id":"lax-part2","title":"Part II","subtitle":"System of Government","icon":"📖"},{"id":"lax-part3","title":"Part III","subtitle":"Central Government","icon":"📖"},{"id":"lax-part4","title":"Part IV","subtitle":"State Government","icon":"📖"},{"id":"lax-part5","title":"Part V","subtitle":"Local Government","icon":"📖"},{"id":"lax-part6","title":"Part VI","subtitle":"UTs and Special Areas","icon":"📖"},{"id":"lax-part7","title":"Part VII","subtitle":"Constitutional Bodies","icon":"📖"},{"id":"lax-part8","title":"Part VIII","subtitle":"Non-Constitutional Bodies","icon":"📖"},{"id":"lax-part9","title":"Part IX","subtitle":"Other Constitution Dimensions","icon":"📖"},{"id":"lax-part10","title":"Part X","subtitle":"Political Dynamics","icon":"📖"},{"id":"lax-part11","title":"Part XI","subtitle":"Working of the Constitution","icon":"📖"},{"id":"lax-part12","title":"Part XII","subtitle":"Judgements and Doctrines","icon":"📖"},{"id":"lax-part13","title":"Part XIII","subtitle":"Comparison of the Constitution","icon":"📖"}]}]},{"id":"gs2-ir","title":"International Relations","icon":"🌐"}]},{"id":"gs3","title":"GS-3","subtitle":"Economy, Security, S&T, Environment","icon":"📊","children":[{"id":"gs3-economics","title":"Economics","icon":"💰","children":[{"id":"gs3-economics-budget","title":"Union Budget","subtitle":"Yearly Budget Coverage","icon":"💰","isChapter":true,"children":[{"id":"news-budget-static","title":"Budget — Static Concepts","subtitle":"FRBM, Funds, Process, Rev vs Cap Exp","icon":"📘","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-static-concepts","hasQuiz":true,"qCount":20},{"id":"news-budget-priority-groups","title":"4 Priority Groups & MSME Stats","subtitle":"Garib, Yuva, Annadata, Nari + MSME figures","icon":"👥","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/priority-groups-msme-stats","hasQuiz":true,"qCount":20},{"id":"news-budget-2025","title":"Union Budget 2025-26","subtitle":"1 Feb 2025","icon":"📰","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-2025","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-budget-2026","title":"Union Budget 2026-27","subtitle":"1 Feb 2026","icon":"📰","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-2026","newsType":true,"hasQuiz":true,"qCount":20}]}]},{"id":"gs3-security","title":"Internal Security & Challenges","icon":"🛡"},{"id":"gs3-scitech","title":"Science & Technology","icon":"🔬"},{"id":"gs3-environment","title":"Environment","icon":"🌱"},{"id":"gs3-disaster","title":"Disaster Management","icon":"🌊"}]},{"id":"gs4","title":"GS-4","subtitle":"Ethics, Integrity, Aptitude","icon":"🧭","children":[{"id":"gs4-ethics","title":"Ethics","icon":"⚖"},{"id":"gs4-integrity","title":"Integrity","icon":"🤝"},{"id":"gs4-attitude","title":"Attitude","icon":"🧠"}]},{"id":"essay","title":"Essay","subtitle":"Essay Paper","icon":"✍"},{"id":"newspaper","title":"Daily Newspaper","subtitle":"The Hindu — Curated for UPSC","icon":"📰","children":[{"id":"news-history","title":"History","icon":"📜"},{"id":"news-geography","title":"Geography","icon":"🌍"},{"id":"news-society","title":"Society","icon":"👥","children":[{"id":"news-2026-07-24-education-collapse","title":"An Education System's Collapse, Young India's Trauma","subtitle":"The Hindu, 24 July 2026 — Sonia Gandhi, Chairperson, Congress Parliamentary Party","icon":"🎓","isLeaf":true,"hasNotes":true,"chunk":"newspaper/society/2026-07-24/education-collapse","newsType":true,"hasQuiz":true,"qCount":20}]},{"id":"news-culture","title":"Art & Culture","icon":"🎭"},{"id":"news-polity","title":"Polity & Governance","icon":"⚖","children":[{"id":"news-2026-08-28-lok-sabha-543","title":"Why 543 Should Remain 543 (Delimitation Debate)","subtitle":"Editorial by S.Y. Quraishi, 28 Aug 2026","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-28/lok-sabha-543","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-2026-08-28-obc-creamy-layer","title":"OBC Creamy Layer Income Test — Stuck Between Ministries","subtitle":"Parliamentary panel flags inconsistency, 28 Aug 2026","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-28/obc-creamy-layer","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-2026-08-04-births-deaths","title":"Registration of Births and Deaths (Amendment) Act, 2026","subtitle":"Parliament, 4 Aug 2026 — Stricter rules for delayed registration","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-04/births-deaths-amendment","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-2026-07-24-rti-corruption","title":"Is Corruption the Biggest Threat to India's Future?","subtitle":"The Hindu, 24 July 2026 — Parley with Shailesh Gandhi & Anjali Bhardwaj","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-07-24/rti-corruption","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-2026-07-24-right-to-protest","title":"The Right to Protest and the Limits of Police Power","subtitle":"The Hindu, 24 July 2026","icon":"✊","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-07-24/right-to-protest","newsType":true,"hasQuiz":true,"qCount":20}]},{"id":"news-ir","title":"International Relations","icon":"🌐"},{"id":"news-economics","title":"Economics","icon":"💰","children":[{"id":"news-2026-08-28-strategic-fuel","title":"Can India Build a Strategic Fuel System?","subtitle":"Explainer on energy security, 28 Aug 2026","icon":"🛢","isLeaf":true,"hasNotes":true,"chunk":"newspaper/economics/2026-08-28/strategic-fuel-system","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-2026-08-28-sugar-allocation","title":"Government to Introduce Fortnightly Sugar Allocation","subtitle":"New quota system from September, 28 Aug 2026","icon":"💰","isLeaf":true,"hasNotes":true,"chunk":"newspaper/economics/2026-08-28/fortnightly-sugar-allocation","newsType":true,"hasQuiz":true,"qCount":20}]},{"id":"news-security","title":"Internal Security","icon":"🛡"},{"id":"news-scitech","title":"Science & Technology","icon":"🔬","children":[{"id":"news-2026-07-26-ondevice-ai","title":"Are Smartphones Becoming Smarter with On-Device AI?","subtitle":"The Hindu, 26 July 2026","icon":"📱","isLeaf":true,"hasNotes":true,"chunk":"newspaper/scitech/26_07_2026/ondevice-ai","newsType":true,"hasQuiz":true,"qCount":20}]},{"id":"news-environment","title":"Environment","icon":"🌱","children":[{"id":"news-2026-07-26-rice-methane","title":"India's Rice Fields Rank Among World's Top Methane Sources","subtitle":"The Hindu, 26 July 2026","icon":"🌾","isLeaf":true,"hasNotes":true,"chunk":"newspaper/environment/26_07_2026/rice-methane","hasQuiz":true,"qCount":20}]},{"id":"news-disaster","title":"Disaster Management","icon":"🌊"},{"id":"news-ethics","title":"Ethics","icon":"🧭"},{"id":"news-misc","title":"Miscellaneous / Schemes","icon":"📌"}]},{"id":"quickrecall","title":"Quick Recall","subtitle":"Rapid revision — every UPSC subject","icon":"⚡","children":[{"id":"qr-history","title":"History","icon":"📜","children":[{"id":"qr-ancient-india-overview","title":"Ancient Indian History (Overview)","subtitle":"Stone Age to Harshavardhana","icon":"🏺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/ancient-india-overview","hasQuiz":true,"qCount":20},{"id":"qr-buddhism","title":"Buddhism (Bauddha Dharma)","subtitle":"Buddha, Teachings, Councils & Schools","icon":"☸","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/buddhism","hasQuiz":true,"qCount":20},{"id":"qr-jagir-mansab","title":"Jagir & Mansab System","subtitle":"Mughal Administration","icon":"🏯","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/jagir-mansab","hasQuiz":true,"qCount":20},{"id":"qr-advent-europeans","title":"Advent of Europeans & British Consolidation","subtitle":"Arrival of Trading Companies to Crown Rule","icon":"⛵","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/advent-europeans","hasQuiz":true,"qCount":20},{"id":"qr-gg-viceroys","title":"Governors-General & Viceroys of India","subtitle":"1773–1947 — With Major Events","icon":"👑","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/gg-viceroys","hasQuiz":true,"qCount":20},{"id":"qr-freedom-journey","title":"India's Freedom Journey (1857–1947)","subtitle":"Timeline of the Freedom Struggle","icon":"🇮🇳","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/freedom-journey","hasQuiz":true,"qCount":20}]},{"id":"qr-geography","title":"Geography","icon":"🌏","children":[{"id":"qr-state-nicknames","title":"Indian States & Their Nicknames","subtitle":"States & UTs — Popular Sobriquets","icon":"🗺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/state-nicknames","hasQuiz":true,"qCount":20},{"id":"qr-siliguri-corridor","title":"Chicken's Neck (Siliguri Corridor)","subtitle":"India's Strategic Lifeline to the North-East","icon":"🗺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/siliguri-corridor","hasQuiz":true,"qCount":20},{"id":"qr-types-of-mining","title":"Types of Mining","subtitle":"Surface, Underground, Placer & In-Situ","icon":"⛏","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/types-of-mining","hasQuiz":true,"qCount":20},{"id":"qr-river-tributaries","title":"Tributaries of Major Indian Rivers","subtitle":"Ganga, Yamuna, Brahmaputra, Indus, Peninsular","icon":"🌊","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/river-tributaries","hasQuiz":true,"qCount":20},{"id":"qr-brahmaputra-system","title":"Brahmaputra River System","subtitle":"Source, Course, Tributaries & Dams","icon":"🏔","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/brahmaputra-system","hasQuiz":true,"qCount":20},{"id":"qr-indus-water-treaty","title":"Indus Waters Treaty (1960)","subtitle":"India–Pakistan Water-Sharing Agreement","icon":"🌊","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/indus-waters-treaty","hasQuiz":true,"qCount":20}]},{"id":"qr-polity","title":"Polity & Governance","icon":"⚖","children":[{"id":"qr-presidents","title":"Presidents of India (Full List)","subtitle":"1st to 15th — Order, Tenure & Firsts","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/presidents","hasQuiz":true,"qCount":20},{"id":"qr-anti-defection","title":"Anti-Defection Law","subtitle":"10th Schedule — Grounds, Exceptions & Case Law","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/anti-defection","hasQuiz":true,"qCount":20},{"id":"qr-original-constitution","title":"The Original Constitution","subtitle":"Calligraphy, Artwork & Preservation Facts","icon":"📜","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/original-constitution","hasQuiz":true,"qCount":20},{"id":"qr-governance-social-justice","title":"Governance & Social Justice","subtitle":"Concepts, Constitutional Basis & Institutions","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/governance-social-justice","hasQuiz":true,"qCount":20},{"id":"qr-rti-act","title":"Right to Information (RTI) Act, 2005","subtitle":"Objectives, Features, Time Limits & Appeals","icon":"📄","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/rti-act","hasQuiz":true,"qCount":20},{"id":"qr-exam-fraud-bill","title":"Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026","subtitle":"Anti-Exam-Fraud Law — Governance","icon":"📝","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/exam-fraud-bill","hasQuiz":true,"qCount":20}]},{"id":"qr-economics","title":"Economy","icon":"💰"},{"id":"qr-society","title":"Society","icon":"👥","children":[{"id":"qr-important-full-forms","title":"Important Full Forms","subtitle":"Education & Recruitment Bodies / Exams","icon":"🔤","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/society/important-full-forms","hasQuiz":true,"qCount":20}]},{"id":"qr-culture","title":"Art & Culture","icon":"🎭"},{"id":"qr-ir","title":"International Relations","icon":"🌐","children":[{"id":"qr-levels-of-partnership","title":"Levels of Partnership (Bilateral Relations)","subtitle":"The Hierarchy of Diplomatic Engagement","icon":"🤝","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/ir/levels-of-partnership","hasQuiz":true,"qCount":20}]},{"id":"qr-scitech","title":"Science & Technology","icon":"🔬"},{"id":"qr-environment","title":"Environment & Ecology","icon":"🌱"},{"id":"qr-security","title":"Internal Security","icon":"🛡"},{"id":"qr-disaster","title":"Disaster Management","icon":"🌪"},{"id":"qr-ethics","title":"Ethics (GS-4)","icon":"🧭"}]}];
 
 // ── js/engine/core.js ──
 // ╔══════════════════════════════════════════════════════════════════╗
@@ -631,6 +631,8 @@ const SYNC_KEYS = [
   "upsc-daily-tracker",
   "upsc-quiz-results",
   "upsc-srs",
+  "upsc-test-results",
+  "upsc-test-seen",
 ];
 const SYNC_FILE = "upsc-progress.json";
 const SYNC_DESC = "UPSC Revision Hub — progress (auto-generated)";
@@ -775,6 +777,32 @@ function mergeData(a, b) {
     sr[id] = !x || !y ? x || y : (x.last || 0) >= (y.last || 0) ? x : y;
   });
   out["upsc-srs"] = sr;
+  const ra = a["upsc-test-results"] || {};
+  const rb = b["upsc-test-results"] || {};
+  const tr = {};
+  new Set([...Object.keys(ra), ...Object.keys(rb)]).forEach((id) => {
+    const x = ra[id];
+    const y = rb[id];
+    if (!x || !y) {
+      tr[id] = x || y;
+      return;
+    }
+    const latest = (x.ts || 0) >= (y.ts || 0) ? x : y;
+    tr[id] = Object.assign({}, latest, {
+      bestPct: Math.max(x.bestPct || 0, y.bestPct || 0),
+      attempts: Math.max(x.attempts || 0, y.attempts || 0),
+    });
+  });
+  out["upsc-test-results"] = tr;
+  const ua = a["upsc-test-seen"] || {};
+  const ub = b["upsc-test-seen"] || {};
+  const ts = {};
+  new Set([...Object.keys(ua), ...Object.keys(ub)]).forEach((id) => {
+    ts[id] = Array.from(new Set([].concat(ua[id] || [], ub[id] || []))).slice(
+      -4000,
+    );
+  });
+  out["upsc-test-seen"] = ts;
   return out;
 }
 
@@ -1366,6 +1394,407 @@ function refreshDueHosts() {
   renderSidebarNav();
 }
 
+// ── js/engine/tests.js ──
+// ╔══════════════════════════════════════════════════════════════════╗
+// ║  TESTS.JS — Random chapter tests                                   ║
+// ║                                                                    ║
+// ║  Pick a chapter (Laxmikanth Ch 1, Ch 2, … NCERT class, Budget,     ║
+// ║  newspaper subject, or a whole subject) and get N random questions ║
+// ║  (10 / 15 / 20 / 30) taken from that chapter's EXISTING topic      ║
+// ║  quizzes.                                                          ║
+// ║   • questions are spread evenly across the chapter's topics        ║
+// ║   • questions you haven't seen in earlier tests come first, and a  ║
+// ║     chapter is only repeated once all its questions were used      ║
+// ║   • topics you get wrong are listed at the end (tap to open notes) ║
+// ║     and, if already completed, are scheduled for earlier revision  ║
+// ║                                                                    ║
+// ║  State: "upsc-test-results", "upsc-test-seen", "upsc-test-size".   ║
+// ║  Results + seen are included in cloud sync / backup.               ║
+// ╚══════════════════════════════════════════════════════════════════╝
+
+const TEST_SIZES = [10, 15, 20, 30];
+const TEST_WEAK_PCT = 60;
+
+let testSize = 15;
+try {
+  const v = parseInt(localStorage.getItem("upsc-test-size"), 10);
+  if (TEST_SIZES.includes(v)) testSize = v;
+} catch (err) {}
+
+let testResults = {}; // { unitId: { bestPct, lastPct, lastScore, total, attempts, ts } }
+try {
+  testResults = JSON.parse(localStorage.getItem("upsc-test-results") || "{}");
+} catch (err) {
+  testResults = {};
+}
+let testSeen = {}; // { unitId: ["leafId#questionIndex", ...] }
+try {
+  testSeen = JSON.parse(localStorage.getItem("upsc-test-seen") || "{}");
+} catch (err) {
+  testSeen = {};
+}
+
+function saveTestResults() {
+  try {
+    localStorage.setItem("upsc-test-results", JSON.stringify(testResults));
+  } catch (err) {}
+  scheduleSync();
+}
+function saveTestSeen() {
+  try {
+    localStorage.setItem("upsc-test-seen", JSON.stringify(testSeen));
+  } catch (err) {}
+  scheduleSync();
+}
+
+// ── Which chapters can be tested ─────────────────────────────────
+function quizLeavesOf(node) {
+  return collectLeaves(node)
+    .map((id) => findNode(TREE_DATA, id))
+    .filter((n) => n && n.hasQuiz);
+}
+
+let __testUnits = null;
+// A "unit" = a chapter (the same notion used for prev/next navigation),
+// plus one row per whole subject and one "whole syllabus" mix.
+function testUnits() {
+  if (__testUnits) return __testUnits;
+  const units = [];
+  const used = new Set(); // identical leaf-sets are listed only once
+  const sig = (leaves) => leaves.map((l) => l.id).join(",");
+  const make = (node, kind, topTitle) => {
+    const leaves = quizLeavesOf(node);
+    if (!leaves.length || used.has(sig(leaves))) return null;
+    used.add(sig(leaves));
+    return {
+      id: node.id,
+      node,
+      kind,
+      topTitle,
+      leaves,
+      qCount: leaves.reduce((s, l) => s + (l.qCount || 0), 0),
+    };
+  };
+
+  TREE_DATA.forEach((top) => {
+    const own = [];
+    const seenChapters = new Set();
+    (function walk(n) {
+      if (n.isLeaf && n.hasQuiz) {
+        const ch = findChapterNode(n.id);
+        if (ch && !seenChapters.has(ch.id)) {
+          seenChapters.add(ch.id);
+          const u = make(ch, "chapter", top.title);
+          if (u) own.push(u);
+        }
+      }
+      (n.children || []).forEach(walk);
+    })(top);
+    const whole = own.length >= 2 ? make(top, "subject", top.title) : null;
+    if (whole) units.push(whole);
+    own.forEach((u) => units.push(u));
+  });
+
+  const allLeaves = [];
+  TREE_DATA.forEach((top) =>
+    quizLeavesOf(top).forEach((l) => allLeaves.push(l)),
+  );
+  if (allLeaves.length >= 2) {
+    units.unshift({
+      id: "__all__",
+      node: null,
+      kind: "all",
+      topTitle: "",
+      title: "Whole syllabus mix",
+      leaves: allLeaves,
+      qCount: allLeaves.reduce((s, l) => s + (l.qCount || 0), 0),
+    });
+  }
+  units.forEach((u) => {
+    if (!u.title)
+      u.title =
+        u.kind === "subject" ? u.node.title + " — all topics" : u.node.title;
+  });
+  __testUnits = units;
+  return units;
+}
+
+function testUnitById(id) {
+  return testUnits().find((u) => u.id === id) || null;
+}
+
+// ── Picking questions ────────────────────────────────────────────
+function shuffleInPlace(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+// Round-robin over topics so every topic is represented before any
+// topic is repeated (a 15-question test over 17 topics = 15 topics).
+function pickBalanced(items, n) {
+  const groups = {};
+  items.forEach((it) => (groups[it.leafId] = groups[it.leafId] || []).push(it));
+  const keys = shuffleInPlace(Object.keys(groups));
+  keys.forEach((k) => shuffleInPlace(groups[k]));
+  const out = [];
+  for (let round = 0; out.length < n; round++) {
+    let any = false;
+    for (const k of keys) {
+      if (out.length >= n) break;
+      if (groups[k][round]) {
+        out.push(groups[k][round]);
+        any = true;
+      }
+    }
+    if (!any) break;
+  }
+  return out;
+}
+
+function buildTestQuestions(unit, size) {
+  const items = [];
+  unit.leaves.forEach((l) => {
+    const quiz = QUIZ_DATA[l.id];
+    if (!quiz || !Array.isArray(quiz.questions)) return;
+    quiz.questions.forEach((q, i) =>
+      items.push({ leafId: l.id, title: l.title, key: l.id + "#" + i, q }),
+    );
+  });
+  if (!items.length) return [];
+  const n = Math.min(size, items.length);
+  const seen = new Set(testSeen[unit.id] || []);
+  const unseen = items.filter((it) => !seen.has(it.key));
+
+  let chosen;
+  if (unseen.length >= n) {
+    chosen = pickBalanced(unseen, n);
+    testSeen[unit.id] = Array.from(seen)
+      .concat(chosen.map((c) => c.key))
+      .slice(-4000);
+  } else {
+    // everything has been used once → fill up from used questions and
+    // start a fresh cycle
+    const used = items.filter((it) => seen.has(it.key));
+    chosen = unseen.concat(pickBalanced(used, n - unseen.length));
+    testSeen[unit.id] = chosen.map((c) => c.key);
+  }
+  saveTestSeen();
+  shuffleInPlace(chosen);
+  return chosen.map((c) => ({
+    q: c.q.q,
+    options: c.q.options,
+    correct: c.q.correct,
+    explain: c.q.explain,
+    __src: c.title,
+    __leaf: c.leafId,
+  }));
+}
+
+// ── Starting a test ──────────────────────────────────────────────
+function startChapterTest(unitId, size) {
+  const unit = testUnitById(unitId);
+  if (!unit) return;
+  size = size || testSize;
+
+  // Show the quiz window straight away with a loading message.
+  document.getElementById("quizTitle").textContent = unit.title.toUpperCase();
+  document.getElementById("quizOverlay").classList.add("active");
+  document.getElementById("quizFooter").style.display = "none";
+  document.getElementById("quizProgressFill").style.width = "0%";
+  document.getElementById("quizBody").innerHTML =
+    `<div class="quiz-question" style="text-align:center">Preparing your ${size}-question test…</div>`;
+
+  const chunks = Array.from(
+    new Set(unit.leaves.map((l) => l.chunk).filter(Boolean)),
+  );
+  let left = chunks.length;
+  const go = () => {
+    const questions = buildTestQuestions(unit, size);
+    if (!questions.length) {
+      document.getElementById("quizBody").innerHTML =
+        `<div class="quiz-question" style="text-align:center">Couldn’t load the quiz questions — check your connection and try again.</div>`;
+      return;
+    }
+    openQuizSession({
+      mode: "test",
+      unitId: unit.id,
+      size,
+      title: unit.title + " · random test",
+      questions,
+    });
+    if (typeof closeMobileDrawer === "function") closeMobileDrawer();
+  };
+  if (!left) go();
+  else chunks.forEach((c) => ensureChunkLoaded(c, () => --left === 0 && go()));
+}
+
+// ── Finishing a test (called from practice.js) ───────────────────
+function finishChapterTest(unitId, questions, answers) {
+  const total = questions.length;
+  const score = answers.filter((a, i) => a === questions[i].correct).length;
+  const pct = total ? Math.round((score / total) * 100) : 0;
+  const prev = testResults[unitId] || { bestPct: 0, attempts: 0 };
+  testResults[unitId] = {
+    bestPct: Math.max(prev.bestPct || 0, pct),
+    lastPct: pct,
+    lastScore: score,
+    total,
+    attempts: (prev.attempts || 0) + 1,
+    ts: Date.now(),
+  };
+  saveTestResults();
+
+  // per-topic accuracy → bring weak, already-completed topics back sooner
+  const per = testTopicBreakdown(questions, answers);
+  per.forEach((t) => {
+    if (t.total >= 2 && t.pct < TEST_WEAK_PCT) srsOnQuiz(t.leafId, t.pct);
+  });
+
+  const unit = testUnitById(unitId);
+  if (unit && unit.node) {
+    logRevisionEvent(unit.node, `chapter test: ${score}/${total} (${pct}%)`);
+  }
+}
+
+function testTopicBreakdown(questions, answers) {
+  const m = {};
+  questions.forEach((q, i) => {
+    const t = (m[q.__leaf] = m[q.__leaf] || {
+      leafId: q.__leaf,
+      title: q.__src,
+      right: 0,
+      total: 0,
+    });
+    t.total++;
+    if (answers[i] === q.correct) t.right++;
+  });
+  return Object.values(m).map((t) =>
+    Object.assign(t, { pct: Math.round((100 * t.right) / t.total) }),
+  );
+}
+
+// Result-screen block: topics that need another look.
+function testBreakdownHtml(questions, answers) {
+  const weak = testTopicBreakdown(questions, answers)
+    .filter((t) => t.right < t.total)
+    .sort((a, b) => a.pct - b.pct || b.total - a.total);
+  if (!weak.length)
+    return `<div class="test-weak"><div class="test-weak-head">All topics answered correctly 🎉</div></div>`;
+  return `<div class="test-weak">
+    <div class="test-weak-head">Topics to revisit</div>
+    ${weak
+      .slice(0, 8)
+      .map(
+        (t) =>
+          `<div class="test-weak-row"><span>${esc(t.title)} <b>${t.right}/${t.total}</b></span><button class="due-btn" data-open-topic="${esc(t.leafId)}">Open notes</button></div>`,
+      )
+      .join("")}
+  </div>`;
+}
+
+function bindTestBreakdown() {
+  document.querySelectorAll("[data-open-topic]").forEach((b) =>
+    b.addEventListener("click", () => {
+      const id = b.getAttribute("data-open-topic");
+      closeQuiz();
+      openNoteFromSideList(id);
+    }),
+  );
+}
+
+// ── Sidebar list ─────────────────────────────────────────────────
+function testRowHtml(u) {
+  const r = testResults[u.id];
+  const path = u.node
+    ? (findPath(TREE_DATA, u.node.id) || []).slice(0, -1).slice(-3).join(" › ")
+    : "Every quiz in the site";
+  const effective = u.qCount ? Math.min(testSize, u.qCount) : testSize;
+  const bits = [
+    u.leaves.length + " topic" + (u.leaves.length === 1 ? "" : "s"),
+    u.qCount ? u.qCount + " questions" : "",
+    r
+      ? `best <b>${r.bestPct}%</b> · ${r.attempts} test${r.attempts === 1 ? "" : "s"}`
+      : "",
+  ].filter(Boolean);
+  return `<div class="due-row test-row" data-unit="${esc(u.id)}">
+    <div class="due-main">
+      <div class="due-title">${esc(u.title)}</div>
+      ${path ? `<div class="due-sub">${esc(path)}</div>` : ""}
+      <div class="due-sub">${bits.join(" · ")}</div>
+    </div>
+    <div class="due-actions"><button class="due-btn due-ok" data-start="${esc(u.id)}">▶ ${effective} Qs</button></div>
+  </div>`;
+}
+
+function renderTestsInto(host) {
+  if (!host) return;
+  const units = testUnits();
+  let html = `<div class="tests-panel">
+    <div class="sync-title">🎯 Random chapter test</div>
+    <div class="sync-help">Choose how many questions, then start any chapter. Questions come from that chapter’s own quizzes, spread across its topics — ones you haven’t tried yet come first.</div>
+    <div class="test-sizes"><span>Questions</span>${TEST_SIZES.map(
+      (n) =>
+        `<button class="search-chip ${n === testSize ? "active" : ""}" data-size="${n}">${n}</button>`,
+    ).join("")}</div>`;
+  if (!units.length)
+    html += `<div class="due-empty">No quizzes available yet.</div>`;
+  let lastTop = null;
+  units.forEach((u) => {
+    if (u.topTitle !== lastTop) {
+      lastTop = u.topTitle;
+      if (u.topTitle)
+        html += `<div class="due-subhead">${esc(u.topTitle)}</div>`;
+    }
+    html += testRowHtml(u);
+  });
+  html += `</div>`;
+  host.innerHTML = html;
+
+  host.querySelectorAll("[data-size]").forEach((b) =>
+    b.addEventListener("click", () => {
+      testSize = parseInt(b.getAttribute("data-size"), 10);
+      try {
+        localStorage.setItem("upsc-test-size", String(testSize));
+      } catch (err) {}
+      renderTestsInto(host);
+    }),
+  );
+  host
+    .querySelectorAll("[data-start]")
+    .forEach((b) =>
+      b.addEventListener("click", () =>
+        startChapterTest(b.getAttribute("data-start"), testSize),
+      ),
+    );
+}
+
+// "Chapter test" button on a topic's note page (only when the chapter has
+// 2+ topics with quizzes, otherwise the topic's own quiz is the test).
+function chapterTestBtnHtml(nodeId) {
+  const ch = findChapterNode(nodeId);
+  const u = ch && testUnitById(ch.id);
+  if (!u || u.leaves.length < 2) return "";
+  const n = u.qCount ? Math.min(testSize, u.qCount) : testSize;
+  return `<button class="quiz-cta-btn" id="chapterTestBtn" data-unit="${esc(u.id)}">🎲 Chapter test · ${n} Qs</button>`;
+}
+function bindChapterTestBtn() {
+  const b = document.getElementById("chapterTestBtn");
+  if (b)
+    b.addEventListener("click", () =>
+      startChapterTest(b.getAttribute("data-unit"), testSize),
+    );
+}
+
+function openTestsView() {
+  sidebarView = "tests";
+  renderSidebarNav();
+  switchSidebarView();
+  if (typeof openSidebar === "function") openSidebar();
+}
+
 // ── js/engine/tree.js ──
 // ╔══════════════════════════════════════════════════════════════════╗
 // ║  ENGINE-TREE.JS — Sidebar: tree rendering & navigation views        ║
@@ -1459,6 +1888,7 @@ const SIDEBAR_VIEWS = [
   { id: "tracker", label: "Tracker", icon: "📅" },
   { id: "timeline", label: "Timeline", icon: "📈" },
   { id: "revise", label: "Revise", icon: "🔁" },
+  { id: "tests", label: "Tests", icon: "🎲" },
   { id: "sync", label: "Sync", icon: "☁" },
 ];
 
@@ -1502,6 +1932,10 @@ function switchSidebarView() {
   }
   if (sidebarView === "tracker") {
     renderTrackerView(container);
+    return;
+  }
+  if (sidebarView === "tests") {
+    renderTestsInto(container);
     return;
   }
   if (sidebarView === "revise") {
@@ -1903,6 +2337,7 @@ function renderDashboard() {
     </div>
     <div class="dash-section-label">Revise today</div>
     <div class="due-card" id="dueCardHost"></div>
+    <button class="test-cta" id="openTestsBtn"><span class="test-cta-title">🎲 Random chapter test</span><span class="test-cta-sub">10–30 random questions from any chapter’s quizzes</span></button>
     <div class="dash-section-label">Subjects</div>
     <div class="dash-grid">`;
   let cardIndex = 0;
@@ -1922,6 +2357,8 @@ function renderDashboard() {
   html += `</div>`;
   document.getElementById("notesContent").innerHTML = html;
   renderDueInto(document.getElementById("dueCardHost"), 6);
+  const testsBtn = document.getElementById("openTestsBtn");
+  if (testsBtn) testsBtn.addEventListener("click", openTestsView);
 
   document.querySelectorAll(".dash-card").forEach((card) => {
     card.addEventListener("click", () => {
@@ -2502,6 +2939,7 @@ function renderStandardNote(node) {
   html += `<button class="mark-done-btn ${isDone ? "is-done" : ""}" id="markDoneBtn">${isDone ? "✓ Completed" : "Mark as Done"}</button>`;
   if (hasQuiz)
     html += `<button class="quiz-cta-btn" id="startQuizBtn">🎯 Practice Hub</button>`;
+  html += chapterTestBtnHtml(node.id);
   html += `</div></div></div>`;
 
   if (Array.isArray(n.sections)) {
@@ -2609,6 +3047,7 @@ function renderStandardNote(node) {
   if (quizBtn) {
     quizBtn.addEventListener("click", () => openQuiz(node.id));
   }
+  bindChapterTestBtn();
 }
 
 // ╔══════════════════════════════════════════════════════════╗
@@ -2656,6 +3095,7 @@ function renderNewsArticleNote(node) {
   html += `<button class="mark-done-btn ${isDone ? "is-done" : ""}" id="markDoneBtn">${isDone ? "✓ Reviewed" : "Mark as Reviewed"}</button>`;
   if (QUIZ_DATA[node.id])
     html += `<button class="quiz-cta-btn" id="startQuizBtn">🎯 Practice Hub</button>`;
+  html += chapterTestBtnHtml(node.id);
   html += `</div></div></div>`;
 
   if (n.summary) {
@@ -2763,6 +3203,7 @@ function renderNewsArticleNote(node) {
   if (quizBtn) {
     quizBtn.addEventListener("click", () => openQuiz(node.id));
   }
+  bindChapterTestBtn();
 }
 
 // ╔══════════════════════════════════════════════════════════╗
@@ -2933,11 +3374,70 @@ document.getElementById("prevChapterOverlay").addEventListener("click", (e) => {
 // ╚══════════════════════════════════════════════════════════╝
 let quizState = { index: 0, answers: [], questions: [] };
 let currentPracticeNodeId = null;
+// "topic" = one topic's quiz;  "test" = random chapter test (see tests.js)
+let quizSession = { mode: "topic", unitId: null, size: 0 };
+
+// ── Per-question countdown (like an online MCQ exam) ──────────────
+// Every question gets QUIZ_SECONDS_PER_QUESTION seconds (a single
+// question can override it with a `seconds: N` field). When time runs
+// out the question is locked as "timed out" (counts as not correct),
+// the right answer + explanation are shown, and Next is enabled.
+const QUIZ_SECONDS_PER_QUESTION = 60;
+let quizTimer = null; // { id, deadline, total, index }
+
+function fmtClock(s) {
+  return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+}
+function quizLimitFor(q) {
+  return (q && q.seconds) || QUIZ_SECONDS_PER_QUESTION;
+}
+function stopQuestionTimer() {
+  if (quizTimer) {
+    clearInterval(quizTimer.id);
+    quizTimer = null;
+  }
+}
+function startQuestionTimer() {
+  stopQuestionTimer();
+  const q = quizState.questions[quizState.index];
+  if (!q) return;
+  const total = quizLimitFor(q);
+  quizTimer = {
+    total,
+    index: quizState.index,
+    deadline: Date.now() + total * 1000,
+    id: setInterval(tickQuestionTimer, 250),
+  };
+  tickQuestionTimer();
+}
+function tickQuestionTimer() {
+  if (!quizTimer) return;
+  const left = Math.max(0, quizTimer.deadline - Date.now());
+  const secs = Math.ceil(left / 1000);
+  const box = document.getElementById("quizTimer");
+  const txt = document.getElementById("quizTimerText");
+  const fill = document.getElementById("quizTimerFill");
+  if (txt) txt.textContent = "⏱ " + fmtClock(secs);
+  if (fill) fill.style.width = (left / (quizTimer.total * 1000)) * 100 + "%";
+  if (box) {
+    box.classList.toggle("warn", secs <= 20 && secs > 10);
+    box.classList.toggle("danger", secs <= 10);
+  }
+  if (left <= 0) {
+    const i = quizTimer.index;
+    stopQuestionTimer();
+    if (quizState.index === i && quizState.answers[i] === null) {
+      quizState.answers[i] = -1; // -1 = timed out
+      renderQuizQuestion();
+    }
+  }
+}
 
 function openQuiz(nodeId) {
   const quiz = QUIZ_DATA[nodeId];
   if (!quiz || !quiz.questions || quiz.questions.length === 0) return;
   currentPracticeNodeId = nodeId;
+  quizSession = { mode: "topic", unitId: null, size: 0 };
   quizState = {
     index: 0,
     answers: new Array(quiz.questions.length).fill(null),
@@ -2949,7 +3449,24 @@ function openQuiz(nodeId) {
   renderQuizQuestion();
 }
 
+// Start a quiz from a ready-made list of questions (used by random
+// chapter tests). opts: { mode, unitId, size, title, questions }
+function openQuizSession(opts) {
+  quizSession = { mode: opts.mode, unitId: opts.unitId, size: opts.size };
+  currentPracticeNodeId = null;
+  quizState = {
+    index: 0,
+    answers: new Array(opts.questions.length).fill(null),
+    questions: opts.questions,
+  };
+  document.getElementById("quizTitle").textContent = opts.title.toUpperCase();
+  document.getElementById("quizOverlay").classList.add("active");
+  document.getElementById("quizFooter").style.display = "flex";
+  renderQuizQuestion();
+}
+
 function closeQuiz() {
+  stopQuestionTimer();
   document.getElementById("quizOverlay").classList.remove("active");
 }
 
@@ -2971,11 +3488,18 @@ function renderQuizQuestion() {
   const letters = ["A", "B", "C", "D"];
 
   let html = `<div class="quiz-qnum">QUESTION ${index + 1} OF ${questions.length}</div>`;
+  if (selected === null) {
+    html += `<div class="quiz-timer" id="quizTimer" role="timer" aria-label="Time left for this question">
+      <span class="quiz-timer-text" id="quizTimerText">⏱ ${fmtClock(quizLimitFor(q))}</span>
+      <div class="quiz-timer-bar"><div class="quiz-timer-fill" id="quizTimerFill"></div></div>
+    </div>`;
+  }
 
   const questionText = Array.isArray(q.q)
     ? q.q.map((line) => esc(line)).join("<br>")
     : esc(q.q);
 
+  if (q.__src) html += `<div class="quiz-src">📘 ${esc(q.__src)}</div>`;
   html += `<div class="quiz-question">${questionText}</div>`;
   q.options.forEach((opt, i) => {
     let cls = "quiz-option";
@@ -2991,10 +3515,12 @@ function renderQuizQuestion() {
     </div>`;
   });
   if (selected !== null) {
-    html += `<div class="quiz-explain active">💡 ${esc(q.explain)}</div>`;
+    html += `<div class="quiz-explain active">💡 ${selected === -1 ? "<b>Time’s up</b> — the correct answer is highlighted. " : ""}${esc(q.explain)}</div>`;
   }
 
   document.getElementById("quizBody").innerHTML = html;
+  if (selected === null) startQuestionTimer();
+  else stopQuestionTimer();
 
   document.querySelectorAll(".quiz-option").forEach((opt) => {
     opt.addEventListener("click", () => {
@@ -3016,10 +3542,12 @@ function renderQuizQuestion() {
 }
 
 function renderQuizResult() {
+  stopQuestionTimer();
   const { questions, answers } = quizState;
   const total = questions.length;
   const score = answers.filter((a, i) => a === questions[i].correct).length;
-  const wrong = total - score; // unanswered count as wrong
+  const timedOut = answers.filter((a) => a === -1).length;
+  const wrong = total - score - timedOut; // timed-out questions are shown separately
   const pct = Math.round((score / total) * 100);
   document.getElementById("quizProgressFill").style.width = "100%";
   document.getElementById("quizFooter").style.display = "none";
@@ -3041,23 +3569,36 @@ function renderQuizResult() {
       <div class="quiz-result-breakdown">
         <div class="qr-stat qr-correct"><span class="qr-num">${score}</span><span class="qr-cap">Correct</span></div>
         <div class="qr-stat qr-wrong"><span class="qr-num">${wrong}</span><span class="qr-cap">Incorrect</span></div>
+        ${timedOut ? `<div class="qr-stat"><span class="qr-num">${timedOut}</span><span class="qr-cap">Timed out</span></div>` : ""}
         <div class="qr-stat"><span class="qr-num">${total}</span><span class="qr-cap">Total</span></div>
       </div>
+      ${quizSession.mode === "test" ? testBreakdownHtml(questions, answers) : ""}
       <div class="quiz-result-actions">
         <button class="quiz-retry-btn" id="quizReviewBtn">Review answers</button>
-        <button class="quiz-retry-btn primary" id="quizRetryBtn">Retry quiz</button>
+        <button class="quiz-retry-btn primary" id="quizRetryBtn">${quizSession.mode === "test" ? "New random test" : "Retry quiz"}</button>
       </div>
     </div>`;
 
   document.getElementById("quizRetryBtn").addEventListener("click", () => {
-    openQuiz(currentPracticeNodeId);
+    if (quizSession.mode === "test")
+      startChapterTest(quizSession.unitId, quizSession.size);
+    else openQuiz(currentPracticeNodeId);
   });
+  if (quizSession.mode === "test") bindTestBreakdown();
   document.getElementById("quizReviewBtn").addEventListener("click", () => {
     quizState.index = 0;
     document.getElementById("quizFooter").style.display = "flex";
     renderQuizQuestion();
   });
 
+  // Record the result once per attempt (opening "Review answers" and
+  // finishing again must not count as another attempt).
+  if (quizState.recorded) return;
+  quizState.recorded = true;
+  if (quizSession.mode === "test") {
+    finishChapterTest(quizSession.unitId, questions, answers);
+    return;
+  }
   const node = findNode(TREE_DATA, currentPracticeNodeId);
   if (node) {
     recordQuizResult(currentPracticeNodeId, score, total);

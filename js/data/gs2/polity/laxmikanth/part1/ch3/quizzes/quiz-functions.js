@@ -5,11 +5,11 @@ const QUIZ_functions = {
       q: "Elliot Bulmer's list of functions of a constitution is described in the chapter as:",
       options: [
         "Preliminary and introductory",
-        "Comprehensive",
         "Conservative and traditional",
+        "Comprehensive",
         "Minimalist and procedural",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The chapter describes Elliot Bulmer's list as 'comprehensive' — covering the full spectrum of purposes a constitution can serve.",
     },
@@ -23,12 +23,12 @@ const QUIZ_functions = {
     {
       q: "Which of Bulmer's functions is MOST DIRECTLY reflected in Articles 1-4 of the Indian Constitution?",
       options: [
-        "Express the identity and values of a national community",
         "Declare and define the BOUNDARIES of the political community",
+        "Express the identity and values of a national community",
         "Establish and regulate the political institutions",
         "Commit states to developmental goals",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Articles 1-4 (Name and territory of the Union, admission of new states, etc.) directly define the boundaries of the political community — Bulmer's Function 1.",
     },
@@ -37,10 +37,10 @@ const QUIZ_functions = {
       options: [
         "Dividing or sharing power between different layers of government",
         "Declaring and defining the rights and duties of citizens",
-        "Committing states to particular social, economic, or developmental goals",
         "Establishing and regulating political institutions",
+        "Committing states to particular social, economic, or developmental goals",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "DPSPs commit the state to specific social, economic, and developmental goals — directly embodying Bulmer's Function 8: 'commit states to particular social, economic, or developmental goals.'",
     },
@@ -56,10 +56,10 @@ const QUIZ_functions = {
       options: [
         "Only two pairs",
         "Only three pairs",
-        "All four pairs",
         "Only one pair",
+        "All four pairs",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "All four pairs are correctly matched: (I) Function 2 → Preamble; (II) Function 6 → Part XI/7th Schedule; (III) Function 7 → secular Preamble + Articles 25-28; (IV) Function 5 → Parts V, VI, IX.",
     },
@@ -86,11 +86,11 @@ const QUIZ_functions = {
       ],
       options: [
         "I and II only",
-        "I, II and IV only",
-        "I, II, III and IV",
         "II and III only",
+        "I, II, III and IV",
+        "I, II and IV only",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "I, II, and IV are correct. III is incorrect — India has NO official state religion; it is secular. The Preamble (secular), Articles 25-28 (religious freedom), and Article 44 (UCC as DPSP — governing the secular-religious interface) together reflect Function 7.",
     },
@@ -126,11 +126,11 @@ const QUIZ_functions = {
       q: "The function 'express the identity and values of a national community' is MOST DIRECTLY reflected in which parts of the Indian Constitution?",
       options: [
         "Part XI (Centre-State Relations) and Part XII (Finance)",
-        "The Preamble and Fundamental Duties (Article 51A)",
-        "Part V (The Union) and Part VI (The States)",
         "Part XVIII (Emergency Provisions) and Part XX (Amendment)",
+        "Part V (The Union) and Part VI (The States)",
+        "The Preamble and Fundamental Duties (Article 51A)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Bulmer's Function 3 — 'express identity and values' — is most directly reflected in the Preamble (values of Justice, Liberty, Equality, Fraternity) and Fundamental Duties (Article 51A — duties that express national values and identity).",
     },
@@ -165,12 +165,12 @@ const QUIZ_functions = {
     {
       q: "Bulmer's Function 1 (declare boundaries of political community) and Function 2 (declare nature and authority) are BOTH reflected in which specific provision of the Indian Constitution?",
       options: [
-        "Article 13 (Laws inconsistent with Fundamental Rights to be void)",
         "Article 1 ('India, that is Bharat, shall be a Union of States') and the Preamble",
+        "Article 13 (Laws inconsistent with Fundamental Rights to be void)",
         "Article 368 (Power of Parliament to amend the Constitution)",
         "Article 32 (Right to Constitutional Remedies)",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Article 1 ('India, that is Bharat, shall be a Union of States') defines the boundaries of the political community (Function 1). The Preamble ('Sovereign, Socialist, Secular, Democratic Republic') declares the nature and authority of that community (Function 2). Together they fulfil both functions.",
     },
@@ -182,20 +182,20 @@ const QUIZ_functions = {
         "III. Function 8 makes constitutions prescriptive rather than merely procedural.",
         "Which of the statements given above is/are correct?",
       ],
-      options: ["I and III only", "I, II and III", "II only", "I only"],
-      correct: 0,
+      options: ["I, II and III", "I and III only", "II only", "I only"],
+      correct: 1,
       explain:
         "Statements I and III are correct. Statement II is INCORRECT — Function 7 allows a constitution to declare religious identity, but it can also use this function to declare SECULARISM (no official religion) or to demarcate sacred-secular boundaries. India uses Function 7 to establish a secular framework.",
     },
     {
       q: "How does Bulmer's functional framework help explain why the Indian Constitution is the WORLD'S LONGEST written constitution?",
       options: [
-        "Because the framers deliberately copied all provisions from 60 other constitutions",
         "Because the Indian Constitution attempts to fulfil ALL 8 of Bulmer's functions — covering boundaries, identity, rights, institutions, federalism, religion, and social goals — requiring extensive provisions for each",
+        "Because the framers deliberately copied all provisions from 60 other constitutions",
         "Because Indian languages require more words to express the same legal ideas",
         "Because Dr. Ambedkar intentionally made it long to prevent easy amendment",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Indian Constitution's comprehensive scope — attempting to fulfil all 8 Bulmer functions while also addressing India's unique diversity challenges — necessitated extensive provisions. Each function requires multiple articles and schedules, making the total document the world's longest written constitution.",
     },
@@ -203,11 +203,11 @@ const QUIZ_functions = {
       q: "The comprehensive framework of eight functions of a constitution was given by:",
       options: [
         "K.C. Wheare",
-        "Elliot Bulmer",
-        "Louis Henkin",
         "Lord James Bryce",
+        "Louis Henkin",
+        "Elliot Bulmer",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Elliot Bulmer, a constitutional scholar, identified the comprehensive list of eight functions that a constitution can perform.",
     },
@@ -215,11 +215,11 @@ const QUIZ_functions = {
       q: "The Preamble of the Indian Constitution, by declaring India a 'Sovereign Socialist Secular Democratic Republic', MOST directly performs which of Bulmer's functions?",
       options: [
         "Declare and define the boundaries of the political community",
-        "Declare and define the nature and authority of the political community",
         "Divide or share power between different layers of government",
+        "Declare and define the nature and authority of the political community",
         "Establish and regulate political institutions",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Declaring India's character as sovereign, socialist, secular, democratic and republic defines the NATURE AND AUTHORITY of the political community — Bulmer's Function 2.",
     },
@@ -233,11 +233,11 @@ const QUIZ_functions = {
       ],
       options: [
         "Only one pair",
-        "Only two pairs",
         "All three pairs",
+        "Only two pairs",
         "None of the pairs",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "All three pairs are correctly matched — Parts V/VI establish institutions, DPSPs (Part IV) commit to social/economic goals, and Part III + Part IV-A declare rights and duties.",
     },
@@ -290,12 +290,12 @@ const QUIZ_functions = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "II and III only",
         "I and II only",
+        "II and III only",
         "I and III only",
         "I, II and III",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "Statements II and III are correct. Statement I is incorrect — Function 5 (creating institutions) and Function 6 (distributing power between layers) are DISTINCT functions.",
     },
@@ -332,12 +332,12 @@ const QUIZ_functions = {
         "Which of the statements given above is/are correct?",
       ],
       options: [
-        "I and II only",
-        "II and III only",
         "I and III only",
+        "II and III only",
+        "I and II only",
         "I, II and III",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "Statements I and II are correct — the framework recognises constitutions express identity, manage religion and commit to goals, not just establish government. Statement III is incorrect — a constitution CAN perform these functions, but not every constitution performs all of them.",
     },

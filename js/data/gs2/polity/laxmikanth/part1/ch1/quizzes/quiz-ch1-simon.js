@@ -5,19 +5,19 @@ const QUIZ_ch1_simon = {
     {
       q: "The Simon Commission was announced in November 1927, which was:",
       options: [
-        "Exactly on its scheduled date as per the 1919 Act's statutory review clause",
         "Two years BEFORE its scheduled time",
+        "Exactly on its scheduled date as per the 1919 Act's statutory review clause",
         "Two years AFTER its scheduled time",
         "Five years before its scheduled time",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The Commission was announced two years ahead of its statutorily scheduled time, a decision that itself generated controversy.",
     },
     {
       q: "The Simon Commission was chaired by:",
-      options: ["Lord Simon", "Sir John Simon", "Lord Morley", "Lord Minto"],
-      correct: 1,
+      options: ["Lord Simon", "Lord Morley", "Sir John Simon", "Lord Minto"],
+      correct: 2,
       explain: "Sir John Simon chaired the seven-member statutory commission.",
     },
     {
@@ -59,11 +59,11 @@ const QUIZ_ch1_simon = {
       q: "Which of the following was a recommendation made by the Simon Commission?",
       options: [
         "Introduction of universal adult franchise",
-        "Abolition of dyarchy and extension of responsible government in the provinces",
-        "Immediate and complete independence for India",
         "Abolition of the office of Viceroy",
+        "Immediate and complete independence for India",
+        "Abolition of dyarchy and extension of responsible government in the provinces",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Commission recommended abolishing dyarchy and extending responsible government at the provincial level — universal franchise, immediate independence, and abolition of the Viceroy's office were not among its recommendations.",
     },
@@ -83,11 +83,11 @@ const QUIZ_ch1_simon = {
       q: "Following the Simon Commission's report, what process was undertaken to further discuss its proposals with Indian and British representatives?",
       options: [
         "A national referendum in India",
-        "Three Round Table Conferences",
         "Direct implementation without discussion",
+        "Three Round Table Conferences",
         "A single meeting of the Viceroy's Executive Council",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "Three Round Table Conferences were convened to discuss the Commission's proposals, involving British, British Indian, and princely state representatives.",
     },
@@ -95,11 +95,11 @@ const QUIZ_ch1_simon = {
       q: "The discussions following the Simon Commission process led to the preparation of which document?",
       options: [
         "Blue Paper on Governance",
-        "White Paper on Constitutional Reforms",
-        "Green Paper on Federalism",
         "Red Paper on Independence",
+        "Green Paper on Federalism",
+        "White Paper on Constitutional Reforms",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "A 'White Paper on Constitutional Reforms' emerged from the Round Table Conference discussions.",
     },
@@ -119,11 +119,11 @@ const QUIZ_ch1_simon = {
       q: "The recommendations arising from the entire Simon Commission process were eventually incorporated (with modifications) into which Act?",
       options: [
         "Government of India Act, 1919",
-        "Government of India Act, 1935",
         "Indian Independence Act, 1947",
+        "Government of India Act, 1935",
         "Indian Councils Act, 1909",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Joint Select Committee's recommendations, tracing back to the Simon Commission process, fed directly into the Government of India Act, 1935.",
     },
@@ -131,11 +131,11 @@ const QUIZ_ch1_simon = {
       q: "Which of the following best explains the widespread Indian political opposition to the Simon Commission?",
       options: [
         "Its recommendations were considered too radical",
-        "Its entirely British composition was seen as a denial of Indian political agency in determining India's own constitutional future",
-        "It recommended immediate independence, which conservative parties opposed",
         "It was formed without any legal basis",
+        "It recommended immediate independence, which conservative parties opposed",
+        "Its entirely British composition was seen as a denial of Indian political agency in determining India's own constitutional future",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The core objection was the Commission's all-British composition — Indians viewed this as fundamentally denying their agency in shaping India's constitutional future.",
     },
@@ -143,35 +143,35 @@ const QUIZ_ch1_simon = {
       q: "Which of the following statements about the Simon Commission is NOT correct?",
       options: [
         "It was chaired by Sir John Simon",
-        "It had Indian members alongside British members",
         "It was announced in 1927, two years ahead of schedule",
+        "It had Indian members alongside British members",
         "Its report was submitted in 1930",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "This is the incorrect statement, and thus the answer — the Commission had NO Indian members; all seven were British.",
     },
     {
       q: "In the sequence of events leading to the Government of India Act, 1935, which of the following correctly orders the process?",
       options: [
-        "Simon Commission → Round Table Conferences → White Paper → Joint Select Committee → GoI Act 1935",
         "GoI Act 1935 → Simon Commission → Round Table Conferences",
+        "Simon Commission → Round Table Conferences → White Paper → Joint Select Committee → GoI Act 1935",
         "Round Table Conferences → Simon Commission → White Paper",
         "White Paper → Simon Commission → Round Table Conferences",
       ],
-      correct: 0,
+      correct: 1,
       explain:
         "This is the correct chronological sequence — Simon Commission's report first, followed by discussion through Round Table Conferences, then the White Paper, then Joint Select Committee review, culminating in the 1935 Act.",
     },
     {
       q: "The Simon Commission was constituted as a statutory commission under a provision of which Act?",
       options: [
-        "Government of India Act, 1919",
+        "Charter Act, 1853",
         "Government of India Act, 1935",
         "Indian Councils Act, 1909",
-        "Charter Act, 1853",
+        "Government of India Act, 1919",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The 1919 Act contained a clause for a statutory review after ten years, which led to the Simon Commission.",
     },
@@ -183,8 +183,8 @@ const QUIZ_ch1_simon = {
         "III. It was chaired by Ramsay MacDonald.",
         "How many of the statements given above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 1,
+      options: ["Only one", "None", "All three", "Only two"],
+      correct: 3,
       explain:
         "Statements I and II are correct. Statement III is wrong — it was chaired by Sir John Simon; Ramsay MacDonald announced the Communal Award.",
     },
@@ -238,24 +238,24 @@ const QUIZ_ch1_simon = {
     {
       q: "The Simon Commission's report, submitted in 1930, recommended a federation of:",
       options: [
-        "Only British Indian provinces",
         "British India and princely states",
+        "Only British Indian provinces",
         "Only princely states",
         "British India and Burma",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "It recommended a federation of British India and the princely states.",
     },
     {
       q: "Following the Simon Commission's report, the discussions culminated in a document called the:",
       options: [
-        "White Paper on Constitutional Reforms",
+        "Communal Award",
         "Nehru Report",
         "Cabinet Mission Plan",
-        "Communal Award",
+        "White Paper on Constitutional Reforms",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Round Table Conferences produced the White Paper on Constitutional Reforms, sent to a Joint Select Committee.",
     },
@@ -275,11 +275,11 @@ const QUIZ_ch1_simon = {
       q: "Which of the following statements about the Simon Commission is NOT correct?",
       options: [
         "It was chaired by Sir John Simon",
-        "It recommended continuation of communal electorates",
         "It included prominent Indian members",
+        "It recommended continuation of communal electorates",
         "Its report was submitted in 1930",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "The Commission had no Indian members; all seven were British, which is why it was boycotted.",
     },

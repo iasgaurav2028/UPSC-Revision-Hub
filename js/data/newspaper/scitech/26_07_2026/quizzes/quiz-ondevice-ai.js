@@ -5,11 +5,11 @@ const QUIZ_news_ondevice_ai = {
       q: "What fundamentally distinguishes on-device AI from cloud-based AI?",
       options: [
         "On-device AI uses internet more efficiently than cloud AI",
-        "On-device AI processes data directly on the smartphone's local hardware without sending it to remote servers",
-        "On-device AI can only perform basic tasks like calculator functions",
         "On-device AI requires a faster internet connection than cloud AI",
+        "On-device AI can only perform basic tasks like calculator functions",
+        "On-device AI processes data directly on the smartphone's local hardware without sending it to remote servers",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "On-device AI processes machine learning algorithms and generative AI models directly on the smartphone's local hardware, using dedicated silicon like NPUs, without needing to send data to remote servers.",
     },
@@ -17,11 +17,11 @@ const QUIZ_news_ondevice_ai = {
       q: "Neural Processing Units (NPUs) are designed specifically for:",
       options: [
         "Managing network connectivity and Wi-Fi signals",
-        "Running graphics-intensive gaming applications",
         "Handling the mathematical operations required by neural networks",
+        "Running graphics-intensive gaming applications",
         "Managing battery consumption and power efficiency",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "NPUs are purpose-built for the matrix multiplication and convolution operations that underpin neural networks — unlike general-purpose CPUs or graphics-heavy GPUs, they are optimised specifically for AI computations.",
     },
@@ -81,8 +81,8 @@ const QUIZ_news_ondevice_ai = {
         "III. Offline (no constant internet) capability",
         "How many of the above are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["Only one", "Only two", "None", "All three"],
+      correct: 3,
       explain:
         "All three are genuine advantages of on-device AI. Its main limitation is reduced raw computational power compared with cloud LLMs.",
     },
@@ -125,10 +125,10 @@ const QUIZ_news_ondevice_ai = {
       options: [
         "Processing massive multi-modal datasets",
         "Training large foundation models",
-        "Sensitive and time-critical tasks",
         "Long-term data storage",
+        "Sensitive and time-critical tasks",
       ],
-      correct: 2,
+      correct: 3,
       explain:
         "The hybrid model keeps sensitive and time-critical tasks on the device (edge) while offloading heavy computation on massive datasets to the cloud.",
     },
@@ -136,11 +136,11 @@ const QUIZ_news_ondevice_ai = {
       q: "A Large Language Model (LLM) is best defined as:",
       options: [
         "A hardware chip that stores language data",
-        "A deep-learning model trained on vast text data to understand and generate human-like text",
-        "A cloud storage protocol for multilingual content",
         "A smartphone operating system feature",
+        "A cloud storage protocol for multilingual content",
+        "A deep-learning model trained on vast text data to understand and generate human-like text",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "LLMs (e.g. GPT-4, Gemini, Claude) are deep-learning models trained on large text corpora, with billions to hundreds of billions of parameters.",
     },
@@ -164,8 +164,8 @@ const QUIZ_news_ondevice_ai = {
         "III. It has an outlay of about ₹10,371.92 crore.",
         "How many of the statements are correct?",
       ],
-      options: ["Only one", "Only two", "All three", "None"],
-      correct: 2,
+      options: ["All three", "Only two", "Only one", "None"],
+      correct: 0,
       explain:
         "All three are correct — the IndiaAI Mission (March 2024, ~₹10,371.92 crore) includes a 10,000+ GPU compute target among its pillars.",
     },
@@ -185,11 +185,11 @@ const QUIZ_news_ondevice_ai = {
       q: "Which of the following is a stated limitation of on-device AI adoption?",
       options: [
         "It is illegal in most countries",
-        "A gap remains between device capabilities and user adoption — many see AI features as 'nice-to-have'",
         "It permanently disables cloud connectivity",
+        "A gap remains between device capabilities and user adoption — many see AI features as 'nice-to-have'",
         "It cannot run on any current smartphone",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The article notes a significant gap between device capabilities and user adoption, with most consumers viewing current AI features as nice-to-have rather than essential.",
     },
@@ -232,12 +232,12 @@ const QUIZ_news_ondevice_ai = {
     {
       q: "From a GS-4 (Ethics) standpoint, on-device AI raises concerns primarily about:",
       options: [
-        "Informed consent, algorithmic accountability and the right to explanation",
-        "Import tariffs on smartphones",
         "The physical weight of devices",
+        "Import tariffs on smartphones",
+        "Informed consent, algorithmic accountability and the right to explanation",
         "Screen resolution standards",
       ],
-      correct: 0,
+      correct: 2,
       explain:
         "On-device learning with no external audit trail raises ethical questions of informed consent, algorithmic accountability, and the emerging 'right to explanation'.",
     },
@@ -245,11 +245,11 @@ const QUIZ_news_ondevice_ai = {
       q: "The shift from cloud AI to on-device AI is best described as a move from:",
       options: [
         "Distributed intelligence to centralised intelligence",
-        "Centralised (cloud) intelligence to distributed (edge) intelligence",
         "Software to hardware only",
+        "Centralised (cloud) intelligence to distributed (edge) intelligence",
         "Analog to digital computing",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "On-device AI represents a shift from centralised cloud intelligence to distributed edge intelligence, with implications for privacy and data sovereignty.",
     },

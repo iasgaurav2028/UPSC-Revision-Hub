@@ -4,12 +4,12 @@ const QUIZ_qr_original_constitution = {
     {
       q: "The original Constitution of India was:",
       options: [
-        "Printed in English only",
         "Handwritten in English and Hindi",
+        "Printed in English only",
         "Typed in Hindi only",
         "Printed in all scheduled languages",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "The original Constitution was handwritten (calligraphed) in two languages — English and Hindi.",
     },
@@ -17,35 +17,35 @@ const QUIZ_qr_original_constitution = {
       q: "Who calligraphed the English version of the original Constitution?",
       options: [
         "Vasant Krishna Vaidya",
-        "Prem Bihari Narain Raizada",
-        "Nandalal Bose",
         "Beohar Rammanohar Sinha",
+        "Nandalal Bose",
+        "Prem Bihari Narain Raizada",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Prem Bihari Narain Raizada wrote the English version in a flowing italic hand. Vasant Krishna Vaidya wrote the Hindi version.",
     },
     {
       q: "The artwork and decoration of the original Constitution was led by artists from:",
       options: [
-        "Kala Bhavan, Baroda",
         "Shantiniketan",
+        "Kala Bhavan, Baroda",
         "J. J. School of Art",
         "Mayo College",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "Artists from Shantiniketan, led by Nandalal Bose (with Beohar Rammanohar Sinha), decorated the pages with scenes from India's history.",
     },
     {
       q: "How long did it take to frame the Constitution of India?",
       options: [
-        "2 years, 11 months and 18 days",
+        "2 years exactly",
         "3 years, 6 months and 10 days",
         "1 year, 11 months and 18 days",
-        "2 years exactly",
+        "2 years, 11 months and 18 days",
       ],
-      correct: 0,
+      correct: 3,
       explain:
         "The Constituent Assembly took 2 years, 11 months and 18 days to complete the Constitution.",
     },
@@ -65,11 +65,11 @@ const QUIZ_qr_original_constitution = {
       q: "The original copies of the Constitution are preserved in special cases filled with:",
       options: [
         "Oxygen",
-        "Helium (with nitrogen)",
-        "Carbon dioxide",
         "Ordinary air",
+        "Carbon dioxide",
+        "Helium (with nitrogen)",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The original copies are kept in helium-filled cases (with nitrogen) in the Library of Parliament to prevent decay.",
     },
@@ -77,11 +77,11 @@ const QUIZ_qr_original_constitution = {
       q: "26 November is celebrated in India as:",
       options: [
         "Republic Day",
-        "Constitution Day (Samvidhan Divas)",
         "Law Day of the Judiciary only",
+        "Constitution Day (Samvidhan Divas)",
         "National Voters' Day",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "26 November, the day the Constitution was adopted in 1949, is celebrated as Constitution Day (Samvidhan Divas).",
     },
@@ -89,11 +89,11 @@ const QUIZ_qr_original_constitution = {
       q: "Who calligraphed the Hindi version of the original Constitution?",
       options: [
         "Prem Bihari Narain Raizada",
-        "Vasant Krishna Vaidya",
         "Nandalal Bose",
+        "Vasant Krishna Vaidya",
         "Beohar Rammanohar Sinha",
       ],
-      correct: 1,
+      correct: 2,
       explain:
         "The Hindi version of the original Constitution was written by Vasant Krishna Vaidya; the English version was calligraphed by Prem Bihari Narain Raizada.",
     },
@@ -101,11 +101,11 @@ const QUIZ_qr_original_constitution = {
       q: "Who headed the Drafting Committee of the Constituent Assembly?",
       options: [
         "Jawaharlal Nehru",
-        "Dr. Rajendra Prasad",
         "Dr. B. R. Ambedkar",
+        "Dr. Rajendra Prasad",
         "Sardar Vallabhbhai Patel",
       ],
-      correct: 2,
+      correct: 1,
       explain:
         "Dr. B. R. Ambedkar headed the Drafting Committee and is known as the 'Father of the Indian Constitution'.",
     },
@@ -120,11 +120,11 @@ const QUIZ_qr_original_constitution = {
       q: "The beautification of the Preamble and the calligraphic borders of the Hindi version were done by:",
       options: [
         "Nandalal Bose",
-        "Beohar Rammanohar Sinha",
-        "Prem Bihari Narain Raizada",
         "Vasant Krishna Vaidya",
+        "Prem Bihari Narain Raizada",
+        "Beohar Rammanohar Sinha",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "Beohar Rammanohar Sinha beautified the Preamble and did the calligraphic borders of the Hindi version, while Nandalal Bose led the overall artwork.",
     },
@@ -144,11 +144,11 @@ const QUIZ_qr_original_constitution = {
       q: "The Constitution of India holds the distinction of being:",
       options: [
         "The oldest written constitution in the world",
-        "The lengthiest written constitution of any sovereign country",
-        "The shortest written constitution",
         "The only unwritten constitution in Asia",
+        "The shortest written constitution",
+        "The lengthiest written constitution of any sovereign country",
       ],
-      correct: 1,
+      correct: 3,
       explain:
         "The Indian Constitution is the lengthiest written constitution of any sovereign country in the world.",
     },
@@ -167,12 +167,12 @@ const QUIZ_qr_original_constitution = {
     {
       q: "26 January was chosen as the date to enforce the Constitution because it honoured:",
       options: [
-        "The Quit India Movement of 1942",
         "The Purna Swaraj declaration of 1930",
+        "The Quit India Movement of 1942",
         "The Dandi March of 1930",
         "The formation of the Constituent Assembly in 1946",
       ],
-      correct: 1,
+      correct: 0,
       explain:
         "26 January was chosen to commemorate the Purna Swaraj (complete independence) declaration made by the Congress in 1930.",
     },
