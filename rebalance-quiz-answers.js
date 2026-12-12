@@ -70,10 +70,8 @@ function evalQuiz(src) {
   return ctx.__q;
 }
 
-const REF =
-  /\b(all of the above|none of the above|none of these|all of these|all of them|none of them|both|neither|above|any of these|only [a-d]\b|[a-d] and [a-d]\b)/i;
-const LETTER_REF =
-  /\b(option|choice)s?\s*\(?[a-dA-D1-4]\)?|\([a-dA-D]\)|\bstatement\s*[a-d]\b/i;
+const REF = /\b(all of the above|none of the above|none of these|all of these|all of them|none of them|both|neither|above|any of these|only [a-d]\b|[a-d] and [a-d]\b)/i;
+const LETTER_REF = /\b(option|choice)s?\s*\(?[a-dA-D1-4]\)?|\([a-dA-D]\)|\bstatement\s*[a-d]\b/i;
 function nums(o) {
   const m = o.match(/-?\d[\d,]*\.?\d*/g);
   return m ? m.map((x) => parseFloat(x.replace(/,/g, ""))) : null;
@@ -97,12 +95,7 @@ function mustStay(x) {
   if (x.options.some((o) => REF.test(o))) return true;
   if (LETTER_REF.test(x.explain || "")) return true;
   if (isSorted(x.options)) return true;
-  if (
-    x.options.every(
-      (o) => /^[\d\s,&and-]+(only)?$/i.test(o.trim()) && /\d/.test(o),
-    )
-  )
-    return true;
+  if (x.options.every((o) => /^[\d\s,&and-]+(only)?$/i.test(o.trim()) && /\d/.test(o))) return true;
   return false;
 }
 
@@ -176,15 +169,9 @@ slots.forEach((s, i) => assign.set(s.fi + ":" + s.qi, targets[i]));
     if (fa === fb || ta === tb) continue;
     const ca = cnt[fa].slice();
     const cb = cnt[fb].slice();
-    ca[ta]--;
-    ca[tb]++;
-    cb[tb]--;
-    cb[ta]++;
-    const delta =
-      dev2(ca, size[fa]) +
-      dev2(cb, size[fb]) -
-      dev2(cnt[fa], size[fa]) -
-      dev2(cnt[fb], size[fb]);
+    ca[ta]--; ca[tb]++;
+    cb[tb]--; cb[ta]++;
+    const delta = dev2(ca, size[fa]) + dev2(cb, size[fb]) - dev2(cnt[fa], size[fa]) - dev2(cnt[fb], size[fb]);
     if (delta < -1e-9) {
       assign.set(keys[a], tb);
       assign.set(keys[b], ta);
@@ -204,11 +191,7 @@ for (let fi = 0; fi < parsed.length; fi++) {
   for (let pass = 0; pass < 4; pass++) {
     const seq = seqOf(fi);
     for (let i = 2; i < seq.length; i++) {
-      if (
-        seq[i] === seq[i - 1] &&
-        seq[i] === seq[i - 2] &&
-        assign.has(fi + ":" + i)
-      ) {
+      if (seq[i] === seq[i - 1] && seq[i] === seq[i - 2] && assign.has(fi + ":" + i)) {
         // swap targets with another movable question in this file that differs
         for (let j = seq.length - 1; j >= 0; j--) {
           if (j !== i && assign.has(fi + ":" + j) && seq[j] !== seq[i]) {
@@ -249,9 +232,7 @@ parsed.forEach((p, fi) => {
     swapped[t] = lits[c];
     let k = 0;
     const newInner = inner.replace(LIT, () => swapped[k++]);
-    return whole
-      .replace(inner, newInner)
-      .replace(/correct:\s*\d/, "correct: " + t);
+    return whole.replace(inner, newInner).replace(/correct:\s*\d/, "correct: " + t);
   });
 
   if (out === p.src) {
@@ -270,24 +251,16 @@ parsed.forEach((p, fi) => {
   if (ok && q2.questions.length === p.quiz.questions.length) {
     q2.questions.forEach((n, i) => {
       const o = p.quiz.questions[i];
-      if (n.q !== o.q && JSON.stringify(n.q) !== JSON.stringify(o.q))
-        ok = false;
+      if (n.q !== o.q && JSON.stringify(n.q) !== JSON.stringify(o.q)) ok = false;
       if (n.options[n.correct] !== o.options[o.correct]) ok = false;
-      if (
-        JSON.stringify([...n.options].sort()) !==
-        JSON.stringify([...o.options].sort())
-      )
-        ok = false;
+      if (JSON.stringify([...n.options].sort()) !== JSON.stringify([...o.options].sort())) ok = false;
       if (n.explain !== o.explain) ok = false;
     });
   } else ok = false;
 
   if (!ok) {
     failed++;
-    console.error(
-      "❌ verification failed, file left unchanged: " +
-        path.relative(root, p.f),
-    );
+    console.error("❌ verification failed, file left unchanged: " + path.relative(root, p.f));
     p.quiz.questions.forEach((x) => after[x.correct]++);
     return;
   }
@@ -299,29 +272,13 @@ parsed.forEach((p, fi) => {
   if (!dryRun) fs.writeFileSync(p.f, out, "utf8");
 });
 
-const pct = (arr) =>
-  arr
-    .map(
-      (n, i) =>
-        "ABCD"[i] + " " + n + " (" + ((100 * n) / total).toFixed(1) + "%)",
-    )
-    .join("  ");
-console.log(
-  "Questions: " +
-    total +
-    "   (kept in place because order matters: " +
-    (total - slots.length) +
-    ")",
-);
+const pct = (arr) => arr.map((n, i) => "ABCD"[i] + " " + n + " (" + ((100 * n) / total).toFixed(1) + "%)").join("  ");
+console.log("Questions: " + total + "   (kept in place because order matters: " + (total - slots.length) + ")");
 console.log("BEFORE  " + pct(before));
 console.log("AFTER   " + pct(after));
 console.log(
   (dryRun ? "DRY RUN — nothing written. Would change " : "Changed ") +
-    changedQuestions +
-    " question(s) in " +
-    changedFiles +
-    " file(s)" +
+    changedQuestions + " question(s) in " + changedFiles + " file(s)" +
     (failed ? "   ⚠ " + failed + " file(s) skipped (see above)" : ""),
 );
-if (!dryRun && changedFiles)
-  console.log("\nNext: node validate.js && node build-bundle.js");
+if (!dryRun && changedFiles) console.log("\nNext: node validate.js && node build-bundle.js");

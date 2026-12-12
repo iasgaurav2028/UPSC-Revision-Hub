@@ -3,17 +3,16 @@
 Static revision site (GitHub Pages): notes, quizzes, progress tracker, spaced revision, cloud sync, offline mode.
 
 ## Features
-
 - **🔁 Revise** — completed topics return after 1, 3, 7, 21, 60, 120 days. Quiz < 60% brings a topic back tomorrow.
 - **☁ Sync** — progress is saved to a private GitHub Gist (classic token, `gist` scope) so every browser shows the same data. Top-bar dot shows sync status.
-- **📥 Offline** — installable (PWA); _Sync tab → Save all notes offline_ caches everything.
+- **📥 Offline** — installable (PWA); *Sync tab → Save all notes offline* caches everything.
 - **Search filters** — All / Not done / Done / Has quiz / Due; multi-word search.
 - **🎲 Random chapter tests** — 10/15/20/30 random questions from any chapter's existing quizzes (Tests tab, dashboard button, or the "Chapter test" button on a topic page). Spread across topics, unseen questions first.
 - **⏱ Quiz timer** — every question (topic quizzes and chapter tests) has a 60-second countdown; when time is up the question is locked as "timed out" and the answer is shown. Change `QUIZ_SECONDS_PER_QUESTION` in `js/engine/practice.js` (or add `seconds: 90` to one question) to adjust.
+- **📱 Responsive** — phones, tablets, laptops, 4K/ultrawide, portrait + landscape + "Desktop site" mode. The sidebar is a slide-in drawer on screens ≤ 860px wide or short landscape screens, and docked otherwise. All rules live in `css/adaptive.css` (the same drawer query is `DRAWER_MQ` in `js/engine/app.js` — keep both in sync).
 - **Balanced answers** — the correct option is A/B/C/D about 25% each (`rebalance-quiz-answers.js`, already applied).
 
 ## Folder layout
-
 ```
 js/data/<subject>/.../<chapter>/data/      notes   (one DATA_* file per topic / Act)
 js/data/<subject>/.../<chapter>/quizzes/   quizzes (quiz-*.js, QUIZ_* files)
@@ -22,22 +21,18 @@ js/bundle.js, js/content/                  GENERATED — do not edit
 ```
 
 ## Everyday workflow
-
 1. Edit files under `js/data/` (or add a topic: `node new-topic.js --help`).
 2. Push to `main`. GitHub Actions runs `validate.js`, rebuilds `bundle.js` + `js/content/`
    and commits them back. If validation fails the live site is left untouched — see the Actions tab.
 3. (Optional, local) `node validate.js` and `node build-bundle.js` do the same thing.
 
 ## Add a topic
-
 ```
 node new-topic.js --folder js/data/quickrecall/polity --after DATA_qr_rti_act \
   --id qr-lokpal --title "Lokpal & Lokayuktas" --icon "⚖"
 ```
-
 Creates the note + quiz files, adds the topic to the tree and registers the quiz.
 
 ## Cloud sync setup (once per browser)
-
 GitHub → Settings → Developer settings → Personal access tokens → **Tokens (classic)** →
 tick only `gist` → paste into the site's **☁ Sync** tab. Never commit the token.

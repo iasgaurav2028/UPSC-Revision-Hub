@@ -374,8 +374,7 @@ function searchFilterPass(item) {
   if (searchFilter === "todo") return !completed[item.id];
   if (searchFilter === "done") return !!completed[item.id];
   if (searchFilter === "quiz") return item.hasQuiz;
-  if (searchFilter === "due")
-    return srsDueItems().some((d) => d.id === item.id);
+  if (searchFilter === "due") return srsDueItems().some((d) => d.id === item.id);
   return true;
 }
 
@@ -451,7 +450,7 @@ function selectAndReveal(id) {
   pushHistory();
   // On phones, close the drawer after opening a topic so the note is visible.
   if (
-    window.matchMedia("(max-width: 680px)").matches &&
+    isDrawerMode() &&
     sidebar.classList.contains("open")
   ) {
     closeMobileDrawer();
@@ -467,10 +466,15 @@ function scrollTreeToNode(id) {
     if (!container) return;
     const row = container.querySelector(`.tree-row[data-id="${id}"]`);
     if (!row) return;
-    const cRect = container.getBoundingClientRect();
+    // On short screens the whole sidebar is the scroller (the tree itself
+    // doesn't scroll), so pick whichever of the two can actually scroll.
+    const scrollable = (el) =>
+      el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY);
+    const scroller = scrollable(container) ? container : document.getElementById("sidebar");
+    const cRect = scroller.getBoundingClientRect();
     const rRect = row.getBoundingClientRect();
-    const top = container.scrollTop + (rRect.top - cRect.top) - 8;
-    container.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+    const top = scroller.scrollTop + (rRect.top - cRect.top) - 8;
+    scroller.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
   });
 }
 

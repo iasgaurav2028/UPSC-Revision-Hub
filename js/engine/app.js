@@ -9,6 +9,17 @@
 // ║  screen.                                                           ║
 // ╚══════════════════════════════════════════════════════════════════╝
 
+// ── Layout mode ──────────────────────────────────────────────────────
+// The sidebar is a slide-in DRAWER on phones/small tablets (≤ 860px wide)
+// and on any short landscape screen (phone rotated sideways, or a phone
+// using "desktop site" mode) — otherwise it is DOCKED beside the content.
+// The same query is repeated in css/adaptive.css; keep the two in sync.
+const DRAWER_MQ = "(max-width: 860px), (max-height: 520px) and (orientation: landscape)";
+const drawerMql = window.matchMedia(DRAWER_MQ);
+function isDrawerMode() {
+  return drawerMql.matches;
+}
+
 const sidebar = document.getElementById("sidebar");
 const overlay = document.getElementById("overlay");
 const menuBtn = document.getElementById("menuBtn");
@@ -27,7 +38,7 @@ function closeMobileDrawer() {
 // slide the drawer in; on larger screens un-collapse the docked sidebar.
 // Used e.g. when a dashboard card is clicked so the revealed tree is visible.
 function openSidebar() {
-  if (window.matchMedia("(max-width: 680px)").matches) {
+  if (isDrawerMode()) {
     openMobileDrawer();
   } else {
     document.querySelector(".app").classList.remove("sidebar-collapsed");
@@ -41,7 +52,7 @@ function openSidebar() {
 // viewport width sits near the breakpoint.
 function closeSidebar() {
   closeMobileDrawer();
-  if (!window.matchMedia("(max-width: 680px)").matches) {
+  if (!isDrawerMode()) {
     document.querySelector(".app").classList.add("sidebar-collapsed");
   }
 }
@@ -49,7 +60,7 @@ function closeSidebar() {
 // The topbar ☰ button does double duty: on phones (≤680px) it opens the
 // slide-in drawer; on larger screens it collapses/expands the docked sidebar.
 function toggleSidebar() {
-  if (window.matchMedia("(max-width: 680px)").matches) {
+  if (isDrawerMode()) {
     if (sidebar.classList.contains("open")) closeMobileDrawer();
     else openMobileDrawer();
   } else {
@@ -60,6 +71,54 @@ function toggleSidebar() {
 menuBtn.addEventListener("click", toggleSidebar);
 closeDrawerBtn.addEventListener("click", closeSidebar);
 overlay.addEventListener("click", closeMobileDrawer);
+
+// Rotating the device (or resizing the window) can switch between the
+// drawer and the docked sidebar. Reset the drawer state on every switch so
+// an open drawer / dimmed overlay is never left behind, and re-centre the
+// selected topic in the sidebar after the new size settles.
+function onLayoutModeChange() {
+  closeMobileDrawer();
+  const app = document.querySelector(".app");
+  // a docked sidebar that was collapsed on a big screen stays collapsed;
+  // entering drawer mode never leaves the layout in a half-collapsed state
+  if (isDrawerMode()) app.classList.remove("sidebar-collapsed");
+}
+if (drawerMql.addEventListener) drawerMql.addEventListener("change", onLayoutModeChange);
+else if (drawerMql.addListener) drawerMql.addListener(onLayoutModeChange); // old Safari
+
+// Esc closes an open drawer.
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && sidebar.classList.contains("open")) closeMobileDrawer();
+});
+
+// Swipe the open drawer to the left to close it (ignores horizontally
+// scrollable strips inside the sidebar so they can still be dragged).
+(function () {
+  let x0 = 0;
+  let y0 = 0;
+  let tracking = false;
+  sidebar.addEventListener(
+    "touchstart",
+    (e) => {
+      tracking = sidebar.classList.contains("open") && !e.target.closest(".sidebar-nav, .search-filters");
+      if (tracking) {
+        x0 = e.touches[0].clientX;
+        y0 = e.touches[0].clientY;
+      }
+    },
+    { passive: true },
+  );
+  sidebar.addEventListener(
+    "touchend",
+    (e) => {
+      if (!tracking) return;
+      tracking = false;
+      const t = e.changedTouches[0];
+      if (t.clientX - x0 < -70 && Math.abs(t.clientY - y0) < 45) closeMobileDrawer();
+    },
+    { passive: true },
+  );
+})();
 
 // ╔══════════════════════════════════════════════════════════╗
 // ║  HOME / DASHBOARD navigation                              ║
@@ -78,7 +137,7 @@ function goHome() {
   const ns = document.querySelector(".notes-scroll");
   if (ns) ns.scrollTop = 0;
   // On phones, close the drawer so the dashboard is visible.
-  if (window.matchMedia("(max-width: 680px)").matches) closeMobileDrawer();
+  if (isDrawerMode()) closeMobileDrawer();
 }
 
 // Sidebar brand (logo + title) acts as a Home button (ignore the ☰ button).

@@ -1,0 +1,441 @@
+/* ═══════════════════════════════════════════════════════════
+   ADAPTIVE.CSS — one place for "fits every screen + rotation"
+   Loaded LAST so it wins over the older per-component rules.
+
+   Screen shapes handled
+     • phone portrait / landscape  (incl. Chrome "Desktop site" mode,
+       which is ~980px wide but only ~440px tall when rotated)
+     • tablet portrait / landscape
+     • laptop / desktop / ultra-wide
+
+   Layout modes
+     DRAWER  — (max-width: 860px), (max-height: 520px) and landscape
+               Sidebar slides over the content from the left.
+               KEEP IN SYNC with DRAWER_MQ in js/engine/app.js.
+     DOCKED  — everything else: sidebar sits beside the content.
+
+   Golden rule: the sidebar can ALWAYS be scrolled to its last item.
+   ═══════════════════════════════════════════════════════════ */
+
+/* ───────── 0. Safe areas (notch / rounded corners / home bar) ───────── */
+.app {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+.topbar {
+  padding-top: max(11px, env(safe-area-inset-top));
+}
+.notes-content {
+  padding-bottom: max(60px, calc(40px + env(safe-area-inset-bottom)));
+}
+
+/* ───────── 1. Sidebar: never a dead end ───────── */
+.sidebar {
+  overflow-y: auto; /* whole sidebar scrolls if its parts don't fit */
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(201, 168, 76, 0.3) transparent;
+}
+.sidebar > * {
+  flex-shrink: 0;
+}
+/* On tall screens the header stays put and the tree scrolls beneath it
+   (tree takes the leftover height, never less than 260px). */
+.tree-container {
+  flex: 1 1 0;
+  min-height: 260px;
+  overscroll-behavior: contain;
+}
+
+/* ───────── 2. Compact sidebar header on anything under 820px tall ─────────
+   The old header (logo + title + progress + chips + search + 4 rows of
+   buttons) was ~450px tall — more than a whole landscape phone screen. */
+@media (max-height: 820px) {
+  .brand {
+    padding: 12px 16px 10px;
+  }
+  .brand-logo {
+    margin-bottom: 6px;
+  }
+  .brand-logo svg,
+  .brand-logo img {
+    width: 34px;
+    height: 34px;
+  }
+  .brand-eyebrow,
+  .brand-sub {
+    display: none;
+  }
+  .brand-title {
+    margin-bottom: 0;
+  }
+  .overall-progress {
+    padding: 8px 14px;
+  }
+  .search-wrap {
+    padding: 8px 12px;
+  }
+  /* chips + view buttons become single, horizontally swipeable rows */
+  .search-filters,
+  .sidebar-nav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+  .search-filters::-webkit-scrollbar,
+  .sidebar-nav::-webkit-scrollbar {
+    display: none;
+  }
+  .search-filters {
+    padding: 6px 12px 0;
+  }
+  .sidebar-nav {
+    padding: 7px 12px;
+  }
+  .search-chip,
+  .sidebar-nav-btn {
+    flex: 0 0 auto;
+  }
+  .sidebar-footer {
+    padding: 6px 14px;
+  }
+}
+
+/* Very short screens (landscape phones): the sidebar becomes ONE scroll
+   surface — header and topic list scroll together, nothing gets squeezed. */
+@media (max-height: 560px) {
+  .tree-container {
+    flex: 0 0 auto;
+    min-height: 0;
+    overflow: visible;
+  }
+  .brand {
+    padding: 8px 56px 8px 14px;
+    min-height: 52px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .brand-logo {
+    display: none;
+  }
+  .sidebar .close-drawer {
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+  }
+}
+
+/* ───────── 3. DRAWER mode ───────── */
+@media (max-width: 860px), (max-height: 520px) and (orientation: landscape) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(86vw, 340px);
+    min-width: 0;
+    max-width: 340px;
+    transform: translateX(-100%);
+    box-shadow: 8px 0 30px rgba(0, 0, 0, 0.5);
+    padding-left: env(safe-area-inset-left);
+    visibility: hidden; /* off-screen drawer is not focusable/tappable */
+    transition:
+      transform 0.32s cubic-bezier(0.25, 0.8, 0.25, 1),
+      visibility 0s linear 0.32s;
+  }
+  .sidebar.open {
+    transform: translateX(0);
+    visibility: visible;
+    transition-delay: 0s;
+  }
+  .sidebar .close-drawer {
+    display: flex;
+  }
+  /* docked-collapse state is meaningless here */
+  .app.sidebar-collapsed .sidebar {
+    opacity: 1;
+    pointer-events: auto;
+    border-right-color: var(--gold-border);
+  }
+  .app {
+    padding-left: env(safe-area-inset-left);
+  }
+}
+
+/* ───────── 4. DOCKED mode (the complement of the drawer query) ───────── */
+@media (min-width: 861px) and (min-height: 521px), (min-width: 861px) and (orientation: portrait) {
+  .sidebar {
+    width: 300px;
+    min-width: 300px;
+  }
+  .app.sidebar-collapsed .sidebar {
+    width: 0;
+    min-width: 0;
+    border-right-color: transparent;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+@media (min-width: 861px) and (max-width: 1100px) {
+  .sidebar {
+    width: 260px;
+    min-width: 260px;
+  }
+}
+@media (min-width: 1700px) {
+  .sidebar {
+    width: 340px;
+    min-width: 340px;
+  }
+}
+
+/* ───────── 5. Landscape phones / very short windows ───────── */
+@media (max-height: 520px) {
+  .topbar {
+    padding-top: max(6px, env(safe-area-inset-top));
+    padding-bottom: 6px;
+  }
+  .notes-content {
+    padding: 14px 18px 40px;
+  }
+  .dash-hero {
+    margin: 12px 16px 4px;
+    padding: 16px 20px;
+  }
+  .dash-hero-title {
+    font-size: 24px;
+  }
+  .dash-hero-target {
+    display: none;
+  }
+  .dash-stats {
+    padding: 0 16px;
+    margin-bottom: 14px;
+  }
+  .dash-section-label {
+    padding: 0 16px;
+  }
+  .dash-grid {
+    padding: 14px 16px;
+  }
+  .note-nav-fab-group {
+    bottom: max(10px, env(safe-area-inset-bottom));
+    right: max(12px, env(safe-area-inset-right));
+  }
+}
+
+/* ───────── 6. Quiz window fits any height / rotation ───────── */
+.quiz-overlay {
+  padding: max(20px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right))
+    max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+}
+.quiz-modal {
+  max-height: 88vh;
+}
+@supports (height: 100dvh) {
+  .quiz-modal {
+    max-height: calc(100dvh - 40px);
+  }
+}
+.quiz-body {
+  min-height: 0; /* lets the body scroll inside the flex column */
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+@media (max-width: 680px) {
+  .quiz-overlay {
+    padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
+      max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+  }
+}
+@media (max-height: 520px) {
+  .quiz-overlay {
+    padding: max(6px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
+      max(6px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+  }
+  .quiz-modal {
+    max-width: 760px;
+    max-height: 100vh;
+  }
+  @supports (height: 100dvh) {
+    .quiz-modal {
+      max-height: calc(100dvh - 12px);
+    }
+  }
+  .quiz-header {
+    padding: 8px 14px;
+  }
+  .quiz-body {
+    padding: 12px 16px;
+  }
+  .quiz-footer {
+    padding: 8px 14px;
+  }
+  .quiz-timer {
+    margin-bottom: 8px;
+  }
+  .quiz-question {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .quiz-option {
+    padding: 8px 12px;
+    min-height: 0;
+  }
+}
+/* landscape phones: lay the four options out 2 × 2 so the whole question
+   (and the Next button) is visible without scrolling */
+@media (max-height: 520px) and (orientation: landscape) and (min-width: 560px) {
+  .quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .quiz-options .quiz-option {
+    margin: 0;
+  }
+}
+
+/* ───────── 7. Long text never forces sideways scrolling ───────── */
+.notes-content,
+.dash-grid,
+.side-list,
+.quiz-body,
+.due-card,
+.tests-panel {
+  overflow-wrap: anywhere;
+}
+.notes-content img,
+.notes-content video,
+.notes-content canvas,
+.notes-content svg {
+  max-width: 100%;
+  height: auto;
+}
+.notes-content table,
+.notes-content pre {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.main,
+.notes-scroll {
+  min-width: 0;
+}
+
+/* ───────── 8. Touch devices: finger-sized controls ───────── */
+@media (pointer: coarse) {
+  .sidebar-nav-btn {
+    min-height: 38px;
+    padding: 8px 12px;
+    font-size: 11.5px;
+  }
+  .search-chip {
+    min-height: 32px;
+    padding: 5px 12px;
+    font-size: 11.5px;
+  }
+  .due-btn,
+  .sync-btn {
+    min-height: 38px;
+    padding: 8px 12px;
+  }
+  .tree-row {
+    min-height: 44px;
+  }
+  .side-list-item {
+    padding: 13px 14px;
+  }
+  .menu-btn,
+  .reading-mode-btn,
+  .sync-dot {
+    min-width: 40px;
+    min-height: 40px;
+  }
+  .quiz-option {
+    min-height: 48px;
+  }
+  .search-input,
+  .sync-input {
+    font-size: 16px; /* stops iOS zooming the page when a field is focused */
+  }
+}
+
+/* ───────── 9. Roomy screens ───────── */
+@media (min-width: 1500px) {
+  .notes-content {
+    max-width: 1280px;
+  }
+  .dash-grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  }
+}
+@media (min-width: 2200px) {
+  .notes-content {
+    max-width: 1500px;
+  }
+}
+
+/* Hover-only polish shouldn't "stick" on touch screens */
+@media (hover: none) {
+  .tree-row:hover,
+  .side-list-item:hover {
+    background: transparent;
+  }
+}
+
+/* ───────── 10. Dashboard: new blocks line up with the section labels ───────── */
+.due-card {
+  margin-left: 30px;
+  margin-right: 30px;
+}
+.test-cta {
+  width: calc(100% - 60px);
+  margin-left: 30px;
+  margin-right: 30px;
+}
+@media (max-width: 820px) {
+  .due-card {
+    margin-left: 18px;
+    margin-right: 18px;
+  }
+  .test-cta {
+    width: calc(100% - 36px);
+    margin-left: 18px;
+    margin-right: 18px;
+  }
+}
+@media (max-height: 520px) {
+  .due-card {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+  .test-cta {
+    width: calc(100% - 32px);
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+}
+
+/* ───────── 11. Note action buttons: wrap instead of overflowing ───────── */
+@media (max-width: 680px) {
+  .note-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .note-actions .mark-done-btn,
+  .note-actions .quiz-cta-btn {
+    flex: 1 1 140px;
+    min-width: 0;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.3;
+  }
+}

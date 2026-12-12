@@ -138,6 +138,7 @@ function renderQuizQuestion() {
 
   if (q.__src) html += `<div class="quiz-src">📘 ${esc(q.__src)}</div>`;
   html += `<div class="quiz-question">${questionText}</div>`;
+  html += `<div class="quiz-options">`;
   q.options.forEach((opt, i) => {
     let cls = "quiz-option";
     if (selected !== null) {
@@ -151,6 +152,7 @@ function renderQuizQuestion() {
       <span>${esc(opt)}</span>
     </div>`;
   });
+  html += `</div>`;
   if (selected !== null) {
     html += `<div class="quiz-explain active">💡 ${selected === -1 ? "<b>Time’s up</b> — the correct answer is highlighted. " : ""}${esc(q.explain)}</div>`;
   }
@@ -217,8 +219,7 @@ function renderQuizResult() {
     </div>`;
 
   document.getElementById("quizRetryBtn").addEventListener("click", () => {
-    if (quizSession.mode === "test")
-      startChapterTest(quizSession.unitId, quizSession.size);
+    if (quizSession.mode === "test") startChapterTest(quizSession.unitId, quizSession.size);
     else openQuiz(currentPracticeNodeId);
   });
   if (quizSession.mode === "test") bindTestBreakdown();

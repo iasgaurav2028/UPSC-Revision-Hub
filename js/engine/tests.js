@@ -99,9 +99,7 @@ function testUnits() {
   });
 
   const allLeaves = [];
-  TREE_DATA.forEach((top) =>
-    quizLeavesOf(top).forEach((l) => allLeaves.push(l)),
-  );
+  TREE_DATA.forEach((top) => quizLeavesOf(top).forEach((l) => allLeaves.push(l)));
   if (allLeaves.length >= 2) {
     units.unshift({
       id: "__all__",
@@ -114,9 +112,7 @@ function testUnits() {
     });
   }
   units.forEach((u) => {
-    if (!u.title)
-      u.title =
-        u.kind === "subject" ? u.node.title + " — all topics" : u.node.title;
+    if (!u.title) u.title = u.kind === "subject" ? u.node.title + " — all topics" : u.node.title;
   });
   __testUnits = units;
   return units;
@@ -174,9 +170,7 @@ function buildTestQuestions(unit, size) {
   let chosen;
   if (unseen.length >= n) {
     chosen = pickBalanced(unseen, n);
-    testSeen[unit.id] = Array.from(seen)
-      .concat(chosen.map((c) => c.key))
-      .slice(-4000);
+    testSeen[unit.id] = Array.from(seen).concat(chosen.map((c) => c.key)).slice(-4000);
   } else {
     // everything has been used once → fill up from used questions and
     // start a fresh cycle
@@ -210,9 +204,7 @@ function startChapterTest(unitId, size) {
   document.getElementById("quizBody").innerHTML =
     `<div class="quiz-question" style="text-align:center">Preparing your ${size}-question test…</div>`;
 
-  const chunks = Array.from(
-    new Set(unit.leaves.map((l) => l.chunk).filter(Boolean)),
-  );
+  const chunks = Array.from(new Set(unit.leaves.map((l) => l.chunk).filter(Boolean)));
   let left = chunks.length;
   const go = () => {
     const questions = buildTestQuestions(unit, size);
@@ -265,18 +257,11 @@ function finishChapterTest(unitId, questions, answers) {
 function testTopicBreakdown(questions, answers) {
   const m = {};
   questions.forEach((q, i) => {
-    const t = (m[q.__leaf] = m[q.__leaf] || {
-      leafId: q.__leaf,
-      title: q.__src,
-      right: 0,
-      total: 0,
-    });
+    const t = (m[q.__leaf] = m[q.__leaf] || { leafId: q.__leaf, title: q.__src, right: 0, total: 0 });
     t.total++;
     if (answers[i] === q.correct) t.right++;
   });
-  return Object.values(m).map((t) =>
-    Object.assign(t, { pct: Math.round((100 * t.right) / t.total) }),
-  );
+  return Object.values(m).map((t) => Object.assign(t, { pct: Math.round((100 * t.right) / t.total) }));
 }
 
 // Result-screen block: topics that need another look.
@@ -284,8 +269,7 @@ function testBreakdownHtml(questions, answers) {
   const weak = testTopicBreakdown(questions, answers)
     .filter((t) => t.right < t.total)
     .sort((a, b) => a.pct - b.pct || b.total - a.total);
-  if (!weak.length)
-    return `<div class="test-weak"><div class="test-weak-head">All topics answered correctly 🎉</div></div>`;
+  if (!weak.length) return `<div class="test-weak"><div class="test-weak-head">All topics answered correctly 🎉</div></div>`;
   return `<div class="test-weak">
     <div class="test-weak-head">Topics to revisit</div>
     ${weak
@@ -311,16 +295,12 @@ function bindTestBreakdown() {
 // ── Sidebar list ─────────────────────────────────────────────────
 function testRowHtml(u) {
   const r = testResults[u.id];
-  const path = u.node
-    ? (findPath(TREE_DATA, u.node.id) || []).slice(0, -1).slice(-3).join(" › ")
-    : "Every quiz in the site";
+  const path = u.node ? (findPath(TREE_DATA, u.node.id) || []).slice(0, -1).slice(-3).join(" › ") : "Every quiz in the site";
   const effective = u.qCount ? Math.min(testSize, u.qCount) : testSize;
   const bits = [
     u.leaves.length + " topic" + (u.leaves.length === 1 ? "" : "s"),
     u.qCount ? u.qCount + " questions" : "",
-    r
-      ? `best <b>${r.bestPct}%</b> · ${r.attempts} test${r.attempts === 1 ? "" : "s"}`
-      : "",
+    r ? `best <b>${r.bestPct}%</b> · ${r.attempts} test${r.attempts === 1 ? "" : "s"}` : "",
   ].filter(Boolean);
   return `<div class="due-row test-row" data-unit="${esc(u.id)}">
     <div class="due-main">
@@ -339,17 +319,14 @@ function renderTestsInto(host) {
     <div class="sync-title">🎯 Random chapter test</div>
     <div class="sync-help">Choose how many questions, then start any chapter. Questions come from that chapter’s own quizzes, spread across its topics — ones you haven’t tried yet come first.</div>
     <div class="test-sizes"><span>Questions</span>${TEST_SIZES.map(
-      (n) =>
-        `<button class="search-chip ${n === testSize ? "active" : ""}" data-size="${n}">${n}</button>`,
+      (n) => `<button class="search-chip ${n === testSize ? "active" : ""}" data-size="${n}">${n}</button>`,
     ).join("")}</div>`;
-  if (!units.length)
-    html += `<div class="due-empty">No quizzes available yet.</div>`;
+  if (!units.length) html += `<div class="due-empty">No quizzes available yet.</div>`;
   let lastTop = null;
   units.forEach((u) => {
     if (u.topTitle !== lastTop) {
       lastTop = u.topTitle;
-      if (u.topTitle)
-        html += `<div class="due-subhead">${esc(u.topTitle)}</div>`;
+      if (u.topTitle) html += `<div class="due-subhead">${esc(u.topTitle)}</div>`;
     }
     html += testRowHtml(u);
   });
@@ -365,13 +342,9 @@ function renderTestsInto(host) {
       renderTestsInto(host);
     }),
   );
-  host
-    .querySelectorAll("[data-start]")
-    .forEach((b) =>
-      b.addEventListener("click", () =>
-        startChapterTest(b.getAttribute("data-start"), testSize),
-      ),
-    );
+  host.querySelectorAll("[data-start]").forEach((b) =>
+    b.addEventListener("click", () => startChapterTest(b.getAttribute("data-start"), testSize)),
+  );
 }
 
 // "Chapter test" button on a topic's note page (only when the chapter has
@@ -385,10 +358,7 @@ function chapterTestBtnHtml(nodeId) {
 }
 function bindChapterTestBtn() {
   const b = document.getElementById("chapterTestBtn");
-  if (b)
-    b.addEventListener("click", () =>
-      startChapterTest(b.getAttribute("data-unit"), testSize),
-    );
+  if (b) b.addEventListener("click", () => startChapterTest(b.getAttribute("data-unit"), testSize));
 }
 
 function openTestsView() {
