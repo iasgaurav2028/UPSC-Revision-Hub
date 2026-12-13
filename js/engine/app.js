@@ -88,14 +88,12 @@ function onLayoutModeChange() {
   // entering drawer mode never leaves the layout in a half-collapsed state
   if (isDrawerMode()) app.classList.remove("sidebar-collapsed");
 }
-if (drawerMql.addEventListener)
-  drawerMql.addEventListener("change", onLayoutModeChange);
+if (drawerMql.addEventListener) drawerMql.addEventListener("change", onLayoutModeChange);
 else if (drawerMql.addListener) drawerMql.addListener(onLayoutModeChange); // old Safari
 
 // Esc closes an open drawer.
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && sidebar.classList.contains("open"))
-    closeMobileDrawer();
+  if (e.key === "Escape" && sidebar.classList.contains("open")) closeMobileDrawer();
 });
 
 // Swipe the open drawer to the left to close it (ignores horizontally
@@ -107,9 +105,7 @@ document.addEventListener("keydown", (e) => {
   sidebar.addEventListener(
     "touchstart",
     (e) => {
-      tracking =
-        sidebar.classList.contains("open") &&
-        !e.target.closest(".sidebar-nav, .search-filters");
+      tracking = sidebar.classList.contains("open") && !e.target.closest(".sidebar-nav, .search-filters");
       if (tracking) {
         x0 = e.touches[0].clientX;
         y0 = e.touches[0].clientY;
@@ -123,8 +119,7 @@ document.addEventListener("keydown", (e) => {
       if (!tracking) return;
       tracking = false;
       const t = e.changedTouches[0];
-      if (t.clientX - x0 < -70 && Math.abs(t.clientY - y0) < 45)
-        closeMobileDrawer();
+      if (t.clientX - x0 < -70 && Math.abs(t.clientY - y0) < 45) closeMobileDrawer();
     },
     { passive: true },
   );

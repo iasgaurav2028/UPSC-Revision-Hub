@@ -45,6 +45,22 @@ function stopQuestionTimer() {
     quizTimer = null;
   }
 }
+// The clock waits while a "leave this test?" dialog is open, so an
+// accidental tap never costs you time.
+function pauseQuestionTimer() {
+  if (quizTimer && !quizTimer.paused) {
+    quizTimer.remaining = Math.max(0, quizTimer.deadline - Date.now());
+    quizTimer.paused = true;
+    clearInterval(quizTimer.id);
+  }
+}
+function resumeQuestionTimer() {
+  if (quizTimer && quizTimer.paused) {
+    quizTimer.deadline = Date.now() + quizTimer.remaining;
+    quizTimer.paused = false;
+    quizTimer.id = setInterval(tickQuestionTimer, 250);
+  }
+}
 function startQuestionTimer() {
   stopQuestionTimer();
   const q = quizState.questions[quizState.index];
@@ -123,24 +139,68 @@ function openQuizSession(opts) {
 
 function closeQuiz() {
   stopQuestionTimer();
+  quizState.phase = "closed";
   document.getElementById("quizOverlay").classList.remove("active");
 }
 
-// × button / click outside: if a test is still being taken, ask first —
-// leaving throws the attempt away.
-function requestCloseQuiz() {
-  const live =
-    quizState.phase === "taking" &&
-    quizState.questions.length > 0 &&
-    quizState.index < quizState.questions.length;
-  if (live) {
-    let ok = true;
-    try {
-      ok = window.confirm("Leave this test? Your answers so far will be lost.");
-    } catch (err) {}
-    if (!ok) return;
+// What each kind of "close" asks. Closing a test in progress throws the
+// attempt away; closing the result / review screens loses the chance to
+// look at the answers and explanations again — so all of them ask first.
+const QUIZ_LEAVE_PROMPTS = {
+  taking: {
+    icon: "⚠",
+    tone: "danger",
+    title: "Leave this test?",
+    message: "Your answers so far will be lost and this attempt won’t be saved.",
+    note: "⏱ Your timer is paused until you choose.",
+    cancelText: "Keep going",
+    confirmText: "Leave test",
+  },
+  done: {
+    icon: "📋",
+    tone: "warn",
+    title: "Close your results?",
+    message:
+      "Your score is saved. But once you close this, you can’t look through your answers and explanations again unless you take it again.",
+    cancelText: "Stay here",
+    confirmText: "Close",
+  },
+  review: {
+    icon: "📖",
+    tone: "warn",
+    title: "Stop reviewing?",
+    message:
+      "Your score is saved. But once you close this, you can’t look through your answers and explanations again unless you take it again.",
+    cancelText: "Keep reviewing",
+    confirmText: "Close review",
+  },
+};
+let quizCloseAsking = false;
+
+// source: "outside" (tap on the dark area), "escape", or "button" (the ×).
+// The × on the result / review screens is a deliberate act and closes at
+// once; an accidental tap outside or Esc there asks first. While a test is
+// being taken EVERY way of closing asks.
+function requestCloseQuiz(source) {
+  if (quizCloseAsking || isAppDialogOpen()) return;
+  if (!document.getElementById("quizOverlay").classList.contains("active")) return;
+  const phase = quizState.phase;
+  const live = phase === "taking" && quizState.questions.length > 0 && quizState.index < quizState.questions.length;
+  let cfg = null;
+  if (live) cfg = QUIZ_LEAVE_PROMPTS.taking;
+  else if (phase === "review" && source !== "button") cfg = QUIZ_LEAVE_PROMPTS.review;
+  else if (phase === "done" && source !== "button") cfg = QUIZ_LEAVE_PROMPTS.done;
+  if (!cfg) {
+    closeQuiz();
+    return;
   }
-  closeQuiz();
+  quizCloseAsking = true;
+  pauseQuestionTimer();
+  appConfirm(cfg).then((leave) => {
+    quizCloseAsking = false;
+    if (leave) closeQuiz();
+    else resumeQuestionTimer();
+  });
 }
 
 // footer text + Next/Submit label for the question on screen
@@ -212,8 +272,7 @@ function renderQuizQuestion() {
     : esc(q.q);
 
   // the source topic is a hint, so it is only shown while reviewing
-  if (review && q.__src)
-    html += `<div class="quiz-src">📘 ${esc(q.__src)}</div>`;
+  if (review && q.__src) html += `<div class="quiz-src">📘 ${esc(q.__src)}</div>`;
   html += `<div class="quiz-question">${questionText}</div>`;
   html += `<div class="quiz-options">`;
   q.options.forEach((opt, i) => {
@@ -249,10 +308,7 @@ function renderQuizQuestion() {
         const i = parseInt(opt.getAttribute("data-optindex"), 10);
         quizState.answers[quizState.index] = i;
         document.querySelectorAll(".quiz-option").forEach((o) => {
-          o.classList.toggle(
-            "selected",
-            parseInt(o.getAttribute("data-optindex"), 10) === i,
-          );
+          o.classList.toggle("selected", parseInt(o.getAttribute("data-optindex"), 10) === i);
         });
         refreshQuizFooter();
       });
@@ -304,8 +360,7 @@ function renderQuizResult() {
     </div>`;
 
   document.getElementById("quizRetryBtn").addEventListener("click", () => {
-    if (quizSession.mode === "test")
-      startChapterTest(quizSession.unitId, quizSession.size);
+    if (quizSession.mode === "test") startChapterTest(quizSession.unitId, quizSession.size);
     else openQuiz(currentPracticeNodeId);
   });
   if (quizSession.mode === "test") bindTestBreakdown();
@@ -341,15 +396,15 @@ document.getElementById("quizPrevBtn").addEventListener("click", () => {
 document.getElementById("quizNextBtn").addEventListener("click", () => {
   if (quizState.phase === "taking") {
     stopQuestionTimer();
-    if (quizState.answers[quizState.index] === null)
-      quizState.answers[quizState.index] = -2; // skipped
+    if (quizState.answers[quizState.index] === null) quizState.answers[quizState.index] = -2; // skipped
   }
   quizState.index++;
   renderQuizQuestion(); // after the last question this shows the result (= submit)
 });
-document
-  .getElementById("quizClose")
-  .addEventListener("click", requestCloseQuiz);
+document.getElementById("quizClose").addEventListener("click", () => requestCloseQuiz("button"));
 document.getElementById("quizOverlay").addEventListener("click", (e) => {
-  if (e.target.id === "quizOverlay") requestCloseQuiz();
+  if (e.target.id === "quizOverlay") requestCloseQuiz("outside");
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !isAppDialogOpen()) requestCloseQuiz("escape");
 });

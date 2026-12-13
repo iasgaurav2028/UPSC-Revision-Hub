@@ -7,7 +7,7 @@
    CACHE_VERSION is rewritten by build-bundle.js on every build, so
    old caches are cleaned up automatically after each update.
    ═══════════════════════════════════════════════════════════ */
-const CACHE_VERSION = "cfe3d353";
+const CACHE_VERSION = "58ea884e";
 const CACHE = "upsc-hub-" + CACHE_VERSION;
 
 const SHELL = [
@@ -35,9 +35,7 @@ self.addEventListener("install", (event) => {
     caches
       .open(CACHE)
       .then((cache) =>
-        Promise.allSettled(
-          SHELL.map((url) => cache.add(new Request(url, { cache: "reload" }))),
-        ),
+        Promise.allSettled(SHELL.map((url) => cache.add(new Request(url, { cache: "reload" })))),
       )
       .then(() => self.skipWaiting()),
   );
@@ -48,11 +46,7 @@ self.addEventListener("activate", (event) => {
     caches
       .keys()
       .then((keys) =>
-        Promise.all(
-          keys
-            .filter((k) => k.startsWith("upsc-hub-") && k !== CACHE)
-            .map((k) => caches.delete(k)),
-        ),
+        Promise.all(keys.filter((k) => k.startsWith("upsc-hub-") && k !== CACHE).map((k) => caches.delete(k))),
       )
       .then(() => self.clients.claim()),
   );
@@ -62,15 +56,7 @@ function networkFirst(request, timeoutMs) {
   return new Promise((resolve) => {
     let settled = false;
     const fromCache = () =>
-      caches
-        .match(request, { ignoreSearch: true })
-        .then(
-          (hit) =>
-            hit ||
-            (request.mode === "navigate"
-              ? caches.match("index.html")
-              : undefined),
-        );
+      caches.match(request, { ignoreSearch: true }).then((hit) => hit || (request.mode === "navigate" ? caches.match("index.html") : undefined));
     const timer = setTimeout(() => {
       fromCache().then((hit) => {
         if (hit && !settled) {

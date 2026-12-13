@@ -73,8 +73,7 @@ function srsReview(id, remembered) {
   e.last = now;
   e.due = srsStartOfDay(now) + SRS_INTERVALS[e.stage] * SRS_DAY;
   const node = findNode(TREE_DATA, id);
-  if (node)
-    logRevisionEvent(node, remembered ? "revised (spaced)" : "needs revision");
+  if (node) logRevisionEvent(node, remembered ? "revised (spaced)" : "needs revision");
   saveSrs();
 }
 
@@ -122,9 +121,7 @@ function weakTopics() {
 }
 
 function srsDueLabel(e) {
-  const days = Math.round(
-    (srsStartOfDay(Date.now()) - srsStartOfDay(e.due)) / SRS_DAY,
-  );
+  const days = Math.round((srsStartOfDay(Date.now()) - srsStartOfDay(e.due)) / SRS_DAY);
   if (days > 0) return days + "d overdue";
   return "due today";
 }
@@ -179,12 +176,7 @@ function renderDueInto(host, limit) {
     const next = srsNextUpcoming();
     const node = next && findNode(TREE_DATA, next.id);
     const days = next
-      ? Math.max(
-          1,
-          Math.round(
-            (srsStartOfDay(next.e.due) - srsStartOfDay(Date.now())) / SRS_DAY,
-          ),
-        )
+      ? Math.max(1, Math.round((srsStartOfDay(next.e.due) - srsStartOfDay(Date.now())) / SRS_DAY))
       : 0;
     html += `<div class="due-empty">🎉 Nothing due today.${node ? ` Next: <b>${esc(node.title)}</b> in ${days} day${days === 1 ? "" : "s"}.` : ""}</div>`;
   } else {

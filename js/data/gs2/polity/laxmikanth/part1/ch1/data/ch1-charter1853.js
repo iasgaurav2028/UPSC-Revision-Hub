@@ -62,7 +62,8 @@ const DATA_ch1_charter1853 = {
     ],
     mainsAngle:
       "The Charter Act of 1853 introduced the principle of legislative specialisation and merit-based recruitment — early institutional seeds of a professional, parliamentary-style legislature in India.",
-    mainsTheme: "Seeds of specialised legislature + merit-based civil service",
+    mainsTheme:
+      "Seeds of specialised legislature + merit-based civil service",
     recall: [
       "Last Charter Act (series: 1793–1853)",
       "Legislative & executive functions SEPARATED",

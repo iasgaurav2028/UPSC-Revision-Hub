@@ -36,9 +36,7 @@ const subtitle = arg("subtitle", "");
 const icon = arg("icon", "📘");
 
 if (!folder || !after || !id || !title) {
-  console.error(
-    'Usage: node new-topic.js --folder <dir> --after <DATA_sibling> --id <topic-id> --title "<Title>"',
-  );
+  console.error('Usage: node new-topic.js --folder <dir> --after <DATA_sibling> --id <topic-id> --title "<Title>"');
   process.exit(1);
 }
 if (!/^[a-z0-9][a-z0-9-]*$/.test(id)) {
@@ -64,11 +62,7 @@ function walk(dir, out = []) {
 const all = walk(dataRoot);
 const allText = all.map((f) => [f, fs.readFileSync(f, "utf8")]);
 
-if (
-  allText.some(
-    ([, t]) => t.includes(DATA_NAME + " ") || t.includes(`id: "${id}"`),
-  )
-) {
+if (allText.some(([, t]) => t.includes(DATA_NAME + " ") || t.includes(`id: "${id}"`))) {
   console.error(`❌ A topic with id "${id}" already exists.`);
   process.exit(1);
 }
@@ -165,6 +159,4 @@ console.log("✅ Created  " + rel(dataFile));
 console.log("✅ Created  " + rel(quizFile));
 console.log("✅ Added to tree:   " + rel(hostPath) + "  (after " + after + ")");
 console.log("✅ Registered quiz: js/data/quiz-assembly.js");
-console.log(
-  "\nNext: edit the two new files, then `node validate.js` and push.",
-);
+console.log("\nNext: edit the two new files, then `node validate.js` and push.");

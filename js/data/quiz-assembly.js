@@ -82,8 +82,8 @@ const QUIZ_DATA = {
   "ch5-significance": QUIZ_ch5_significance,
   "ch5-partOfTheConstitution": QUIZ_ch5_partOfTheConstitution,
   "ch5-amendability": QUIZ_ch5_amendability,
-
-  "ch6-union": QUIZ_ch6_union,
+  
+    "ch6-union": QUIZ_ch6_union,
   "ch6-reorganise": QUIZ_ch6_reorganise,
   "ch6-bangladesh": QUIZ_ch6_bangladesh,
   "ch6-evolution": QUIZ_ch6_evolution,

@@ -49,7 +49,8 @@ const DATA_ch1_pitts1784 = {
     ],
     mainsAngle:
       "Pitt's India Act of 1784 institutionalised dual control — commercial functions with the Company, political authority with the British state — foreshadowing the eventual full transfer of power to the Crown in 1858.",
-    mainsTheme: "Origin of 'Double Government' — commercial vs political split",
+    mainsTheme:
+      "Origin of 'Double Government' — commercial vs political split",
     recall: [
       "By PM William Pitt",
       "Court of Directors = Commercial",
