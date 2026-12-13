@@ -1,0 +1,266 @@
+const QUIZ_ch7_caa = {
+  title: "Citizenship (Amendment) Act, 2019",
+  questions: [
+    {
+      q: "The Citizenship (Amendment) Act, 2019 came into force on:",
+      options: [
+        "11 March 2024",
+        "10 January 2020",
+        "12 December 2019",
+        "26 January 2020",
+      ],
+      correct: 1,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "The CAA 2019 applies to migrants from:",
+      options: [
+        "Afghanistan, Bangladesh and Pakistan",
+        "Nepal, Bhutan and Sri Lanka",
+        "Pakistan and China",
+        "Afghanistan and Iran",
+      ],
+      correct: 0,
+      explain: "Three countries.",
+    },
+    {
+      q: "Which of the following communities is NOT covered by the CAA 2019?",
+      options: ["Parsi", "Sikh", "Hindu", "Muslim"],
+      correct: 3,
+      explain:
+        "Six communities: Hindu, Sikh, Buddhist, Jain, Parsi, Christian.",
+    },
+    {
+      q: "The cut-off date of entry into India under the CAA 2019 is:",
+      options: [
+        "25 March 1971",
+        "1 January 1966",
+        "31 December 2014",
+        "31 December 2019",
+      ],
+      correct: 2,
+      explain: "As in the Act.",
+    },
+    {
+      q: "How many communities are covered under the CAA 2019?",
+      options: ["Seven", "Four", "Six", "Five"],
+      correct: 2,
+      explain: "Hindu, Sikh, Buddhist, Jain, Parsi, Christian.",
+    },
+    {
+      q: "Before the 2019 Act, such migrants without valid documents were treated as:",
+      options: [
+        "Naturalised citizens",
+        "Overseas citizens",
+        "Illegal migrants",
+        "Refugees with citizenship",
+      ],
+      correct: 2,
+      explain: "They were ineligible for registration or naturalisation.",
+    },
+    {
+      q: "In 2015, the Central Government exempted these migrants from penal consequences of:",
+      options: [
+        "The Citizenship Act, 1955",
+        "The Passport (Entry into India) Act, 1920 and the Foreigners Act, 1946",
+        "The FEMA",
+        "The Passport Act, 1967",
+      ],
+      correct: 1,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "In 2016, these migrants were made eligible for:",
+      options: [
+        "Dual citizenship",
+        "OCI cards",
+        "Voting rights",
+        "Long-term visa",
+      ],
+      correct: 3,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Under the CAA 2019, such migrants are deemed to be Indian citizens from:",
+      options: [
+        "The date of their entry into India",
+        "The date of application",
+        "1 January 2020",
+        "31 December 2014",
+      ],
+      correct: 0,
+      explain: "As stated.",
+    },
+    {
+      q: "Under the CAA 2019, pending proceedings against such persons on illegal migration or citizenship:",
+      options: [
+        "Are referred to the Supreme Court",
+        "Continue",
+        "Are transferred to states",
+        "Stand abated",
+      ],
+      correct: 3,
+      explain: "Abated on conferment of citizenship.",
+    },
+    {
+      q: "The CAA 2019 reduced the aggregate residence for naturalisation from eleven years to:",
+      options: ["Three years", "Seven years", "Six years", "Five years"],
+      correct: 3,
+      explain: "For the six communities.",
+    },
+    {
+      q: "The CAA 2019 does NOT apply to the tribal areas of which of these states?",
+      options: [
+        "Assam, Nagaland, Manipur and Arunachal",
+        "Assam, Meghalaya, Mizoram and Tripura",
+        "Assam, Bihar, Odisha and Jharkhand",
+        "Meghalaya, Tripura, Sikkim and Mizoram",
+      ],
+      correct: 1,
+      explain: "Sixth Schedule areas.",
+    },
+    {
+      q: "The CAA 2019 also does not apply to areas covered under the 'Inner Line' notified under:",
+      options: [
+        "Government of India Act, 1935",
+        "Bengal Eastern Frontier Regulation, 1873",
+        "Foreigners Act, 1946",
+        "Passport Act, 1920",
+      ],
+      correct: 1,
+      explain: "As stated.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. The CAA 2019 covers persons who entered India on or before 31 December 2014.",
+        "II. The CAA 2019 reduces naturalisation residence from 11 to 5 years for certain migrants.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["Neither I nor II", "II only", "I only", "Both I and II"],
+      correct: 3,
+      explain: "Both are correct.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. The CAA 2019 applies to the Sixth Schedule areas of Assam, Meghalaya, Mizoram and Tripura.",
+        "II. The CAA 2019 is the Act that first introduced the Citizenship Act, 1955.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["II only", "Both I and II", "Neither I nor II", "I only"],
+      correct: 2,
+      explain: "It excludes those areas; the 1955 Act is older.",
+    },
+    {
+      q: "[Added] The Citizenship (Amendment) Rules were notified on:",
+      options: [
+        "10 January 2020",
+        "11 March 2024",
+        "1 September 2025",
+        "12 December 2019",
+      ],
+      correct: 1,
+      explain: "Rules for implementation.",
+    },
+    {
+      q: "[Added] The Immigration and Foreigners Act, 2025 replaced, among others, the:",
+      options: [
+        "Foreigners Act, 1946 and Passport (Entry into India) Act, 1920",
+        "Representation of the People Act",
+        "Registration of Births Act",
+        "Citizenship Act, 1955",
+      ],
+      correct: 0,
+      explain: "It came into effect on 1 September 2025.",
+    },
+    {
+      q: "[Added] The Immigration and Foreigners (Exemption) Order, 2025 allows covered minorities who entered up to 31 December 2024 to:",
+      options: [
+        "Hold OCI cards",
+        "Become citizens immediately",
+        "Vote",
+        "Stay in India without passport or visa",
+      ],
+      correct: 3,
+      explain:
+        "The CAA citizenship cut-off in the Act remains 31 December 2014.",
+    },
+    {
+      q: [
+        "Consider the following pairs:",
+        "I. CAA 2019: in force 10 January 2020",
+        "II. CAA: cut-off 31 December 2014",
+        "III. CAA: naturalisation period 5 years",
+        "IV. CAA: applies to Sixth Schedule areas",
+        "How many of the above pairs are correctly matched?",
+      ],
+      options: ["Only three", "All four", "Only two", "Only one"],
+      correct: 0,
+      explain: "It does not apply to Sixth Schedule areas.",
+    },
+    {
+      q: [
+        "Assertion (A): Hindu migrants from Pakistan who entered in 2012 may be eligible for citizenship under the CAA.",
+        "Reason (R): They belong to a covered community and entered before 31 December 2014.",
+        "Which one of the following is correct?",
+      ],
+      options: [
+        "Both A and R are true, and R is the correct explanation of A",
+        "A is true, but R is false",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is false, but R is true",
+      ],
+      correct: 0,
+      explain: "The conditions are met.",
+    },
+    {
+      q: "The CAA 2019 amended the:",
+      options: [
+        "Foreigners Act",
+        "Citizenship Act, 1955",
+        "Passport Act",
+        "Constitution",
+      ],
+      correct: 1,
+      explain: "It is an amendment of the 1955 Act.",
+    },
+    {
+      q: "The CAA 2019 allows the Central Government to grant:",
+      options: [
+        "Certificate of birth",
+        "OCI card",
+        "Certificate of registration or certificate of naturalisation",
+        "PIO card",
+      ],
+      correct: 2,
+      explain: "As in the chapter.",
+    },
+    {
+      q: [
+        "Statement-I: The CAA 2019 specifies six religious communities.",
+        "Statement-II: Critics argue it raises concerns under Article 14 (equality).",
+        "Which one of the following is correct in respect of the above statements?",
+      ],
+      options: [
+        "Statement-I is correct, but Statement-II is incorrect",
+        "Statement-I is incorrect, but Statement-II is correct",
+        "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+        "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+      ],
+      correct: 2,
+      explain: "Statement-II is the critics' view, not an explanation.",
+    },
+    {
+      q: "A person who entered India from Bangladesh in 2018 belonging to a covered community:",
+      options: [
+        "Is not covered by the CAA citizenship cut-off",
+        "Is eligible for citizenship",
+        "Is an OCI",
+        "Is a citizen by birth",
+      ],
+      correct: 0,
+      explain: "After 31 December 2014.",
+    },
+  ],
+};

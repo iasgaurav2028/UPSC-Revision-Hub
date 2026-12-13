@@ -1,0 +1,240 @@
+const QUIZ_ch7_commence = {
+  title: "Citizenship at Commencement of the Constitution",
+  questions: [
+    {
+      q: "The Constitution deals with citizenship in:",
+      options: [
+        "Articles 5 to 11, Part II",
+        "Articles 1 to 4, Part I",
+        "Articles 51 to 60",
+        "Articles 12 to 35, Part III",
+      ],
+      correct: 0,
+      explain: "Part II.",
+    },
+    {
+      q: "The Constitution identifies persons who became citizens on:",
+      options: [
+        "15 August 1947",
+        "26 January 1950",
+        "1 March 1947",
+        "26 November 1949",
+      ],
+      correct: 1,
+      explain: "Commencement of the Constitution.",
+    },
+    {
+      q: "The Constitution deals with citizenship after its commencement:",
+      options: [
+        "Through the Supreme Court",
+        "Only by empowering Parliament to make law",
+        "Through the President",
+        "Fully and permanently",
+      ],
+      correct: 1,
+      explain: "Parliament enacted the Citizenship Act, 1955.",
+    },
+    {
+      q: "How many categories of persons became citizens at commencement?",
+      options: ["Six", "Three", "Five", "Four"],
+      correct: 3,
+      explain:
+        "Domiciled, migrants from Pakistan, migrants to Pakistan returned, overseas Indians.",
+    },
+    {
+      q: "Article 5 requires a person to be:",
+      options: [
+        "Resident for 10 years",
+        "Born in India only",
+        "Domiciled in India and fulfil one of three conditions",
+        "Registered at a consulate",
+      ],
+      correct: 2,
+      explain: "Domicile plus one condition.",
+    },
+    {
+      q: "Which is NOT a condition under Article 5?",
+      options: [
+        "Born in India",
+        "Ordinarily resident for five years before commencement",
+        "Either parent born in India",
+        "Having been a government servant",
+      ],
+      correct: 3,
+      explain:
+        "The three conditions are birth, parent's birth, five years' residence.",
+    },
+    {
+      q: "Under Article 5, the required period of ordinary residence immediately before commencement is:",
+      options: ["Five years", "One year", "Seven years", "Ten years"],
+      correct: 0,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Article 6 deals with citizenship of:",
+      options: [
+        "Persons who migrated to India from Pakistan",
+        "Overseas Indians",
+        "Domiciled persons",
+        "Persons who migrated to Pakistan",
+      ],
+      correct: 0,
+      explain: "Article 6.",
+    },
+    {
+      q: "Under Article 6, a person who migrated before 19 July 1948 had to be:",
+      options: [
+        "Ordinarily resident in India since migration",
+        "Resident for five years",
+        "Resident for six months",
+        "Registered",
+      ],
+      correct: 0,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "A person who migrated to India on or after 19 July 1948 (Article 6) could become a citizen only if:",
+      options: [
+        "A government servant",
+        "Born in India",
+        "Registered as a citizen after six months' residence",
+        "Resident for 12 years",
+      ],
+      correct: 2,
+      explain: "Registration required.",
+    },
+    {
+      q: "On 19 July 1948, which system was introduced?",
+      options: [
+        "The passport system",
+        "The permit system",
+        "The ration system",
+        "The visa system",
+      ],
+      correct: 1,
+      explain: "For migration to India.",
+    },
+    {
+      q: "Article 7 relates to persons who:",
+      options: [
+        "Migrated from Pakistan",
+        "Live abroad",
+        "Migrated to Pakistan after 1 March 1947 but later returned",
+        "Were born in undivided India",
+      ],
+      correct: 2,
+      explain: "Resettlement.",
+    },
+    {
+      q: "For Article 7, the person had to be resident in India for how long before registration?",
+      options: ["Seven years", "12 months", "Five years", "Six months"],
+      correct: 3,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Article 8 relates to:",
+      options: [
+        "Foreign nationals",
+        "Persons of Indian origin residing outside India",
+        "Migrants from Pakistan",
+        "Princely states",
+      ],
+      correct: 1,
+      explain: "Overseas Indians.",
+    },
+    {
+      q: "Under Article 8, such persons became citizens by being registered by:",
+      options: [
+        "Election Commission",
+        "Indian Parliament",
+        "Indian diplomatic or consular representative",
+        "Home Ministry only",
+      ],
+      correct: 2,
+      explain: "In the country of residence.",
+    },
+    {
+      q: "Under Article 8, a person qualifies if he or any parent or grandparent was born in:",
+      options: [
+        "Any British colony",
+        "Undivided India",
+        "Bengal only",
+        "Punjab only",
+      ],
+      correct: 1,
+      explain: "Undivided India.",
+    },
+    {
+      q: [
+        "Consider the following pairs:",
+        "I. Article 5: domiciled persons",
+        "II. Article 6: migrants from Pakistan",
+        "III. Article 7: migrants to Pakistan who returned",
+        "IV. Article 8: overseas Indians",
+        "How many of the above pairs are correctly matched?",
+      ],
+      options: ["Only one", "Only three", "All four", "Only two"],
+      correct: 2,
+      explain: "All correct.",
+    },
+    {
+      q: "Which of the following correctly lists the categories at commencement?",
+      options: [
+        "Birth, residence, marriage, service",
+        "Domiciled, migrated from Pakistan, migrated to Pakistan but returned, Indians abroad",
+        "Domiciled, refugees, aliens, Commonwealth citizens",
+        "Born, descent, registration, naturalisation",
+      ],
+      correct: 1,
+      explain: "As summarised in the chapter.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. Article 7 applies to persons who migrated to Pakistan after 1 March 1947.",
+        "II. The 19 July 1948 date relates to the introduction of the permit system.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["I only", "Neither I nor II", "II only", "Both I and II"],
+      correct: 3,
+      explain: "Both are correct.",
+    },
+    {
+      q: "The permit system was introduced for migration on:",
+      options: [
+        "19 July 1948",
+        "26 January 1950",
+        "15 August 1947",
+        "1 March 1947",
+      ],
+      correct: 0,
+      explain: "As in the chapter's footnote.",
+    },
+    {
+      q: "The question of citizenship of persons who migrated after 26 January 1950 is decided under:",
+      options: [
+        "Article 8",
+        "Article 6",
+        "Article 7",
+        "The Citizenship Act, 1955",
+      ],
+      correct: 3,
+      explain: "As in the footnote.",
+    },
+    {
+      q: [
+        "Assertion (A): The Constitution does not provide elaborate provisions on citizenship.",
+        "Reason (R): It empowers Parliament to enact laws on acquisition and loss of citizenship.",
+        "Which one of the following is correct?",
+      ],
+      options: [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is false, but R is true",
+        "A is true, but R is false",
+      ],
+      correct: 0,
+      explain: "This is why the Citizenship Act, 1955 exists.",
+    },
+  ],
+};
