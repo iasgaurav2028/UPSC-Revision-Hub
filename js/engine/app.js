@@ -13,8 +13,13 @@
 // The sidebar is a slide-in DRAWER on phones/small tablets (≤ 860px wide)
 // and on any short landscape screen (phone rotated sideways, or a phone
 // using "desktop site" mode) — otherwise it is DOCKED beside the content.
+// The 3rd clause catches a TOUCH device whose physical screen is small even when
+// the browser pretends to be a desktop (Chrome "Desktop site" lays the page out
+// ~980px wide, but screen.width stays ~412) — there a docked sidebar would waste
+// a third of an already tiny view.
 // The same query is repeated in css/adaptive.css; keep the two in sync.
-const DRAWER_MQ = "(max-width: 860px), (max-height: 520px) and (orientation: landscape)";
+const DRAWER_MQ =
+  "(max-width: 860px), (max-height: 520px) and (orientation: landscape), (max-device-width: 1000px) and (pointer: coarse)";
 const drawerMql = window.matchMedia(DRAWER_MQ);
 function isDrawerMode() {
   return drawerMql.matches;

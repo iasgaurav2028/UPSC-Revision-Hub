@@ -20,7 +20,7 @@ function setDashboardBg(on) {
 function renderDashboard() {
   document.getElementById("topbarTitle").textContent = "Dashboard";
   setDashboardBg(true);
-  let html = `
+  let html = `<div class="dash-pane">
     <div class="dash-hero">
       <div class="dash-hero-target" aria-hidden="true"></div>
       <div class="dash-hero-content">
@@ -75,7 +75,7 @@ function renderDashboard() {
     </div>`;
     cardIndex++;
   }
-  html += `</div>`;
+  html += `</div></div>`; // .dash-grid + .dash-pane
   document.getElementById("notesContent").innerHTML = html;
   renderDueInto(document.getElementById("dueCardHost"), 6);
   const testsBtn = document.getElementById("openTestsBtn");

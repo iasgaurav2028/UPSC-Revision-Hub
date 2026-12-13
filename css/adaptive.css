@@ -131,8 +131,36 @@
   }
 }
 
-/* ───────── 3. DRAWER mode ───────── */
-@media (max-width: 860px), (max-height: 520px) and (orientation: landscape) {
+/* ───────── 3. DOCKED mode (wide screens) — the DRAWER block below overrides this
+   whenever the drawer query matches, so the two never fight ───────── */
+@media (min-width: 861px) {
+  .sidebar {
+    width: 300px;
+    min-width: 300px;
+  }
+  .app.sidebar-collapsed .sidebar {
+    width: 0;
+    min-width: 0;
+    border-right-color: transparent;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+@media (min-width: 861px) and (max-width: 1100px) {
+  .sidebar {
+    width: 260px;
+    min-width: 260px;
+  }
+}
+@media (min-width: 1700px) {
+  .sidebar {
+    width: 340px;
+    min-width: 340px;
+  }
+}
+
+/* ───────── 4. DRAWER mode ───────── */
+@media (max-width: 860px), (max-height: 520px) and (orientation: landscape), (max-device-width: 1000px) and (pointer: coarse) {
   .sidebar {
     position: fixed;
     top: 0;
@@ -159,39 +187,14 @@
   }
   /* docked-collapse state is meaningless here */
   .app.sidebar-collapsed .sidebar {
+    width: min(86vw, 340px);
+    min-width: 0;
     opacity: 1;
     pointer-events: auto;
     border-right-color: var(--gold-border);
   }
   .app {
     padding-left: env(safe-area-inset-left);
-  }
-}
-
-/* ───────── 4. DOCKED mode (the complement of the drawer query) ───────── */
-@media (min-width: 861px) and (min-height: 521px), (min-width: 861px) and (orientation: portrait) {
-  .sidebar {
-    width: 300px;
-    min-width: 300px;
-  }
-  .app.sidebar-collapsed .sidebar {
-    width: 0;
-    min-width: 0;
-    border-right-color: transparent;
-    opacity: 0;
-    pointer-events: none;
-  }
-}
-@media (min-width: 861px) and (max-width: 1100px) {
-  .sidebar {
-    width: 260px;
-    min-width: 260px;
-  }
-}
-@media (min-width: 1700px) {
-  .sidebar {
-    width: 340px;
-    min-width: 340px;
   }
 }
 
@@ -309,7 +312,7 @@
 .quiz-body,
 .due-card,
 .tests-panel {
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 .notes-content img,
 .notes-content video,
@@ -437,5 +440,91 @@
     white-space: normal;
     text-align: center;
     line-height: 1.3;
+  }
+}
+
+/* ───────── 12. Dashboard reacts to the width of its PANE ─────────
+   (.dash-pane is a size container: the layout depends on the room next to
+   the sidebar, not on the screen width — so it is right on a phone in
+   "Desktop site" mode, a docked tablet, a narrow window, or a 4K monitor.) */
+.dash-pane {
+  container-type: inline-size;
+  container-name: dash;
+}
+.stat-tile {
+  min-width: 0;
+}
+.stat-cap,
+.stat-val,
+.dash-ring-title,
+.dash-ring-detail {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
+/* base (also the fallback for very old browsers): stacked, 2 × 2 tiles */
+.dash-stats {
+  grid-template-columns: 1fr;
+}
+.dash-stat-tiles {
+  grid-template-columns: repeat(2, 1fr);
+}
+.dash-ring-card {
+  justify-content: center;
+}
+.dash-hero-content {
+  max-width: none;
+}
+.dash-hero-title {
+  font-size: clamp(26px, 6.2vw, 36px);
+  overflow-wrap: normal;
+}
+@container dash (min-width: 560px) {
+  .dash-stat-tiles {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .dash-hero-title {
+    font-size: clamp(30px, 5cqi, 40px);
+  }
+}
+@container dash (min-width: 940px) {
+  .dash-stats {
+    grid-template-columns: auto 1fr;
+  }
+  .dash-ring-card {
+    justify-content: flex-start;
+  }
+}
+/* wide hero: title block on the left, the value tags on the right */
+@container dash (min-width: 900px) {
+  .dash-hero-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 320px);
+    grid-template-areas:
+      "eyebrow tags"
+      "title   tags"
+      "sub     tags"
+      "bar     bar";
+    column-gap: 32px;
+    align-items: center;
+  }
+  .dash-hero-eyebrow { grid-area: eyebrow; }
+  .dash-hero-title { grid-area: title; white-space: nowrap; }
+  .dash-hero-sub { grid-area: sub; }
+  .dash-hero-tags { grid-area: tags; justify-content: flex-end; align-content: center; }
+  .dash-hero-tricolour { grid-area: bar; margin-top: 18px; }
+}
+/* mid-width hero (too narrow for two columns): centre the text so the box
+   looks balanced instead of leaving an empty right half */
+@container dash (min-width: 560px) and (max-width: 899px) {
+  .dash-hero-content {
+    text-align: center;
+  }
+  .dash-hero-tags {
+    justify-content: center;
+  }
+  .dash-hero-tricolour {
+    margin-left: auto;
+    margin-right: auto;
   }
 }

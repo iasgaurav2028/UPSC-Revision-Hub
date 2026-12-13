@@ -9,7 +9,7 @@ Static revision site (GitHub Pages): notes, quizzes, progress tracker, spaced re
 - **Search filters** — All / Not done / Done / Has quiz / Due; multi-word search.
 - **🎲 Random chapter tests** — 10/15/20/30 random questions from any chapter's existing quizzes (Tests tab, dashboard button, or the "Chapter test" button on a topic page). Spread across topics, unseen questions first.
 - **⏱ Quiz timer** — every question (topic quizzes and chapter tests) has a 60-second countdown; when time is up the question is locked as "timed out" and the answer is shown. Change `QUIZ_SECONDS_PER_QUESTION` in `js/engine/practice.js` (or add `seconds: 90` to one question) to adjust.
-- **📱 Responsive** — phones, tablets, laptops, 4K/ultrawide, portrait + landscape + "Desktop site" mode. The sidebar is a slide-in drawer on screens ≤ 860px wide or short landscape screens, and docked otherwise. All rules live in `css/adaptive.css` (the same drawer query is `DRAWER_MQ` in `js/engine/app.js` — keep both in sync).
+- **📱 Responsive** — phones, tablets, laptops, 4K/ultrawide, portrait + landscape + "Desktop site" mode. The sidebar is a slide-in drawer on screens ≤ 860px wide, short landscape screens, and small touch screens even in Chrome's "Desktop site" mode; it is docked otherwise. The dashboard lays itself out by the width of its own pane (container queries), so it stays tidy beside a docked sidebar too. All rules live in `css/adaptive.css` (the same drawer query is `DRAWER_MQ` in `js/engine/app.js` — keep both in sync).
 - **Balanced answers** — the correct option is A/B/C/D about 25% each (`rebalance-quiz-answers.js`, already applied).
 
 ## Folder layout
