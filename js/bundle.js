@@ -740,7 +740,10 @@ function mergeData(a, b) {
     (x) => x.id,
   ).slice(0, 20);
   out["upsc-revision-history"] = byTs(
-    [].concat(a["upsc-revision-history"] || [], b["upsc-revision-history"] || []),
+    [].concat(
+      a["upsc-revision-history"] || [],
+      b["upsc-revision-history"] || [],
+    ),
     (x) => x.id + "|" + x.ts + "|" + x.action,
   ).slice(0, 2000);
   const dt = {};
@@ -795,7 +798,9 @@ function mergeData(a, b) {
   const ub = b["upsc-test-seen"] || {};
   const ts = {};
   new Set([...Object.keys(ua), ...Object.keys(ub)]).forEach((id) => {
-    ts[id] = Array.from(new Set([].concat(ua[id] || [], ub[id] || []))).slice(-4000);
+    ts[id] = Array.from(new Set([].concat(ua[id] || [], ub[id] || []))).slice(
+      -4000,
+    );
   });
   out["upsc-test-seen"] = ts;
   return out;
@@ -838,7 +843,12 @@ async function fetchRemote(cfg) {
 }
 
 function buildPayload(updatedAt) {
-  return { app: "upsc-revision-hub", version: 1, updatedAt, data: readLocalData() };
+  return {
+    app: "upsc-revision-hub",
+    version: 1,
+    updatedAt,
+    data: readLocalData(),
+  };
 }
 
 async function pushRemote(cfg, updatedAt) {
@@ -937,7 +947,11 @@ async function connectSync(token, gistIdInput) {
         "/gists",
         {
           method: "POST",
-          body: JSON.stringify({ description: SYNC_DESC, public: false, files }),
+          body: JSON.stringify({
+            description: SYNC_DESC,
+            public: false,
+            files,
+          }),
         },
         token,
       );
@@ -973,7 +987,8 @@ function exportBackup() {
   });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "upsc-progress-" + new Date().toISOString().slice(0, 10) + ".json";
+  a.download =
+    "upsc-progress-" + new Date().toISOString().slice(0, 10) + ".json";
   document.body.appendChild(a);
   a.click();
   a.remove();
@@ -1007,7 +1022,9 @@ async function cacheAllForOffline() {
   const note = document.getElementById("offlineNote");
   const say = (t) => note && (note.textContent = t);
   if (!("serviceWorker" in navigator) || !navigator.serviceWorker.controller) {
-    say("Offline mode switches on after the next page reload — reload once, then try again.");
+    say(
+      "Offline mode switches on after the next page reload — reload once, then try again.",
+    );
     return;
   }
   const chunks = new Set();
@@ -1043,8 +1060,14 @@ async function cacheAllForOffline() {
   }
   say(
     failed
-      ? "Saved " + (urls.length - failed) + " of " + urls.length + " — check your connection and retry."
-      : "✓ All " + urls.length + " note files saved — the site now works offline.",
+      ? "Saved " +
+          (urls.length - failed) +
+          " of " +
+          urls.length +
+          " — check your connection and retry."
+      : "✓ All " +
+          urls.length +
+          " note files saved — the site now works offline.",
   );
 }
 
@@ -1098,7 +1121,8 @@ function renderSyncPanel(container) {
     </div>
   </div>`;
   const $ = (id) => document.getElementById(id);
-  if ($("syncNowBtn")) $("syncNowBtn").onclick = () => syncNow({ manual: true });
+  if ($("syncNowBtn"))
+    $("syncNowBtn").onclick = () => syncNow({ manual: true });
   if ($("syncDiscBtn")) $("syncDiscBtn").onclick = disconnectSync;
   if ($("syncConnBtn"))
     $("syncConnBtn").onclick = () =>
@@ -1118,7 +1142,8 @@ function renderSyncPanel(container) {
 function initSync() {
   try {
     // Ask the browser not to evict our storage under pressure.
-    if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+    if (navigator.storage && navigator.storage.persist)
+      navigator.storage.persist();
   } catch (e) {}
   const dot = document.getElementById("syncDot");
   if (dot) {
@@ -1220,7 +1245,8 @@ function srsReview(id, remembered) {
   e.last = now;
   e.due = srsStartOfDay(now) + SRS_INTERVALS[e.stage] * SRS_DAY;
   const node = findNode(TREE_DATA, id);
-  if (node) logRevisionEvent(node, remembered ? "revised (spaced)" : "needs revision");
+  if (node)
+    logRevisionEvent(node, remembered ? "revised (spaced)" : "needs revision");
   saveSrs();
 }
 
@@ -1268,7 +1294,9 @@ function weakTopics() {
 }
 
 function srsDueLabel(e) {
-  const days = Math.round((srsStartOfDay(Date.now()) - srsStartOfDay(e.due)) / SRS_DAY);
+  const days = Math.round(
+    (srsStartOfDay(Date.now()) - srsStartOfDay(e.due)) / SRS_DAY,
+  );
   if (days > 0) return days + "d overdue";
   return "due today";
 }
@@ -1323,7 +1351,12 @@ function renderDueInto(host, limit) {
     const next = srsNextUpcoming();
     const node = next && findNode(TREE_DATA, next.id);
     const days = next
-      ? Math.max(1, Math.round((srsStartOfDay(next.e.due) - srsStartOfDay(Date.now())) / SRS_DAY))
+      ? Math.max(
+          1,
+          Math.round(
+            (srsStartOfDay(next.e.due) - srsStartOfDay(Date.now())) / SRS_DAY,
+          ),
+        )
       : 0;
     html += `<div class="due-empty">🎉 Nothing due today.${node ? ` Next: <b>${esc(node.title)}</b> in ${days} day${days === 1 ? "" : "s"}.` : ""}</div>`;
   } else {
@@ -1463,7 +1496,9 @@ function testUnits() {
   });
 
   const allLeaves = [];
-  TREE_DATA.forEach((top) => quizLeavesOf(top).forEach((l) => allLeaves.push(l)));
+  TREE_DATA.forEach((top) =>
+    quizLeavesOf(top).forEach((l) => allLeaves.push(l)),
+  );
   if (allLeaves.length >= 2) {
     units.unshift({
       id: "__all__",
@@ -1476,7 +1511,9 @@ function testUnits() {
     });
   }
   units.forEach((u) => {
-    if (!u.title) u.title = u.kind === "subject" ? u.node.title + " — all topics" : u.node.title;
+    if (!u.title)
+      u.title =
+        u.kind === "subject" ? u.node.title + " — all topics" : u.node.title;
   });
   __testUnits = units;
   return units;
@@ -1534,7 +1571,9 @@ function buildTestQuestions(unit, size) {
   let chosen;
   if (unseen.length >= n) {
     chosen = pickBalanced(unseen, n);
-    testSeen[unit.id] = Array.from(seen).concat(chosen.map((c) => c.key)).slice(-4000);
+    testSeen[unit.id] = Array.from(seen)
+      .concat(chosen.map((c) => c.key))
+      .slice(-4000);
   } else {
     // everything has been used once → fill up from used questions and
     // start a fresh cycle
@@ -1568,7 +1607,9 @@ function startChapterTest(unitId, size) {
   document.getElementById("quizBody").innerHTML =
     `<div class="quiz-question" style="text-align:center">Preparing your ${size}-question test…</div>`;
 
-  const chunks = Array.from(new Set(unit.leaves.map((l) => l.chunk).filter(Boolean)));
+  const chunks = Array.from(
+    new Set(unit.leaves.map((l) => l.chunk).filter(Boolean)),
+  );
   let left = chunks.length;
   const go = () => {
     const questions = buildTestQuestions(unit, size);
@@ -1621,11 +1662,18 @@ function finishChapterTest(unitId, questions, answers) {
 function testTopicBreakdown(questions, answers) {
   const m = {};
   questions.forEach((q, i) => {
-    const t = (m[q.__leaf] = m[q.__leaf] || { leafId: q.__leaf, title: q.__src, right: 0, total: 0 });
+    const t = (m[q.__leaf] = m[q.__leaf] || {
+      leafId: q.__leaf,
+      title: q.__src,
+      right: 0,
+      total: 0,
+    });
     t.total++;
     if (answers[i] === q.correct) t.right++;
   });
-  return Object.values(m).map((t) => Object.assign(t, { pct: Math.round((100 * t.right) / t.total) }));
+  return Object.values(m).map((t) =>
+    Object.assign(t, { pct: Math.round((100 * t.right) / t.total) }),
+  );
 }
 
 // Result-screen block: topics that need another look.
@@ -1633,7 +1681,8 @@ function testBreakdownHtml(questions, answers) {
   const weak = testTopicBreakdown(questions, answers)
     .filter((t) => t.right < t.total)
     .sort((a, b) => a.pct - b.pct || b.total - a.total);
-  if (!weak.length) return `<div class="test-weak"><div class="test-weak-head">All topics answered correctly 🎉</div></div>`;
+  if (!weak.length)
+    return `<div class="test-weak"><div class="test-weak-head">All topics answered correctly 🎉</div></div>`;
   return `<div class="test-weak">
     <div class="test-weak-head">Topics to revisit</div>
     ${weak
@@ -1659,12 +1708,16 @@ function bindTestBreakdown() {
 // ── Sidebar list ─────────────────────────────────────────────────
 function testRowHtml(u) {
   const r = testResults[u.id];
-  const path = u.node ? (findPath(TREE_DATA, u.node.id) || []).slice(0, -1).slice(-3).join(" › ") : "Every quiz in the site";
+  const path = u.node
+    ? (findPath(TREE_DATA, u.node.id) || []).slice(0, -1).slice(-3).join(" › ")
+    : "Every quiz in the site";
   const effective = u.qCount ? Math.min(testSize, u.qCount) : testSize;
   const bits = [
     u.leaves.length + " topic" + (u.leaves.length === 1 ? "" : "s"),
     u.qCount ? u.qCount + " questions" : "",
-    r ? `best <b>${r.bestPct}%</b> · ${r.attempts} test${r.attempts === 1 ? "" : "s"}` : "",
+    r
+      ? `best <b>${r.bestPct}%</b> · ${r.attempts} test${r.attempts === 1 ? "" : "s"}`
+      : "",
   ].filter(Boolean);
   return `<div class="due-row test-row" data-unit="${esc(u.id)}">
     <div class="due-main">
@@ -1683,14 +1736,17 @@ function renderTestsInto(host) {
     <div class="sync-title">🎯 Random chapter test</div>
     <div class="sync-help">Choose how many questions, then start any chapter. Questions come from that chapter’s own quizzes, spread across its topics — ones you haven’t tried yet come first.</div>
     <div class="test-sizes"><span>Questions</span>${TEST_SIZES.map(
-      (n) => `<button class="search-chip ${n === testSize ? "active" : ""}" data-size="${n}">${n}</button>`,
+      (n) =>
+        `<button class="search-chip ${n === testSize ? "active" : ""}" data-size="${n}">${n}</button>`,
     ).join("")}</div>`;
-  if (!units.length) html += `<div class="due-empty">No quizzes available yet.</div>`;
+  if (!units.length)
+    html += `<div class="due-empty">No quizzes available yet.</div>`;
   let lastTop = null;
   units.forEach((u) => {
     if (u.topTitle !== lastTop) {
       lastTop = u.topTitle;
-      if (u.topTitle) html += `<div class="due-subhead">${esc(u.topTitle)}</div>`;
+      if (u.topTitle)
+        html += `<div class="due-subhead">${esc(u.topTitle)}</div>`;
     }
     html += testRowHtml(u);
   });
@@ -1706,9 +1762,13 @@ function renderTestsInto(host) {
       renderTestsInto(host);
     }),
   );
-  host.querySelectorAll("[data-start]").forEach((b) =>
-    b.addEventListener("click", () => startChapterTest(b.getAttribute("data-start"), testSize)),
-  );
+  host
+    .querySelectorAll("[data-start]")
+    .forEach((b) =>
+      b.addEventListener("click", () =>
+        startChapterTest(b.getAttribute("data-start"), testSize),
+      ),
+    );
 }
 
 // "Chapter test" button on a topic's note page (only when the chapter has
@@ -1722,7 +1782,10 @@ function chapterTestBtnHtml(nodeId) {
 }
 function bindChapterTestBtn() {
   const b = document.getElementById("chapterTestBtn");
-  if (b) b.addEventListener("click", () => startChapterTest(b.getAttribute("data-unit"), testSize));
+  if (b)
+    b.addEventListener("click", () =>
+      startChapterTest(b.getAttribute("data-unit"), testSize),
+    );
 }
 
 function openTestsView() {
@@ -2109,7 +2172,8 @@ function searchFilterPass(item) {
   if (searchFilter === "todo") return !completed[item.id];
   if (searchFilter === "done") return !!completed[item.id];
   if (searchFilter === "quiz") return item.hasQuiz;
-  if (searchFilter === "due") return srsDueItems().some((d) => d.id === item.id);
+  if (searchFilter === "due")
+    return srsDueItems().some((d) => d.id === item.id);
   return true;
 }
 
@@ -2184,10 +2248,7 @@ function selectAndReveal(id) {
   renderNotes();
   pushHistory();
   // On phones, close the drawer after opening a topic so the note is visible.
-  if (
-    isDrawerMode() &&
-    sidebar.classList.contains("open")
-  ) {
+  if (isDrawerMode() && sidebar.classList.contains("open")) {
     closeMobileDrawer();
   }
 }
@@ -2204,8 +2265,11 @@ function scrollTreeToNode(id) {
     // On short screens the whole sidebar is the scroller (the tree itself
     // doesn't scroll), so pick whichever of the two can actually scroll.
     const scrollable = (el) =>
-      el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY);
-    const scroller = scrollable(container) ? container : document.getElementById("sidebar");
+      el.scrollHeight > el.clientHeight + 1 &&
+      /auto|scroll/.test(getComputedStyle(el).overflowY);
+    const scroller = scrollable(container)
+      ? container
+      : document.getElementById("sidebar");
     const cRect = scroller.getBoundingClientRect();
     const rRect = row.getBoundingClientRect();
     const top = scroller.scrollTop + (rRect.top - cRect.top) - 8;
@@ -3433,7 +3497,10 @@ function closeQuiz() {
 // × button / click outside: if a test is still being taken, ask first —
 // leaving throws the attempt away.
 function requestCloseQuiz() {
-  const live = quizState.phase === "taking" && quizState.questions.length > 0 && quizState.index < quizState.questions.length;
+  const live =
+    quizState.phase === "taking" &&
+    quizState.questions.length > 0 &&
+    quizState.index < quizState.questions.length;
   if (live) {
     let ok = true;
     try {
@@ -3513,7 +3580,8 @@ function renderQuizQuestion() {
     : esc(q.q);
 
   // the source topic is a hint, so it is only shown while reviewing
-  if (review && q.__src) html += `<div class="quiz-src">📘 ${esc(q.__src)}</div>`;
+  if (review && q.__src)
+    html += `<div class="quiz-src">📘 ${esc(q.__src)}</div>`;
   html += `<div class="quiz-question">${questionText}</div>`;
   html += `<div class="quiz-options">`;
   q.options.forEach((opt, i) => {
@@ -3549,7 +3617,10 @@ function renderQuizQuestion() {
         const i = parseInt(opt.getAttribute("data-optindex"), 10);
         quizState.answers[quizState.index] = i;
         document.querySelectorAll(".quiz-option").forEach((o) => {
-          o.classList.toggle("selected", parseInt(o.getAttribute("data-optindex"), 10) === i);
+          o.classList.toggle(
+            "selected",
+            parseInt(o.getAttribute("data-optindex"), 10) === i,
+          );
         });
         refreshQuizFooter();
       });
@@ -3601,7 +3672,8 @@ function renderQuizResult() {
     </div>`;
 
   document.getElementById("quizRetryBtn").addEventListener("click", () => {
-    if (quizSession.mode === "test") startChapterTest(quizSession.unitId, quizSession.size);
+    if (quizSession.mode === "test")
+      startChapterTest(quizSession.unitId, quizSession.size);
     else openQuiz(currentPracticeNodeId);
   });
   if (quizSession.mode === "test") bindTestBreakdown();
@@ -3637,12 +3709,15 @@ document.getElementById("quizPrevBtn").addEventListener("click", () => {
 document.getElementById("quizNextBtn").addEventListener("click", () => {
   if (quizState.phase === "taking") {
     stopQuestionTimer();
-    if (quizState.answers[quizState.index] === null) quizState.answers[quizState.index] = -2; // skipped
+    if (quizState.answers[quizState.index] === null)
+      quizState.answers[quizState.index] = -2; // skipped
   }
   quizState.index++;
   renderQuizQuestion(); // after the last question this shows the result (= submit)
 });
-document.getElementById("quizClose").addEventListener("click", requestCloseQuiz);
+document
+  .getElementById("quizClose")
+  .addEventListener("click", requestCloseQuiz);
 document.getElementById("quizOverlay").addEventListener("click", (e) => {
   if (e.target.id === "quizOverlay") requestCloseQuiz();
 });
@@ -3738,12 +3813,14 @@ function onLayoutModeChange() {
   // entering drawer mode never leaves the layout in a half-collapsed state
   if (isDrawerMode()) app.classList.remove("sidebar-collapsed");
 }
-if (drawerMql.addEventListener) drawerMql.addEventListener("change", onLayoutModeChange);
+if (drawerMql.addEventListener)
+  drawerMql.addEventListener("change", onLayoutModeChange);
 else if (drawerMql.addListener) drawerMql.addListener(onLayoutModeChange); // old Safari
 
 // Esc closes an open drawer.
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && sidebar.classList.contains("open")) closeMobileDrawer();
+  if (e.key === "Escape" && sidebar.classList.contains("open"))
+    closeMobileDrawer();
 });
 
 // Swipe the open drawer to the left to close it (ignores horizontally
@@ -3755,7 +3832,9 @@ document.addEventListener("keydown", (e) => {
   sidebar.addEventListener(
     "touchstart",
     (e) => {
-      tracking = sidebar.classList.contains("open") && !e.target.closest(".sidebar-nav, .search-filters");
+      tracking =
+        sidebar.classList.contains("open") &&
+        !e.target.closest(".sidebar-nav, .search-filters");
       if (tracking) {
         x0 = e.touches[0].clientX;
         y0 = e.touches[0].clientY;
@@ -3769,7 +3848,8 @@ document.addEventListener("keydown", (e) => {
       if (!tracking) return;
       tracking = false;
       const t = e.changedTouches[0];
-      if (t.clientX - x0 < -70 && Math.abs(t.clientY - y0) < 45) closeMobileDrawer();
+      if (t.clientX - x0 < -70 && Math.abs(t.clientY - y0) < 45)
+        closeMobileDrawer();
     },
     { passive: true },
   );
