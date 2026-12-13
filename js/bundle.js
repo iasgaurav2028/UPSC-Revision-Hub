@@ -3463,7 +3463,12 @@ function renderQuizQuestion() {
 
   document.getElementById("quizBody").innerHTML = html;
   if (selected === null) startQuestionTimer();
-  else stopQuestionTimer();
+  else {
+    stopQuestionTimer();
+    // make sure the explanation that just appeared is fully in view
+    const ex = document.querySelector(".quiz-explain.active");
+    if (ex) ex.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
 
   document.querySelectorAll(".quiz-option").forEach((opt) => {
     opt.addEventListener("click", () => {

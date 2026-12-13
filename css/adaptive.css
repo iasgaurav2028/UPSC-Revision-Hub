@@ -528,3 +528,111 @@
     margin-right: auto;
   }
 }
+
+/* ───────── 13. Laptop / desktop: a roomier, easier-to-read test window ─────────
+   The window used to be a fixed 640px with phone-sized text (13.5px options,
+   15.5px questions). Now it grows with the screen and the text scales with
+   BOTH the width and the height, so a 1366×768 laptop and a 1080p monitor each
+   get the largest size that still fits the whole question + options. */
+@media (min-width: 1000px) and (min-height: 600px) {
+  .quiz-modal {
+    max-width: clamp(740px, 62vw, 1040px);
+    max-height: calc(100vh - 48px);
+  }
+  @supports (height: 100dvh) {
+    .quiz-modal {
+      max-height: calc(100dvh - 48px);
+    }
+  }
+  .quiz-header {
+    padding: 18px 30px;
+  }
+  .quiz-header-title {
+    font-size: clamp(13px, calc(0.35vw + 9px), 16px);
+  }
+  .quiz-close {
+    width: 34px;
+    height: 34px;
+    font-size: 16px;
+  }
+  .quiz-body {
+    padding: clamp(20px, 3vh, 34px) clamp(26px, 2.6vw, 46px);
+  }
+  .quiz-qnum {
+    font-size: 12.5px;
+    margin-bottom: 14px;
+  }
+  .quiz-timer {
+    margin-bottom: clamp(12px, 2vh, 20px);
+  }
+  .quiz-timer-text {
+    font-size: clamp(16px, calc(0.4vw + 10px), 20px);
+    min-width: 76px;
+  }
+  .quiz-timer-bar {
+    height: 8px;
+    border-radius: 4px;
+  }
+  .quiz-src {
+    font-size: clamp(13px, calc(0.3vw + 9px), 15px);
+    margin-bottom: 8px;
+  }
+  .quiz-question {
+    font-size: clamp(18px, calc(min(0.95vw, 1.6vh) + 10px), 27px);
+    line-height: 1.55;
+    margin-bottom: clamp(16px, 2.6vh, 28px);
+  }
+  .quiz-option {
+    font-size: clamp(16px, calc(min(0.55vw, 1vh) + 10px), 21px);
+    line-height: 1.45;
+    gap: 14px;
+    padding: clamp(12px, 1.9vh, 19px) clamp(16px, 1.3vw, 24px);
+    margin-bottom: clamp(9px, 1.4vh, 14px);
+  }
+  .quiz-option-letter {
+    min-width: 28px;
+    font-size: 1.05em;
+  }
+  .quiz-explain {
+    font-size: clamp(15px, calc(0.45vw + 9.5px), 18.5px);
+    padding: 16px 20px;
+    margin-top: 16px;
+  }
+  .quiz-footer {
+    padding: 16px 30px;
+  }
+  .quiz-nav-btn {
+    font-size: 12.5px;
+    padding: 12px 26px;
+  }
+  .quiz-score-label {
+    font-size: 13px;
+  }
+  /* result screen */
+  .quiz-result-verdict {
+    font-size: clamp(20px, calc(1vw + 10px), 26px);
+  }
+  .quiz-result-breakdown {
+    max-width: 460px;
+  }
+  .qr-num {
+    font-size: 28px;
+  }
+  .qr-cap {
+    font-size: 12px;
+  }
+  .quiz-retry-btn {
+    font-size: 13px;
+    padding: 13px 30px;
+  }
+  .test-weak {
+    max-width: 560px;
+  }
+  .test-weak-head {
+    font-size: 12.5px;
+  }
+  .test-weak-row {
+    font-size: 15px;
+    padding: 9px 14px;
+  }
+}
