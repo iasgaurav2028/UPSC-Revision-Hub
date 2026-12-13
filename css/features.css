@@ -355,3 +355,45 @@
     transition: none;
   }
 }
+
+/* ── Exam flow: notices, submitted banner, review tags ───── */
+.quiz-notice {
+  font-size: 12.5px;
+  color: var(--gold-light);
+  background: rgba(201, 168, 76, 0.1);
+  border: 1px solid var(--gold-border);
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin: 0 0 10px;
+  animation: noticeFade 5s ease forwards;
+}
+@keyframes noticeFade {
+  0%,
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.quiz-submitted {
+  font-size: 12px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 10px;
+  text-align: center;
+}
+.quiz-review-tag {
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+.rv-ok {
+  color: var(--green);
+}
+.rv-bad {
+  color: var(--danger);
+}
+.quiz-nav-btn {
+  transition: opacity 0.15s;
+}

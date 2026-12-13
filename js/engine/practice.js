@@ -9,7 +9,18 @@
 // ║  single session. There are no separate                       ║
 // ║  flashcard/true-false/fill-blank/match modes.                ║
 // ╚══════════════════════════════════════════════════════════╝
-let quizState = { index: 0, answers: [], questions: [] };
+// ── Exam flow ───────────────────────────────────────────────────────
+// A quiz runs in three phases (quizState.phase):
+//   "taking" — like a real online MCQ exam: one question at a time, a timer,
+//              NO Prev button, NO right/wrong feedback and NO explanations.
+//              You may change your pick until you press Next/Submit.
+//   "done"   — the result screen shown after you submit.
+//   "review" — only reachable from the result screen ("Review answers"):
+//              every question with your answer, the correct answer and the
+//              explanation, with Prev/Next.
+// answers[i]:  null = not reached yet · 0-3 = chosen option
+//              -1 = time ran out with nothing chosen · -2 = skipped
+let quizState = { index: 0, answers: [], questions: [], phase: "taking" };
 let currentPracticeNodeId = null;
 // "topic" = one topic's quiz;  "test" = random chapter test (see tests.js)
 let quizSession = { mode: "topic", unitId: null, size: 0 };
@@ -63,9 +74,15 @@ function tickQuestionTimer() {
   if (left <= 0) {
     const i = quizTimer.index;
     stopQuestionTimer();
-    if (quizState.index === i && quizState.answers[i] === null) {
-      quizState.answers[i] = -1; // -1 = timed out
-      renderQuizQuestion();
+    if (quizState.phase === "taking" && quizState.index === i) {
+      // keep the option that was picked (if any); otherwise mark timed out
+      const had = quizState.answers[i] !== null;
+      if (!had) quizState.answers[i] = -1;
+      quizState.notice = had
+        ? `⏱ Time’s up on question ${i + 1} — your selected answer was recorded.`
+        : `⏱ Time’s up on question ${i + 1} — marked unanswered.`;
+      quizState.index++;
+      renderQuizQuestion(); // moves on (or submits after the last question)
     }
   }
 }
@@ -79,6 +96,7 @@ function openQuiz(nodeId) {
     index: 0,
     answers: new Array(quiz.questions.length).fill(null),
     questions: quiz.questions,
+    phase: "taking",
   };
   document.getElementById("quizTitle").textContent = quiz.title.toUpperCase();
   document.getElementById("quizOverlay").classList.add("active");
@@ -95,6 +113,7 @@ function openQuizSession(opts) {
     index: 0,
     answers: new Array(opts.questions.length).fill(null),
     questions: opts.questions,
+    phase: "taking",
   };
   document.getElementById("quizTitle").textContent = opts.title.toUpperCase();
   document.getElementById("quizOverlay").classList.add("active");
@@ -107,6 +126,47 @@ function closeQuiz() {
   document.getElementById("quizOverlay").classList.remove("active");
 }
 
+// × button / click outside: if a test is still being taken, ask first —
+// leaving throws the attempt away.
+function requestCloseQuiz() {
+  const live =
+    quizState.phase === "taking" &&
+    quizState.questions.length > 0 &&
+    quizState.index < quizState.questions.length;
+  if (live) {
+    let ok = true;
+    try {
+      ok = window.confirm("Leave this test? Your answers so far will be lost.");
+    } catch (err) {}
+    if (!ok) return;
+  }
+  closeQuiz();
+}
+
+// footer text + Next/Submit label for the question on screen
+function refreshQuizFooter() {
+  const { index, questions, answers, phase } = quizState;
+  const last = index === questions.length - 1;
+  const next = document.getElementById("quizNextBtn");
+  const prev = document.getElementById("quizPrevBtn");
+  const label = document.getElementById("quizScoreLabel");
+  next.disabled = false;
+  if (phase === "review") {
+    prev.style.visibility = "visible";
+    prev.disabled = index === 0;
+    next.textContent = last ? "Back to results ▶" : "Next ▶";
+    const score = answers.filter((a, i) => a === questions[i].correct).length;
+    label.textContent = `Review · ${score}/${questions.length} correct`;
+    return;
+  }
+  // taking: no way back
+  prev.style.visibility = "hidden";
+  const chosen = answers[index] !== null && answers[index] >= 0;
+  next.textContent = last ? "Submit ✓" : chosen ? "Next ▶" : "Skip ▶";
+  const answered = answers.filter((a) => a !== null && a >= 0).length;
+  label.textContent = `Answered: ${answered}/${questions.length}`;
+}
+
 function renderQuizQuestion() {
   const { index, questions, answers } = quizState;
   const footer = document.getElementById("quizFooter");
@@ -117,31 +177,48 @@ function renderQuizQuestion() {
     return;
   }
 
+  const review = quizState.phase === "review";
   footer.style.display = "flex";
   progressFill.style.width = (index / questions.length) * 100 + "%";
 
   const q = questions[index];
-  const selected = answers[index];
+  const selected = answers[index]; // see answer codes at the top of this file
   const letters = ["A", "B", "C", "D"];
 
   let html = `<div class="quiz-qnum">QUESTION ${index + 1} OF ${questions.length}</div>`;
-  if (selected === null) {
+  if (!review) {
+    if (quizState.notice) {
+      html += `<div class="quiz-notice">${esc(quizState.notice)}</div>`;
+      quizState.notice = null;
+    }
     html += `<div class="quiz-timer" id="quizTimer" role="timer" aria-label="Time left for this question">
       <span class="quiz-timer-text" id="quizTimerText">⏱ ${fmtClock(quizLimitFor(q))}</span>
       <div class="quiz-timer-bar"><div class="quiz-timer-fill" id="quizTimerFill"></div></div>
     </div>`;
+  } else {
+    const status =
+      selected === q.correct
+        ? `<span class="rv-ok">✓ Correct</span>`
+        : selected === -1
+          ? `<span class="rv-bad">⏱ Time ran out</span>`
+          : selected === -2 || selected === null
+            ? `<span class="rv-bad">Skipped</span>`
+            : `<span class="rv-bad">✗ Incorrect — you chose ${letters[selected]}</span>`;
+    html += `<div class="quiz-review-tag">${status}</div>`;
   }
 
   const questionText = Array.isArray(q.q)
     ? q.q.map((line) => esc(line)).join("<br>")
     : esc(q.q);
 
-  if (q.__src) html += `<div class="quiz-src">📘 ${esc(q.__src)}</div>`;
+  // the source topic is a hint, so it is only shown while reviewing
+  if (review && q.__src)
+    html += `<div class="quiz-src">📘 ${esc(q.__src)}</div>`;
   html += `<div class="quiz-question">${questionText}</div>`;
   html += `<div class="quiz-options">`;
   q.options.forEach((opt, i) => {
     let cls = "quiz-option";
-    if (selected !== null) {
+    if (review) {
       if (i === q.correct) cls += " correct";
       else if (i === selected) cls += " incorrect";
     } else if (i === selected) {
@@ -153,45 +230,46 @@ function renderQuizQuestion() {
     </div>`;
   });
   html += `</div>`;
-  if (selected !== null) {
-    html += `<div class="quiz-explain active">💡 ${selected === -1 ? "<b>Time’s up</b> — the correct answer is highlighted. " : ""}${esc(q.explain)}</div>`;
+  if (review) {
+    html += `<div class="quiz-explain active">💡 ${esc(q.explain)}</div>`;
   }
 
   document.getElementById("quizBody").innerHTML = html;
-  if (selected === null) startQuestionTimer();
-  else {
+  document.getElementById("quizBody").scrollTop = 0;
+
+  if (review) {
     stopQuestionTimer();
-    // make sure the explanation that just appeared is fully in view
-    const ex = document.querySelector(".quiz-explain.active");
-    if (ex) ex.scrollIntoView({ block: "nearest", behavior: "smooth" });
-  }
-
-  document.querySelectorAll(".quiz-option").forEach((opt) => {
-    opt.addEventListener("click", () => {
-      if (quizState.answers[quizState.index] !== null) return;
-      const i = parseInt(opt.getAttribute("data-optindex"), 10);
-      quizState.answers[quizState.index] = i;
-      renderQuizQuestion();
+  } else {
+    startQuestionTimer();
+    // picking (or changing) an answer just marks it — no feedback, no re-render,
+    // so the clock keeps running
+    document.querySelectorAll(".quiz-option").forEach((opt) => {
+      opt.addEventListener("click", () => {
+        if (quizState.phase !== "taking") return;
+        const i = parseInt(opt.getAttribute("data-optindex"), 10);
+        quizState.answers[quizState.index] = i;
+        document.querySelectorAll(".quiz-option").forEach((o) => {
+          o.classList.toggle(
+            "selected",
+            parseInt(o.getAttribute("data-optindex"), 10) === i,
+          );
+        });
+        refreshQuizFooter();
+      });
     });
-  });
-
-  document.getElementById("quizPrevBtn").disabled = index === 0;
-  document.getElementById("quizNextBtn").textContent =
-    index === questions.length - 1 ? "Finish ▶" : "Next ▶";
-  document.getElementById("quizNextBtn").disabled = selected === null;
-
-  const score = answers.filter((a, i) => a === questions[i].correct).length;
-  document.getElementById("quizScoreLabel").textContent =
-    `Score: ${score}/${questions.length}`;
+  }
+  refreshQuizFooter();
 }
 
 function renderQuizResult() {
   stopQuestionTimer();
+  quizState.phase = "done";
   const { questions, answers } = quizState;
   const total = questions.length;
   const score = answers.filter((a, i) => a === questions[i].correct).length;
   const timedOut = answers.filter((a) => a === -1).length;
-  const wrong = total - score - timedOut; // timed-out questions are shown separately
+  const skipped = answers.filter((a) => a === -2 || a === null).length;
+  const wrong = total - score - timedOut - skipped; // timed-out / skipped shown separately
   const pct = Math.round((score / total) * 100);
   document.getElementById("quizProgressFill").style.width = "100%";
   document.getElementById("quizFooter").style.display = "none";
@@ -208,12 +286,14 @@ function renderQuizResult() {
 
   document.getElementById("quizBody").innerHTML = `
     <div class="quiz-result">
+      <div class="quiz-submitted">✓ Test submitted</div>
       <div class="quiz-result-ring">${svgRing(pct, ringColor, 150, 13, pct + "%", score + "/" + total)}</div>
       <div class="quiz-result-verdict" style="color:${ringColor}">${verdict}</div>
       <div class="quiz-result-breakdown">
         <div class="qr-stat qr-correct"><span class="qr-num">${score}</span><span class="qr-cap">Correct</span></div>
         <div class="qr-stat qr-wrong"><span class="qr-num">${wrong}</span><span class="qr-cap">Incorrect</span></div>
         ${timedOut ? `<div class="qr-stat"><span class="qr-num">${timedOut}</span><span class="qr-cap">Timed out</span></div>` : ""}
+        ${skipped ? `<div class="qr-stat"><span class="qr-num">${skipped}</span><span class="qr-cap">Skipped</span></div>` : ""}
         <div class="qr-stat"><span class="qr-num">${total}</span><span class="qr-cap">Total</span></div>
       </div>
       ${quizSession.mode === "test" ? testBreakdownHtml(questions, answers) : ""}
@@ -230,6 +310,7 @@ function renderQuizResult() {
   });
   if (quizSession.mode === "test") bindTestBreakdown();
   document.getElementById("quizReviewBtn").addEventListener("click", () => {
+    quizState.phase = "review"; // review exists only after the test is submitted
     quizState.index = 0;
     document.getElementById("quizFooter").style.display = "flex";
     renderQuizQuestion();
@@ -251,16 +332,24 @@ function renderQuizResult() {
 }
 
 document.getElementById("quizPrevBtn").addEventListener("click", () => {
-  if (quizState.index > 0) {
+  // going back is only possible while REVIEWING a submitted test
+  if (quizState.phase === "review" && quizState.index > 0) {
     quizState.index--;
     renderQuizQuestion();
   }
 });
 document.getElementById("quizNextBtn").addEventListener("click", () => {
+  if (quizState.phase === "taking") {
+    stopQuestionTimer();
+    if (quizState.answers[quizState.index] === null)
+      quizState.answers[quizState.index] = -2; // skipped
+  }
   quizState.index++;
-  renderQuizQuestion();
+  renderQuizQuestion(); // after the last question this shows the result (= submit)
 });
-document.getElementById("quizClose").addEventListener("click", closeQuiz);
+document
+  .getElementById("quizClose")
+  .addEventListener("click", requestCloseQuiz);
 document.getElementById("quizOverlay").addEventListener("click", (e) => {
-  if (e.target.id === "quizOverlay") closeQuiz();
+  if (e.target.id === "quizOverlay") requestCloseQuiz();
 });
