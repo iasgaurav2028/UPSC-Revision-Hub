@@ -49,10 +49,16 @@ const DATA_ch5_amendability = {
     traps: [
       {
         label: "Common Traps",
-        lines: ["Preamble CAN be amended", "Amended once, not twice", "44th Amendment did not change its words", "Date 26 Nov 1949 remains"],
+        lines: [
+          "Preamble CAN be amended",
+          "Amended once, not twice",
+          "44th Amendment did not change its words",
+          "Date 26 Nov 1949 remains",
+        ],
       },
     ],
-    mainsAngle: "The Preamble is amendable, yet its fundamental ideas are protected. This allows constitutional growth without loss of identity.",
+    mainsAngle:
+      "The Preamble is amendable, yet its fundamental ideas are protected. This allows constitutional growth without loss of identity.",
     mainsTheme: "Amendable but not destructible",
     recall: [
       "Kesavananda: amendable, subject to basic structure",

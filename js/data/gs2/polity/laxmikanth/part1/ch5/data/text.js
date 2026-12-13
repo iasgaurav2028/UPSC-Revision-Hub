@@ -50,14 +50,25 @@ const DATA_ch5_text = {
     traps: [
       {
         label: "Dates",
-        lines: ["13 Dec 1946: Resolution moved", "22 Jan 1947: Resolution adopted", "26 Nov 1949: Constitution adopted", "26 Jan 1950: Constitution commenced"],
+        lines: [
+          "13 Dec 1946: Resolution moved",
+          "22 Jan 1947: Resolution adopted",
+          "26 Nov 1949: Constitution adopted",
+          "26 Jan 1950: Constitution commenced",
+        ],
       },
       {
         label: "Word Placement",
-        lines: ["Justice has 3 dimensions", "Liberty covers 5 items", "Equality is of status and opportunity", "Dignity and unity-integrity fall under Fraternity"],
+        lines: [
+          "Justice has 3 dimensions",
+          "Liberty covers 5 items",
+          "Equality is of status and opportunity",
+          "Dignity and unity-integrity fall under Fraternity",
+        ],
       },
     ],
-    mainsAngle: "The Preamble states who gives the Constitution its authority, what kind of State it creates and what that State must achieve. It condenses the constitutional vision into a single declaration.",
+    mainsAngle:
+      "The Preamble states who gives the Constitution its authority, what kind of State it creates and what that State must achieve. It condenses the constitutional vision into a single declaration.",
     mainsTheme: "Authority, nature, objectives and date",
     recall: [
       "Palkhivala: identity card",

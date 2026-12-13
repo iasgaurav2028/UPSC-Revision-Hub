@@ -224,7 +224,8 @@ function renderQuizResult() {
     </div>`;
 
   document.getElementById("quizRetryBtn").addEventListener("click", () => {
-    if (quizSession.mode === "test") startChapterTest(quizSession.unitId, quizSession.size);
+    if (quizSession.mode === "test")
+      startChapterTest(quizSession.unitId, quizSession.size);
     else openQuiz(currentPracticeNodeId);
   });
   if (quizSession.mode === "test") bindTestBreakdown();

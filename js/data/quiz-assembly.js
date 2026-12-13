@@ -83,6 +83,13 @@ const QUIZ_DATA = {
   "ch5-partOfTheConstitution": QUIZ_ch5_partOfTheConstitution,
   "ch5-amendability": QUIZ_ch5_amendability,
 
+  "ch6-union": QUIZ_ch6_union,
+  "ch6-reorganise": QUIZ_ch6_reorganise,
+  "ch6-bangladesh": QUIZ_ch6_bangladesh,
+  "ch6-evolution": QUIZ_ch6_evolution,
+  "ch6-newstates": QUIZ_ch6_newstates,
+  "ch6-table64": QUIZ_ch6_table64,
+
   "news-budget-2025": QUIZ_news_budget_2025,
   "news-budget-2026": QUIZ_news_budget_2026,
   "news-budget-static": QUIZ_news_budget_static,

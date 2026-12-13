@@ -160,7 +160,9 @@
 }
 
 /* ───────── 4. DRAWER mode ───────── */
-@media (max-width: 860px), (max-height: 520px) and (orientation: landscape), (max-device-width: 1000px) and (pointer: coarse) {
+@media (max-width: 860px),
+  (max-height: 520px) and (orientation: landscape),
+  (max-device-width: 1000px) and (pointer: coarse) {
   .sidebar {
     position: fixed;
     top: 0;
@@ -235,8 +237,9 @@
 
 /* ───────── 6. Quiz window fits any height / rotation ───────── */
 .quiz-overlay {
-  padding: max(20px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right))
-    max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+  padding: max(20px, env(safe-area-inset-top))
+    max(20px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom))
+    max(20px, env(safe-area-inset-left));
 }
 .quiz-modal {
   max-height: 88vh;
@@ -253,14 +256,16 @@
 }
 @media (max-width: 680px) {
   .quiz-overlay {
-    padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
-      max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+    padding: max(8px, env(safe-area-inset-top))
+      max(8px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom))
+      max(8px, env(safe-area-inset-left));
   }
 }
 @media (max-height: 520px) {
   .quiz-overlay {
-    padding: max(6px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
-      max(6px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+    padding: max(6px, env(safe-area-inset-top))
+      max(8px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom))
+      max(8px, env(safe-area-inset-left));
   }
   .quiz-modal {
     max-width: 760px;
@@ -508,11 +513,25 @@
     column-gap: 32px;
     align-items: center;
   }
-  .dash-hero-eyebrow { grid-area: eyebrow; }
-  .dash-hero-title { grid-area: title; white-space: nowrap; }
-  .dash-hero-sub { grid-area: sub; }
-  .dash-hero-tags { grid-area: tags; justify-content: flex-end; align-content: center; }
-  .dash-hero-tricolour { grid-area: bar; margin-top: 18px; }
+  .dash-hero-eyebrow {
+    grid-area: eyebrow;
+  }
+  .dash-hero-title {
+    grid-area: title;
+    white-space: nowrap;
+  }
+  .dash-hero-sub {
+    grid-area: sub;
+  }
+  .dash-hero-tags {
+    grid-area: tags;
+    justify-content: flex-end;
+    align-content: center;
+  }
+  .dash-hero-tricolour {
+    grid-area: bar;
+    margin-top: 18px;
+  }
 }
 /* mid-width hero (too narrow for two columns): centre the text so the box
    looks balanced instead of leaving an empty right half */
