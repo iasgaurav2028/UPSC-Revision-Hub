@@ -25,6 +25,65 @@ let currentPracticeNodeId = null;
 // "topic" = one topic's quiz;  "test" = random chapter test (see tests.js)
 let quizSession = { mode: "topic", unitId: null, size: 0 };
 
+// ── Reading notes WITHOUT losing your results ───────────────────────
+// "Open notes" on the result / review screen used to close the whole quiz
+// window, so the results were gone and you couldn't open the next weak
+// topic. Now the window is only PARKED: the results stay in memory, the
+// notes open, and a "↩ Back to results" pill stays on screen until you tap
+// it (or dismiss it, or start another quiz).
+let quizParked = null; // { phase: "done" | "review", index }
+
+function parkQuizForNotes() {
+  if (quizState.phase !== "done" && quizState.phase !== "review") return false;
+  quizParked = { phase: quizState.phase, index: quizState.index };
+  stopQuestionTimer();
+  document.getElementById("quizOverlay").classList.remove("active");
+  showQuizReturnPill();
+  return true;
+}
+function resumeParkedQuiz() {
+  if (!quizParked) return;
+  const p = quizParked;
+  quizParked = null;
+  hideQuizReturnPill();
+  document.getElementById("quizOverlay").classList.add("active");
+  if (p.phase === "review") {
+    quizState.phase = "review";
+    quizState.index = p.index;
+    renderQuizQuestion();
+  } else {
+    renderQuizResult(); // already recorded — does not count as a new attempt
+  }
+}
+function clearParkedQuiz() {
+  if (!quizParked) return;
+  quizParked = null;
+  quizState.phase = "closed";
+  hideQuizReturnPill();
+}
+function showQuizReturnPill() {
+  let el = document.getElementById("quizReturnPill");
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "quizReturnPill";
+    el.className = "quiz-return";
+    el.setAttribute("role", "region");
+    el.setAttribute("aria-label", "Your test");
+    el.innerHTML = `<button type="button" class="quiz-return-main" id="quizReturnBtn"></button>
+      <button type="button" class="quiz-return-x" id="quizReturnX" aria-label="Dismiss" title="Dismiss">✕</button>`;
+    document.body.appendChild(el);
+    document.getElementById("quizReturnBtn").addEventListener("click", resumeParkedQuiz);
+    document.getElementById("quizReturnX").addEventListener("click", clearParkedQuiz);
+  }
+  document.getElementById("quizReturnBtn").textContent =
+    quizParked && quizParked.phase === "review" ? "↩ Back to review" : "↩ Back to results";
+  el.classList.add("show");
+}
+function hideQuizReturnPill() {
+  const el = document.getElementById("quizReturnPill");
+  if (el) el.classList.remove("show");
+}
+
 // ── Per-question countdown (like an online MCQ exam) ──────────────
 // Every question gets QUIZ_SECONDS_PER_QUESTION seconds (a single
 // question can override it with a `seconds: N` field). When time runs
@@ -104,6 +163,7 @@ function tickQuestionTimer() {
 }
 
 function openQuiz(nodeId) {
+  clearParkedQuiz();
   const quiz = QUIZ_DATA[nodeId];
   if (!quiz || !quiz.questions || quiz.questions.length === 0) return;
   currentPracticeNodeId = nodeId;
@@ -123,6 +183,7 @@ function openQuiz(nodeId) {
 // Start a quiz from a ready-made list of questions (used by random
 // chapter tests). opts: { mode, unitId, size, title, questions }
 function openQuizSession(opts) {
+  clearParkedQuiz();
   quizSession = { mode: opts.mode, unitId: opts.unitId, size: opts.size };
   currentPracticeNodeId = null;
   quizState = {
@@ -138,6 +199,7 @@ function openQuizSession(opts) {
 }
 
 function closeQuiz() {
+  clearParkedQuiz();
   stopQuestionTimer();
   quizState.phase = "closed";
   document.getElementById("quizOverlay").classList.remove("active");
@@ -272,7 +334,10 @@ function renderQuizQuestion() {
     : esc(q.q);
 
   // the source topic is a hint, so it is only shown while reviewing
-  if (review && q.__src) html += `<div class="quiz-src">📘 ${esc(q.__src)}</div>`;
+  if (review && q.__src)
+    html += `<div class="quiz-src">📘 ${esc(q.__src)}${
+      q.__leaf ? ` <button type="button" class="quiz-src-open" data-open-topic="${esc(q.__leaf)}">Open notes ↗</button>` : ""
+    }</div>`;
   html += `<div class="quiz-question">${questionText}</div>`;
   html += `<div class="quiz-options">`;
   q.options.forEach((opt, i) => {
@@ -298,6 +363,7 @@ function renderQuizQuestion() {
 
   if (review) {
     stopQuestionTimer();
+    bindTestBreakdown(); // wires the "Open notes ↗" button of this question
   } else {
     startQuestionTimer();
     // picking (or changing) an answer just marks it — no feedback, no re-render,

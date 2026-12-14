@@ -197,6 +197,7 @@ function startChapterTest(unitId, size) {
   size = size || testSize;
 
   // Show the quiz window straight away with a loading message.
+  clearParkedQuiz();
   stopQuestionTimer();
   quizState = { index: 0, answers: [], questions: [], phase: "loading" };
   document.getElementById("quizTitle").textContent = unit.title.toUpperCase();
@@ -275,6 +276,7 @@ function testBreakdownHtml(questions, answers) {
   if (!weak.length) return `<div class="test-weak"><div class="test-weak-head">All topics answered correctly 🎉</div></div>`;
   return `<div class="test-weak">
     <div class="test-weak-head">Topics to revisit</div>
+    <div class="test-weak-hint">Your results stay saved while you read — use “↩ Back to results” to return.</div>
     ${weak
       .slice(0, 8)
       .map(
@@ -285,11 +287,14 @@ function testBreakdownHtml(questions, answers) {
   </div>`;
 }
 
+// "Open notes" buttons on the result / review screens: PARK the quiz window
+// (results stay in memory, a "↩ Back to results" pill appears) instead of
+// closing it, then show the topic's notes.
 function bindTestBreakdown() {
   document.querySelectorAll("[data-open-topic]").forEach((b) =>
     b.addEventListener("click", () => {
       const id = b.getAttribute("data-open-topic");
-      closeQuiz();
+      if (!parkQuizForNotes()) closeQuiz();
       openNoteFromSideList(id);
     }),
   );

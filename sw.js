@@ -7,7 +7,7 @@
    CACHE_VERSION is rewritten by build-bundle.js on every build, so
    old caches are cleaned up automatically after each update.
    ═══════════════════════════════════════════════════════════ */
-const CACHE_VERSION = "4d91635c";
+const CACHE_VERSION = "a18773c5";
 const CACHE = "upsc-hub-" + CACHE_VERSION;
 
 const SHELL = [

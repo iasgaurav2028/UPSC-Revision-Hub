@@ -19,6 +19,7 @@
  * USAGE (project root):
  *   node rebalance-quiz-answers.js --dry-run   preview the before/after
  *   node rebalance-quiz-answers.js             rewrite the quiz files
+ *   node rebalance-quiz-answers.js --only part1/ch8   only a new chapter's quizzes
  *   node validate.js && node build-bundle.js
  *
  * Deterministic (fixed seed) and verified: after rewriting each file the
@@ -33,6 +34,11 @@ const vm = require("vm");
 const root = __dirname;
 const dataRoot = path.join(root, "js", "data");
 const dryRun = process.argv.includes("--dry-run");
+// --only <text>: touch ONLY quiz files whose path contains <text>, e.g.
+//   node rebalance-quiz-answers.js --only part1/ch8        (a new chapter)
+// so quizzes you already balanced are left exactly as they are.
+const onlyIdx = process.argv.indexOf("--only");
+const only = onlyIdx > -1 ? process.argv[onlyIdx + 1] : null;
 const SEED = 20281;
 
 // ── helpers ──────────────────────────────────────────────────────
@@ -104,7 +110,13 @@ const LIT = /"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|`(?:[^`\\]|\\.)*`/g;
 const BLOCK = /options:\s*\[([\s\S]*?)\]\s*,\s*correct:\s*(\d)/g;
 
 // ── pass 1: read everything, work out the target positions ───────
-const files = walk(dataRoot).sort();
+const files = walk(dataRoot)
+  .filter((f) => !only || f.split(path.sep).join("/").includes(only))
+  .sort();
+if (only && !files.length) {
+  console.error('No quiz files match --only "' + only + '"');
+  process.exit(1);
+}
 const parsed = files.map((f) => {
   const src = fs.readFileSync(f, "utf8");
   return { f, src, quiz: evalQuiz(src) };
