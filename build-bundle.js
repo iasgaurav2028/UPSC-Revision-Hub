@@ -296,6 +296,10 @@ function main() {
 // source under js/data/ or js/engine/, then re-run: node build-bundle.js
 // ═══════════════════════════════════════════════════════════
 
+// Phone-fit redirect in progress (see the top of index.html): don't start a
+// second copy of the app on this page.
+if (window.__PHONE_FIT_REDIRECT) throw new Error("UPSC hub: switching to the phone view");
+
 const TREE_DATA = ${JSON.stringify(skeleton)};
 
 `;

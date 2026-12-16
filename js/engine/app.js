@@ -131,6 +131,7 @@ document.addEventListener("keydown", (e) => {
 // ╚══════════════════════════════════════════════════════════╝
 function goHome() {
   selectedId = null;
+  if (typeof hideNoteNavBar === "function") hideNoteNavBar();
   // Reset the sidebar to the tree view and clear any note selection.
   if (typeof sidebarView !== "undefined") {
     sidebarView = "tree";

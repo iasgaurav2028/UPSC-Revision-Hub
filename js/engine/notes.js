@@ -18,6 +18,7 @@ function setDashboardBg(on) {
 }
 
 function renderDashboard() {
+  hideNoteNavBar(); // the ◀ ▶ note arrows belong to note pages only
   document.getElementById("topbarTitle").textContent = "Dashboard";
   setDashboardBg(true);
   let html = `<div class="dash-pane">
@@ -97,6 +98,7 @@ function renderDashboard() {
 }
 
 function renderSyllabusOverview() {
+  hideNoteNavBar();
   document.getElementById("topbarTitle").textContent = "UPSC Syllabus";
   document.getElementById("notesContent").innerHTML = `
     <div class="note-header">
@@ -219,6 +221,7 @@ const TIMELINE_EVENTS = [
 ];
 
 function renderTimelineView() {
+  hideNoteNavBar();
   setDashboardBg(false);
   document.getElementById("topbarTitle").textContent =
     "Constitutional Timeline";
@@ -297,6 +300,7 @@ function getAllLeafNodesWithPath() {
 }
 
 function renderBrowseAllView() {
+  hideNoteNavBar();
   setDashboardBg(false);
   document.getElementById("topbarTitle").textContent = "Browse All Topics";
   const container = document.getElementById("notesContent");

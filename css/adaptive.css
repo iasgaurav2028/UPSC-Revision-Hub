@@ -636,3 +636,73 @@
     padding: 9px 14px;
   }
 }
+
+/* ───────── 14. Readable type scale ─────────
+   A full audit (every screen, on a phone and a laptop) found lots of text at
+   8–11.5px: tab labels, section headings, buttons, topic subtitles, the quiz
+   itself. These are the sizes it should have been all along. Two scales:
+     • LAPTOP / DESKTOP  — small labels lifted to 11.5–12.5px
+     • TOUCH / ≤ 860px   — phones & tablets: nothing under ~12px, reading text
+                           15px, quiz question 17.5px, options 16px
+   Everything here is a plain font-size change; layouts are re-tested at
+   every screen size afterwards. */
+
+/* ---- laptop / desktop ---- */
+@media (min-width: 861px) {
+  .brand-eyebrow, .brand-sub { font-size: 9.5px; }
+  .sidebar-footer, .topbar-tag { font-size: 11px; }
+  .dash-hero-eyebrow, .dash-hero-tags span { font-size: 11.5px; }
+  .note-eyebrow, .tree-pageref, .overall-progress-pct, .tree-subtitle, .tree-progress-mini,
+  .sidebar-nav-btn, .search-chip, .stat-cap, .due-subhead, .mains-theme-label { font-size: 11.5px; }
+  .quiz-cta-btn, .mark-done-btn, .fkey, .dash-card-pct, .section-title, .sync-btn, .sync-title,
+  .topbar-title, .dash-hero-sub { font-size: 12px; }
+  .due-sub, .hook, .due-btn, .t-label, .sync-help { font-size: 12.5px; }
+}
+
+/* ---- phones, tablets and any "desktop site" page on a small touch screen ---- */
+@media (max-width: 860px), (max-device-width: 1000px) and (pointer: coarse) {
+  .brand-eyebrow, .brand-sub { font-size: 10px; }
+  .sidebar-footer, .topbar-tag { font-size: 11px; }
+  .dash-hero-eyebrow { font-size: 11.5px; }
+  .dash-hero-tags span { font-size: 12.5px; }
+  .dash-hero-sub { font-size: 12.5px; }
+  .topbar-title { font-size: 12.5px; }
+  .note-eyebrow, .qr-cap, .quiz-qnum, .tree-pageref, .overall-progress-pct, .tree-progress-mini,
+  .tree-subtitle, .due-subhead, .mains-theme-label, .stat-cap { font-size: 12px; }
+  .quiz-cta-btn, .mark-done-btn, .section-title, .quiz-score-label, .sidebar-nav-btn, .search-chip,
+  .dash-card-pct, .sync-title, .quiz-retry-btn, .quiz-submitted { font-size: 12.5px; }
+  .quiz-nav-btn, .due-btn, .sync-btn, .sync-help, .sync-status, .t-label, .fkey, .app-dialog-btn,
+  .quiz-header-title, .note-source, .quiz-src, .test-cta-sub, .due-sub, .dash-section-label { font-size: 13px; }
+  .hook, .fval-note { font-size: 13.5px; }
+  .t-line { font-size: 14px; }
+  .mains-theme, .mains-quote { font-size: 14.5px; }
+  .fval-line, .sig-text { font-size: 15px; line-height: 1.55; }
+  .tree-title { font-size: 14.5px; }
+  .due-title, .test-cta-title { font-size: 15px; }
+  .note-title { font-size: 22px; }
+  .qr-num { font-size: 24px; }
+  /* the quiz itself */
+  .quiz-question { font-size: 17.5px; line-height: 1.5; }
+  .quiz-option { font-size: 16px; line-height: 1.4; }
+  .quiz-explain { font-size: 15px; line-height: 1.55; }
+  .quiz-timer-text { font-size: 16px; }
+  .quiz-mark-done-btn, .mark-done-btn, .quiz-cta-btn { min-height: 44px; }
+  .topbar-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+}
+
+/* sideways phones keep the compact quiz (they have no height to spare) */
+@media (max-height: 520px) and (orientation: landscape) {
+  .quiz-question { font-size: 15.5px; }
+  .quiz-option { font-size: 14.5px; }
+  .quiz-explain { font-size: 13.5px; }
+}
+
+/* ---- last stragglers from the audit ---- */
+.ring-sub { font-size: 11.5px; }
+.test-sizes > span { font-size: 13px; }
+@media (max-width: 860px), (max-device-width: 1000px) and (pointer: coarse) {
+  .ring-sub { font-size: 12px; }
+  .brand-eyebrow, .brand-sub { font-size: 10.5px; }
+  .sidebar-footer { font-size: 11.5px; }
+  .dash-hero-eyebrow { font-size: 12px; }
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UPSC Master Notes — Complete Syllabus</title>
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="theme-color" content="#0a1628" />
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #0a1628; }
+      iframe { position: absolute; left: 0; top: 0; border: 0; background: #0a1628; transform-origin: 0 0; }
+    </style>
+  </head>
+  <body>
+    <iframe id="phoneFrame" title="UPSC Master Notes" allow="fullscreen" allowfullscreen></iframe>
+    <script>
+      /* PHONE-FIT wrapper (see the script at the top of index.html).
+         A phone using "Desktop site" mode shows pages ~980px wide, shrunk ~0.4×.
+         Here the real site runs inside a frame exactly as wide as the phone's
+         screen and that frame is scaled up to fill the page, so the site lays
+         itself out — and looks — like the normal phone version. */
+      (function () {
+        var f = document.getElementById("phoneFrame");
+        var q = new URLSearchParams(location.search).get("u") || "";
+        var target = /^\/[^\/\\]/.test(q) ? q : "./"; // same-site paths only
+        function ratio() {
+          return window.innerWidth / (screen.width || window.innerWidth);
+        }
+        function fit() {
+          var sw = screen.width;
+          var s = ratio();
+          // phone turned sideways / no longer shrunk → normal page
+          if (s < 1.2) {
+            location.replace(target);
+            return false;
+          }
+          f.style.width = sw + "px";
+          f.style.height = Math.ceil(window.innerHeight / s) + "px";
+          f.style.transform = "scale(" + s + ")";
+          return true;
+        }
+        if (fit()) {
+          f.src = target;
+          try {
+            history.replaceState(null, "", target); // keep the normal address in the URL bar
+          } catch (e) {}
+          window.addEventListener("resize", fit);
+        }
+      })();
+    </script>
+  </body>
+</html>
