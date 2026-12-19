@@ -26,7 +26,7 @@ function renderDashboard() {
       <div class="dash-hero-target" aria-hidden="true"></div>
       <div class="dash-hero-content">
         <div class="dash-hero-eyebrow">🎯 Civil Services Examination</div>
-        <div class="dash-hero-title">UPSC Target 2028</div>
+        <div class="dash-hero-title" role="heading" aria-level="1">UPSC Target 2028</div>
         <div class="dash-hero-sub">Master Notes &nbsp;·&nbsp; Complete Syllabus &nbsp;·&nbsp; Prelims + Mains</div>
         <div class="dash-hero-tags">
           <span>Integrity</span><span>Honesty</span><span>Justice</span><span>Empathy</span><span>Courage</span><span>Objectivity</span>
@@ -59,6 +59,7 @@ function renderDashboard() {
     </div>
     <div class="dash-section-label">Revise today</div>
     <div class="due-card" id="dueCardHost"></div>
+    ${mistakesCtaHtml()}
     <button class="test-cta" id="openTestsBtn"><span class="test-cta-title">🎲 Random chapter test</span><span class="test-cta-sub">10–30 random questions from any chapter’s quizzes</span></button>
     <div class="dash-section-label">Subjects</div>
     <div class="dash-grid">`;
@@ -79,6 +80,7 @@ function renderDashboard() {
   html += `</div></div>`; // .dash-grid + .dash-pane
   document.getElementById("notesContent").innerHTML = html;
   renderDueInto(document.getElementById("dueCardHost"), 6);
+  bindMistakesCta();
   const testsBtn = document.getElementById("openTestsBtn");
   if (testsBtn) testsBtn.addEventListener("click", openTestsView);
 
@@ -103,7 +105,7 @@ function renderSyllabusOverview() {
   document.getElementById("notesContent").innerHTML = `
     <div class="note-header">
       <div class="note-eyebrow">Reference &nbsp;·&nbsp; Overview</div>
-      <div class="note-title">UPSC Syllabus Structure</div>
+      <div class="note-title" role="heading" aria-level="1">UPSC Syllabus Structure</div>
       <div class="note-source">Papers: GS-1, GS-2, GS-3, GS-4 &amp; Essay (Mains)</div>
     </div>
     <div class="section-title">📋 Paper-wise Breakdown</div>
@@ -233,7 +235,7 @@ function renderTimelineView() {
 
   let html = `<div class="timeline-header">
     <div class="note-eyebrow">Visualization &nbsp;·&nbsp; Chapter 1</div>
-    <div class="note-title">Constitutional Evolution Timeline</div>
+    <div class="note-title" role="heading" aria-level="1">Constitutional Evolution Timeline</div>
     <div class="note-source">${minYear} — ${maxYear} &nbsp;·&nbsp; Company Rule &amp; Crown Rule &nbsp;·&nbsp; tap any point to open its notes</div>
   </div>`;
 
@@ -313,7 +315,7 @@ function renderBrowseAllView() {
 
   let html = `<div class="browse-header">
     <div class="note-eyebrow">Visualization &nbsp;·&nbsp; Flat Topic Index</div>
-    <div class="note-title">Browse All Topics</div>
+    <div class="note-title" role="heading" aria-level="1">Browse All Topics</div>
     <div class="note-source">${filtered.length} topics${browseFilterSubject !== "all" ? " in " + esc(DASHBOARD_IDS.includes(browseFilterSubject) ? findNode(TREE_DATA, browseFilterSubject).title : browseFilterSubject) : ""}</div>
   </div>`;
 
@@ -654,7 +656,7 @@ function renderStandardNote(node) {
   html += `<div class="note-header"><div class="note-title-row"><div>`;
   html += `<div class="note-eyebrow">${esc(crumbInfo.crumb)}</div>`;
   html += `<div class="note-title-line">
-    <div class="note-title">${esc(node.title)}</div>
+    <div class="note-title" role="heading" aria-level="1">${esc(node.title)}</div>
     <button class="icon-toggle-btn bookmark-toggle ${isBookmarked ? "active" : ""}" id="bookmarkBtn" title="Bookmark this note">${isBookmarked ? "🔖" : "📑"}</button>
     <button class="icon-toggle-btn favourite-toggle ${isFavourited ? "active" : ""}" id="favouriteBtn" title="Favourite this topic">${isFavourited ? "⭐" : "☆"}</button>
   </div>`;
@@ -802,12 +804,12 @@ function renderNewsArticleNote(node) {
   html += `<div class="note-header"><div class="note-title-row"><div>`;
   if (isClipping) {
     html += `<div class="note-eyebrow">📰 The Hindu &nbsp;·&nbsp; ${esc(n.date || "")} &nbsp;·&nbsp; ${esc(n.subject || "")}</div>`;
-    html += `<div class="note-title">${esc(node.title)}</div>`;
+    html += `<div class="note-title" role="heading" aria-level="1">${esc(node.title)}</div>`;
     if (n.section)
       html += `<div class="note-source">Section: ${esc(n.section)}</div>`;
   } else {
     html += `<div class="note-eyebrow">${esc(crumbInfo.crumb)}</div>`;
-    html += `<div class="note-title">${esc(node.title)}</div>`;
+    html += `<div class="note-title" role="heading" aria-level="1">${esc(node.title)}</div>`;
     const belowBits = [
       n.subject || crumbInfo.subject,
       n.date,

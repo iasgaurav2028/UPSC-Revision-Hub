@@ -33,6 +33,30 @@
       })();
     </script>
     <title>UPSC Master Notes — Complete Syllabus</title>
+    <meta
+      name="description"
+      content="UPSC Civil Services master notes for Prelims and Mains: complete syllabus, topic-wise notes, timed MCQ tests, spaced revision and a progress tracker."
+    />
+    <link rel="canonical" href="https://iasgaurav2028.github.io/UPSC-Revision-Hub/" />
+    <!-- Link preview (WhatsApp, Telegram, X, Facebook …) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="UPSC Master Notes" />
+    <meta property="og:title" content="UPSC Master Notes — Complete Syllabus" />
+    <meta
+      property="og:description"
+      content="Topic-wise notes, timed MCQ tests, spaced revision and a progress tracker for UPSC Prelims + Mains."
+    />
+    <meta property="og:url" content="https://iasgaurav2028.github.io/UPSC-Revision-Hub/" />
+    <meta property="og:image" content="https://iasgaurav2028.github.io/UPSC-Revision-Hub/images/social-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="UPSC Master Notes — Complete Syllabus" />
+    <meta
+      name="twitter:description"
+      content="Topic-wise notes, timed MCQ tests, spaced revision and a progress tracker for UPSC Prelims + Mains."
+    />
+    <meta name="twitter:image" content="https://iasgaurav2028.github.io/UPSC-Revision-Hub/images/social-card.jpg" />
     <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
     <!-- Fonts are self-hosted (css/fonts.css + fonts/) — no Google request. -->
     <link rel="manifest" href="manifest.webmanifest" />
@@ -44,14 +68,14 @@
   views.css, and responsive.css. To edit styles, open the relevant
   file inside css/ directly — you never need to touch this line.
 -->
-    <link rel="stylesheet" href="css/main.css?v=765c91c5" />
+    <link rel="stylesheet" href="css/main.css?v=073d4b32" />
   </head>
 
   <body>
     <div class="app">
-      <div class="overlay" id="overlay"></div>
+      <div class="overlay" id="overlay" aria-hidden="true"></div>
 
-      <div class="sidebar" id="sidebar">
+      <div class="sidebar" id="sidebar" role="complementary" aria-label="Syllabus navigation">
         <div class="brand">
           <button
             class="menu-btn close-drawer"
@@ -119,7 +143,7 @@
           <div class="overall-progress-pct" id="overallPct">0%</div>
         </div>
         <div class="search-filters" id="searchFilters"></div>
-        <div class="search-wrap">
+        <div class="search-wrap" role="search">
           <input
             type="text"
             class="search-input"
@@ -129,13 +153,13 @@
           <span class="search-icon">🔍</span>
           <div class="search-results" id="searchResults"></div>
         </div>
-        <div class="sidebar-nav" id="sidebarNav"></div>
+        <div class="sidebar-nav" id="sidebarNav" role="navigation" aria-label="Sidebar views"></div>
         <div class="tree-container" id="treeContainer"></div>
         <div class="sidebar-footer">GS 1–4 · ESSAY · FULL SYLLABUS</div>
       </div>
 
       <div class="main">
-        <div class="topbar">
+        <div class="topbar" role="banner">
           <button class="menu-btn" id="menuBtn" aria-label="Open menu">
             ☰
           </button>
@@ -165,7 +189,7 @@
           </button>
           <div class="topbar-tag">UPSC 2027–28</div>
         </div>
-        <div class="notes-scroll">
+        <div class="notes-scroll" role="main" aria-label="Notes">
           <div class="notes-content" id="notesContent"></div>
         </div>
         <div class="note-nav-fab-group" id="noteNavFabGroup">
@@ -245,7 +269,7 @@
       </div>
     </div>
 
-    <div class="quiz-overlay" id="quizOverlay">
+    <div class="quiz-overlay" id="quizOverlay" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
       <div class="quiz-modal">
         <div class="quiz-header">
           <div class="quiz-header-title" id="quizTitle">PRACTICE HUB</div>
@@ -287,7 +311,7 @@
   Never edit js/bundle.js or js/content/*.js directly; edit the source
   files under js/data/ (or js/engine/) and re-run the command above.
 -->
-    <script src="js/bundle.js?v=765c91c5"></script>
+    <script src="js/bundle.js?v=073d4b32"></script>
     <script>
       // Offline support: cache the app so it opens without internet.
       if ("serviceWorker" in navigator && location.protocol !== "file:") {

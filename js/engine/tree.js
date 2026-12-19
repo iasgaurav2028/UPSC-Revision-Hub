@@ -27,7 +27,7 @@ function renderTree(nodes, depth, rootId) {
     const accentColor = getSubjectColor(currentRootId);
 
     html += `<div>`;
-    html += `<div class="tree-row ${isSelected ? "selected" : ""}" data-id="${node.id}" data-haschildren="${hasChildren}" data-isleaf="${node.id === "syllabus" ? "special" : isLeaf}" style="padding-left:${rowPadding}px; ${isSelected ? `border-left-color:${accentColor};` : ""}">`;
+    html += `<div class="tree-row ${isSelected ? "selected" : ""}" role="treeitem" tabindex="-1" aria-level="${depth + 1}" aria-selected="${isSelected}"${hasChildren ? ` aria-expanded="${isExpanded}"` : ""} data-id="${node.id}" data-haschildren="${hasChildren}" data-isleaf="${node.id === "syllabus" ? "special" : isLeaf}" style="padding-left:${rowPadding}px; ${isSelected ? `border-left-color:${accentColor};` : ""}">`;
     html += `<span class="tree-chevron ${hasChildren ? (isExpanded ? "expanded" : "") : "hidden"}" style="${depth === 0 ? `color:${accentColor};` : ""}">▶</span>`;
     if (isLeaf) {
       html += `<span class="tree-check ${isDone ? "done" : ""}" data-checkid="${node.id}" style="${isDone ? `background:${accentColor};border-color:${accentColor};` : ""}">${isDone ? "✓" : ""}</span>`;
@@ -48,7 +48,7 @@ function renderTree(nodes, depth, rootId) {
     if (hasChildren) {
       // Fixed small margin for the connector line only — does NOT compound
       // across nesting levels (each child renders its own indent via padding).
-      html += `<div class="tree-children ${isExpanded ? "" : "collapsed"}" style="margin-left:14px">`;
+      html += `<div class="tree-children ${isExpanded ? "" : "collapsed"}" role="group" style="margin-left:14px">`;
       html += renderTree(node.children, depth + 1, currentRootId);
       html += `</div>`;
     }
@@ -59,14 +59,75 @@ function renderTree(nodes, depth, rootId) {
 
 function refreshTree() {
   if (sidebarView !== "tree") return; // don't overwrite an alternate view
-  document.getElementById("treeContainer").innerHTML = renderTree(
-    TREE_DATA,
-    0,
-    null,
-  );
+  const container = document.getElementById("treeContainer");
+  // remember keyboard focus: the tree is re-drawn after every click / key press
+  const focused = container.contains(document.activeElement) ? document.activeElement : null;
+  const focusId = focused && focused.getAttribute ? focused.getAttribute("data-id") : null;
+  container.innerHTML = renderTree(TREE_DATA, 0, null);
+  container.setAttribute("role", "tree");
+  container.setAttribute("aria-label", "Syllabus");
   attachTreeHandlers();
+  // one tab stop for the whole tree (roving tabindex): the focused row, else
+  // the selected row, else the first row
+  const rowFor = (id) => (id ? container.querySelector(`.tree-row[data-id="${id}"]`) : null);
+  const stop = rowFor(focusId) || container.querySelector(".tree-row.selected") || container.querySelector(".tree-row");
+  if (stop) stop.setAttribute("tabindex", "0");
+  if (focusId && rowFor(focusId)) rowFor(focusId).focus({ preventScroll: true });
   refreshOverallProgress();
 }
+
+// Keyboard support for the syllabus tree (↑ ↓ Home End, → expands / enters,
+// ← collapses / goes to parent, Enter or Space opens a topic).
+(function () {
+  const container = document.getElementById("treeContainer");
+  const visibleRows = () =>
+    Array.from(container.querySelectorAll(".tree-row")).filter((r) => !r.closest(".tree-children.collapsed"));
+  const moveTo = (row) => {
+    if (!row) return;
+    container.querySelectorAll('.tree-row[tabindex="0"]').forEach((r) => r.setAttribute("tabindex", "-1"));
+    row.setAttribute("tabindex", "0");
+    row.focus();
+  };
+  container.addEventListener("keydown", (e) => {
+    const row = e.target.closest && e.target.closest(".tree-row");
+    if (!row || sidebarView !== "tree") return;
+    const rows = visibleRows();
+    const i = rows.indexOf(row);
+    const id = row.getAttribute("data-id");
+    const hasChildren = row.getAttribute("data-haschildren") === "true";
+    let handled = true;
+    switch (e.key) {
+      case "ArrowDown": moveTo(rows[Math.min(rows.length - 1, i + 1)]); break;
+      case "ArrowUp": moveTo(rows[Math.max(0, i - 1)]); break;
+      case "Home": moveTo(rows[0]); break;
+      case "End": moveTo(rows[rows.length - 1]); break;
+      case "ArrowRight":
+        if (hasChildren && !expanded[id]) {
+          expanded[id] = true;
+          saveExpanded();
+          refreshTree();
+        } else if (hasChildren) moveTo(rows[i + 1]);
+        break;
+      case "ArrowLeft":
+        if (hasChildren && expanded[id]) {
+          expanded[id] = false;
+          saveExpanded();
+          refreshTree();
+        } else {
+          const group = row.closest(".tree-children");
+          moveTo(group && group.previousElementSibling);
+        }
+        break;
+      case "Enter":
+      case " ":
+        row.click();
+        break;
+      default:
+        handled = false;
+    }
+    if (handled) e.preventDefault();
+  });
+})();
 
 function refreshOverallProgress() {
   const p = overallProgress();
@@ -112,6 +173,11 @@ function renderSidebarNav() {
 
 function switchSidebarView() {
   const container = document.getElementById("treeContainer");
+  if (sidebarView !== "tree") {
+    // the other panels are plain lists / forms, not the syllabus tree
+    container.removeAttribute("role");
+    container.removeAttribute("aria-label");
+  }
   if (sidebarView === "tree") {
     refreshTree();
     return;

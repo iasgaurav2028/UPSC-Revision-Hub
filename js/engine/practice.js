@@ -396,6 +396,27 @@ function renderQuizResult() {
   document.getElementById("quizProgressFill").style.width = "100%";
   document.getElementById("quizFooter").style.display = "none";
 
+  // Record the result ONCE per attempt (opening "Review answers" and finishing
+  // again must not count as another attempt). Done before drawing so the
+  // mistake-bank summary can be shown on this screen.
+  if (!quizState.recorded) {
+    quizState.recorded = true;
+    quizState.mistakeSummary = recordMistakes(
+      questions,
+      answers,
+      quizSession.mode === "topic" ? currentPracticeNodeId : null,
+    );
+    if (quizSession.mode === "test") {
+      finishChapterTest(quizSession.unitId, questions, answers);
+    } else {
+      const node = findNode(TREE_DATA, currentPracticeNodeId);
+      if (node) {
+        recordQuizResult(currentPracticeNodeId, score, total);
+        logRevisionEvent(node, `quiz: ${score}/${total} (${pct}%)`);
+      }
+    }
+  }
+
   const ringColor = pct >= 75 ? "#5fb3a3" : pct >= 40 ? "#C9A84C" : "#e8886b";
   const verdict =
     pct >= 85
@@ -411,6 +432,7 @@ function renderQuizResult() {
       <div class="quiz-submitted">✓ Test submitted</div>
       <div class="quiz-result-ring">${svgRing(pct, ringColor, 150, 13, pct + "%", score + "/" + total)}</div>
       <div class="quiz-result-verdict" style="color:${ringColor}">${verdict}</div>
+      ${mistakeNoteHtml(quizState.mistakeSummary)}
       <div class="quiz-result-breakdown">
         <div class="qr-stat qr-correct"><span class="qr-num">${score}</span><span class="qr-cap">Correct</span></div>
         <div class="qr-stat qr-wrong"><span class="qr-num">${wrong}</span><span class="qr-cap">Incorrect</span></div>
@@ -421,7 +443,7 @@ function renderQuizResult() {
       ${quizSession.mode === "test" ? testBreakdownHtml(questions, answers) : ""}
       <div class="quiz-result-actions">
         <button class="quiz-retry-btn" id="quizReviewBtn">Review answers</button>
-        <button class="quiz-retry-btn primary" id="quizRetryBtn">${quizSession.mode === "test" ? "New random test" : "Retry quiz"}</button>
+        <button class="quiz-retry-btn primary" id="quizRetryBtn">${quizSession.mode === "test" ? (quizSession.unitId === MISTAKES_UNIT ? "Retest mistakes" : "New random test") : "Retry quiz"}</button>
       </div>
     </div>`;
 
@@ -436,20 +458,6 @@ function renderQuizResult() {
     document.getElementById("quizFooter").style.display = "flex";
     renderQuizQuestion();
   });
-
-  // Record the result once per attempt (opening "Review answers" and
-  // finishing again must not count as another attempt).
-  if (quizState.recorded) return;
-  quizState.recorded = true;
-  if (quizSession.mode === "test") {
-    finishChapterTest(quizSession.unitId, questions, answers);
-    return;
-  }
-  const node = findNode(TREE_DATA, currentPracticeNodeId);
-  if (node) {
-    recordQuizResult(currentPracticeNodeId, score, total);
-    logRevisionEvent(node, `quiz: ${score}/${total} (${pct}%)`);
-  }
 }
 
 document.getElementById("quizPrevBtn").addEventListener("click", () => {

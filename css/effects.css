@@ -399,7 +399,7 @@
    toggles the .has-dash-bg class (see setDashboardBg in notes.js), so
    note pages keep the calm plain background. A dark overlay keeps the
    hero title and the subject cards readable over the artwork.
-   Save the picture as  images/dashboard-hero.jpg  at the project root.
+   Save the picture as  images/dashboard-hero.webp  at the project root.
    ═══════════════════════════════════════════════════════════ */
 .main.has-dash-bg {
   background:
@@ -408,7 +408,7 @@
       rgba(8, 15, 28, 0.8) 0%,
       rgba(10, 18, 32, 0.88) 100%
     ),
-    url("../images/dashboard-hero.jpg") center top / cover no-repeat,
+    url("../images/dashboard-hero.webp") center top / cover no-repeat,
     var(--bg-main);
 }
 
@@ -422,7 +422,7 @@
         rgba(8, 15, 28, 0.8) 0%,
         rgba(10, 18, 32, 0.9) 100%
       ),
-      url("../images/dashboard-hero.jpg") center center / cover no-repeat,
+      url("../images/dashboard-hero.webp") center center / cover no-repeat,
       var(--bg-main);
   }
 }
@@ -437,7 +437,7 @@
         rgba(8, 15, 28, 0.82) 0%,
         rgba(10, 18, 32, 0.9) 100%
       ),
-      url("../images/dashboard-hero.jpg") center center / cover no-repeat,
+      url("../images/dashboard-hero.webp") center center / cover no-repeat,
       var(--bg-main);
   }
 }

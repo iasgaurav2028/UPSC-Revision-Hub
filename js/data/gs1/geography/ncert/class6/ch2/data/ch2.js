@@ -13,7 +13,7 @@ const DATA_geo6_ch2 = {
         type: "image",
         size: "full",
         title: "🌍 Earth's Important Lines, Zones & Angles (Overview)",
-        src: "images/geo-earth-lines-zones-angles.jpg",
+        src: "images/geo-earth-lines-zones-angles.webp",
         caption:
           "One-look overview: major lines of latitude (90°N to 90°S), the three heat zones, both hemispheres, angles of incidence, and why these lines matter.",
       },

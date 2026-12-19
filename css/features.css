@@ -440,3 +440,24 @@
   from { opacity: 0; transform: translateY(14px); }
   to { opacity: 1; transform: none; }
 }
+
+/* ── Mistake bank ───────────────────────────────────────── */
+.mistakes-cta { border-left-color: var(--roli); border-color: rgba(227, 86, 47, 0.35); }
+.mistakes-cta .test-cta-title { color: #f0a58c; }
+.mistakes-cta .test-cta-title b { color: var(--gold-light); }
+.mistakes-row { border-left-color: var(--roli); }
+.due-btn:disabled { opacity: 0.45; cursor: default; }
+.quiz-mistake-note {
+  font-size: 13.5px;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--text);
+  background: rgba(227, 86, 47, 0.1);
+  border: 1px solid rgba(227, 86, 47, 0.3);
+  border-radius: 8px;
+  padding: 8px 14px;
+  margin: 2px auto 14px;
+  max-width: 460px;
+}
+.quiz-mistake-note b { color: var(--gold-light); }
+.test-cta + .test-cta { margin-top: -14px; }

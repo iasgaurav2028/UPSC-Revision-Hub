@@ -27,6 +27,7 @@ const SYNC_KEYS = [
   "upsc-srs",
   "upsc-test-results",
   "upsc-test-seen",
+  "upsc-mistakes",
 ];
 const SYNC_FILE = "upsc-progress.json";
 const SYNC_DESC = "UPSC Revision Hub — progress (auto-generated)";
@@ -192,6 +193,22 @@ function mergeData(a, b) {
     ts[id] = Array.from(new Set([].concat(ua[id] || [], ub[id] || []))).slice(-4000);
   });
   out["upsc-test-seen"] = ts;
+  // mistake bank: union; if both sides have an entry keep the most recent one
+  // (with the larger miss count)
+  const ma = a["upsc-mistakes"] || {};
+  const mb = b["upsc-mistakes"] || {};
+  const mm = {};
+  new Set([...Object.keys(ma), ...Object.keys(mb)]).forEach((k) => {
+    const x = ma[k];
+    const y = mb[k];
+    if (!x || !y) {
+      mm[k] = x || y;
+      return;
+    }
+    const latest = (x.ts || 0) >= (y.ts || 0) ? x : y;
+    mm[k] = Object.assign({}, latest, { w: Math.max(x.w || 1, y.w || 1) });
+  });
+  out["upsc-mistakes"] = mm;
   return out;
 }
 

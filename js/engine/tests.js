@@ -192,6 +192,7 @@ function buildTestQuestions(unit, size) {
 
 // ── Starting a test ──────────────────────────────────────────────
 function startChapterTest(unitId, size) {
+  if (unitId === MISTAKES_UNIT) return startMistakesTest(size);
   const unit = testUnitById(unitId);
   if (!unit) return;
   size = size || testSize;
@@ -329,6 +330,7 @@ function renderTestsInto(host) {
     <div class="test-sizes"><span>Questions</span>${TEST_SIZES.map(
       (n) => `<button class="search-chip ${n === testSize ? "active" : ""}" data-size="${n}">${n}</button>`,
     ).join("")}</div>`;
+  html += mistakesRowHtml();
   if (!units.length) html += `<div class="due-empty">No quizzes available yet.</div>`;
   let lastTop = null;
   units.forEach((u) => {
@@ -349,6 +351,9 @@ function renderTestsInto(host) {
       } catch (err) {}
       renderTestsInto(host);
     }),
+  );
+  host.querySelectorAll("[data-start-mistakes]").forEach((b) =>
+    b.addEventListener("click", () => startMistakesTest(testSize)),
   );
   host.querySelectorAll("[data-start]").forEach((b) =>
     b.addEventListener("click", () => startChapterTest(b.getAttribute("data-start"), testSize)),

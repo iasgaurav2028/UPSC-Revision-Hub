@@ -637,6 +637,7 @@ const SYNC_KEYS = [
   "upsc-srs",
   "upsc-test-results",
   "upsc-test-seen",
+  "upsc-mistakes",
 ];
 const SYNC_FILE = "upsc-progress.json";
 const SYNC_DESC = "UPSC Revision Hub — progress (auto-generated)";
@@ -802,6 +803,22 @@ function mergeData(a, b) {
     ts[id] = Array.from(new Set([].concat(ua[id] || [], ub[id] || []))).slice(-4000);
   });
   out["upsc-test-seen"] = ts;
+  // mistake bank: union; if both sides have an entry keep the most recent one
+  // (with the larger miss count)
+  const ma = a["upsc-mistakes"] || {};
+  const mb = b["upsc-mistakes"] || {};
+  const mm = {};
+  new Set([...Object.keys(ma), ...Object.keys(mb)]).forEach((k) => {
+    const x = ma[k];
+    const y = mb[k];
+    if (!x || !y) {
+      mm[k] = x || y;
+      return;
+    }
+    const latest = (x.ts || 0) >= (y.ts || 0) ? x : y;
+    mm[k] = Object.assign({}, latest, { w: Math.max(x.w || 1, y.w || 1) });
+  });
+  out["upsc-mistakes"] = mm;
   return out;
 }
 
@@ -1560,6 +1577,7 @@ function buildTestQuestions(unit, size) {
 
 // ── Starting a test ──────────────────────────────────────────────
 function startChapterTest(unitId, size) {
+  if (unitId === MISTAKES_UNIT) return startMistakesTest(size);
   const unit = testUnitById(unitId);
   if (!unit) return;
   size = size || testSize;
@@ -1697,6 +1715,7 @@ function renderTestsInto(host) {
     <div class="test-sizes"><span>Questions</span>${TEST_SIZES.map(
       (n) => `<button class="search-chip ${n === testSize ? "active" : ""}" data-size="${n}">${n}</button>`,
     ).join("")}</div>`;
+  html += mistakesRowHtml();
   if (!units.length) html += `<div class="due-empty">No quizzes available yet.</div>`;
   let lastTop = null;
   units.forEach((u) => {
@@ -1717,6 +1736,9 @@ function renderTestsInto(host) {
       } catch (err) {}
       renderTestsInto(host);
     }),
+  );
+  host.querySelectorAll("[data-start-mistakes]").forEach((b) =>
+    b.addEventListener("click", () => startMistakesTest(testSize)),
   );
   host.querySelectorAll("[data-start]").forEach((b) =>
     b.addEventListener("click", () => startChapterTest(b.getAttribute("data-start"), testSize)),
@@ -1742,6 +1764,217 @@ function openTestsView() {
   renderSidebarNav();
   switchSidebarView();
   if (typeof openSidebar === "function") openSidebar();
+}
+
+// ── js/engine/mistakes.js ──
+// ╔══════════════════════════════════════════════════════════════════╗
+// ║  MISTAKES.JS — the mistake bank + "Fix my mistakes" test           ║
+// ║                                                                    ║
+// ║  Every question you get WRONG, SKIP or run out of time on — in any ║
+// ║  topic quiz or chapter test — is saved to a bank. "Fix my          ║
+// ║  mistakes" re-tests exactly those questions, hardest first.        ║
+// ║  Answer a banked question correctly twice IN A ROW (in any quiz)   ║
+// ║  and it leaves the bank; get it wrong again and its streak resets. ║
+// ║                                                                    ║
+// ║  Storage: localStorage "upsc-mistakes" (synced / exported like the ║
+// ║  rest of your progress):                                           ║
+// ║     { "<topicId>#<question hash>": { leaf, h, w, s, ts } }         ║
+// ║       w = times missed · s = correct-in-a-row since the last miss  ║
+// ║  A question is identified by a hash of its TEXT (not its position) ║
+// ║  so editing / re-ordering quiz files never mixes entries up.       ║
+// ╚══════════════════════════════════════════════════════════════════╝
+
+const MISTAKE_CLEAR_STREAK = 2;
+const MISTAKES_UNIT = "__mistakes__";
+
+let mistakes = {};
+try {
+  mistakes = JSON.parse(localStorage.getItem("upsc-mistakes") || "{}");
+} catch (err) {
+  mistakes = {};
+}
+
+function saveMistakes() {
+  try {
+    localStorage.setItem("upsc-mistakes", JSON.stringify(mistakes));
+  } catch (err) {}
+  scheduleSync();
+}
+
+function mistakeCount() {
+  return Object.keys(mistakes).length;
+}
+
+// 32-bit FNV-1a hash of the question text, in base 36
+function questionHash(q) {
+  const text = Array.isArray(q.q) ? q.q.join("\n") : String(q.q);
+  let h = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i);
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return h.toString(36);
+}
+
+// Called once per submitted quiz / test.
+// Returns { added, again, cleared, left } for the result screen.
+function recordMistakes(questions, answers, fallbackLeaf) {
+  const out = { added: 0, again: 0, cleared: 0, progress: 0, left: 0 };
+  const now = Date.now();
+  let changed = false;
+  questions.forEach((q, i) => {
+    const leaf = q.__leaf || fallbackLeaf;
+    if (!leaf) return;
+    const h = questionHash(q);
+    const key = leaf + "#" + h;
+    if (answers[i] === q.correct) {
+      const e = mistakes[key];
+      if (!e) return;
+      e.s = (e.s || 0) + 1;
+      if (e.s >= MISTAKE_CLEAR_STREAK) {
+        delete mistakes[key];
+        out.cleared++;
+      } else out.progress++;
+      changed = true;
+    } else {
+      const e = mistakes[key];
+      if (e) {
+        e.w = (e.w || 1) + 1;
+        e.s = 0;
+        e.ts = now;
+        out.again++;
+      } else {
+        mistakes[key] = { leaf, h, w: 1, s: 0, ts: now };
+        out.added++;
+      }
+      changed = true;
+    }
+  });
+  if (changed) saveMistakes();
+  out.left = mistakeCount();
+  return out;
+}
+
+// one-line summary on the result screen
+function mistakeNoteHtml(sum) {
+  if (!sum || (!sum.added && !sum.again && !sum.cleared && !sum.progress)) return "";
+  const bits = [];
+  if (sum.added) bits.push(`<b>${sum.added}</b> new saved`);
+  if (sum.again) bits.push(`<b>${sum.again}</b> missed again`);
+  if (sum.progress) bits.push(`<b>${sum.progress}</b> one right answer from cleared`);
+  if (sum.cleared) bits.push(`<b>${sum.cleared}</b> cleared ✓`);
+  return `<div class="quiz-mistake-note">🛠 Mistake bank: ${bits.join(" · ")} — <b>${sum.left}</b> left</div>`;
+}
+
+// ── The "Fix my mistakes" test ───────────────────────────────────
+function startMistakesTest(size) {
+  clearParkedQuiz();
+  stopQuestionTimer();
+  size = size || testSize;
+  quizState = { index: 0, answers: [], questions: [], phase: "loading" };
+  quizSession = { mode: "test", unitId: MISTAKES_UNIT, size };
+  document.getElementById("quizTitle").textContent = "MY MISTAKES · RETEST";
+  document.getElementById("quizOverlay").classList.add("active");
+  document.getElementById("quizFooter").style.display = "none";
+  document.getElementById("quizProgressFill").style.width = "0%";
+
+  const entries = Object.entries(mistakes);
+  if (!entries.length) {
+    document.getElementById("quizBody").innerHTML =
+      `<div class="quiz-question" style="text-align:center">Your mistake bank is empty — questions you get wrong in any quiz or test will collect here.</div>`;
+    quizState.phase = "closed";
+    return;
+  }
+  document.getElementById("quizBody").innerHTML =
+    `<div class="quiz-question" style="text-align:center">Gathering your mistakes…</div>`;
+
+  const chunks = new Set();
+  entries.forEach(([, e]) => {
+    const n = findNode(TREE_DATA, e.leaf);
+    if (n && n.chunk) chunks.add(n.chunk);
+  });
+  let left = chunks.size;
+  const go = () => {
+    if (quizState.phase !== "loading") return; // closed while loading
+    const pool = [];
+    let dropped = false;
+    entries.forEach(([key, e]) => {
+      const quiz = QUIZ_DATA[e.leaf];
+      const q = quiz && Array.isArray(quiz.questions) ? quiz.questions.find((x) => questionHash(x) === e.h) : null;
+      const node = findNode(TREE_DATA, e.leaf);
+      if (!q || !node) {
+        delete mistakes[key]; // the question was edited or removed — forget it
+        dropped = true;
+        return;
+      }
+      pool.push({ e, q, title: node.title });
+    });
+    if (dropped) saveMistakes();
+    if (!pool.length) {
+      document.getElementById("quizBody").innerHTML =
+        `<div class="quiz-question" style="text-align:center">Nothing left to fix — your mistake bank is empty. 🎉</div>`;
+      quizState.phase = "closed";
+      return;
+    }
+    // hardest first (most misses, then the one you missed longest ago); ties random
+    shuffleInPlace(pool);
+    pool.sort((a, b) => (b.e.w || 1) - (a.e.w || 1) || (a.e.ts || 0) - (b.e.ts || 0));
+    const picked = shuffleInPlace(pool.slice(0, Math.min(size, pool.length)));
+    openQuizSession({
+      mode: "test",
+      unitId: MISTAKES_UNIT,
+      size: picked.length,
+      title: "My mistakes · retest",
+      questions: picked.map((p) => ({
+        q: p.q.q,
+        options: p.q.options,
+        correct: p.q.correct,
+        explain: p.q.explain,
+        __src: p.title,
+        __leaf: p.e.leaf,
+      })),
+    });
+    if (typeof closeMobileDrawer === "function") closeMobileDrawer();
+  };
+  if (!left) go();
+  else chunks.forEach((c) => ensureChunkLoaded(c, () => --left === 0 && go()));
+}
+
+// ── Where it shows up ────────────────────────────────────────────
+function mistakesRowHtml() {
+  const n = mistakeCount();
+  const r = testResults[MISTAKES_UNIT];
+  const topics = new Set(Object.values(mistakes).map((e) => e.leaf)).size;
+  const eff = Math.min(testSize, n);
+  const sub = n
+    ? `${n} question${n === 1 ? "" : "s"} to fix · from ${topics} topic${topics === 1 ? "" : "s"}${r ? ` · ${r.attempts} retest${r.attempts === 1 ? "" : "s"}` : ""}`
+    : "Nothing here yet — questions you get wrong in any quiz or test collect here.";
+  return `<div class="due-row test-row mistakes-row" data-unit="${MISTAKES_UNIT}">
+    <div class="due-main">
+      <div class="due-title">🛠 Fix my mistakes</div>
+      <div class="due-sub">Retest exactly what you got wrong or skipped — hardest first</div>
+      <div class="due-sub">${sub}</div>
+    </div>
+    <div class="due-actions"><button class="due-btn due-ok" data-start-mistakes ${n ? "" : "disabled"}>▶ ${n ? eff : 0} Qs</button></div>
+  </div>`;
+}
+
+function mistakesCtaHtml() {
+  const n = mistakeCount();
+  return `<button class="test-cta mistakes-cta" id="openMistakesBtn">
+    <span class="test-cta-title">🛠 Fix my mistakes${n ? ` · <b>${n}</b> to fix` : ""}</span>
+    <span class="test-cta-sub">${
+      n
+        ? "Retest everything you got wrong or skipped. Get a question right twice in a row to clear it."
+        : "Nothing to fix yet — questions you get wrong in any quiz or test collect here."
+    }</span>
+  </button>`;
+}
+
+function bindMistakesCta() {
+  const b = document.getElementById("openMistakesBtn");
+  if (!b) return;
+  b.addEventListener("click", () => (mistakeCount() ? startMistakesTest(testSize) : openTestsView()));
 }
 
 // ── js/engine/dialog.js ──
@@ -1865,7 +2098,7 @@ function renderTree(nodes, depth, rootId) {
     const accentColor = getSubjectColor(currentRootId);
 
     html += `<div>`;
-    html += `<div class="tree-row ${isSelected ? "selected" : ""}" data-id="${node.id}" data-haschildren="${hasChildren}" data-isleaf="${node.id === "syllabus" ? "special" : isLeaf}" style="padding-left:${rowPadding}px; ${isSelected ? `border-left-color:${accentColor};` : ""}">`;
+    html += `<div class="tree-row ${isSelected ? "selected" : ""}" role="treeitem" tabindex="-1" aria-level="${depth + 1}" aria-selected="${isSelected}"${hasChildren ? ` aria-expanded="${isExpanded}"` : ""} data-id="${node.id}" data-haschildren="${hasChildren}" data-isleaf="${node.id === "syllabus" ? "special" : isLeaf}" style="padding-left:${rowPadding}px; ${isSelected ? `border-left-color:${accentColor};` : ""}">`;
     html += `<span class="tree-chevron ${hasChildren ? (isExpanded ? "expanded" : "") : "hidden"}" style="${depth === 0 ? `color:${accentColor};` : ""}">▶</span>`;
     if (isLeaf) {
       html += `<span class="tree-check ${isDone ? "done" : ""}" data-checkid="${node.id}" style="${isDone ? `background:${accentColor};border-color:${accentColor};` : ""}">${isDone ? "✓" : ""}</span>`;
@@ -1886,7 +2119,7 @@ function renderTree(nodes, depth, rootId) {
     if (hasChildren) {
       // Fixed small margin for the connector line only — does NOT compound
       // across nesting levels (each child renders its own indent via padding).
-      html += `<div class="tree-children ${isExpanded ? "" : "collapsed"}" style="margin-left:14px">`;
+      html += `<div class="tree-children ${isExpanded ? "" : "collapsed"}" role="group" style="margin-left:14px">`;
       html += renderTree(node.children, depth + 1, currentRootId);
       html += `</div>`;
     }
@@ -1897,14 +2130,75 @@ function renderTree(nodes, depth, rootId) {
 
 function refreshTree() {
   if (sidebarView !== "tree") return; // don't overwrite an alternate view
-  document.getElementById("treeContainer").innerHTML = renderTree(
-    TREE_DATA,
-    0,
-    null,
-  );
+  const container = document.getElementById("treeContainer");
+  // remember keyboard focus: the tree is re-drawn after every click / key press
+  const focused = container.contains(document.activeElement) ? document.activeElement : null;
+  const focusId = focused && focused.getAttribute ? focused.getAttribute("data-id") : null;
+  container.innerHTML = renderTree(TREE_DATA, 0, null);
+  container.setAttribute("role", "tree");
+  container.setAttribute("aria-label", "Syllabus");
   attachTreeHandlers();
+  // one tab stop for the whole tree (roving tabindex): the focused row, else
+  // the selected row, else the first row
+  const rowFor = (id) => (id ? container.querySelector(`.tree-row[data-id="${id}"]`) : null);
+  const stop = rowFor(focusId) || container.querySelector(".tree-row.selected") || container.querySelector(".tree-row");
+  if (stop) stop.setAttribute("tabindex", "0");
+  if (focusId && rowFor(focusId)) rowFor(focusId).focus({ preventScroll: true });
   refreshOverallProgress();
 }
+
+// Keyboard support for the syllabus tree (↑ ↓ Home End, → expands / enters,
+// ← collapses / goes to parent, Enter or Space opens a topic).
+(function () {
+  const container = document.getElementById("treeContainer");
+  const visibleRows = () =>
+    Array.from(container.querySelectorAll(".tree-row")).filter((r) => !r.closest(".tree-children.collapsed"));
+  const moveTo = (row) => {
+    if (!row) return;
+    container.querySelectorAll('.tree-row[tabindex="0"]').forEach((r) => r.setAttribute("tabindex", "-1"));
+    row.setAttribute("tabindex", "0");
+    row.focus();
+  };
+  container.addEventListener("keydown", (e) => {
+    const row = e.target.closest && e.target.closest(".tree-row");
+    if (!row || sidebarView !== "tree") return;
+    const rows = visibleRows();
+    const i = rows.indexOf(row);
+    const id = row.getAttribute("data-id");
+    const hasChildren = row.getAttribute("data-haschildren") === "true";
+    let handled = true;
+    switch (e.key) {
+      case "ArrowDown": moveTo(rows[Math.min(rows.length - 1, i + 1)]); break;
+      case "ArrowUp": moveTo(rows[Math.max(0, i - 1)]); break;
+      case "Home": moveTo(rows[0]); break;
+      case "End": moveTo(rows[rows.length - 1]); break;
+      case "ArrowRight":
+        if (hasChildren && !expanded[id]) {
+          expanded[id] = true;
+          saveExpanded();
+          refreshTree();
+        } else if (hasChildren) moveTo(rows[i + 1]);
+        break;
+      case "ArrowLeft":
+        if (hasChildren && expanded[id]) {
+          expanded[id] = false;
+          saveExpanded();
+          refreshTree();
+        } else {
+          const group = row.closest(".tree-children");
+          moveTo(group && group.previousElementSibling);
+        }
+        break;
+      case "Enter":
+      case " ":
+        row.click();
+        break;
+      default:
+        handled = false;
+    }
+    if (handled) e.preventDefault();
+  });
+})();
 
 function refreshOverallProgress() {
   const p = overallProgress();
@@ -1950,6 +2244,11 @@ function renderSidebarNav() {
 
 function switchSidebarView() {
   const container = document.getElementById("treeContainer");
+  if (sidebarView !== "tree") {
+    // the other panels are plain lists / forms, not the syllabus tree
+    container.removeAttribute("role");
+    container.removeAttribute("aria-label");
+  }
   if (sidebarView === "tree") {
     refreshTree();
     return;
@@ -2349,7 +2648,7 @@ function renderDashboard() {
       <div class="dash-hero-target" aria-hidden="true"></div>
       <div class="dash-hero-content">
         <div class="dash-hero-eyebrow">🎯 Civil Services Examination</div>
-        <div class="dash-hero-title">UPSC Target 2028</div>
+        <div class="dash-hero-title" role="heading" aria-level="1">UPSC Target 2028</div>
         <div class="dash-hero-sub">Master Notes &nbsp;·&nbsp; Complete Syllabus &nbsp;·&nbsp; Prelims + Mains</div>
         <div class="dash-hero-tags">
           <span>Integrity</span><span>Honesty</span><span>Justice</span><span>Empathy</span><span>Courage</span><span>Objectivity</span>
@@ -2382,6 +2681,7 @@ function renderDashboard() {
     </div>
     <div class="dash-section-label">Revise today</div>
     <div class="due-card" id="dueCardHost"></div>
+    ${mistakesCtaHtml()}
     <button class="test-cta" id="openTestsBtn"><span class="test-cta-title">🎲 Random chapter test</span><span class="test-cta-sub">10–30 random questions from any chapter’s quizzes</span></button>
     <div class="dash-section-label">Subjects</div>
     <div class="dash-grid">`;
@@ -2402,6 +2702,7 @@ function renderDashboard() {
   html += `</div></div>`; // .dash-grid + .dash-pane
   document.getElementById("notesContent").innerHTML = html;
   renderDueInto(document.getElementById("dueCardHost"), 6);
+  bindMistakesCta();
   const testsBtn = document.getElementById("openTestsBtn");
   if (testsBtn) testsBtn.addEventListener("click", openTestsView);
 
@@ -2426,7 +2727,7 @@ function renderSyllabusOverview() {
   document.getElementById("notesContent").innerHTML = `
     <div class="note-header">
       <div class="note-eyebrow">Reference &nbsp;·&nbsp; Overview</div>
-      <div class="note-title">UPSC Syllabus Structure</div>
+      <div class="note-title" role="heading" aria-level="1">UPSC Syllabus Structure</div>
       <div class="note-source">Papers: GS-1, GS-2, GS-3, GS-4 &amp; Essay (Mains)</div>
     </div>
     <div class="section-title">📋 Paper-wise Breakdown</div>
@@ -2556,7 +2857,7 @@ function renderTimelineView() {
 
   let html = `<div class="timeline-header">
     <div class="note-eyebrow">Visualization &nbsp;·&nbsp; Chapter 1</div>
-    <div class="note-title">Constitutional Evolution Timeline</div>
+    <div class="note-title" role="heading" aria-level="1">Constitutional Evolution Timeline</div>
     <div class="note-source">${minYear} — ${maxYear} &nbsp;·&nbsp; Company Rule &amp; Crown Rule &nbsp;·&nbsp; tap any point to open its notes</div>
   </div>`;
 
@@ -2636,7 +2937,7 @@ function renderBrowseAllView() {
 
   let html = `<div class="browse-header">
     <div class="note-eyebrow">Visualization &nbsp;·&nbsp; Flat Topic Index</div>
-    <div class="note-title">Browse All Topics</div>
+    <div class="note-title" role="heading" aria-level="1">Browse All Topics</div>
     <div class="note-source">${filtered.length} topics${browseFilterSubject !== "all" ? " in " + esc(DASHBOARD_IDS.includes(browseFilterSubject) ? findNode(TREE_DATA, browseFilterSubject).title : browseFilterSubject) : ""}</div>
   </div>`;
 
@@ -2977,7 +3278,7 @@ function renderStandardNote(node) {
   html += `<div class="note-header"><div class="note-title-row"><div>`;
   html += `<div class="note-eyebrow">${esc(crumbInfo.crumb)}</div>`;
   html += `<div class="note-title-line">
-    <div class="note-title">${esc(node.title)}</div>
+    <div class="note-title" role="heading" aria-level="1">${esc(node.title)}</div>
     <button class="icon-toggle-btn bookmark-toggle ${isBookmarked ? "active" : ""}" id="bookmarkBtn" title="Bookmark this note">${isBookmarked ? "🔖" : "📑"}</button>
     <button class="icon-toggle-btn favourite-toggle ${isFavourited ? "active" : ""}" id="favouriteBtn" title="Favourite this topic">${isFavourited ? "⭐" : "☆"}</button>
   </div>`;
@@ -3125,12 +3426,12 @@ function renderNewsArticleNote(node) {
   html += `<div class="note-header"><div class="note-title-row"><div>`;
   if (isClipping) {
     html += `<div class="note-eyebrow">📰 The Hindu &nbsp;·&nbsp; ${esc(n.date || "")} &nbsp;·&nbsp; ${esc(n.subject || "")}</div>`;
-    html += `<div class="note-title">${esc(node.title)}</div>`;
+    html += `<div class="note-title" role="heading" aria-level="1">${esc(node.title)}</div>`;
     if (n.section)
       html += `<div class="note-source">Section: ${esc(n.section)}</div>`;
   } else {
     html += `<div class="note-eyebrow">${esc(crumbInfo.crumb)}</div>`;
-    html += `<div class="note-title">${esc(node.title)}</div>`;
+    html += `<div class="note-title" role="heading" aria-level="1">${esc(node.title)}</div>`;
     const belowBits = [
       n.subject || crumbInfo.subject,
       n.date,
@@ -3807,6 +4108,27 @@ function renderQuizResult() {
   document.getElementById("quizProgressFill").style.width = "100%";
   document.getElementById("quizFooter").style.display = "none";
 
+  // Record the result ONCE per attempt (opening "Review answers" and finishing
+  // again must not count as another attempt). Done before drawing so the
+  // mistake-bank summary can be shown on this screen.
+  if (!quizState.recorded) {
+    quizState.recorded = true;
+    quizState.mistakeSummary = recordMistakes(
+      questions,
+      answers,
+      quizSession.mode === "topic" ? currentPracticeNodeId : null,
+    );
+    if (quizSession.mode === "test") {
+      finishChapterTest(quizSession.unitId, questions, answers);
+    } else {
+      const node = findNode(TREE_DATA, currentPracticeNodeId);
+      if (node) {
+        recordQuizResult(currentPracticeNodeId, score, total);
+        logRevisionEvent(node, `quiz: ${score}/${total} (${pct}%)`);
+      }
+    }
+  }
+
   const ringColor = pct >= 75 ? "#5fb3a3" : pct >= 40 ? "#C9A84C" : "#e8886b";
   const verdict =
     pct >= 85
@@ -3822,6 +4144,7 @@ function renderQuizResult() {
       <div class="quiz-submitted">✓ Test submitted</div>
       <div class="quiz-result-ring">${svgRing(pct, ringColor, 150, 13, pct + "%", score + "/" + total)}</div>
       <div class="quiz-result-verdict" style="color:${ringColor}">${verdict}</div>
+      ${mistakeNoteHtml(quizState.mistakeSummary)}
       <div class="quiz-result-breakdown">
         <div class="qr-stat qr-correct"><span class="qr-num">${score}</span><span class="qr-cap">Correct</span></div>
         <div class="qr-stat qr-wrong"><span class="qr-num">${wrong}</span><span class="qr-cap">Incorrect</span></div>
@@ -3832,7 +4155,7 @@ function renderQuizResult() {
       ${quizSession.mode === "test" ? testBreakdownHtml(questions, answers) : ""}
       <div class="quiz-result-actions">
         <button class="quiz-retry-btn" id="quizReviewBtn">Review answers</button>
-        <button class="quiz-retry-btn primary" id="quizRetryBtn">${quizSession.mode === "test" ? "New random test" : "Retry quiz"}</button>
+        <button class="quiz-retry-btn primary" id="quizRetryBtn">${quizSession.mode === "test" ? (quizSession.unitId === MISTAKES_UNIT ? "Retest mistakes" : "New random test") : "Retry quiz"}</button>
       </div>
     </div>`;
 
@@ -3847,20 +4170,6 @@ function renderQuizResult() {
     document.getElementById("quizFooter").style.display = "flex";
     renderQuizQuestion();
   });
-
-  // Record the result once per attempt (opening "Review answers" and
-  // finishing again must not count as another attempt).
-  if (quizState.recorded) return;
-  quizState.recorded = true;
-  if (quizSession.mode === "test") {
-    finishChapterTest(quizSession.unitId, questions, answers);
-    return;
-  }
-  const node = findNode(TREE_DATA, currentPracticeNodeId);
-  if (node) {
-    recordQuizResult(currentPracticeNodeId, score, total);
-    logRevisionEvent(node, `quiz: ${score}/${total} (${pct}%)`);
-  }
 }
 
 document.getElementById("quizPrevBtn").addEventListener("click", () => {
