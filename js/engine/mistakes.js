@@ -88,11 +88,13 @@ function recordMistakes(questions, answers, fallbackLeaf) {
 
 // one-line summary on the result screen
 function mistakeNoteHtml(sum) {
-  if (!sum || (!sum.added && !sum.again && !sum.cleared && !sum.progress)) return "";
+  if (!sum || (!sum.added && !sum.again && !sum.cleared && !sum.progress))
+    return "";
   const bits = [];
   if (sum.added) bits.push(`<b>${sum.added}</b> new saved`);
   if (sum.again) bits.push(`<b>${sum.again}</b> missed again`);
-  if (sum.progress) bits.push(`<b>${sum.progress}</b> one right answer from cleared`);
+  if (sum.progress)
+    bits.push(`<b>${sum.progress}</b> one right answer from cleared`);
   if (sum.cleared) bits.push(`<b>${sum.cleared}</b> cleared ✓`);
   return `<div class="quiz-mistake-note">🛠 Mistake bank: ${bits.join(" · ")} — <b>${sum.left}</b> left</div>`;
 }
@@ -131,7 +133,10 @@ function startMistakesTest(size) {
     let dropped = false;
     entries.forEach(([key, e]) => {
       const quiz = QUIZ_DATA[e.leaf];
-      const q = quiz && Array.isArray(quiz.questions) ? quiz.questions.find((x) => questionHash(x) === e.h) : null;
+      const q =
+        quiz && Array.isArray(quiz.questions)
+          ? quiz.questions.find((x) => questionHash(x) === e.h)
+          : null;
       const node = findNode(TREE_DATA, e.leaf);
       if (!q || !node) {
         delete mistakes[key]; // the question was edited or removed — forget it
@@ -149,7 +154,9 @@ function startMistakesTest(size) {
     }
     // hardest first (most misses, then the one you missed longest ago); ties random
     shuffleInPlace(pool);
-    pool.sort((a, b) => (b.e.w || 1) - (a.e.w || 1) || (a.e.ts || 0) - (b.e.ts || 0));
+    pool.sort(
+      (a, b) => (b.e.w || 1) - (a.e.w || 1) || (a.e.ts || 0) - (b.e.ts || 0),
+    );
     const picked = shuffleInPlace(pool.slice(0, Math.min(size, pool.length)));
     openQuizSession({
       mode: "test",
@@ -205,5 +212,7 @@ function mistakesCtaHtml() {
 function bindMistakesCta() {
   const b = document.getElementById("openMistakesBtn");
   if (!b) return;
-  b.addEventListener("click", () => (mistakeCount() ? startMistakesTest(testSize) : openTestsView()));
+  b.addEventListener("click", () =>
+    mistakeCount() ? startMistakesTest(testSize) : openTestsView(),
+  );
 }

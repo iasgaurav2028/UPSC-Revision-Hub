@@ -61,18 +61,26 @@ function refreshTree() {
   if (sidebarView !== "tree") return; // don't overwrite an alternate view
   const container = document.getElementById("treeContainer");
   // remember keyboard focus: the tree is re-drawn after every click / key press
-  const focused = container.contains(document.activeElement) ? document.activeElement : null;
-  const focusId = focused && focused.getAttribute ? focused.getAttribute("data-id") : null;
+  const focused = container.contains(document.activeElement)
+    ? document.activeElement
+    : null;
+  const focusId =
+    focused && focused.getAttribute ? focused.getAttribute("data-id") : null;
   container.innerHTML = renderTree(TREE_DATA, 0, null);
   container.setAttribute("role", "tree");
   container.setAttribute("aria-label", "Syllabus");
   attachTreeHandlers();
   // one tab stop for the whole tree (roving tabindex): the focused row, else
   // the selected row, else the first row
-  const rowFor = (id) => (id ? container.querySelector(`.tree-row[data-id="${id}"]`) : null);
-  const stop = rowFor(focusId) || container.querySelector(".tree-row.selected") || container.querySelector(".tree-row");
+  const rowFor = (id) =>
+    id ? container.querySelector(`.tree-row[data-id="${id}"]`) : null;
+  const stop =
+    rowFor(focusId) ||
+    container.querySelector(".tree-row.selected") ||
+    container.querySelector(".tree-row");
   if (stop) stop.setAttribute("tabindex", "0");
-  if (focusId && rowFor(focusId)) rowFor(focusId).focus({ preventScroll: true });
+  if (focusId && rowFor(focusId))
+    rowFor(focusId).focus({ preventScroll: true });
   refreshOverallProgress();
 }
 
@@ -81,10 +89,14 @@ function refreshTree() {
 (function () {
   const container = document.getElementById("treeContainer");
   const visibleRows = () =>
-    Array.from(container.querySelectorAll(".tree-row")).filter((r) => !r.closest(".tree-children.collapsed"));
+    Array.from(container.querySelectorAll(".tree-row")).filter(
+      (r) => !r.closest(".tree-children.collapsed"),
+    );
   const moveTo = (row) => {
     if (!row) return;
-    container.querySelectorAll('.tree-row[tabindex="0"]').forEach((r) => r.setAttribute("tabindex", "-1"));
+    container
+      .querySelectorAll('.tree-row[tabindex="0"]')
+      .forEach((r) => r.setAttribute("tabindex", "-1"));
     row.setAttribute("tabindex", "0");
     row.focus();
   };
@@ -97,10 +109,18 @@ function refreshTree() {
     const hasChildren = row.getAttribute("data-haschildren") === "true";
     let handled = true;
     switch (e.key) {
-      case "ArrowDown": moveTo(rows[Math.min(rows.length - 1, i + 1)]); break;
-      case "ArrowUp": moveTo(rows[Math.max(0, i - 1)]); break;
-      case "Home": moveTo(rows[0]); break;
-      case "End": moveTo(rows[rows.length - 1]); break;
+      case "ArrowDown":
+        moveTo(rows[Math.min(rows.length - 1, i + 1)]);
+        break;
+      case "ArrowUp":
+        moveTo(rows[Math.max(0, i - 1)]);
+        break;
+      case "Home":
+        moveTo(rows[0]);
+        break;
+      case "End":
+        moveTo(rows[rows.length - 1]);
+        break;
       case "ArrowRight":
         if (hasChildren && !expanded[id]) {
           expanded[id] = true;
@@ -395,10 +415,18 @@ function attachTreeHandlers() {
         saveExpanded();
       }
       if (isLeafAttr === "true" || isLeafAttr === "special") {
-        selectedId = selectedId === id ? null : id;
-        renderNotes();
-        closeMobileDrawer();
-        pushHistory();
+        if (selectedId === id) {
+          // already open: just bring it back to the top (clicking it used to
+          // un-select it and drop you on the dashboard)
+          const sc = document.querySelector(".notes-scroll");
+          if (sc && sc.scrollTo) sc.scrollTo({ top: 0, behavior: "smooth" });
+          closeMobileDrawer();
+        } else {
+          selectedId = id;
+          renderNotes();
+          closeMobileDrawer();
+          pushHistory();
+        }
       }
       refreshTree();
     });
@@ -440,7 +468,8 @@ function searchFilterPass(item) {
   if (searchFilter === "todo") return !completed[item.id];
   if (searchFilter === "done") return !!completed[item.id];
   if (searchFilter === "quiz") return item.hasQuiz;
-  if (searchFilter === "due") return srsDueItems().some((d) => d.id === item.id);
+  if (searchFilter === "due")
+    return srsDueItems().some((d) => d.id === item.id);
   return true;
 }
 
@@ -515,10 +544,7 @@ function selectAndReveal(id) {
   renderNotes();
   pushHistory();
   // On phones, close the drawer after opening a topic so the note is visible.
-  if (
-    isDrawerMode() &&
-    sidebar.classList.contains("open")
-  ) {
+  if (isDrawerMode() && sidebar.classList.contains("open")) {
     closeMobileDrawer();
   }
 }
@@ -535,8 +561,11 @@ function scrollTreeToNode(id) {
     // On short screens the whole sidebar is the scroller (the tree itself
     // doesn't scroll), so pick whichever of the two can actually scroll.
     const scrollable = (el) =>
-      el.scrollHeight > el.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(el).overflowY);
-    const scroller = scrollable(container) ? container : document.getElementById("sidebar");
+      el.scrollHeight > el.clientHeight + 1 &&
+      /auto|scroll/.test(getComputedStyle(el).overflowY);
+    const scroller = scrollable(container)
+      ? container
+      : document.getElementById("sidebar");
     const cRect = scroller.getBoundingClientRect();
     const rRect = row.getBoundingClientRect();
     const top = scroller.scrollTop + (rRect.top - cRect.top) - 8;

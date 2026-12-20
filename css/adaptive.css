@@ -160,7 +160,9 @@
 }
 
 /* ───────── 4. DRAWER mode ───────── */
-@media (max-width: 860px), (max-height: 520px) and (orientation: landscape), (max-device-width: 1000px) and (pointer: coarse) {
+@media (max-width: 860px),
+  (max-height: 520px) and (orientation: landscape),
+  (max-device-width: 1000px) and (pointer: coarse) {
   .sidebar {
     position: fixed;
     top: 0;
@@ -235,8 +237,9 @@
 
 /* ───────── 6. Quiz window fits any height / rotation ───────── */
 .quiz-overlay {
-  padding: max(20px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right))
-    max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+  padding: max(20px, env(safe-area-inset-top))
+    max(20px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom))
+    max(20px, env(safe-area-inset-left));
 }
 .quiz-modal {
   max-height: 88vh;
@@ -253,14 +256,16 @@
 }
 @media (max-width: 680px) {
   .quiz-overlay {
-    padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
-      max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+    padding: max(8px, env(safe-area-inset-top))
+      max(8px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom))
+      max(8px, env(safe-area-inset-left));
   }
 }
 @media (max-height: 520px) {
   .quiz-overlay {
-    padding: max(6px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right))
-      max(6px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+    padding: max(6px, env(safe-area-inset-top))
+      max(8px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom))
+      max(8px, env(safe-area-inset-left));
   }
   .quiz-modal {
     max-width: 760px;
@@ -508,11 +513,25 @@
     column-gap: 32px;
     align-items: center;
   }
-  .dash-hero-eyebrow { grid-area: eyebrow; }
-  .dash-hero-title { grid-area: title; white-space: nowrap; }
-  .dash-hero-sub { grid-area: sub; }
-  .dash-hero-tags { grid-area: tags; justify-content: flex-end; align-content: center; }
-  .dash-hero-tricolour { grid-area: bar; margin-top: 18px; }
+  .dash-hero-eyebrow {
+    grid-area: eyebrow;
+  }
+  .dash-hero-title {
+    grid-area: title;
+    white-space: nowrap;
+  }
+  .dash-hero-sub {
+    grid-area: sub;
+  }
+  .dash-hero-tags {
+    grid-area: tags;
+    justify-content: flex-end;
+    align-content: center;
+  }
+  .dash-hero-tricolour {
+    grid-area: bar;
+    margin-top: 18px;
+  }
 }
 /* mid-width hero (too narrow for two columns): centre the text so the box
    looks balanced instead of leaving an empty right half */
@@ -649,62 +668,204 @@
 
 /* ---- laptop / desktop ---- */
 @media (min-width: 861px) {
-  .brand-eyebrow, .brand-sub { font-size: 9.5px; }
-  .sidebar-footer, .topbar-tag { font-size: 11px; }
-  .dash-hero-eyebrow, .dash-hero-tags span { font-size: 11.5px; }
-  .note-eyebrow, .tree-pageref, .overall-progress-pct, .tree-subtitle, .tree-progress-mini,
-  .sidebar-nav-btn, .search-chip, .stat-cap, .due-subhead, .mains-theme-label { font-size: 11.5px; }
-  .quiz-cta-btn, .mark-done-btn, .fkey, .dash-card-pct, .section-title, .sync-btn, .sync-title,
-  .topbar-title, .dash-hero-sub { font-size: 12px; }
-  .due-sub, .hook, .due-btn, .t-label, .sync-help { font-size: 12.5px; }
+  .brand-eyebrow,
+  .brand-sub {
+    font-size: 9.5px;
+  }
+  .sidebar-footer,
+  .topbar-tag {
+    font-size: 11px;
+  }
+  .dash-hero-eyebrow,
+  .dash-hero-tags span {
+    font-size: 11.5px;
+  }
+  .note-eyebrow,
+  .tree-pageref,
+  .overall-progress-pct,
+  .tree-subtitle,
+  .tree-progress-mini,
+  .sidebar-nav-btn,
+  .search-chip,
+  .stat-cap,
+  .due-subhead,
+  .mains-theme-label {
+    font-size: 11.5px;
+  }
+  .quiz-cta-btn,
+  .mark-done-btn,
+  .fkey,
+  .dash-card-pct,
+  .section-title,
+  .sync-btn,
+  .sync-title,
+  .topbar-title,
+  .dash-hero-sub {
+    font-size: 12px;
+  }
+  .due-sub,
+  .hook,
+  .due-btn,
+  .t-label,
+  .sync-help {
+    font-size: 12.5px;
+  }
 }
 
 /* ---- phones, tablets and any "desktop site" page on a small touch screen ---- */
 @media (max-width: 860px), (max-device-width: 1000px) and (pointer: coarse) {
-  .brand-eyebrow, .brand-sub { font-size: 10px; }
-  .sidebar-footer, .topbar-tag { font-size: 11px; }
-  .dash-hero-eyebrow { font-size: 11.5px; }
-  .dash-hero-tags span { font-size: 12.5px; }
-  .dash-hero-sub { font-size: 12.5px; }
-  .topbar-title { font-size: 12.5px; }
-  .note-eyebrow, .qr-cap, .quiz-qnum, .tree-pageref, .overall-progress-pct, .tree-progress-mini,
-  .tree-subtitle, .due-subhead, .mains-theme-label, .stat-cap { font-size: 12px; }
-  .quiz-cta-btn, .mark-done-btn, .section-title, .quiz-score-label, .sidebar-nav-btn, .search-chip,
-  .dash-card-pct, .sync-title, .quiz-retry-btn, .quiz-submitted { font-size: 12.5px; }
-  .quiz-nav-btn, .due-btn, .sync-btn, .sync-help, .sync-status, .t-label, .fkey, .app-dialog-btn,
-  .quiz-header-title, .note-source, .quiz-src, .test-cta-sub, .due-sub, .dash-section-label { font-size: 13px; }
-  .hook, .fval-note { font-size: 13.5px; }
-  .t-line { font-size: 14px; }
-  .mains-theme, .mains-quote { font-size: 14.5px; }
-  .fval-line, .sig-text { font-size: 15px; line-height: 1.55; }
-  .tree-title { font-size: 14.5px; }
-  .due-title, .test-cta-title { font-size: 15px; }
-  .note-title { font-size: 22px; }
-  .qr-num { font-size: 24px; }
+  .brand-eyebrow,
+  .brand-sub {
+    font-size: 10px;
+  }
+  .sidebar-footer,
+  .topbar-tag {
+    font-size: 11px;
+  }
+  .dash-hero-eyebrow {
+    font-size: 11.5px;
+  }
+  .dash-hero-tags span {
+    font-size: 12.5px;
+  }
+  .dash-hero-sub {
+    font-size: 12.5px;
+  }
+  .topbar-title {
+    font-size: 12.5px;
+  }
+  .note-eyebrow,
+  .qr-cap,
+  .quiz-qnum,
+  .tree-pageref,
+  .overall-progress-pct,
+  .tree-progress-mini,
+  .tree-subtitle,
+  .due-subhead,
+  .mains-theme-label,
+  .stat-cap {
+    font-size: 12px;
+  }
+  .quiz-cta-btn,
+  .mark-done-btn,
+  .section-title,
+  .quiz-score-label,
+  .sidebar-nav-btn,
+  .search-chip,
+  .dash-card-pct,
+  .sync-title,
+  .quiz-retry-btn,
+  .quiz-submitted {
+    font-size: 12.5px;
+  }
+  .quiz-nav-btn,
+  .due-btn,
+  .sync-btn,
+  .sync-help,
+  .sync-status,
+  .t-label,
+  .fkey,
+  .app-dialog-btn,
+  .quiz-header-title,
+  .note-source,
+  .quiz-src,
+  .test-cta-sub,
+  .due-sub,
+  .dash-section-label {
+    font-size: 13px;
+  }
+  .hook,
+  .fval-note {
+    font-size: 13.5px;
+  }
+  .t-line {
+    font-size: 14px;
+  }
+  .mains-theme,
+  .mains-quote {
+    font-size: 14.5px;
+  }
+  .fval-line,
+  .sig-text {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .tree-title {
+    font-size: 14.5px;
+  }
+  .due-title,
+  .test-cta-title {
+    font-size: 15px;
+  }
+  .note-title {
+    font-size: 22px;
+  }
+  .qr-num {
+    font-size: 24px;
+  }
   /* the quiz itself */
-  .quiz-question { font-size: 17.5px; line-height: 1.5; }
-  .quiz-option { font-size: 16px; line-height: 1.4; }
-  .quiz-explain { font-size: 15px; line-height: 1.55; }
-  .quiz-timer-text { font-size: 16px; }
-  .quiz-mark-done-btn, .mark-done-btn, .quiz-cta-btn { min-height: 44px; }
-  .topbar-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+  .quiz-question {
+    font-size: 17.5px;
+    line-height: 1.5;
+  }
+  .quiz-option {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .quiz-explain {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .quiz-timer-text {
+    font-size: 16px;
+  }
+  .quiz-mark-done-btn,
+  .mark-done-btn,
+  .quiz-cta-btn {
+    min-height: 44px;
+  }
+  .topbar-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    min-width: 0;
+  }
 }
 
 /* sideways phones keep the compact quiz (they have no height to spare) */
 @media (max-height: 520px) and (orientation: landscape) {
-  .quiz-question { font-size: 15.5px; }
-  .quiz-option { font-size: 14.5px; }
-  .quiz-explain { font-size: 13.5px; }
+  .quiz-question {
+    font-size: 15.5px;
+  }
+  .quiz-option {
+    font-size: 14.5px;
+  }
+  .quiz-explain {
+    font-size: 13.5px;
+  }
 }
 
 /* ---- last stragglers from the audit ---- */
-.ring-sub { font-size: 11.5px; }
-.test-sizes > span { font-size: 13px; }
+.ring-sub {
+  font-size: 11.5px;
+}
+.test-sizes > span {
+  font-size: 13px;
+}
 @media (max-width: 860px), (max-device-width: 1000px) and (pointer: coarse) {
-  .ring-sub { font-size: 12px; }
-  .brand-eyebrow, .brand-sub { font-size: 10.5px; }
-  .sidebar-footer { font-size: 11.5px; }
-  .dash-hero-eyebrow { font-size: 12px; }
+  .ring-sub {
+    font-size: 12px;
+  }
+  .brand-eyebrow,
+  .brand-sub {
+    font-size: 10.5px;
+  }
+  .sidebar-footer {
+    font-size: 11.5px;
+  }
+  .dash-hero-eyebrow {
+    font-size: 12px;
+  }
 }
 
 /* ───────── 15. Keyboard focus ───────── */

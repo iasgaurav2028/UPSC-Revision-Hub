@@ -2,7 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
     <script>
       /* ── PHONE-FIT ─────────────────────────────────────────────────────────
          Chrome's / Safari's "Desktop site" mode lays a page out ~980px wide on a
@@ -19,11 +22,17 @@
         function check() {
           try {
             var sw = screen.width;
-            var touch = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
-            if (!touch || !sw || sw > 700 || window.innerWidth / sw < 1.3) return;
+            var touch =
+              window.matchMedia &&
+              window.matchMedia("(pointer: coarse)").matches;
+            if (!touch || !sw || sw > 700 || window.innerWidth / sw < 1.3)
+              return;
             window.__PHONE_FIT_REDIRECT = true; // tells bundle.js not to start here
             location.replace(
-              "phone.html?u=" + encodeURIComponent(location.pathname + location.search + location.hash),
+              "phone.html?u=" +
+                encodeURIComponent(
+                  location.pathname + location.search + location.hash,
+                ),
             );
           } catch (e) {}
         }
@@ -37,7 +46,10 @@
       name="description"
       content="UPSC Civil Services master notes for Prelims and Mains: complete syllabus, topic-wise notes, timed MCQ tests, spaced revision and a progress tracker."
     />
-    <link rel="canonical" href="https://iasgaurav2028.github.io/UPSC-Revision-Hub/" />
+    <link
+      rel="canonical"
+      href="https://iasgaurav2028.github.io/UPSC-Revision-Hub/"
+    />
     <!-- Link preview (WhatsApp, Telegram, X, Facebook …) -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="UPSC Master Notes" />
@@ -46,17 +58,29 @@
       property="og:description"
       content="Topic-wise notes, timed MCQ tests, spaced revision and a progress tracker for UPSC Prelims + Mains."
     />
-    <meta property="og:url" content="https://iasgaurav2028.github.io/UPSC-Revision-Hub/" />
-    <meta property="og:image" content="https://iasgaurav2028.github.io/UPSC-Revision-Hub/images/social-card.jpg" />
+    <meta
+      property="og:url"
+      content="https://iasgaurav2028.github.io/UPSC-Revision-Hub/"
+    />
+    <meta
+      property="og:image"
+      content="https://iasgaurav2028.github.io/UPSC-Revision-Hub/images/social-card.jpg"
+    />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="UPSC Master Notes — Complete Syllabus" />
+    <meta
+      name="twitter:title"
+      content="UPSC Master Notes — Complete Syllabus"
+    />
     <meta
       name="twitter:description"
       content="Topic-wise notes, timed MCQ tests, spaced revision and a progress tracker for UPSC Prelims + Mains."
     />
-    <meta name="twitter:image" content="https://iasgaurav2028.github.io/UPSC-Revision-Hub/images/social-card.jpg" />
+    <meta
+      name="twitter:image"
+      content="https://iasgaurav2028.github.io/UPSC-Revision-Hub/images/social-card.jpg"
+    />
     <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
     <!-- Fonts are self-hosted (css/fonts.css + fonts/) — no Google request. -->
     <link rel="manifest" href="manifest.webmanifest" />
@@ -68,14 +92,19 @@
   views.css, and responsive.css. To edit styles, open the relevant
   file inside css/ directly — you never need to touch this line.
 -->
-    <link rel="stylesheet" href="css/main.css?v=073d4b32" />
+    <link rel="stylesheet" href="css/main.css?v=2bab576d" />
   </head>
 
   <body>
     <div class="app">
       <div class="overlay" id="overlay" aria-hidden="true"></div>
 
-      <div class="sidebar" id="sidebar" role="complementary" aria-label="Syllabus navigation">
+      <div
+        class="sidebar"
+        id="sidebar"
+        role="complementary"
+        aria-label="Syllabus navigation"
+      >
         <div class="brand">
           <button
             class="menu-btn close-drawer"
@@ -153,7 +182,12 @@
           <span class="search-icon">🔍</span>
           <div class="search-results" id="searchResults"></div>
         </div>
-        <div class="sidebar-nav" id="sidebarNav" role="navigation" aria-label="Sidebar views"></div>
+        <div
+          class="sidebar-nav"
+          id="sidebarNav"
+          role="navigation"
+          aria-label="Sidebar views"
+        ></div>
         <div class="tree-container" id="treeContainer"></div>
         <div class="sidebar-footer">GS 1–4 · ESSAY · FULL SYLLABUS</div>
       </div>
@@ -173,6 +207,14 @@
           </button>
           <div class="topbar-title" id="topbarTitle">Dashboard</div>
           <button
+            class="kbd-help-btn"
+            id="kbdHelpBtn"
+            title="Keyboard shortcuts (?)"
+            aria-label="Keyboard shortcuts"
+          >
+            ⌨
+          </button>
+          <button
             class="sync-dot"
             id="syncDot"
             data-state="off"
@@ -182,7 +224,7 @@
           <button
             class="reading-mode-btn"
             id="readingModeBtn"
-            title="Full-screen reading mode"
+            title="Full-screen reading mode (F)"
             aria-label="Toggle reading mode"
           >
             ⛶
@@ -213,7 +255,7 @@
         <button
           class="exit-reading-btn"
           id="exitReadingBtn"
-          title="Exit reading mode"
+          title="Exit reading mode (F or Esc)"
           aria-label="Exit reading mode"
         >
           ✕
@@ -269,7 +311,13 @@
       </div>
     </div>
 
-    <div class="quiz-overlay" id="quizOverlay" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
+    <div
+      class="quiz-overlay"
+      id="quizOverlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="quizTitle"
+    >
       <div class="quiz-modal">
         <div class="quiz-header">
           <div class="quiz-header-title" id="quizTitle">PRACTICE HUB</div>
@@ -311,7 +359,7 @@
   Never edit js/bundle.js or js/content/*.js directly; edit the source
   files under js/data/ (or js/engine/) and re-run the command above.
 -->
-    <script src="js/bundle.js?v=073d4b32"></script>
+    <script src="js/bundle.js?v=2bab576d"></script>
     <script>
       // Offline support: cache the app so it opens without internet.
       if ("serviceWorker" in navigator && location.protocol !== "file:") {

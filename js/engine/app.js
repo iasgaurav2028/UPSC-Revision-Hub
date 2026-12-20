@@ -88,12 +88,14 @@ function onLayoutModeChange() {
   // entering drawer mode never leaves the layout in a half-collapsed state
   if (isDrawerMode()) app.classList.remove("sidebar-collapsed");
 }
-if (drawerMql.addEventListener) drawerMql.addEventListener("change", onLayoutModeChange);
+if (drawerMql.addEventListener)
+  drawerMql.addEventListener("change", onLayoutModeChange);
 else if (drawerMql.addListener) drawerMql.addListener(onLayoutModeChange); // old Safari
 
 // Esc closes an open drawer.
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && sidebar.classList.contains("open")) closeMobileDrawer();
+  if (e.key === "Escape" && sidebar.classList.contains("open"))
+    closeMobileDrawer();
 });
 
 // Swipe the open drawer to the left to close it (ignores horizontally
@@ -105,7 +107,9 @@ document.addEventListener("keydown", (e) => {
   sidebar.addEventListener(
     "touchstart",
     (e) => {
-      tracking = sidebar.classList.contains("open") && !e.target.closest(".sidebar-nav, .search-filters");
+      tracking =
+        sidebar.classList.contains("open") &&
+        !e.target.closest(".sidebar-nav, .search-filters");
       if (tracking) {
         x0 = e.touches[0].clientX;
         y0 = e.touches[0].clientY;
@@ -119,7 +123,8 @@ document.addEventListener("keydown", (e) => {
       if (!tracking) return;
       tracking = false;
       const t = e.changedTouches[0];
-      if (t.clientX - x0 < -70 && Math.abs(t.clientY - y0) < 45) closeMobileDrawer();
+      if (t.clientX - x0 < -70 && Math.abs(t.clientY - y0) < 45)
+        closeMobileDrawer();
     },
     { passive: true },
   );
@@ -166,8 +171,26 @@ const appEl = document.querySelector(".app");
 const readingModeBtn = document.getElementById("readingModeBtn");
 const exitReadingBtn = document.getElementById("exitReadingBtn");
 
+// Reading mode changes text size / width, so keep the reader at the same
+// RELATIVE place in the page instead of jumping to the top (matters now that
+// F toggles it mid-read).
+function keepReadingPlace(change) {
+  const sc = document.querySelector(".notes-scroll");
+  const range = () => Math.max(0, sc.scrollHeight - sc.clientHeight);
+  const ratio = range() ? sc.scrollTop / range() : 0;
+  const restore = () => {
+    const top = ratio * range();
+    if (sc.scrollTo)
+      sc.scrollTo({ top, behavior: "instant" }); // ignore the CSS smooth-scroll
+    else sc.scrollTop = top;
+  };
+  change();
+  requestAnimationFrame(restore);
+  setTimeout(restore, 450); // again once the layout transition has finished
+}
+
 function enterReadingMode() {
-  appEl.classList.add("reading-mode");
+  keepReadingPlace(() => appEl.classList.add("reading-mode"));
   closeMobileDrawer();
   // Best-effort true browser fullscreen; silently ignore if unsupported/blocked
   // (e.g. some mobile browsers or iframes disallow it) — the CSS-based
@@ -175,16 +198,20 @@ function enterReadingMode() {
   const el = document.documentElement;
   if (el.requestFullscreen) el.requestFullscreen().catch(() => {});
   else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
-  document.querySelector(".notes-scroll").scrollTop = 0;
 }
 
 function exitReadingMode() {
-  appEl.classList.remove("reading-mode");
+  keepReadingPlace(() => appEl.classList.remove("reading-mode"));
   if (document.fullscreenElement) {
     document.exitFullscreen().catch(() => {});
   } else if (document.webkitFullscreenElement) {
     document.webkitExitFullscreen();
   }
+}
+
+function toggleReadingMode() {
+  if (appEl.classList.contains("reading-mode")) exitReadingMode();
+  else enterReadingMode();
 }
 
 readingModeBtn.addEventListener("click", enterReadingMode);

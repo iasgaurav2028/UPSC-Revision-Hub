@@ -4,4 +4,468 @@
 // by js/engine/loader.js the first time one of its topics is opened.
 // Edit the source under js/data/ and re-run: node build-bundle.js
 // ═══════════════════════════════════════════════════════════
-__registerContent("gs2/polity/laxmikanth/part1/ch6/reorganise", {"notes":{"ch6-reorganise":{"era":"Laxmikanth Part I, Chapter 6","significance":["Articles 2 vs 3 distinction is asked in many forms","Conditions under Article 3 and Supreme Court cases are repeated","'Indestructible Union of destructible states' is a core Mains phrase"],"features":[{"key":"Article 2: New States Outside the Union","main":"Parliament may ADMIT into the Union or ESTABLISH new states on such terms and conditions as it thinks fit\nTwo powers: (a) ADMIT states already in existence, (b) ESTABLISH states not in existence before\nConcerns states NOT part of the Union of India","note":"Example: Sikkim's admission"},{"key":"Article 3: Existing States","main":"Internal re-adjustment of territories of states ALREADY in the Union\nParliament may: (a) form a new state by separation of territory or by uniting two or more states or parts or any territory to a part of a state\n(b) increase the area of any state\n(c) diminish the area of any state\n(d) alter the boundaries of any state\n(e) alter the name of any state","note":"Mnemonic: 'FIDAN' — Form, Increase, Diminish, Alter boundaries, Alter name"},{"key":"Two Conditions under Article 3","main":"1. A Bill can be introduced in Parliament ONLY with the PRIOR RECOMMENDATION OF THE PRESIDENT\n2. Before recommending, the President must REFER the Bill to the STATE LEGISLATURE concerned to express its views within a specified period","note":"Explanation added by 18th Amendment Act, 1966: 'state' includes UTs; power to form a state by uniting a part of a state or UT with another state or UT"},{"key":"Limits of the State Legislature's Role","main":"President (or Parliament) is NOT BOUND by the views of the state legislature\nNo fresh reference needed for every amendment moved in Parliament (Babulal Parate v. State of Bombay, 1959)\nFor a UNION TERRITORY: no reference to the legislature at all","note":"Consent of the state is NOT required"},{"key":"Indestructible Union of Destructible States","main":"Parliament can redraw the political map; territorial integrity of a state is NOT guaranteed\nUnion can destroy states; states cannot destroy the Union\nUSA: 'indestructible union of INDESTRUCTIBLE states' because federal government needs state consent","note":"India = indestructible union of DESTRUCTIBLE states"},{"key":"Article 4","main":"Laws under Articles 2 and 3 are NOT amendments of the Constitution under Article 368\nPassed by SIMPLE majority in the ordinary legislative process\nThey may amend the First and Fourth Schedules","note":""},{"key":"Can Article 3 be Used to Cede Territory?","main":"Berubari Union case (1960): Article 3 power to diminish the area of a state does NOT cover cession of Indian territory to a foreign country\nCession requires an amendment under Article 368: 9th Amendment Act, 1960\nSC 1969: settlement of a boundary dispute needs NO constitutional amendment; executive action is enough","note":"[Added] The 1969 case is Maganbhai Ishwarbhai Patel v. Union of India (Rann of Kutch)"},{"key":"Laws under Article 3 (Table 6.4)","main":"33 laws listed in the chapter, from Assam (Alteration of Boundaries) Act, 1951 to the Dadra and Nagar Haveli and Daman and Diu (Merger of UTs) Act, 2019","note":"See the Table 6.4 page"}],"traps":[{"label":"Article 2 vs 3","lines":["Article 2: states NOT in the Union","Article 3: states ALREADY in the Union","Article 4: laws are not Article 368 amendments"]},{"label":"Consent","lines":["President must refer the Bill to the state legislature","Views are not binding","UTs need no reference"]},{"label":"Cession of Territory","lines":["Not by Article 3; needs Article 368","Boundary settlement: executive action"]}],"mainsAngle":"The power to redraw states without their consent is the sharpest unitary feature of Indian federalism. Yet it enabled linguistic reorganisation without constitutional crisis. Debates on new states, such as Vidarbha or Gorkhaland demands, keep the question relevant.","mainsTheme":"Flexible territorial federalism: redrawn by Parliament, not by states","recall":["Art 2 outside, Art 3 inside","Art 3: prior President recommendation + reference to state legislature","Not bound by state views (Babulal Parate 1959)","Art 4: simple majority","Berubari 1960: cession needs Art 368","Indestructible union of destructible states"]}},"quizzes":{"ch6-reorganise":{"title":"Parliament's Power to Reorganise the States","questions":[{"q":"Article 2 empowers Parliament to:","options":["Admit into the Union or establish new states","Alter boundaries of existing states","Change names of states","Cede territory"],"correct":0,"explain":"Article 2 deals with admission or establishment of new states."},{"q":"Article 3 relates to:","options":["Formation of or changes in existing states","Amendment of the Constitution","Admission of foreign states","Sikkim's association"],"correct":0,"explain":"Internal re-adjustment."},{"q":"Article 2 differs from Article 3 in that Article 2 relates to states that:","options":["Are already in the Union","Are not part of the Union of India","Are being renamed","Are union territories"],"correct":1,"explain":"Article 3 relates to existing states."},{"q":"The power to 'admit' under Article 2 refers to:","options":["Union territories","States already in existence","States not in existence before","Princely states of 1947"],"correct":1,"explain":"'Establish' refers to states not in existence before."},{"q":"Which is NOT a power of Parliament under Article 3?","options":["Increase the area of a state","Alter the name of a state","Merge a state with a foreign country","Diminish the area of a state"],"correct":2,"explain":"It cannot cede territory to a foreign country."},{"q":"Article 3 does NOT authorise Parliament to:","options":["Cede Indian territory to a foreign state","Form a new state by uniting two states","Alter state boundaries","Alter the name of a state"],"correct":0,"explain":"Per Berubari."},{"q":"A Bill under Article 3 can be introduced in Parliament only:","options":["With the prior recommendation of the President","With a two-thirds majority","With the consent of the state legislature","After a Governor's report"],"correct":0,"explain":"First condition."},{"q":"Before recommending the Bill, the President must:","options":["Consult the Supreme Court","Obtain the state's consent","Hold a referendum","Refer it to the state legislature concerned for its views"],"correct":3,"explain":"Second condition."},{"q":["Consider the following statements:","I. The President must obtain the consent of the state legislature before an Article 3 Bill.","II. The President must refer the Bill to the state legislature to express views.","Which of the statements given above is/are correct?"],"options":["I only","Neither I nor II","II only","Both I and II"],"correct":2,"explain":"Only a reference, not consent, is required."},{"q":"In relation to the views of the state legislature, Parliament is:","options":["Bound to accept them","Bound only if two-thirds support","Not bound to accept them","Bound only if the Governor agrees"],"correct":2,"explain":"Views are not binding."},{"q":"Which case held that a fresh reference to the state legislature is not needed for every amendment moved in Parliament?","options":["Berubari Union (1960)","Babulal Parate v. State of Bombay (1959)","Kesavananda Bharati (1973)","Minerva Mills (1980)"],"correct":1,"explain":"As in the chapter's footnote."},{"q":"In the case of a union territory under Article 3:","options":["No reference to the concerned legislature need be made","The Governor decides","The UT legislature must consent","A reference is mandatory"],"correct":0,"explain":"Parliament can take any action."},{"q":"The expression 'state' in Article 3 includes union territories by the:","options":["7th Amendment Act, 1956","18th Amendment Act, 1966","42nd Amendment Act, 1976","22nd Amendment Act, 1969"],"correct":1,"explain":"The explanation was added in 1966."},{"q":"India is described as:","options":["An indestructible union of destructible states","A confederation of states","An indestructible union of indestructible states","A destructible union of indestructible states"],"correct":0,"explain":"Territorial integrity of states is not guaranteed."},{"q":"The USA is described as:","options":["An indestructible union of destructible states","An indestructible union of indestructible states","A unitary state","A destructible union"],"correct":1,"explain":"The US federal government cannot alter states' borders without consent."},{"q":["Consider the following statements:","I. The territorial integrity of an Indian state is guaranteed by the Constitution.","II. The Union Government can destroy states whereas state governments cannot destroy the Union.","Which of the statements given above is/are correct?"],"options":["I only","Both I and II","II only","Neither I nor II"],"correct":2,"explain":"I is false."},{"q":"Article 4 provides that laws made under Articles 2 and 3:","options":["Require ratification by half of states","Are not amendments under Article 368","Need the Governor's approval","Require special majority"],"correct":1,"explain":"They can be passed by simple majority."},{"q":"Laws under Articles 2 and 3 are passed by:","options":["Simple majority in the ordinary legislative process","Two-thirds majority of members present and voting","Unanimity","Majority of total membership and two-thirds present"],"correct":0,"explain":"Article 4."},{"q":"Laws under Articles 2 and 3 may amend:","options":["Seventh Schedule only","Fifth and Sixth Schedules","First and Fourth Schedules","Second and Third Schedules"],"correct":2,"explain":"Article 4."},{"q":"The Berubari Union case related to:","options":["Formation of Telangana","Merger of Sikkim","Reorganisation of Bombay","Cession of territory to Pakistan"],"correct":3,"explain":"1960 Presidential reference."},{"q":"The Berubari reference was made by the President in:","options":["1969","1960","1974","1956"],"correct":1,"explain":"Under Article 143."},{"q":"Berubari Union (1960) held that Article 3 power to diminish a state's area:","options":["Applies only to UTs","Covers cession to a foreign country","Needs no amendment","Does not cover cession of territory to a foreign country"],"correct":3,"explain":"Cession needs Article 368."},{"q":"To transfer Berubari to Pakistan, Parliament enacted the:","options":["18th Amendment Act, 1966","1st Amendment Act, 1951","9th Amendment Act, 1960","10th Amendment Act, 1961"],"correct":2,"explain":"As in the chapter."},{"q":"The Supreme Court ruled in 1969 that settlement of a boundary dispute with another country:","options":["Needs a referendum","Needs ratification by states","Needs an Article 368 amendment","Does not need a constitutional amendment"],"correct":3,"explain":"It can be done by executive action."},{"q":"Which statement about Article 3 is correct?","options":["It deals with internal re-adjustment of territories of existing states","It requires state consent","It allows cession of territory","It deals with admission of states outside the Union"],"correct":0,"explain":"As in the chapter."},{"q":["Consider the following pairs:","I. Article 1: name and territory of the Union","II. Article 2: admission or establishment of new states","III. Article 3: formation of new states and alteration of areas, boundaries or names","IV. Article 4: acquisition of foreign territory","How many of the above pairs are correctly matched?"],"options":["All four","Only one","Only two","Only three"],"correct":3,"explain":"Article 4 concerns laws made under Articles 2 and 3."},{"q":["Assertion (A): Territorial integrity of an Indian state is not guaranteed by the Constitution.","Reason (R): Parliament can alter the areas, boundaries or names of states without their consent.","Which one of the following is correct?"],"options":["Both A and R are true, but R is not the correct explanation of A","A is false, but R is true","A is true, but R is false","Both A and R are true, and R is the correct explanation of A"],"correct":3,"explain":"The latter explains the former."},{"q":["Statement-I: The President is not bound by the views of the state legislature on an Article 3 Bill.","Statement-II: The Constitution does not require state consent for reorganisation.","Which one of the following is correct in respect of the above statements?"],"options":["Statement-I is correct, but Statement-II is incorrect","Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I","Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I","Statement-I is incorrect, but Statement-II is correct"],"correct":2,"explain":"Statement-II explains Statement-I."},{"q":"Which provision best explains why states cannot prevent their own division?","options":["Article 4","Article 3","Article 2","Article 1"],"correct":1,"explain":"Consent is not required."},{"q":"Which expression describes Article 3 power in the chapter?","options":["The President alone can redraw the map","The Supreme Court can redraw the map","Parliament can redraw the political map of India according to its will","States can redraw India's map"],"correct":2,"explain":"As stated."},{"q":"Which of the following requires Constitutional amendment under Article 368?","options":["Merging two states","Renaming a state","Creating a new state from an existing state","Ceding Indian territory to a foreign state"],"correct":3,"explain":"Berubari reasoning."},{"q":"Mnemonic powers: forming, increasing, diminishing, altering boundaries and names are given in:","options":["Article 4","Article 3","Article 2","Article 1"],"correct":1,"explain":"Five powers under Article 3."},{"q":"How many powers does Article 3 list?","options":["Four","Six","Three","Five"],"correct":3,"explain":"Form a state, increase area, diminish area, alter boundaries, alter name."},{"q":"A union territory can be uplifted to statehood by:","options":["A law of Parliament under Article 3","A referendum","A Presidential order alone","A Governor's report"],"correct":0,"explain":"Such as Himachal Pradesh in 1970."}]}}});
+__registerContent("gs2/polity/laxmikanth/part1/ch6/reorganise", {
+  notes: {
+    "ch6-reorganise": {
+      era: "Laxmikanth Part I, Chapter 6",
+      significance: [
+        "Articles 2 vs 3 distinction is asked in many forms",
+        "Conditions under Article 3 and Supreme Court cases are repeated",
+        "'Indestructible Union of destructible states' is a core Mains phrase",
+      ],
+      features: [
+        {
+          key: "Article 2: New States Outside the Union",
+          main: "Parliament may ADMIT into the Union or ESTABLISH new states on such terms and conditions as it thinks fit\nTwo powers: (a) ADMIT states already in existence, (b) ESTABLISH states not in existence before\nConcerns states NOT part of the Union of India",
+          note: "Example: Sikkim's admission",
+        },
+        {
+          key: "Article 3: Existing States",
+          main: "Internal re-adjustment of territories of states ALREADY in the Union\nParliament may: (a) form a new state by separation of territory or by uniting two or more states or parts or any territory to a part of a state\n(b) increase the area of any state\n(c) diminish the area of any state\n(d) alter the boundaries of any state\n(e) alter the name of any state",
+          note: "Mnemonic: 'FIDAN' — Form, Increase, Diminish, Alter boundaries, Alter name",
+        },
+        {
+          key: "Two Conditions under Article 3",
+          main: "1. A Bill can be introduced in Parliament ONLY with the PRIOR RECOMMENDATION OF THE PRESIDENT\n2. Before recommending, the President must REFER the Bill to the STATE LEGISLATURE concerned to express its views within a specified period",
+          note: "Explanation added by 18th Amendment Act, 1966: 'state' includes UTs; power to form a state by uniting a part of a state or UT with another state or UT",
+        },
+        {
+          key: "Limits of the State Legislature's Role",
+          main: "President (or Parliament) is NOT BOUND by the views of the state legislature\nNo fresh reference needed for every amendment moved in Parliament (Babulal Parate v. State of Bombay, 1959)\nFor a UNION TERRITORY: no reference to the legislature at all",
+          note: "Consent of the state is NOT required",
+        },
+        {
+          key: "Indestructible Union of Destructible States",
+          main: "Parliament can redraw the political map; territorial integrity of a state is NOT guaranteed\nUnion can destroy states; states cannot destroy the Union\nUSA: 'indestructible union of INDESTRUCTIBLE states' because federal government needs state consent",
+          note: "India = indestructible union of DESTRUCTIBLE states",
+        },
+        {
+          key: "Article 4",
+          main: "Laws under Articles 2 and 3 are NOT amendments of the Constitution under Article 368\nPassed by SIMPLE majority in the ordinary legislative process\nThey may amend the First and Fourth Schedules",
+          note: "",
+        },
+        {
+          key: "Can Article 3 be Used to Cede Territory?",
+          main: "Berubari Union case (1960): Article 3 power to diminish the area of a state does NOT cover cession of Indian territory to a foreign country\nCession requires an amendment under Article 368: 9th Amendment Act, 1960\nSC 1969: settlement of a boundary dispute needs NO constitutional amendment; executive action is enough",
+          note: "[Added] The 1969 case is Maganbhai Ishwarbhai Patel v. Union of India (Rann of Kutch)",
+        },
+        {
+          key: "Laws under Article 3 (Table 6.4)",
+          main: "33 laws listed in the chapter, from Assam (Alteration of Boundaries) Act, 1951 to the Dadra and Nagar Haveli and Daman and Diu (Merger of UTs) Act, 2019",
+          note: "See the Table 6.4 page",
+        },
+      ],
+      traps: [
+        {
+          label: "Article 2 vs 3",
+          lines: [
+            "Article 2: states NOT in the Union",
+            "Article 3: states ALREADY in the Union",
+            "Article 4: laws are not Article 368 amendments",
+          ],
+        },
+        {
+          label: "Consent",
+          lines: [
+            "President must refer the Bill to the state legislature",
+            "Views are not binding",
+            "UTs need no reference",
+          ],
+        },
+        {
+          label: "Cession of Territory",
+          lines: [
+            "Not by Article 3; needs Article 368",
+            "Boundary settlement: executive action",
+          ],
+        },
+      ],
+      mainsAngle:
+        "The power to redraw states without their consent is the sharpest unitary feature of Indian federalism. Yet it enabled linguistic reorganisation without constitutional crisis. Debates on new states, such as Vidarbha or Gorkhaland demands, keep the question relevant.",
+      mainsTheme:
+        "Flexible territorial federalism: redrawn by Parliament, not by states",
+      recall: [
+        "Art 2 outside, Art 3 inside",
+        "Art 3: prior President recommendation + reference to state legislature",
+        "Not bound by state views (Babulal Parate 1959)",
+        "Art 4: simple majority",
+        "Berubari 1960: cession needs Art 368",
+        "Indestructible union of destructible states",
+      ],
+    },
+  },
+  quizzes: {
+    "ch6-reorganise": {
+      title: "Parliament's Power to Reorganise the States",
+      questions: [
+        {
+          q: "Article 2 empowers Parliament to:",
+          options: [
+            "Admit into the Union or establish new states",
+            "Alter boundaries of existing states",
+            "Change names of states",
+            "Cede territory",
+          ],
+          correct: 0,
+          explain:
+            "Article 2 deals with admission or establishment of new states.",
+        },
+        {
+          q: "Article 3 relates to:",
+          options: [
+            "Formation of or changes in existing states",
+            "Amendment of the Constitution",
+            "Admission of foreign states",
+            "Sikkim's association",
+          ],
+          correct: 0,
+          explain: "Internal re-adjustment.",
+        },
+        {
+          q: "Article 2 differs from Article 3 in that Article 2 relates to states that:",
+          options: [
+            "Are already in the Union",
+            "Are not part of the Union of India",
+            "Are being renamed",
+            "Are union territories",
+          ],
+          correct: 1,
+          explain: "Article 3 relates to existing states.",
+        },
+        {
+          q: "The power to 'admit' under Article 2 refers to:",
+          options: [
+            "Union territories",
+            "States already in existence",
+            "States not in existence before",
+            "Princely states of 1947",
+          ],
+          correct: 1,
+          explain: "'Establish' refers to states not in existence before.",
+        },
+        {
+          q: "Which is NOT a power of Parliament under Article 3?",
+          options: [
+            "Increase the area of a state",
+            "Alter the name of a state",
+            "Merge a state with a foreign country",
+            "Diminish the area of a state",
+          ],
+          correct: 2,
+          explain: "It cannot cede territory to a foreign country.",
+        },
+        {
+          q: "Article 3 does NOT authorise Parliament to:",
+          options: [
+            "Cede Indian territory to a foreign state",
+            "Form a new state by uniting two states",
+            "Alter state boundaries",
+            "Alter the name of a state",
+          ],
+          correct: 0,
+          explain: "Per Berubari.",
+        },
+        {
+          q: "A Bill under Article 3 can be introduced in Parliament only:",
+          options: [
+            "With the prior recommendation of the President",
+            "With a two-thirds majority",
+            "With the consent of the state legislature",
+            "After a Governor's report",
+          ],
+          correct: 0,
+          explain: "First condition.",
+        },
+        {
+          q: "Before recommending the Bill, the President must:",
+          options: [
+            "Consult the Supreme Court",
+            "Obtain the state's consent",
+            "Hold a referendum",
+            "Refer it to the state legislature concerned for its views",
+          ],
+          correct: 3,
+          explain: "Second condition.",
+        },
+        {
+          q: [
+            "Consider the following statements:",
+            "I. The President must obtain the consent of the state legislature before an Article 3 Bill.",
+            "II. The President must refer the Bill to the state legislature to express views.",
+            "Which of the statements given above is/are correct?",
+          ],
+          options: ["I only", "Neither I nor II", "II only", "Both I and II"],
+          correct: 2,
+          explain: "Only a reference, not consent, is required.",
+        },
+        {
+          q: "In relation to the views of the state legislature, Parliament is:",
+          options: [
+            "Bound to accept them",
+            "Bound only if two-thirds support",
+            "Not bound to accept them",
+            "Bound only if the Governor agrees",
+          ],
+          correct: 2,
+          explain: "Views are not binding.",
+        },
+        {
+          q: "Which case held that a fresh reference to the state legislature is not needed for every amendment moved in Parliament?",
+          options: [
+            "Berubari Union (1960)",
+            "Babulal Parate v. State of Bombay (1959)",
+            "Kesavananda Bharati (1973)",
+            "Minerva Mills (1980)",
+          ],
+          correct: 1,
+          explain: "As in the chapter's footnote.",
+        },
+        {
+          q: "In the case of a union territory under Article 3:",
+          options: [
+            "No reference to the concerned legislature need be made",
+            "The Governor decides",
+            "The UT legislature must consent",
+            "A reference is mandatory",
+          ],
+          correct: 0,
+          explain: "Parliament can take any action.",
+        },
+        {
+          q: "The expression 'state' in Article 3 includes union territories by the:",
+          options: [
+            "7th Amendment Act, 1956",
+            "18th Amendment Act, 1966",
+            "42nd Amendment Act, 1976",
+            "22nd Amendment Act, 1969",
+          ],
+          correct: 1,
+          explain: "The explanation was added in 1966.",
+        },
+        {
+          q: "India is described as:",
+          options: [
+            "An indestructible union of destructible states",
+            "A confederation of states",
+            "An indestructible union of indestructible states",
+            "A destructible union of indestructible states",
+          ],
+          correct: 0,
+          explain: "Territorial integrity of states is not guaranteed.",
+        },
+        {
+          q: "The USA is described as:",
+          options: [
+            "An indestructible union of destructible states",
+            "An indestructible union of indestructible states",
+            "A unitary state",
+            "A destructible union",
+          ],
+          correct: 1,
+          explain:
+            "The US federal government cannot alter states' borders without consent.",
+        },
+        {
+          q: [
+            "Consider the following statements:",
+            "I. The territorial integrity of an Indian state is guaranteed by the Constitution.",
+            "II. The Union Government can destroy states whereas state governments cannot destroy the Union.",
+            "Which of the statements given above is/are correct?",
+          ],
+          options: ["I only", "Both I and II", "II only", "Neither I nor II"],
+          correct: 2,
+          explain: "I is false.",
+        },
+        {
+          q: "Article 4 provides that laws made under Articles 2 and 3:",
+          options: [
+            "Require ratification by half of states",
+            "Are not amendments under Article 368",
+            "Need the Governor's approval",
+            "Require special majority",
+          ],
+          correct: 1,
+          explain: "They can be passed by simple majority.",
+        },
+        {
+          q: "Laws under Articles 2 and 3 are passed by:",
+          options: [
+            "Simple majority in the ordinary legislative process",
+            "Two-thirds majority of members present and voting",
+            "Unanimity",
+            "Majority of total membership and two-thirds present",
+          ],
+          correct: 0,
+          explain: "Article 4.",
+        },
+        {
+          q: "Laws under Articles 2 and 3 may amend:",
+          options: [
+            "Seventh Schedule only",
+            "Fifth and Sixth Schedules",
+            "First and Fourth Schedules",
+            "Second and Third Schedules",
+          ],
+          correct: 2,
+          explain: "Article 4.",
+        },
+        {
+          q: "The Berubari Union case related to:",
+          options: [
+            "Formation of Telangana",
+            "Merger of Sikkim",
+            "Reorganisation of Bombay",
+            "Cession of territory to Pakistan",
+          ],
+          correct: 3,
+          explain: "1960 Presidential reference.",
+        },
+        {
+          q: "The Berubari reference was made by the President in:",
+          options: ["1969", "1960", "1974", "1956"],
+          correct: 1,
+          explain: "Under Article 143.",
+        },
+        {
+          q: "Berubari Union (1960) held that Article 3 power to diminish a state's area:",
+          options: [
+            "Applies only to UTs",
+            "Covers cession to a foreign country",
+            "Needs no amendment",
+            "Does not cover cession of territory to a foreign country",
+          ],
+          correct: 3,
+          explain: "Cession needs Article 368.",
+        },
+        {
+          q: "To transfer Berubari to Pakistan, Parliament enacted the:",
+          options: [
+            "18th Amendment Act, 1966",
+            "1st Amendment Act, 1951",
+            "9th Amendment Act, 1960",
+            "10th Amendment Act, 1961",
+          ],
+          correct: 2,
+          explain: "As in the chapter.",
+        },
+        {
+          q: "The Supreme Court ruled in 1969 that settlement of a boundary dispute with another country:",
+          options: [
+            "Needs a referendum",
+            "Needs ratification by states",
+            "Needs an Article 368 amendment",
+            "Does not need a constitutional amendment",
+          ],
+          correct: 3,
+          explain: "It can be done by executive action.",
+        },
+        {
+          q: "Which statement about Article 3 is correct?",
+          options: [
+            "It deals with internal re-adjustment of territories of existing states",
+            "It requires state consent",
+            "It allows cession of territory",
+            "It deals with admission of states outside the Union",
+          ],
+          correct: 0,
+          explain: "As in the chapter.",
+        },
+        {
+          q: [
+            "Consider the following pairs:",
+            "I. Article 1: name and territory of the Union",
+            "II. Article 2: admission or establishment of new states",
+            "III. Article 3: formation of new states and alteration of areas, boundaries or names",
+            "IV. Article 4: acquisition of foreign territory",
+            "How many of the above pairs are correctly matched?",
+          ],
+          options: ["All four", "Only one", "Only two", "Only three"],
+          correct: 3,
+          explain: "Article 4 concerns laws made under Articles 2 and 3.",
+        },
+        {
+          q: [
+            "Assertion (A): Territorial integrity of an Indian state is not guaranteed by the Constitution.",
+            "Reason (R): Parliament can alter the areas, boundaries or names of states without their consent.",
+            "Which one of the following is correct?",
+          ],
+          options: [
+            "Both A and R are true, but R is not the correct explanation of A",
+            "A is false, but R is true",
+            "A is true, but R is false",
+            "Both A and R are true, and R is the correct explanation of A",
+          ],
+          correct: 3,
+          explain: "The latter explains the former.",
+        },
+        {
+          q: [
+            "Statement-I: The President is not bound by the views of the state legislature on an Article 3 Bill.",
+            "Statement-II: The Constitution does not require state consent for reorganisation.",
+            "Which one of the following is correct in respect of the above statements?",
+          ],
+          options: [
+            "Statement-I is correct, but Statement-II is incorrect",
+            "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+            "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+            "Statement-I is incorrect, but Statement-II is correct",
+          ],
+          correct: 2,
+          explain: "Statement-II explains Statement-I.",
+        },
+        {
+          q: "Which provision best explains why states cannot prevent their own division?",
+          options: ["Article 4", "Article 3", "Article 2", "Article 1"],
+          correct: 1,
+          explain: "Consent is not required.",
+        },
+        {
+          q: "Which expression describes Article 3 power in the chapter?",
+          options: [
+            "The President alone can redraw the map",
+            "The Supreme Court can redraw the map",
+            "Parliament can redraw the political map of India according to its will",
+            "States can redraw India's map",
+          ],
+          correct: 2,
+          explain: "As stated.",
+        },
+        {
+          q: "Which of the following requires Constitutional amendment under Article 368?",
+          options: [
+            "Merging two states",
+            "Renaming a state",
+            "Creating a new state from an existing state",
+            "Ceding Indian territory to a foreign state",
+          ],
+          correct: 3,
+          explain: "Berubari reasoning.",
+        },
+        {
+          q: "Mnemonic powers: forming, increasing, diminishing, altering boundaries and names are given in:",
+          options: ["Article 4", "Article 3", "Article 2", "Article 1"],
+          correct: 1,
+          explain: "Five powers under Article 3.",
+        },
+        {
+          q: "How many powers does Article 3 list?",
+          options: ["Four", "Six", "Three", "Five"],
+          correct: 3,
+          explain:
+            "Form a state, increase area, diminish area, alter boundaries, alter name.",
+        },
+        {
+          q: "A union territory can be uplifted to statehood by:",
+          options: [
+            "A law of Parliament under Article 3",
+            "A referendum",
+            "A Presidential order alone",
+            "A Governor's report",
+          ],
+          correct: 0,
+          explain: "Such as Himachal Pradesh in 1970.",
+        },
+      ],
+    },
+  },
+});

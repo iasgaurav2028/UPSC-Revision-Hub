@@ -8,12 +8,30 @@
     <link rel="manifest" href="manifest.webmanifest" />
     <meta name="theme-color" content="#0a1628" />
     <style>
-      html, body { margin: 0; height: 100%; overflow: hidden; background: #0a1628; }
-      iframe { position: absolute; left: 0; top: 0; border: 0; background: #0a1628; transform-origin: 0 0; }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #0a1628;
+      }
+      iframe {
+        position: absolute;
+        left: 0;
+        top: 0;
+        border: 0;
+        background: #0a1628;
+        transform-origin: 0 0;
+      }
     </style>
   </head>
   <body>
-    <iframe id="phoneFrame" title="UPSC Master Notes" allow="fullscreen" allowfullscreen></iframe>
+    <iframe
+      id="phoneFrame"
+      title="UPSC Master Notes"
+      allow="fullscreen"
+      allowfullscreen
+    ></iframe>
     <script>
       /* PHONE-FIT wrapper (see the script at the top of index.html).
          A phone using "Desktop site" mode shows pages ~980px wide, shrunk ~0.4×.

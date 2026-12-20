@@ -81,6 +81,7 @@ const ENGINE_FILES = [
   "js/engine/tests.js",
   "js/engine/mistakes.js",
   "js/engine/dialog.js",
+  "js/engine/keys.js",
   "js/engine/tree.js",
   "js/engine/notes.js",
   "js/engine/practice.js",

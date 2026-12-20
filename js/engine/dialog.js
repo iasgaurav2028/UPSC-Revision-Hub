@@ -44,7 +44,12 @@ function appConfirm(opts) {
       </div>`;
     document.body.appendChild(el);
 
-    const state = { el, resolve, prevFocus: document.activeElement, onKey: null };
+    const state = {
+      el,
+      resolve,
+      prevFocus: document.activeElement,
+      onKey: null,
+    };
     __appDialog = state;
 
     // a tap on the dark area around the dialog = "stay" (the safe answer)
@@ -52,7 +57,9 @@ function appConfirm(opts) {
       if (e.target === el) closeAppDialog(false);
     });
     el.querySelectorAll("[data-dlg]").forEach((b) =>
-      b.addEventListener("click", () => closeAppDialog(b.getAttribute("data-dlg") === "ok")),
+      b.addEventListener("click", () =>
+        closeAppDialog(b.getAttribute("data-dlg") === "ok"),
+      ),
     );
 
     // keyboard: Esc = cancel, Tab cycles between the two buttons
@@ -83,7 +90,55 @@ function closeAppDialog(ok) {
   d.el.classList.add("closing");
   setTimeout(() => d.el.remove(), 160);
   try {
-    if (d.prevFocus && d.prevFocus.focus) d.prevFocus.focus({ preventScroll: true });
+    if (d.prevFocus && d.prevFocus.focus)
+      d.prevFocus.focus({ preventScroll: true });
   } catch (err) {}
   d.resolve(!!ok);
+}
+
+// A plain information dialog with one "Close" button (used for the keyboard
+// shortcuts help). `bodyHtml` is trusted markup built by the app itself.
+function appInfo(opts) {
+  opts = opts || {};
+  if (__appDialog) closeAppDialog(false);
+  return new Promise((resolve) => {
+    const el = document.createElement("div");
+    el.className = "app-dialog-backdrop";
+    el.id = "appDialog";
+    el.innerHTML = `
+      <div class="app-dialog app-dialog-wide tone-warn" role="dialog" aria-modal="true" aria-labelledby="appDialogTitle">
+        <div class="app-dialog-icon" aria-hidden="true">${esc(opts.icon || "ℹ")}</div>
+        <h2 class="app-dialog-title" id="appDialogTitle">${esc(opts.title || "")}</h2>
+        <div class="app-dialog-body">${opts.bodyHtml || ""}</div>
+        <div class="app-dialog-actions">
+          <button type="button" class="app-dialog-btn primary" data-dlg="cancel">${esc(opts.closeText || "Close")}</button>
+        </div>
+      </div>`;
+    document.body.appendChild(el);
+    const state = {
+      el,
+      resolve,
+      prevFocus: document.activeElement,
+      onKey: null,
+    };
+    __appDialog = state;
+    el.addEventListener("click", (e) => {
+      if (e.target === el) closeAppDialog(false);
+    });
+    el.querySelector("[data-dlg]").addEventListener("click", () =>
+      closeAppDialog(false),
+    );
+    state.onKey = (e) => {
+      if (e.key === "Escape" || e.key === "?") {
+        e.preventDefault();
+        e.stopPropagation();
+        closeAppDialog(false);
+      } else if (e.key === "Tab") {
+        e.preventDefault(); // single button: keep focus on it
+        el.querySelector("[data-dlg]").focus();
+      }
+    };
+    document.addEventListener("keydown", state.onKey, true);
+    el.querySelector("[data-dlg]").focus({ preventScroll: true });
+  });
 }
