@@ -1,0 +1,177 @@
+const QUIZ_ch8_art16res = {
+  title: "Article 16(4) (Reservation in Appointments)",
+  questions: [
+    {
+      q: "Article 16(4) is:",
+      options: [
+        "A directive principle",
+        "An enabling provision",
+        "A mandatory provision",
+        "A duty",
+      ],
+      correct: 1,
+      explain: "State 'can' reserve.",
+    },
+    {
+      q: "The 50% ceiling was first laid down in:",
+      options: [
+        "M.R. Balaji v. State of Mysore (1963)",
+        "Champakam",
+        "Indra Sawhney",
+        "Nagaraj",
+      ],
+      correct: 0,
+      explain: "1963.",
+    },
+    {
+      q: "The carry-forward rule breaching 50% was struck down in:",
+      options: [
+        "T. Devadasan v. Union of India (1964)",
+        "Balaji",
+        "Nagaraj",
+        "Sawhney",
+      ],
+      correct: 0,
+      explain: "1964.",
+    },
+    {
+      q: "Unfilled reserved vacancies of a year form a separate class under:",
+      options: [
+        "Article 16(6)",
+        "Article 16(5)",
+        "Article 16(4A)",
+        "Article 16(4B)",
+      ],
+      correct: 3,
+      explain: "81st Amendment.",
+    },
+    {
+      q: "Article 16(4) is a facet of Article 16(1), held in:",
+      options: [
+        "Balaji",
+        "State of Kerala v. N.M. Thomas (1976)",
+        "Nagaraj",
+        "Sawhney",
+      ],
+      correct: 1,
+      explain: "1976.",
+    },
+    {
+      q: "Mukesh Kumar v. State of Uttarakhand (2020) held that:",
+      options: [
+        "Reservation is a fundamental right",
+        "Reservation is void",
+        "No fundamental right to claim reservation",
+        "Reservation is compulsory",
+      ],
+      correct: 2,
+      explain: "2020.",
+    },
+    {
+      q: "Vertical reservation refers to:",
+      options: [
+        "Ex-servicemen",
+        "Women and disabled",
+        "Age relaxation",
+        "SC, ST, OBC categories",
+      ],
+      correct: 3,
+      explain: "As in the notes.",
+    },
+    {
+      q: "Horizontal reservation cuts across categories such as:",
+      options: [
+        "Women and persons with disabilities",
+        "OBC only",
+        "SC and ST",
+        "General only",
+      ],
+      correct: 0,
+      explain: "As in the notes.",
+    },
+    {
+      q: "Horizontal reservation operates:",
+      options: [
+        "Within each vertical category",
+        "Only in SC",
+        "Outside vertical categories",
+        "Only in general",
+      ],
+      correct: 0,
+      explain: "Saurav Yadav.",
+    },
+    {
+      q: "[Added] State of Punjab v. Davinder Singh (2024) held that states can:",
+      options: [
+        "Include creamy layer",
+        "Raise EWS quota",
+        "Sub-classify Scheduled Castes",
+        "Abolish SC quota",
+      ],
+      correct: 2,
+      explain: "6:1.",
+    },
+    {
+      q: "[Added] Davinder Singh overruled:",
+      options: ["Sawhney", "Balaji", "E.V. Chinnaiah (2004)", "Nagaraj"],
+      correct: 2,
+      explain: "2004.",
+    },
+    {
+      q: "[Added] Article 335 requires claims of SC/ST to be consistent with:",
+      options: ["Region", "Age", "Income", "Maintenance of efficiency"],
+      correct: 3,
+      explain: "As in the notes.",
+    },
+    {
+      q: "The 82nd Amendment, 2000 allowed:",
+      options: [
+        "Abolition of tests",
+        "Residence rule",
+        "Higher quota",
+        "Relaxation in qualifying marks for SC/ST in promotion",
+      ],
+      correct: 3,
+      explain: "As in the notes.",
+    },
+    {
+      q: [
+        "Consider the following pairs:",
+        "I. Balaji: 1963",
+        "II. Devadasan: 1964",
+        "III. N.M. Thomas: 1976",
+        "IV. Mukesh Kumar: 1990",
+        "How many of the above pairs are correctly matched?",
+      ],
+      options: ["All four", "Only one", "Only three", "Only two"],
+      correct: 2,
+      explain: "Mukesh Kumar was 2020.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. Reservation under Article 16(4) is an enabling provision.",
+        "II. Reservation under Article 16(4) is a fundamental right.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["Both I and II", "I only", "II only", "Neither I nor II"],
+      correct: 1,
+      explain: "Not a fundamental right.",
+    },
+    {
+      q: [
+        "Assertion (A): States cannot be compelled to provide reservation in promotions.",
+        "Reason (R): There is no fundamental right to claim reservation.",
+        "Which one of the following is correct?",
+      ],
+      options: [
+        "A is true, but R is false",
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is false, but R is true",
+      ],
+      correct: 1,
+      explain: "Mukesh Kumar (2020).",
+    },
+  ],
+};

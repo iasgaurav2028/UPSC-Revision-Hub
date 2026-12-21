@@ -1,0 +1,177 @@
+const QUIZ_ch8_features2 = {
+  title: "Features of Fundamental Rights (7 to 12)",
+  questions: [
+    {
+      q: "Parliament can curtail or repeal Fundamental Rights through:",
+      options: [
+        "A constitutional amendment act",
+        "An executive order",
+        "A Supreme Court order",
+        "An ordinary law",
+      ],
+      correct: 0,
+      explain: "But not by ordinary legislation.",
+    },
+    {
+      q: "An amendment of Fundamental Rights cannot affect the:",
+      options: [
+        "Preamble words",
+        "Basic structure of the Constitution",
+        "Ninth Schedule",
+        "Federal list",
+      ],
+      correct: 1,
+      explain: "Kesavananda Bharati.",
+    },
+    {
+      q: "Which Fundamental Rights cannot be suspended during a National Emergency?",
+      options: [
+        "Articles 20 and 21",
+        "Articles 19 and 21",
+        "Articles 21 and 22",
+        "Articles 14 and 19",
+      ],
+      correct: 0,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "The six freedoms of Article 19 are automatically suspended only when emergency is declared on the ground of:",
+      options: [
+        "Armed rebellion",
+        "Failure of constitutional machinery",
+        "Financial instability",
+        "War or external aggression",
+      ],
+      correct: 3,
+      explain: "Not for armed rebellion.",
+    },
+    {
+      q: "Article 19 is NOT automatically suspended on the ground of:",
+      options: [
+        "Armed rebellion",
+        "Both war and external aggression",
+        "External aggression",
+        "War",
+      ],
+      correct: 0,
+      explain: "Internal emergency.",
+    },
+    {
+      q: "Article 31A relates to:",
+      options: [
+        "Ninth Schedule",
+        "Directive Principles",
+        "Acquisition of estates",
+        "Martial law",
+      ],
+      correct: 2,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Article 31B relates to validation of acts included in the:",
+      options: [
+        "Seventh Schedule",
+        "Tenth Schedule",
+        "Ninth Schedule",
+        "Eighth Schedule",
+      ],
+      correct: 2,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Article 31C relates to laws giving effect to:",
+      options: [
+        "Emergency",
+        "Preamble",
+        "Certain Directive Principles",
+        "Fundamental Duties",
+      ],
+      correct: 2,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Application of Fundamental Rights to armed forces can be restricted by Parliament under:",
+      options: ["Article 35", "Article 33", "Article 32", "Article 34"],
+      correct: 1,
+      explain: "Article 33.",
+    },
+    {
+      q: "Application of Fundamental Rights can be restricted during martial law under:",
+      options: ["Article 33", "Article 34", "Article 35", "Article 31"],
+      correct: 1,
+      explain: "Article 34.",
+    },
+    {
+      q: "Martial law means:",
+      options: [
+        "National Emergency",
+        "Financial Emergency",
+        "President's Rule",
+        "Military rule imposed under abnormal circumstances",
+      ],
+      correct: 3,
+      explain: "Different from emergency.",
+    },
+    {
+      q: "Laws giving effect to certain Fundamental Rights can be made only by:",
+      options: [
+        "Parliament",
+        "Governors",
+        "The President",
+        "State legislatures",
+      ],
+      correct: 0,
+      explain: "Article 35 for uniformity.",
+    },
+    {
+      q: "Article 35 empowers only Parliament to make such laws so that:",
+      options: [
+        "The President is empowered",
+        "Uniformity is maintained throughout the country",
+        "States do not legislate",
+        "Courts are bypassed",
+      ],
+      correct: 1,
+      explain: "As in the chapter.",
+    },
+    {
+      q: [
+        "Consider the following pairs:",
+        "I. Article 33: armed forces",
+        "II. Article 34: martial law",
+        "III. Article 35: legislation by Parliament",
+        "IV. Article 31A: Directive Principles",
+        "How many of the above pairs are correctly matched?",
+      ],
+      options: ["Only one", "Only two", "All four", "Only three"],
+      correct: 3,
+      explain: "Article 31A relates to acquisition of estates.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. Fundamental Rights can be amended only by an ordinary law.",
+        "II. Articles 20 and 21 cannot be suspended during Emergency.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["Neither I nor II", "Both I and II", "I only", "II only"],
+      correct: 3,
+      explain: "Amendment needs a constitutional amendment act.",
+    },
+    {
+      q: [
+        "Assertion (A): Parliament can amend Fundamental Rights but not alter the basic structure.",
+        "Reason (R): Kesavananda Bharati (1973) laid down the basic structure doctrine.",
+        "Which one of the following is correct?",
+      ],
+      options: [
+        "A is true, but R is false",
+        "A is false, but R is true",
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+      ],
+      correct: 2,
+      explain: "The judgment explains the limit.",
+    },
+  ],
+};

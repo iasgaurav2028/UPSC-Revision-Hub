@@ -12,5 +12,6 @@ const DATA_lax_part1 = {
     DATA_ch5,
     DATA_ch6,
     DATA_ch7,
+    DATA_ch8,
   ],
 };

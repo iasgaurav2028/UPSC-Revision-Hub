@@ -1,0 +1,145 @@
+const QUIZ_ch8_features1 = {
+  title: "Features of Fundamental Rights (1 to 6)",
+  questions: [
+    {
+      q: "Some Fundamental Rights are available only to citizens while others are available to:",
+      options: [
+        "Only residents",
+        "All persons",
+        "Only voters",
+        "Only minorities",
+      ],
+      correct: 1,
+      explain: "Including foreigners and legal persons.",
+    },
+    {
+      q: "Which of these is available to foreigners?",
+      options: ["Article 14", "Article 15", "Article 16", "Article 19"],
+      correct: 0,
+      explain: "Articles 15, 16, 19, 29, 30 are citizens-only.",
+    },
+    {
+      q: "Which Fundamental Right is NOT available to foreigners?",
+      options: ["Article 19", "Article 22", "Article 20", "Article 21"],
+      correct: 0,
+      explain: "Article 19 is for citizens.",
+    },
+    {
+      q: "The word 'person' in Article 14 includes:",
+      options: [
+        "Only citizens",
+        "Only natural persons",
+        "Legal persons like companies and statutory corporations",
+        "Only voters",
+      ],
+      correct: 2,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Fundamental Rights are not absolute because the State can impose:",
+      options: [
+        "Reasonable restrictions",
+        "No restrictions",
+        "Only financial restrictions",
+        "Any restrictions",
+      ],
+      correct: 0,
+      explain: "Courts decide reasonableness.",
+    },
+    {
+      q: "Whether restrictions on Fundamental Rights are reasonable is decided by:",
+      options: [
+        "The President",
+        "Parliament",
+        "The Election Commission",
+        "The courts",
+      ],
+      correct: 3,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Which is true about the availability of Fundamental Rights?",
+      options: [
+        "None are available against private individuals",
+        "All are available against private individuals",
+        "Only citizens can enforce them",
+        "All are available against arbitrary State action; some also against private individuals",
+      ],
+      correct: 3,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "A right that places limitations on the authority of the State is called:",
+      options: ["Directive", "Positive", "Absolute", "Negative"],
+      correct: 3,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "A right conferring certain privileges on persons is:",
+      options: ["Positive", "Qualified", "Negative", "Absolute"],
+      correct: 0,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Fundamental Rights are 'justiciable', which means:",
+      options: [
+        "They are advisory",
+        "Persons can move courts for enforcement",
+        "They cannot be challenged",
+        "They are enforceable by the President",
+      ],
+      correct: 1,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "An aggrieved person can approach the Supreme Court:",
+      options: [
+        "Only by way of appeal from the High Court",
+        "Directly for enforcement of Fundamental Rights",
+        "Only through the Attorney General",
+        "Only through the President",
+      ],
+      correct: 1,
+      explain: "Article 32.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. All Fundamental Rights are available only against the State.",
+        "II. Some Fundamental Rights are available even against private individuals.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["Both I and II", "II only", "I only", "Neither I nor II"],
+      correct: 1,
+      explain: "E.g. Articles 15(2), 17, 23, 24.",
+    },
+    {
+      q: [
+        "Consider the following pairs:",
+        "I. Article 14: available to foreigners",
+        "II. Article 15: available to foreigners",
+        "III. Article 21: available to foreigners",
+        "IV. Article 22: available to foreigners",
+        "How many of the above pairs are correctly matched?",
+      ],
+      options: ["Only two", "All four", "Only three", "Only one"],
+      correct: 2,
+      explain: "Article 15 is citizens-only.",
+    },
+    {
+      q: [
+        "Assertion (A): Fundamental Rights are 'qualified' rights.",
+        "Reason (R): The State can impose reasonable restrictions on them in public interest.",
+        "Which one of the following is correct?",
+      ],
+      options: [
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is false, but R is true",
+        "Both A and R are true, and R is the correct explanation of A",
+        "A is true, but R is false",
+      ],
+      correct: 2,
+      explain: "The restriction power makes them qualified.",
+    },
+  ],
+};

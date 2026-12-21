@@ -1,0 +1,156 @@
+const QUIZ_ch8_table81 = {
+  title: "Table 8.1: Fundamental Rights at a Glance",
+  questions: [
+    {
+      q: "Articles 14 to 18 constitute the:",
+      options: [
+        "Right to Religion",
+        "Right against Exploitation",
+        "Right to Freedom",
+        "Right to Equality",
+      ],
+      correct: 3,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Articles 19 to 22 constitute the:",
+      options: [
+        "Right to Freedom",
+        "Right to Equality",
+        "Cultural Rights",
+        "Right to Constitutional Remedies",
+      ],
+      correct: 0,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Articles 23 and 24 constitute the:",
+      options: [
+        "Right to Equality",
+        "Right to Freedom of Religion",
+        "Right against Exploitation",
+        "Educational Rights",
+      ],
+      correct: 2,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Articles 25 to 28 constitute the:",
+      options: [
+        "Right to Freedom of Religion",
+        "Cultural and Educational Rights",
+        "Right to Equality",
+        "Right to Remedies",
+      ],
+      correct: 0,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Articles 29 and 30 constitute:",
+      options: [
+        "Right to Freedom",
+        "Cultural and Educational Rights",
+        "Right to Equality",
+        "Right against Exploitation",
+      ],
+      correct: 1,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Article 32 is:",
+      options: [
+        "Right to Property",
+        "Right to Constitutional Remedies",
+        "Freedom of Religion",
+        "Right to Education",
+      ],
+      correct: 1,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Abolition of untouchability is in:",
+      options: ["Article 16", "Article 15", "Article 18", "Article 17"],
+      correct: 3,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Abolition of titles (except military and academic) is in:",
+      options: ["Article 19", "Article 18", "Article 17", "Article 16"],
+      correct: 1,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Protection in respect of conviction for offences is in:",
+      options: ["Article 22", "Article 21", "Article 20", "Article 19"],
+      correct: 2,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Protection of life and personal liberty is in:",
+      options: ["Article 21", "Article 22", "Article 21A", "Article 20"],
+      correct: 0,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Right to elementary education is in:",
+      options: ["Article 22", "Article 21", "Article 21A", "Article 24"],
+      correct: 2,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Protection against arrest and detention in certain cases is in:",
+      options: ["Article 19", "Article 20", "Article 21", "Article 22"],
+      correct: 3,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Prohibition of traffic in human beings and forced labour is in:",
+      options: ["Article 24", "Article 23", "Article 25", "Article 26"],
+      correct: 1,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Prohibition of employment of children in factories is in:",
+      options: ["Article 25", "Article 24", "Article 23", "Article 22"],
+      correct: 1,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Freedom from payment of taxes for promotion of any religion is in:",
+      options: ["Article 27", "Article 25", "Article 26", "Article 28"],
+      correct: 0,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Freedom from attending religious instruction in certain institutions is in:",
+      options: ["Article 29", "Article 30", "Article 27", "Article 28"],
+      correct: 3,
+      explain: "Table 8.1.",
+    },
+    {
+      q: "Which writs are mentioned under Article 32?",
+      options: [
+        "Injunction, mandamus, certiorari",
+        "Habeas corpus and mandamus only",
+        "Habeas corpus, mandamus, prohibition, certiorari, quo warranto",
+        "Prohibition and injunction",
+      ],
+      correct: 2,
+      explain: "Five writs.",
+    },
+    {
+      q: [
+        "Consider the following pairs:",
+        "I. Article 25: freedom of conscience and religion",
+        "II. Article 26: manage religious affairs",
+        "III. Article 29: protection of minorities' language, script and culture",
+        "IV. Article 30: abolition of titles",
+        "How many of the above pairs are correctly matched?",
+      ],
+      options: ["Only three", "Only one", "Only two", "All four"],
+      correct: 0,
+      explain:
+        "Article 30 is the right of minorities to establish educational institutions.",
+    },
+  ],
+};

@@ -1,0 +1,155 @@
+const QUIZ_ch8_intro = {
+  title: "Fundamental Rights: Meaning and Origin",
+  questions: [
+    {
+      q: "Fundamental Rights are contained in:",
+      options: [
+        "Part IV, Articles 36 to 51",
+        "Part IVA, Article 51A",
+        "Part III, Articles 12 to 35",
+        "Part II, Articles 5 to 11",
+      ],
+      correct: 2,
+      explain: "Part III.",
+    },
+    {
+      q: "The framers drew inspiration for Fundamental Rights from the:",
+      options: [
+        "Constitution of Canada",
+        "Irish Constitution",
+        "Weimar Constitution",
+        "Bill of Rights of the US Constitution",
+      ],
+      correct: 3,
+      explain: "US Bill of Rights.",
+    },
+    {
+      q: "Part III of the Constitution is described as the:",
+      options: [
+        "Soul of the Constitution",
+        "Charter of Duties",
+        "Magna Carta of India",
+        "Heart of the Constitution",
+      ],
+      correct: 2,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "The Magna Carta was issued by King John of England in:",
+      options: ["1789", "1215", "1776", "1689"],
+      correct: 1,
+      explain: "First written document on rights of citizens.",
+    },
+    {
+      q: "Fundamental Rights are 'fundamental' because they are:",
+      options: [
+        "Enforceable only against private persons",
+        "Part of the Preamble",
+        "Guaranteed by the Constitution and essential for all-round development",
+        "Directive in nature",
+      ],
+      correct: 2,
+      explain: "Two reasons are given.",
+    },
+    {
+      q: "Fundamental Rights primarily promote the ideal of:",
+      options: [
+        "Guild socialism",
+        "Political democracy",
+        "Social democracy only",
+        "Economic democracy",
+      ],
+      correct: 1,
+      explain: "DPSPs promote social and economic democracy.",
+    },
+    {
+      q: "How many Fundamental Rights were provided originally?",
+      options: ["Seven", "Five", "Six", "Eight"],
+      correct: 0,
+      explain: "Including property.",
+    },
+    {
+      q: "The Right to Property was deleted from Fundamental Rights by the:",
+      options: [
+        "44th Amendment Act, 1978",
+        "42nd Amendment Act, 1976",
+        "61st Amendment Act, 1988",
+        "86th Amendment Act, 2002",
+      ],
+      correct: 0,
+      explain: "Now a legal right.",
+    },
+    {
+      q: "The Right to Property is now contained in:",
+      options: [
+        "Article 300-A, Part XII",
+        "Article 19(1)(f)",
+        "Article 31, Part III",
+        "Article 32, Part III",
+      ],
+      correct: 0,
+      explain: "Legal right.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. At present there are six Fundamental Rights.",
+        "II. The Right to Property is still a Fundamental Right under Article 31.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["Neither I nor II", "Both I and II", "II only", "I only"],
+      correct: 3,
+      explain: "It was deleted in 1978.",
+    },
+    {
+      q: "The aim of Fundamental Rights is to establish 'a government of':",
+      options: [
+        "Men and not of laws",
+        "Laws and not of men",
+        "The executive",
+        "The majority",
+      ],
+      correct: 1,
+      explain: "As in the chapter.",
+    },
+    {
+      q: [
+        "Consider the following pairs:",
+        "I. Right to Equality: Articles 14-18",
+        "II. Right to Freedom: Articles 19-22",
+        "III. Right against Exploitation: Articles 23-24",
+        "IV. Right to Property: Article 32",
+        "How many of the above pairs are correctly matched?",
+      ],
+      options: ["Only three", "Only two", "All four", "Only one"],
+      correct: 0,
+      explain: "Article 32 is Right to Constitutional Remedies.",
+    },
+    {
+      q: [
+        "Assertion (A): Fundamental Rights act as limitations on the tyranny of the executive.",
+        "Reason (R): They protect individual liberty against arbitrary State action.",
+        "Which one of the following is correct?",
+      ],
+      options: [
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true",
+        "Both A and R are true, and R is the correct explanation of A",
+      ],
+      correct: 3,
+      explain: "The protection explains the limitation.",
+    },
+    {
+      q: "Which of the following is NOT an original Fundamental Right?",
+      options: [
+        "Right to Property",
+        "Right to Education",
+        "Right against Exploitation",
+        "Right to Freedom of Religion",
+      ],
+      correct: 1,
+      explain: "Right to education (21A) was added in 2002.",
+    },
+  ],
+};

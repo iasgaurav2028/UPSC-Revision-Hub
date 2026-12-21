@@ -1,0 +1,182 @@
+const QUIZ_ch8_art14exc = {
+  title: "Article 14: Exceptions to Equality Before Law",
+  questions: [
+    {
+      q: "Immunities of the President and Governors are given in:",
+      options: ["Article 105", "Article 361", "Article 194", "Article 361-A"],
+      correct: 1,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Under Article 361, the President or Governor is NOT answerable to any court for:",
+      options: [
+        "Exercise and performance of the powers and duties of office",
+        "Private contracts",
+        "Personal acts always",
+        "Criminal acts before office",
+      ],
+      correct: 0,
+      explain: "(i).",
+    },
+    {
+      q: "During the term of office, criminal proceedings against the President or Governor:",
+      options: [
+        "Need the Speaker's consent",
+        "Need a notice",
+        "Can be instituted",
+        "Cannot be instituted or continued",
+      ],
+      correct: 3,
+      explain: "(ii).",
+    },
+    {
+      q: "Process for arrest or imprisonment of the President or Governor during term:",
+      options: [
+        "Needs notice",
+        "Can be issued by High Court",
+        "Can be issued by Supreme Court",
+        "Cannot be issued by any court",
+      ],
+      correct: 3,
+      explain: "(iii).",
+    },
+    {
+      q: "Civil proceedings for personal acts of the President or Governor can be instituted only after:",
+      options: [
+        "Two months' notice",
+        "One month's notice",
+        "Six months' notice",
+        "No notice",
+      ],
+      correct: 0,
+      explain: "(iv).",
+    },
+    {
+      q: "Article 361-A protects the publication of:",
+      options: [
+        "False reports",
+        "Government advertisements",
+        "A substantially true report of proceedings of Parliament or legislatures",
+        "Opinion pieces",
+      ],
+      correct: 2,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Article 105 provides immunity to:",
+      options: [
+        "Members of Parliament",
+        "State legislators",
+        "Governors",
+        "Ministers",
+      ],
+      correct: 0,
+      explain: "For anything said or votes given.",
+    },
+    {
+      q: "Article 194 provides immunity to:",
+      options: [
+        "Governors",
+        "President",
+        "Members of state legislatures",
+        "Members of Parliament",
+      ],
+      correct: 2,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Article 31C provides that laws implementing DPSPs in Article 39 clauses (b) or (c):",
+      options: [
+        "Cannot be challenged as violating Article 14",
+        "Are void",
+        "Can be challenged",
+        "Need a referendum",
+      ],
+      correct: 0,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "'Where Article 31C comes in, Article 14 goes out' was held by:",
+      options: [
+        "The President",
+        "The Law Commission",
+        "The Supreme Court",
+        "Parliament",
+      ],
+      correct: 2,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Which of these enjoy immunity from criminal and civil proceedings?",
+      options: [
+        "All MPs",
+        "All foreign nationals",
+        "All judges",
+        "Foreign sovereigns, ambassadors and diplomats",
+      ],
+      correct: 3,
+      explain: "As in the chapter.",
+    },
+    {
+      q: "Diplomatic immunity is also enjoyed by:",
+      options: [
+        "NATO only",
+        "SAARC only",
+        "The UNO and its agencies",
+        "The World Bank only",
+      ],
+      correct: 2,
+      explain: "As in the chapter.",
+    },
+    {
+      q: [
+        "Consider the following pairs:",
+        "I. Article 361: President and Governors",
+        "II. Article 361-A: report publication",
+        "III. Article 105: Members of Parliament",
+        "IV. Article 194: Members of Parliament",
+        "How many of the above pairs are correctly matched?",
+      ],
+      options: ["Only one", "Only three", "Only two", "All four"],
+      correct: 1,
+      explain: "Article 194 is for state legislators.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. Civil proceedings against the Governor for personal acts require two months' notice.",
+        "II. Criminal proceedings can be instituted against the Governor during term.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["Neither I nor II", "I only", "II only", "Both I and II"],
+      correct: 1,
+      explain: "Criminal proceedings are barred during term.",
+    },
+    {
+      q: [
+        "Assertion (A): Article 361 provides immunity to the President and Governors.",
+        "Reason (R): They must be able to perform their duties without harassment.",
+        "Which one of the following is correct?",
+      ],
+      options: [
+        "A is true, but R is false",
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is false, but R is true",
+      ],
+      correct: 1,
+      explain: "The purpose explains it.",
+    },
+    {
+      q: "[Added] Raja Ram Pal v. Lok Sabha Speaker (2007) held that parliamentary privileges are:",
+      options: [
+        "Absolute",
+        "Applicable only to the Lok Sabha",
+        "Not recognised",
+        "Subject to limited judicial review",
+      ],
+      correct: 3,
+      explain: "2007.",
+    },
+  ],
+};

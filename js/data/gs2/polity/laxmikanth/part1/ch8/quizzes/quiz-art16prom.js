@@ -1,0 +1,182 @@
+const QUIZ_ch8_art16prom = {
+  title: "Article 16 (Reservation in Promotions)",
+  questions: [
+    {
+      q: "Reservation in promotions was allowed in:",
+      options: [
+        "Rangachari (1962)",
+        "Balaji (1963)",
+        "Sawhney (1992)",
+        "Nagaraj (2006)",
+      ],
+      correct: 0,
+      explain: "1962.",
+    },
+    {
+      q: "Indra Sawhney (1992) held reservation in promotions:",
+      options: [
+        "Permissible forever",
+        "Limited to 10%",
+        "Compulsory",
+        "Not permissible, to cease after five years",
+      ],
+      correct: 3,
+      explain: "1992.",
+    },
+    {
+      q: "Article 16(4A) was inserted by the:",
+      options: [
+        "82nd Amendment, 2000",
+        "77th Amendment, 1995",
+        "81st Amendment, 2000",
+        "85th Amendment, 2001",
+      ],
+      correct: 1,
+      explain: "Promotions.",
+    },
+    {
+      q: "Article 16(4B) was inserted by the:",
+      options: [
+        "85th Amendment, 2001",
+        "77th Amendment, 1995",
+        "81st Amendment, 2000",
+        "82nd Amendment, 2000",
+      ],
+      correct: 2,
+      explain: "Carry forward.",
+    },
+    {
+      q: "The proviso to Article 335 was added by the:",
+      options: [
+        "85th Amendment",
+        "81st Amendment",
+        "82nd Amendment, 2000",
+        "77th Amendment",
+      ],
+      correct: 2,
+      explain: "Relaxation in marks.",
+    },
+    {
+      q: "Consequential seniority was provided by the:",
+      options: [
+        "82nd Amendment",
+        "77th Amendment",
+        "81st Amendment",
+        "85th Amendment, 2001",
+      ],
+      correct: 3,
+      explain: "Retrospective from 17 June 1995.",
+    },
+    {
+      q: "Consequential seniority was given retrospective effect from:",
+      options: [
+        "7 August 1990",
+        "26 January 1950",
+        "17 June 1995",
+        "1 July 1987",
+      ],
+      correct: 2,
+      explain: "85th Amendment.",
+    },
+    {
+      q: "Which case upheld the 77th, 81st, 82nd and 85th Amendments?",
+      options: [
+        "M. Nagaraj v. Union of India (2006)",
+        "Sawhney",
+        "Balaji",
+        "Jarnail Singh",
+      ],
+      correct: 0,
+      explain: "2006.",
+    },
+    {
+      q: "The Nagaraj conditions for promotion reservation include:",
+      options: [
+        "Income, caste, religion",
+        "Merit only",
+        "Age, gender, region",
+        "Quantifiable data, inadequacy of representation, administrative efficiency",
+      ],
+      correct: 3,
+      explain: "Three conditions.",
+    },
+    {
+      q: "Jarnail Singh v. Lachhmi Narain Gupta (2018) removed the need for:",
+      options: [
+        "Quantifiable data on backwardness of SC/ST",
+        "Creamy layer",
+        "50% ceiling",
+        "Data on inadequacy",
+      ],
+      correct: 0,
+      explain: "2018.",
+    },
+    {
+      q: "Jarnail Singh held that the creamy layer principle applies to:",
+      options: ["Only EWS", "Only OBCs", "Only women", "SC/ST in promotions"],
+      correct: 3,
+      explain: "2018.",
+    },
+    {
+      q: "B.K. Pavitra (2019) upheld:",
+      options: [
+        "Karnataka's consequential seniority law",
+        "The Mandal OM",
+        "Sub-classification",
+        "EWS",
+      ],
+      correct: 0,
+      explain: "2019.",
+    },
+    {
+      q: "Mukesh Kumar (2020) held that reservation in promotions is:",
+      options: [
+        "Mandatory",
+        "Not a fundamental right",
+        "A fundamental right",
+        "Unconstitutional",
+      ],
+      correct: 1,
+      explain: "2020.",
+    },
+    {
+      q: [
+        "Consider the following pairs:",
+        "I. 77th: 16(4A)",
+        "II. 81st: 16(4B)",
+        "III. 82nd: Article 335 proviso",
+        "IV. 85th: EWS",
+        "How many of the above pairs are correctly matched?",
+      ],
+      options: ["All four", "Only three", "Only one", "Only two"],
+      correct: 1,
+      explain: "85th concerns consequential seniority.",
+    },
+    {
+      q: [
+        "Consider the following statements:",
+        "I. Indra Sawhney allowed reservation in promotions indefinitely.",
+        "II. The 77th Amendment overcame Indra Sawhney on promotions.",
+        "Which of the statements given above is/are correct?",
+      ],
+      options: ["I only", "Neither I nor II", "II only", "Both I and II"],
+      correct: 2,
+      explain: "Sawhney limited it.",
+    },
+    {
+      q: [
+        "Assertion (A): Reservation in promotions requires data on inadequacy of representation.",
+        "Reason (R): The Court in Nagaraj required quantifiable data.",
+        "Which one of the following is correct?",
+      ],
+      options: [
+        "Both A and R are true, but R is not the correct explanation of A",
+        "Both A and R are true, and R is the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true",
+      ],
+      correct: 1,
+      explain: "The requirement explains it.",
+    },
+  ],
+};
