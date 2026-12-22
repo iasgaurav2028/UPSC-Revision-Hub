@@ -124,6 +124,7 @@ const QUIZ_DATA = {
   "ch8-creamy": QUIZ_ch8_creamy,
   "ch8-res15ews": QUIZ_ch8_res15ews,
   "ch8-art16": QUIZ_ch8_art16,
+  "ch8-table84": QUIZ_ch8_table84,
   "ch8-mandal": QUIZ_ch8_mandal,
   "ch8-art16res": QUIZ_ch8_art16res,
   "ch8-art16prom": QUIZ_ch8_art16prom,
