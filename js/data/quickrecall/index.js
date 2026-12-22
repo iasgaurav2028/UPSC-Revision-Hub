@@ -36,6 +36,7 @@ const DATA_quickrecall = {
         DATA_qr_river_tributaries,
         DATA_qr_brahmaputra,
         DATA_qr_indus_water_treaty,
+        DATA_qr_peaks,
       ],
     },
     {
