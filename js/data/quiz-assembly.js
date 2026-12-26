@@ -143,43 +143,31 @@ const QUIZ_DATA = {
   "news-2026-07-24-education-collapse": QUIZ_news_education_collapse,
   "news-2026-08-04-births-deaths": QUIZ_news_births_deaths,
 
-  // <--  Newspaper  -->
+  "qr-presidents": QUIZ_qr_presidents,
+  "qr-anti-defection": QUIZ_qr_anti_defection,
+  "qr-original-constitution": QUIZ_qr_original_constitution,
+  "qr-state-nicknames": QUIZ_qr_state_nicknames,
+  "qr-siliguri-corridor": QUIZ_qr_siliguri_corridor,
+  "qr-types-of-mining": QUIZ_qr_types_of_mining,
+  "qr-levels-of-partnership": QUIZ_qr_levels_partnership,
+  "qr-important-full-forms": QUIZ_qr_full_forms,
 
   "news-2026-08-28-lok-sabha-543": QUIZ_news_ls_543,
   "news-2026-08-28-obc-creamy-layer": QUIZ_news_obc_creamy,
   "news-2026-08-28-sugar-allocation": QUIZ_news_sugar,
   "news-2026-08-28-strategic-fuel": QUIZ_news_strategic_fuel,
 
-  // <--- Quick Recall   -->
-
-  // Geography
-  "qr-brahmaputra-system": QUIZ_qr_brahmaputra,
-  "qr-indus-water-treaty": QUIZ_qr_indus_water_treaty,
-  "qr-highest-peaks": QUIZ_qr_peaks,
-  "qr-river-tributaries": QUIZ_qr_river_tributaries,
-  "qr-siliguri-corridor": QUIZ_qr_siliguri_corridor,
-  "qr-state-nicknames": QUIZ_qr_state_nicknames,
-  "qr-types-of-mining": QUIZ_qr_types_of_mining,
-
-  // History
-  "qr-advent-europeans": QUIZ_qr_advent_europeans,
-  "qr-ancient-india-overview": QUIZ_qr_ancient_india,
-  "qr-buddhism": QUIZ_qr_buddhism,
   "qr-freedom-journey": QUIZ_qr_freedom_journey,
-  "qr-gg-viceroys": QUIZ_qr_gg_viceroys,
   "qr-jagir-mansab": QUIZ_qr_jagir_mansab,
-
-  // International Relations(IR)
-  "qr-levels-of-partnership": QUIZ_qr_levels_partnership,
-
-  // Polity
-  "qr-anti-defection": QUIZ_qr_anti_defection,
-  "qr-exam-fraud-bill": QUIZ_qr_exam_fraud,
+  "qr-ancient-india-overview": QUIZ_qr_ancient_india,
+  "qr-river-tributaries": QUIZ_qr_river_tributaries,
   "qr-governance-social-justice": QUIZ_qr_governance_sj,
-  "qr-original-constitution": QUIZ_qr_original_constitution,
-  "qr-presidents": QUIZ_qr_presidents,
   "qr-rti-act": QUIZ_qr_rti_act,
 
-  // Society
-  "qr-important-full-forms": QUIZ_qr_full_forms,
+  "qr-gg-viceroys": QUIZ_qr_gg_viceroys,
+  "qr-advent-europeans": QUIZ_qr_advent_europeans,
+  "qr-buddhism": QUIZ_qr_buddhism,
+  "qr-brahmaputra-system": QUIZ_qr_brahmaputra,
+  "qr-indus-water-treaty": QUIZ_qr_indus_water_treaty,
+  "qr-exam-fraud-bill": QUIZ_qr_exam_fraud,
 };

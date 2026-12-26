@@ -80,6 +80,7 @@ const ENGINE_FILES = [
   "js/engine/revise.js",
   "js/engine/tests.js",
   "js/engine/mistakes.js",
+  "js/engine/quizstatus.js",
   "js/engine/dialog.js",
   "js/engine/keys.js",
   "js/engine/tree.js",

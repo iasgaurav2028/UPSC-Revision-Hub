@@ -59,6 +59,7 @@ function renderDashboard() {
     </div>
     <div class="dash-section-label">Revise today</div>
     <div class="due-card" id="dueCardHost"></div>
+    ${tqCtaHtml()}
     ${mistakesCtaHtml()}
     <button class="test-cta" id="openTestsBtn"><span class="test-cta-title">🎲 Random chapter test</span><span class="test-cta-sub">10–30 random questions from any chapter’s quizzes</span></button>
     <div class="dash-section-label">Subjects</div>
@@ -80,6 +81,7 @@ function renderDashboard() {
   html += `</div></div>`; // .dash-grid + .dash-pane
   document.getElementById("notesContent").innerHTML = html;
   renderDueInto(document.getElementById("dueCardHost"), 6);
+  bindTqCta();
   bindMistakesCta();
   const testsBtn = document.getElementById("openTestsBtn");
   if (testsBtn) testsBtn.addEventListener("click", openTestsView);
@@ -664,8 +666,7 @@ function renderStandardNote(node) {
   html += `</div>`;
   html += `<div class="note-actions">`;
   html += `<button class="mark-done-btn ${isDone ? "is-done" : ""}" id="markDoneBtn">${isDone ? "✓ Completed" : "Mark as Done"}</button>`;
-  if (hasQuiz)
-    html += `<button class="quiz-cta-btn" id="startQuizBtn">🎯 Practice Hub</button>`;
+  if (hasQuiz) html += tqButtonHtml(node);
   html += chapterTestBtnHtml(node.id);
   html += `</div></div></div>`;
 
@@ -821,7 +822,9 @@ function renderNewsArticleNote(node) {
   html += `<div class="note-actions">`;
   html += `<button class="mark-done-btn ${isDone ? "is-done" : ""}" id="markDoneBtn">${isDone ? "✓ Reviewed" : "Mark as Reviewed"}</button>`;
   if (QUIZ_DATA[node.id])
-    html += `<button class="quiz-cta-btn" id="startQuizBtn">🎯 Practice Hub</button>`;
+    html += tqButtonHtml(
+      node.hasQuiz ? node : Object.assign({}, node, { hasQuiz: true }),
+    );
   html += chapterTestBtnHtml(node.id);
   html += `</div></div></div>`;
 

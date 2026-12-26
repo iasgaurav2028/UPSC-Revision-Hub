@@ -8,2117 +8,9 @@
 
 // Phone-fit redirect in progress (see the top of index.html): don't start a
 // second copy of the app on this page.
-if (window.__PHONE_FIT_REDIRECT)
-  throw new Error("UPSC hub: switching to the phone view");
+if (window.__PHONE_FIT_REDIRECT) throw new Error("UPSC hub: switching to the phone view");
 
-const TREE_DATA = [
-  {
-    id: "syllabus",
-    title: "UPSC Syllabus",
-    subtitle: "Overview & Structure",
-    icon: "📋",
-    isLeaf: true,
-  },
-  {
-    id: "gs1",
-    title: "GS-1",
-    subtitle: "History, Geography, Society, Culture",
-    icon: "🏛",
-    children: [
-      {
-        id: "gs1-history",
-        title: "History",
-        icon: "📜",
-        children: [
-          { id: "gs1-history-ancient", title: "Ancient History", icon: "🏺" },
-          { id: "gs1-history-medieval", title: "Medieval History", icon: "🕌" },
-          { id: "gs1-history-modern", title: "Modern History", icon: "🇮🇳" },
-        ],
-      },
-      {
-        id: "gs1-geography",
-        title: "Geography",
-        icon: "🌍",
-        children: [
-          {
-            id: "gs1-geography-ncert",
-            title: "NCERT",
-            icon: "📗",
-            children: [
-              {
-                id: "gs1-geo-class6",
-                title: "Class 6",
-                icon: "📘",
-                children: [
-                  {
-                    id: "geo6-ch1",
-                    title: "The Earth in the Solar System",
-                    subtitle: "NCERT Class 6, Chapter 1",
-                    icon: "🌍",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch1/ch1",
-                    hasQuiz: true,
-                    qCount: 50,
-                  },
-                  {
-                    id: "geo6-ch2",
-                    title: "Globe: Latitudes and Longitudes",
-                    subtitle: "NCERT Class 6, Chapter 2",
-                    icon: "🌐",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch2/ch2",
-                    hasQuiz: true,
-                    qCount: 56,
-                  },
-                  {
-                    id: "geo6-ch3",
-                    title: "Motions of the Earth",
-                    subtitle: "NCERT Class 6, Chapter 3",
-                    icon: "🌍",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch3/ch3",
-                    hasQuiz: true,
-                    qCount: 32,
-                  },
-                  {
-                    id: "geo6-ch4",
-                    title: "Maps",
-                    subtitle: "NCERT Class 6, Chapter 4",
-                    icon: "🗺",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch4/ch4",
-                    hasQuiz: true,
-                    qCount: 32,
-                  },
-                  {
-                    id: "geo6-ch5",
-                    title: "Major Domains of the Earth",
-                    subtitle: "NCERT Class 6, Chapter 5",
-                    icon: "🌏",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch5/ch5",
-                    hasQuiz: true,
-                    qCount: 36,
-                  },
-                  {
-                    id: "geo6-ch6",
-                    title: "Our Country – India",
-                    subtitle: "NCERT Class 6, Chapter 6",
-                    icon: "🇮🇳",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class6/ch6/ch6",
-                    hasQuiz: true,
-                    qCount: 35,
-                  },
-                ],
-              },
-              {
-                id: "gs1-geo-class7",
-                title: "Class 7",
-                icon: "📘",
-                children: [
-                  {
-                    id: "geo7-ch1",
-                    title: "Environment",
-                    subtitle: "NCERT Class 7, Chapter 1",
-                    icon: "🌿",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch1/ch1",
-                    hasQuiz: true,
-                    qCount: 30,
-                  },
-                  {
-                    id: "geo7-ch2",
-                    title: "Inside Our Earth",
-                    subtitle: "NCERT Class 7, Chapter 2",
-                    icon: "🌋",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch2/ch2",
-                    hasQuiz: true,
-                    qCount: 30,
-                  },
-                  {
-                    id: "geo7-ch3",
-                    title: "Our Changing Earth",
-                    subtitle: "NCERT Class 7, Chapter 3",
-                    icon: "🌊",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch3/ch3",
-                    hasQuiz: true,
-                    qCount: 30,
-                  },
-                  {
-                    id: "geo7-ch4",
-                    title: "Air",
-                    subtitle: "NCERT Class 7, Chapter 4",
-                    icon: "💨",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch4/ch4",
-                    hasQuiz: true,
-                    qCount: 30,
-                  },
-                  {
-                    id: "geo7-ch5",
-                    title: "Water",
-                    subtitle: "NCERT Class 7, Chapter 5",
-                    icon: "🌊",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch5/ch5",
-                    hasQuiz: true,
-                    qCount: 30,
-                  },
-                  {
-                    id: "geo7-ch6",
-                    title:
-                      "Human Environment Interactions: The Tropical and Subtropical Region",
-                    subtitle: "NCERT Class 7, Chapter 6",
-                    icon: "🌴",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch6/ch6",
-                    hasQuiz: true,
-                    qCount: 30,
-                  },
-                  {
-                    id: "geo7-ch7",
-                    title: "Life in the Deserts",
-                    subtitle: "NCERT Class 7, Chapter 7",
-                    icon: "🏜",
-                    isLeaf: true,
-                    isChapter: true,
-                    hasNotes: true,
-                    chunk: "gs1/geography/ncert/class7/ch7/ch7",
-                    hasQuiz: true,
-                    qCount: 30,
-                  },
-                ],
-              },
-              { id: "gs1-geo-class8", title: "Class 8", icon: "📘" },
-              { id: "gs1-geo-class9", title: "Class 9", icon: "📘" },
-              { id: "gs1-geo-class10", title: "Class 10", icon: "📘" },
-              {
-                id: "gs1-geo-class11",
-                title: "Class 11",
-                subtitle: "Physical Geography — critical",
-                icon: "📘",
-              },
-              { id: "gs1-geo-class12", title: "Class 12", icon: "📘" },
-            ],
-          },
-        ],
-      },
-      { id: "gs1-society", title: "Indian Society", icon: "👥" },
-      { id: "gs1-culture", title: "Art & Culture", icon: "🎭" },
-    ],
-  },
-  {
-    id: "gs2",
-    title: "GS-2",
-    subtitle: "Polity, Governance, IR",
-    icon: "⚖",
-    children: [
-      {
-        id: "gs2-polity",
-        title: "Polity",
-        icon: "🏛",
-        children: [
-          {
-            id: "gs2-polity-ncert",
-            title: "NCERT",
-            icon: "📗",
-            children: [
-              { id: "gs2-polity-ncert-class9", title: "Class 9", icon: "📘" },
-              { id: "gs2-polity-ncert-class10", title: "Class 10", icon: "📘" },
-              { id: "gs2-polity-ncert-class11", title: "Class 11", icon: "📘" },
-              { id: "gs2-polity-ncert-class12", title: "Class 12", icon: "📘" },
-            ],
-          },
-          {
-            id: "gs2-polity-laxmikanth",
-            title: "Laxmikanth",
-            icon: "📕",
-            children: [
-              {
-                id: "lax-part1",
-                title: "Part I",
-                subtitle: "Constitutional Framework",
-                icon: "📖",
-                children: [
-                  {
-                    id: "ch1",
-                    title: "Chapter 1",
-                    subtitle: "Historical Background",
-                    icon: "📚",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch1-company",
-                        title: "Company Rule",
-                        subtitle: "1773 – 1858",
-                        icon: "🏛",
-                        children: [
-                          {
-                            id: "ch1-regulating1773",
-                            title: "Regulating Act of 1773",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-regulating1773",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch1-amending1781",
-                            title: "Amending Act of 1781",
-                            icon: "⚖",
-                            pageRef: "Act of Settlement",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-amending1781",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch1-pitts1784",
-                            title: "Pitt's India Act of 1784",
-                            icon: "⚖",
-                            pageRef: "By PM William Pitt",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-pitts1784",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch1-act1786",
-                            title: "Act of 1786",
-                            icon: "⚖",
-                            pageRef: "Lord Cornwallis's demands",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-act1786",
-                            hasQuiz: true,
-                            qCount: 20,
-                          },
-                          {
-                            id: "ch1-charter1793",
-                            title: "Charter Act of 1793",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-charter1793",
-                            hasQuiz: true,
-                            qCount: 23,
-                          },
-                          {
-                            id: "ch1-charter1813",
-                            title: "Charter Act of 1813",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-charter1813",
-                            hasQuiz: true,
-                            qCount: 24,
-                          },
-                          {
-                            id: "ch1-charter1833",
-                            title: "Charter Act of 1833",
-                            icon: "⚖",
-                            pageRef: "Final step to centralisation",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-charter1833",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch1-charter1853",
-                            title: "Charter Act of 1853",
-                            icon: "⚖",
-                            pageRef: "Last of the Charter Acts",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-charter1853",
-                            hasQuiz: true,
-                            qCount: 28,
-                          },
-                        ],
-                      },
-                      {
-                        id: "ch1-crown",
-                        title: "Crown Rule",
-                        subtitle: "1858 – 1947",
-                        icon: "👑",
-                        children: [
-                          {
-                            id: "ch1-govact1858",
-                            title: "Government of India Act, 1858",
-                            icon: "⚖",
-                            pageRef: "Post Revolt of 1857",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-govact1858",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch1-ica1861",
-                            title: "Indian Councils Act, 1861",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-ica1861",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch1-ica1892",
-                            title: "Indian Councils Act, 1892",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-ica1892",
-                            hasQuiz: true,
-                            qCount: 25,
-                          },
-                          {
-                            id: "ch1-ica1909",
-                            title: "Indian Councils Act, 1909",
-                            subtitle: "Morley-Minto Reforms",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-ica1909",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch1-govact1919",
-                            title: "Government of India Act, 1919",
-                            subtitle: "Montagu-Chelmsford Reforms",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-govact1919",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch1-simon",
-                            title: "Simon Commission (1927)",
-                            icon: "📋",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk: "gs2/polity/laxmikanth/part1/ch1/ch1-simon",
-                            hasQuiz: true,
-                            qCount: 24,
-                          },
-                          {
-                            id: "ch1-communalaward",
-                            title: "Communal Award (1932)",
-                            icon: "📋",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-communalaward",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch1-govact1935",
-                            title: "Government of India Act, 1935",
-                            subtitle: "321 Sections, 10 Schedules",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-govact1935",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch1-indep1947",
-                            title: "Indian Independence Act, 1947",
-                            icon: "🇮🇳",
-                            pageRef: "In force: Aug 15, 1947",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch1/ch1-indep1947",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                        ],
-                      },
-                    ],
-                  },
-                  {
-                    id: "ch2",
-                    title: "Chapter 2",
-                    subtitle: "Making of the Constitution",
-                    icon: "📚",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch2-ca-demand",
-                        title: "Demand for a Constituent Assembly",
-                        icon: "🏛",
-                        pageRef: "Making of the Constitution",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/constituent-assembly-demand",
-                        hasQuiz: true,
-                        qCount: 37,
-                      },
-                      {
-                        id: "ch2-ca-composition",
-                        title: "Composition of the Constituent Assembly",
-                        icon: "🏛",
-                        pageRef: "Making of the Constitution",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/constituent-assembly-composition",
-                        hasQuiz: true,
-                        qCount: 40,
-                      },
-                      {
-                        id: "ch2-ca-working",
-                        title: "Working of the Constituent Assembly",
-                        icon: "🏛",
-                        pageRef: "Making of the Constitution",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/constituent-assembly-working",
-                        hasQuiz: true,
-                        qCount: 28,
-                      },
-                      {
-                        id: "ch2-obj-resolution",
-                        title: "Objectives Resolution",
-                        icon: "📜",
-                        pageRef: "Objectives Resolution",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/objectives-resolution",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch2-changes-independence-act",
-                        title: "Changes by the Independence Act",
-                        subtitle: "Sovereignty, Dual Role & Other Functions",
-                        icon: "⚖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/changes-independence-act",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch2-committees-major",
-                        title: "Major Committees",
-                        subtitle:
-                          "8 Major Committees of the Constituent Assembly",
-                        icon: "🏛",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/major-committees",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch2-committees-minor",
-                        title: "Minor Committees",
-                        subtitle:
-                          "13 Minor Committees of the Constituent Assembly",
-                        icon: "📋",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/minor-committees",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch2-committees-drafting",
-                        title: "Drafting Committee",
-                        subtitle: "The Most Important Committee",
-                        icon: "✍",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/drafting-committees",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch2-criticism",
-                        title: "Criticism of the Constituent Assembly",
-                        subtitle: "6 Major Criticisms",
-                        icon: "⚖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/criticism-constituent-assembly",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch2-important-facts",
-                        title: "Important Facts About the Constituent Assembly",
-                        subtitle: "Symbol, Officials, Calligraphy & Hindi Text",
-                        icon: "📌",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/important-facts",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch2-enactment",
-                        title: "Enactment of the Constitution",
-                        subtitle: "Three Readings & Ambedkar's Role",
-                        icon: "📝",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/enactment-constitution",
-                        hasQuiz: true,
-                        qCount: 25,
-                      },
-                      {
-                        id: "ch2-enforcement",
-                        title: "Enforcement of the Constitution",
-                        subtitle:
-                          "26 Nov 1949 vs 26 Jan 1950 — Key Distinctions",
-                        icon: "⚡",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/enforcement-constitution",
-                        hasQuiz: true,
-                        qCount: 22,
-                      },
-                      {
-                        id: "ch2-congress-experts",
-                        title: "Congress Experts Committee",
-                        subtitle:
-                          "The Committee That Set India on the Road to Its Constitution",
-                        icon: "🏛",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch2/congress-experts-committee",
-                        hasQuiz: true,
-                        qCount: 20,
-                      },
-                    ],
-                  },
-                  {
-                    id: "ch3",
-                    title: "Chapter 3",
-                    subtitle: "Concept of the Constitution",
-                    icon: "📜",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch3-meaning",
-                        title: "Meaning of Constitution",
-                        subtitle: "Etymology, Definitions & Descriptions",
-                        icon: "📖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch3/meaning",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch3-functions",
-                        title: "Functions of a Constitution",
-                        subtitle: "Elliot Bulmer's 8-Point Framework",
-                        icon: "⚙",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch3/functions",
-                        hasQuiz: true,
-                        qCount: 25,
-                      },
-                      {
-                        id: "ch3-qualities",
-                        title: "Qualities of a Good Constitution",
-                        subtitle: "7 Essential Characteristics",
-                        icon: "⭐",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch3/qualities",
-                        hasQuiz: true,
-                        qCount: 27,
-                      },
-                      {
-                        id: "ch3-classification",
-                        title: "Classification of Constitutions",
-                        subtitle: "5 Types with Examples",
-                        icon: "🗂",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch3/classification",
-                        hasQuiz: true,
-                        qCount: 28,
-                      },
-                      {
-                        id: "ch3-constitutionalism",
-                        title:
-                          "Constitutionalism and Constitutional Government",
-                        subtitle:
-                          "Meaning, Definitions & 8 Elements (Louis Henkin)",
-                        icon: "⚖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch3/constitutionalism",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                    ],
-                  },
-                  {
-                    id: "ch4",
-                    title: "Chapter 4",
-                    subtitle: "Salient Features of the Constitution",
-                    icon: "🌟",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch4-framework",
-                        title: "Size, Sources and Amendability",
-                        subtitle:
-                          "Features 1–3: Lengthiest, Borrowed, Rigid + Flexible",
-                        icon: "📜",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch4/framework",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch4-government",
-                        title: "Federalism, Parliament and Judiciary",
-                        subtitle: "Features 4–7",
-                        icon: "🏛",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch4/government",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch4-rights",
-                        title: "Rights, Directives, Duties and Secularism",
-                        subtitle: "Features 8–11",
-                        icon: "🕊",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch4/rights",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch4-democracy",
-                        title: "Franchise, Institutions and Governance",
-                        subtitle: "Features 12–17",
-                        icon: "🗳",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch4/democracy",
-                        hasQuiz: true,
-                        qCount: 30,
-                      },
-                      {
-                        id: "ch4-criticism",
-                        title: "Criticism of the Constitution",
-                        subtitle:
-                          "Six Criticisms, Who Said What, Ambedkar's Reply",
-                        icon: "💬",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch4/criticism",
-                        hasQuiz: true,
-                        qCount: 24,
-                      },
-                    ],
-                  },
-                  {
-                    id: "ch5",
-                    title: "Chapter 5",
-                    subtitle: "Preamble of the Constitution",
-                    icon: "📜",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch5-text",
-                        title: "Text and Ingredients of the Preamble",
-                        subtitle: "Origin, Full Text, Four Ingredients",
-                        icon: "📖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch5/text",
-                        hasQuiz: true,
-                        qCount: 21,
-                      },
-                      {
-                        id: "ch5-keywords",
-                        title: "Key Words in the Preamble",
-                        subtitle: "Sovereign to Fraternity: Full Detail",
-                        icon: "🔑",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch5/keywords",
-                        hasQuiz: true,
-                        qCount: 74,
-                      },
-                      {
-                        id: "ch5-significance",
-                        title: "Significance of the Preamble",
-                        subtitle: "Who Said What",
-                        icon: "✨",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch5/significance",
-                        hasQuiz: true,
-                        qCount: 15,
-                      },
-                      {
-                        id: "ch5-partOfTheConstitution",
-                        title: "Preamble as Part of the Constitution",
-                        subtitle: "Berubari to LIC",
-                        icon: "⚖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk:
-                          "gs2/polity/laxmikanth/part1/ch5/part-of-constitution",
-                        hasQuiz: true,
-                        qCount: 18,
-                      },
-                      {
-                        id: "ch5-amendability",
-                        title: "Amendment of the Preamble and Key Cases",
-                        subtitle: "Article 368 and Basic Structure",
-                        icon: "🛠",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch5/amendability",
-                        hasQuiz: true,
-                        qCount: 23,
-                      },
-                    ],
-                  },
-                  {
-                    id: "ch6",
-                    title: "Chapter 6",
-                    subtitle: "Union and Its Territory",
-                    icon: "🗺",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch6-union",
-                        title: "Union of States",
-                        subtitle:
-                          "Article 1, Name, Territory, Special Provisions",
-                        icon: "🗺",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch6/union",
-                        hasQuiz: true,
-                        qCount: 32,
-                      },
-                      {
-                        id: "ch6-reorganise",
-                        title: "Parliament's Power to Reorganise the States",
-                        subtitle: "Articles 2, 3 and 4",
-                        icon: "✂",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch6/reorganise",
-                        hasQuiz: true,
-                        qCount: 34,
-                      },
-                      {
-                        id: "ch6-bangladesh",
-                        title: "Exchange of Territories with Bangladesh",
-                        subtitle: "100th Amendment Act, 2015",
-                        icon: "🤝",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch6/bangladesh",
-                        hasQuiz: true,
-                        qCount: 28,
-                      },
-                      {
-                        id: "ch6-evolution",
-                        title: "Evolution of States and Union Territories",
-                        subtitle: "Princely States, Dhar, JVP and Fazl Ali",
-                        icon: "🧭",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch6/evolution",
-                        hasQuiz: true,
-                        qCount: 41,
-                      },
-                      {
-                        id: "ch6-newstates",
-                        title:
-                          "New States and Union Territories Created After 1956",
-                        subtitle: "Maharashtra to Telangana, Ladakh, Names",
-                        icon: "🆕",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch6/newstates",
-                        hasQuiz: true,
-                        qCount: 56,
-                      },
-                      {
-                        id: "ch6-table64",
-                        title: "Table 6.4 — Laws Made Under Article 3",
-                        subtitle: "33 Acts in Order",
-                        icon: "📑",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch6/table64",
-                        hasQuiz: true,
-                        qCount: 42,
-                      },
-                    ],
-                  },
-                  {
-                    id: "ch7",
-                    title: "Chapter 7",
-                    subtitle: "Citizenship",
-                    icon: "🪪",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "ch7-meaning",
-                        title: "Citizens and Aliens",
-                        subtitle: "Meaning and Significance of Citizenship",
-                        icon: "🧑‍🤝‍🧑",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/meaning",
-                        hasQuiz: true,
-                        qCount: 18,
-                      },
-                      {
-                        id: "ch7-single",
-                        title: "Single Citizenship",
-                        subtitle: "One Citizenship in a Federal Union",
-                        icon: "🪪",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/single",
-                        hasQuiz: true,
-                        qCount: 19,
-                      },
-                      {
-                        id: "ch7-commence",
-                        title:
-                          "Citizenship at Commencement of the Constitution",
-                        subtitle: "Articles 5 to 8",
-                        icon: "🏛",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/commence",
-                        hasQuiz: true,
-                        qCount: 22,
-                      },
-                      {
-                        id: "ch7-articles911",
-                        title:
-                          "Articles 9 to 11 and the Provisions at a Glance",
-                        subtitle:
-                          "Voluntary Foreign Citizenship, Continuance, Parliament's Power",
-                        icon: "📋",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/articles9to11",
-                        hasQuiz: true,
-                        qCount: 14,
-                      },
-                      {
-                        id: "ch7-actoverview",
-                        title: "Citizenship Act, 1955 at a Glance",
-                        subtitle: "Five Ways to Acquire, Three Ways to Lose",
-                        icon: "⚖",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/actoverview",
-                        hasQuiz: true,
-                        qCount: 16,
-                      },
-                      {
-                        id: "ch7-birth",
-                        title: "Acquisition of Citizenship by Birth",
-                        subtitle: "Three Time Periods",
-                        icon: "👶",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/birth",
-                        hasQuiz: true,
-                        qCount: 24,
-                      },
-                      {
-                        id: "ch7-descent",
-                        title: "Acquisition of Citizenship by Descent",
-                        subtitle: "For Persons Born Outside India",
-                        icon: "🧬",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/descent",
-                        hasQuiz: true,
-                        qCount: 20,
-                      },
-                      {
-                        id: "ch7-registration",
-                        title: "Acquisition of Citizenship by Registration",
-                        subtitle: "Seven Categories",
-                        icon: "📝",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/registration",
-                        hasQuiz: true,
-                        qCount: 24,
-                      },
-                      {
-                        id: "ch7-naturalisation",
-                        title: "Acquisition of Citizenship by Naturalisation",
-                        subtitle: "Qualifications and Waiver",
-                        icon: "🛂",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/naturalisation",
-                        hasQuiz: true,
-                        qCount: 22,
-                      },
-                      {
-                        id: "ch7-incorporation",
-                        title:
-                          "Incorporation of Territory and the Assam Accord",
-                        subtitle: "Fifth Way and Special Provisions",
-                        icon: "🌏",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/incorporation",
-                        hasQuiz: true,
-                        qCount: 18,
-                      },
-                      {
-                        id: "ch7-caa",
-                        title: "Citizenship (Amendment) Act, 2019",
-                        subtitle:
-                          "Special Provisions for Migrants from Three Countries",
-                        icon: "📜",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/caa",
-                        hasQuiz: true,
-                        qCount: 24,
-                      },
-                      {
-                        id: "ch7-loss",
-                        title: "Loss of Citizenship",
-                        subtitle: "Renunciation, Termination, Deprivation",
-                        icon: "🚪",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/loss",
-                        hasQuiz: true,
-                        qCount: 23,
-                      },
-                      {
-                        id: "ch7-ocibg",
-                        title: "Overseas Citizenship of India: Background",
-                        subtitle: "From PIO Card to OCI Cardholder",
-                        icon: "🌍",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/ocibackground",
-                        hasQuiz: true,
-                        qCount: 18,
-                      },
-                      {
-                        id: "ch7-ocirights",
-                        title:
-                          "OCI Cardholder: Registration, Rights and Cancellation",
-                        subtitle: "What an OCI Can and Cannot Do",
-                        icon: "🎫",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/ocirights",
-                        hasQuiz: true,
-                        qCount: 22,
-                      },
-                      {
-                        id: "ch7-table71",
-                        title: "Comparing NRI, PIO and OCI Cardholder",
-                        subtitle: "Table 7.1",
-                        icon: "📊",
-                        isLeaf: true,
-                        hasNotes: true,
-                        chunk: "gs2/polity/laxmikanth/part1/ch7/table71",
-                        hasQuiz: true,
-                        qCount: 22,
-                      },
-                    ],
-                  },
-                  {
-                    id: "ch8",
-                    title: "Chapter 8",
-                    subtitle: "Fundamental Rights",
-                    icon: "⚖",
-                    isChapter: true,
-                    children: [
-                      {
-                        id: "Introduction",
-                        title: "Introduction",
-                        subtitle: "",
-                        icon: "🏛",
-                        children: [
-                          {
-                            id: "ch8-intro",
-                            title: "Fundamental Rights: Meaning and Origin",
-                            subtitle:
-                              "Part III, Articles 12 to 35: The Rights That Protect You From the State",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Introduction/intro",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                        ],
-                      },
-                      {
-                        id: "features_of_fundamental_rights",
-                        title: "Features of Fundamental Rights",
-                        subtitle: "Features",
-                        icon: "🏛",
-                        children: [
-                          {
-                            id: "ch8-features1",
-                            title: "Part 1",
-                            subtitle:
-                              "Citizens vs Persons, Qualified, State Action, Nature, Justiciable, Supreme Court",
-                            icon: "🧩",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Features of Fundamental Rights/features1",
-                            hasQuiz: true,
-                            qCount: 31,
-                          },
-                          {
-                            id: "ch8-features2",
-                            title: "Part 2",
-                            subtitle:
-                              "Amendment, Emergency, Limits, Forces, Martial Law, Enforcement",
-                            icon: "🛡",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Features of Fundamental Rights/features2",
-                            hasQuiz: true,
-                            qCount: 32,
-                          },
-                        ],
-                      },
-                      {
-                        id: "Tables",
-                        title: "Tables",
-                        subtitle: "",
-                        icon: "🏛",
-                        children: [
-                          {
-                            id: "ch8-table81",
-                            title: "Table 8.1: Fundamental Rights at a Glance",
-                            subtitle:
-                              "Six Rights, Their Articles and What Each Protects",
-                            icon: "📊",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Tables/table81",
-                            hasQuiz: true,
-                            qCount: 32,
-                          },
-                          {
-                            id: "ch8-table82",
-                            title:
-                              "Table 8.2: Fundamental Rights of Foreigners",
-                            subtitle:
-                              "Who Gets What: Citizens Only vs Everyone",
-                            icon: "🌐",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Tables/table82",
-                            hasQuiz: true,
-                            qCount: 32,
-                          },
-                          {
-                            id: "ch8-table83",
-                            title:
-                              "Table 8.3: Provisions of Article 15 at a Glance",
-                            subtitle: "15(1) to 15(6) in One Place",
-                            icon: "📑",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Tables/table83",
-                            hasQuiz: true,
-                            qCount: 31,
-                          },
-                        ],
-                      },
-                      {
-                        id: "Article 12",
-                        title: "Article 12",
-                        subtitle: "",
-                        icon: "🏛",
-                        children: [
-                          {
-                            id: "ch8-art12",
-                            title: "Definition of State",
-                            subtitle:
-                              "Who Can Violate Your Fundamental Rights?",
-                            icon: "🏢",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 12/art12",
-                            hasQuiz: true,
-                            qCount: 33,
-                          },
-                        ],
-                      },
-                      {
-                        id: "Article 13",
-                        title: "Article 13",
-                        subtitle: "",
-                        icon: "🏛",
-                        children: [
-                          {
-                            id: "ch8-art13",
-                            title:
-                              "Article 13 (Laws Inconsistent with Fundamental Rights)",
-                            subtitle: "The Power to Strike Down Laws",
-                            icon: "📜",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 13/art13",
-                            hasQuiz: true,
-                            qCount: 34,
-                          },
-                          {
-                            id: "ch8-art13cases",
-                            title:
-                              "Article 13: Can Parliament Amend Fundamental Rights? Landmark Cases",
-                            subtitle:
-                              "The Big Fight: Shankari Prasad to Kesavananda",
-                            icon: "⚔",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 13/art13cases",
-                            hasQuiz: true,
-                            qCount: 34,
-                          },
-                        ],
-                      },
-                      {
-                        id: "Article 14",
-                        title: "Article 14",
-                        subtitle: "",
-                        icon: "🏛",
-                        children: [
-                          {
-                            id: "ch8-art14",
-                            title:
-                              "Article 14 (Equality before Law and Equal Protection of Laws)",
-                            subtitle: "The Heart of the Right to Equality",
-                            icon: "⚖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 14/art14",
-                            hasQuiz: true,
-                            qCount: 34,
-                          },
-                          {
-                            id: "ch8-art14exc",
-                            title:
-                              "Article 14: Exceptions to Equality Before Law",
-                            subtitle: "Who Gets Special Protection?",
-                            icon: "🛑",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 14/art14exc",
-                            hasQuiz: true,
-                            qCount: 32,
-                          },
-                          {
-                            id: "ch8-art14rule",
-                            title: "Article 14: Rule of Law (A.V. Dicey)",
-                            subtitle: "Three Elements and the Indian Position",
-                            icon: "📏",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 14/art14rule",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                        ],
-                      },
-                      {
-                        id: "Article 15",
-                        title: "Article 15",
-                        subtitle: "",
-                        icon: "🏛",
-                        children: [
-                          {
-                            id: "ch8-art15",
-                            title:
-                              "Article 15 (Prohibition of Discrimination on Certain Grounds)",
-                            subtitle:
-                              "15(1) to 15(6): No Discrimination, with Exceptions",
-                            icon: "🚫",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 15/art15",
-                            hasQuiz: true,
-                            qCount: 34,
-                          },
-                          {
-                            id: "ch8-res15ews",
-                            title:
-                              "Reservation under Article 15: EWS in Educational Institutions (Article 15(6))",
-                            subtitle:
-                              "103rd Amendment: 10% for Economically Weaker Sections",
-                            icon: "💰",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 15/res15ews",
-                            hasQuiz: true,
-                            qCount: 32,
-                          },
-                          {
-                            id: "ch8-res15obc",
-                            title:
-                              "Reservation under Article 15: OBCs in Educational Institutions (Article 15(5))",
-                            subtitle:
-                              "93rd Amendment, 27% Quota and the 2008 Judgment",
-                            icon: "🏫",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 15/res15obc",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch8-creamy",
-                            title: "Creamy Layer among OBCs",
-                            subtitle: "Who Is Excluded and Why",
-                            icon: "🍦",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 15/creamy",
-                            hasQuiz: true,
-                            qCount: 34,
-                          },
-                          {
-                            id: "ch8-res15sc",
-                            title:
-                              "Reservation under Article 15: SEBCs, SCs and STs (Article 15(4))",
-                            subtitle:
-                              "Champakam Dorairajan, Balaji and the 50% Ceiling",
-                            icon: "🎯",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 15/res15sc",
-                            hasQuiz: true,
-                            qCount: 31,
-                          },
-                        ],
-                      },
-                      {
-                        id: "Article 16",
-                        title: "Article 16",
-                        subtitle: "",
-                        icon: "🏛",
-                        children: [
-                          {
-                            id: "ch8-art16",
-                            title:
-                              "Article 16 (Equality of Opportunity in Public Employment)",
-                            subtitle:
-                              "16(1) to 16(6): Equal Chance in Government Jobs",
-                            icon: "💼",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 16/art16",
-                            hasQuiz: true,
-                            qCount: 36,
-                          },
-                          {
-                            id: "ch8-art16ews",
-                            title:
-                              "Article 16(6) (EWS Reservation in Public Employment)",
-                            subtitle:
-                              "10% for Economically Weaker Sections in Jobs",
-                            icon: "💼",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 16/art16ews",
-                            hasQuiz: true,
-                            qCount: 30,
-                          },
-                          {
-                            id: "ch8-art16prom",
-                            title: "Article 16 (Reservation in Promotions)",
-                            subtitle:
-                              "77th, 81st, 82nd, 85th Amendments and the Nagaraj Test",
-                            icon: "📈",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 16/art16prom",
-                            hasQuiz: true,
-                            qCount: 34,
-                          },
-                          {
-                            id: "ch8-art16res",
-                            title:
-                              "Article 16(4) (Reservation in Appointments)",
-                            subtitle:
-                              "Backward Classes, 50% Ceiling and Carry Forward",
-                            icon: "🎯",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 16/art16res",
-                            hasQuiz: true,
-                            qCount: 33,
-                          },
-                          {
-                            id: "ch8-table84",
-                            title:
-                              "Table 8.4: Provisions of Article 16 at a Glance",
-                            subtitle: "16(1) to 16(6) in One Place",
-                            icon: "📑",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Tables/table84",
-                            hasQuiz: true,
-                            qCount: 36,
-                          },
-                          {
-                            id: "ch8-mandal",
-                            title: "Article 16 (Mandal Commission)",
-                            subtitle:
-                              "Mandal Commission and the Indra Sawhney Case",
-                            icon: "📖",
-                            isLeaf: true,
-                            hasNotes: true,
-                            chunk:
-                              "gs2/polity/laxmikanth/part1/ch8/data/Article 16/mandal",
-                            hasQuiz: true,
-                            qCount: 32,
-                          },
-                        ],
-                      },
-                    ],
-                  },
-                ],
-              },
-              {
-                id: "lax-part2",
-                title: "Part II",
-                subtitle: "System of Government",
-                icon: "📖",
-              },
-              {
-                id: "lax-part3",
-                title: "Part III",
-                subtitle: "Central Government",
-                icon: "📖",
-              },
-              {
-                id: "lax-part4",
-                title: "Part IV",
-                subtitle: "State Government",
-                icon: "📖",
-              },
-              {
-                id: "lax-part5",
-                title: "Part V",
-                subtitle: "Local Government",
-                icon: "📖",
-              },
-              {
-                id: "lax-part6",
-                title: "Part VI",
-                subtitle: "UTs and Special Areas",
-                icon: "📖",
-              },
-              {
-                id: "lax-part7",
-                title: "Part VII",
-                subtitle: "Constitutional Bodies",
-                icon: "📖",
-              },
-              {
-                id: "lax-part8",
-                title: "Part VIII",
-                subtitle: "Non-Constitutional Bodies",
-                icon: "📖",
-              },
-              {
-                id: "lax-part9",
-                title: "Part IX",
-                subtitle: "Other Constitution Dimensions",
-                icon: "📖",
-              },
-              {
-                id: "lax-part10",
-                title: "Part X",
-                subtitle: "Political Dynamics",
-                icon: "📖",
-              },
-              {
-                id: "lax-part11",
-                title: "Part XI",
-                subtitle: "Working of the Constitution",
-                icon: "📖",
-              },
-              {
-                id: "lax-part12",
-                title: "Part XII",
-                subtitle: "Judgements and Doctrines",
-                icon: "📖",
-              },
-              {
-                id: "lax-part13",
-                title: "Part XIII",
-                subtitle: "Comparison of the Constitution",
-                icon: "📖",
-              },
-            ],
-          },
-        ],
-      },
-      { id: "gs2-ir", title: "International Relations", icon: "🌐" },
-    ],
-  },
-  {
-    id: "gs3",
-    title: "GS-3",
-    subtitle: "Economy, Security, S&T, Environment",
-    icon: "📊",
-    children: [
-      {
-        id: "gs3-economics",
-        title: "Economics",
-        icon: "💰",
-        children: [
-          {
-            id: "gs3-economics-budget",
-            title: "Union Budget",
-            subtitle: "Yearly Budget Coverage",
-            icon: "💰",
-            isChapter: true,
-            children: [
-              {
-                id: "news-budget-static",
-                title: "Budget — Static Concepts",
-                subtitle: "FRBM, Funds, Process, Rev vs Cap Exp",
-                icon: "📘",
-                isLeaf: true,
-                hasNotes: true,
-                chunk: "gs3/economics/budget/budget-static-concepts",
-                hasQuiz: true,
-                qCount: 20,
-              },
-              {
-                id: "news-budget-priority-groups",
-                title: "4 Priority Groups & MSME Stats",
-                subtitle: "Garib, Yuva, Annadata, Nari + MSME figures",
-                icon: "👥",
-                isLeaf: true,
-                hasNotes: true,
-                chunk: "gs3/economics/budget/priority-groups-msme-stats",
-                hasQuiz: true,
-                qCount: 20,
-              },
-              {
-                id: "news-budget-2025",
-                title: "Union Budget 2025-26",
-                subtitle: "1 Feb 2025",
-                icon: "📰",
-                isLeaf: true,
-                hasNotes: true,
-                chunk: "gs3/economics/budget/budget-2025",
-                newsType: true,
-                hasQuiz: true,
-                qCount: 20,
-              },
-              {
-                id: "news-budget-2026",
-                title: "Union Budget 2026-27",
-                subtitle: "1 Feb 2026",
-                icon: "📰",
-                isLeaf: true,
-                hasNotes: true,
-                chunk: "gs3/economics/budget/budget-2026",
-                newsType: true,
-                hasQuiz: true,
-                qCount: 20,
-              },
-            ],
-          },
-        ],
-      },
-      {
-        id: "gs3-security",
-        title: "Internal Security & Challenges",
-        icon: "🛡",
-      },
-      { id: "gs3-scitech", title: "Science & Technology", icon: "🔬" },
-      { id: "gs3-environment", title: "Environment", icon: "🌱" },
-      { id: "gs3-disaster", title: "Disaster Management", icon: "🌊" },
-    ],
-  },
-  {
-    id: "gs4",
-    title: "GS-4",
-    subtitle: "Ethics, Integrity, Aptitude",
-    icon: "🧭",
-    children: [
-      { id: "gs4-ethics", title: "Ethics", icon: "⚖" },
-      { id: "gs4-integrity", title: "Integrity", icon: "🤝" },
-      { id: "gs4-attitude", title: "Attitude", icon: "🧠" },
-    ],
-  },
-  { id: "essay", title: "Essay", subtitle: "Essay Paper", icon: "✍" },
-  {
-    id: "newspaper",
-    title: "Daily Newspaper",
-    subtitle: "The Hindu — Curated for UPSC",
-    icon: "📰",
-    children: [
-      { id: "news-history", title: "History", icon: "📜" },
-      { id: "news-geography", title: "Geography", icon: "🌍" },
-      {
-        id: "news-society",
-        title: "Society",
-        icon: "👥",
-        children: [
-          {
-            id: "news-2026-07-24-education-collapse",
-            title: "An Education System's Collapse, Young India's Trauma",
-            subtitle:
-              "The Hindu, 24 July 2026 — Sonia Gandhi, Chairperson, Congress Parliamentary Party",
-            icon: "🎓",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/society/2026-07-24/education-collapse",
-            newsType: true,
-            hasQuiz: true,
-            qCount: 20,
-          },
-        ],
-      },
-      { id: "news-culture", title: "Art & Culture", icon: "🎭" },
-      {
-        id: "news-polity",
-        title: "Polity & Governance",
-        icon: "⚖",
-        children: [
-          {
-            id: "news-2026-08-28-lok-sabha-543",
-            title: "Why 543 Should Remain 543 (Delimitation Debate)",
-            subtitle: "Editorial by S.Y. Quraishi, 28 Aug 2026",
-            icon: "🏛",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/polity/2026-08-28/lok-sabha-543",
-            newsType: true,
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "news-2026-08-28-obc-creamy-layer",
-            title: "OBC Creamy Layer Income Test — Stuck Between Ministries",
-            subtitle: "Parliamentary panel flags inconsistency, 28 Aug 2026",
-            icon: "⚖",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/polity/2026-08-28/obc-creamy-layer",
-            newsType: true,
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "news-2026-08-04-births-deaths",
-            title: "Registration of Births and Deaths (Amendment) Act, 2026",
-            subtitle:
-              "Parliament, 4 Aug 2026 — Stricter rules for delayed registration",
-            icon: "⚖",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/polity/2026-08-04/births-deaths-amendment",
-            newsType: true,
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "news-2026-07-24-rti-corruption",
-            title: "Is Corruption the Biggest Threat to India's Future?",
-            subtitle:
-              "The Hindu, 24 July 2026 — Parley with Shailesh Gandhi & Anjali Bhardwaj",
-            icon: "⚖",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/polity/2026-07-24/rti-corruption",
-            newsType: true,
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "news-2026-07-24-right-to-protest",
-            title: "The Right to Protest and the Limits of Police Power",
-            subtitle: "The Hindu, 24 July 2026",
-            icon: "✊",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/polity/2026-07-24/right-to-protest",
-            newsType: true,
-            hasQuiz: true,
-            qCount: 20,
-          },
-        ],
-      },
-      { id: "news-ir", title: "International Relations", icon: "🌐" },
-      {
-        id: "news-economics",
-        title: "Economics",
-        icon: "💰",
-        children: [
-          {
-            id: "news-2026-08-28-strategic-fuel",
-            title: "Can India Build a Strategic Fuel System?",
-            subtitle: "Explainer on energy security, 28 Aug 2026",
-            icon: "🛢",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/economics/2026-08-28/strategic-fuel-system",
-            newsType: true,
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "news-2026-08-28-sugar-allocation",
-            title: "Government to Introduce Fortnightly Sugar Allocation",
-            subtitle: "New quota system from September, 28 Aug 2026",
-            icon: "💰",
-            isLeaf: true,
-            hasNotes: true,
-            chunk:
-              "newspaper/economics/2026-08-28/fortnightly-sugar-allocation",
-            newsType: true,
-            hasQuiz: true,
-            qCount: 20,
-          },
-        ],
-      },
-      { id: "news-security", title: "Internal Security", icon: "🛡" },
-      {
-        id: "news-scitech",
-        title: "Science & Technology",
-        icon: "🔬",
-        children: [
-          {
-            id: "news-2026-07-26-ondevice-ai",
-            title: "Are Smartphones Becoming Smarter with On-Device AI?",
-            subtitle: "The Hindu, 26 July 2026",
-            icon: "📱",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/scitech/26_07_2026/ondevice-ai",
-            newsType: true,
-            hasQuiz: true,
-            qCount: 20,
-          },
-        ],
-      },
-      {
-        id: "news-environment",
-        title: "Environment",
-        icon: "🌱",
-        children: [
-          {
-            id: "news-2026-07-26-rice-methane",
-            title: "India's Rice Fields Rank Among World's Top Methane Sources",
-            subtitle: "The Hindu, 26 July 2026",
-            icon: "🌾",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "newspaper/environment/26_07_2026/rice-methane",
-            hasQuiz: true,
-            qCount: 20,
-          },
-        ],
-      },
-      { id: "news-disaster", title: "Disaster Management", icon: "🌊" },
-      { id: "news-ethics", title: "Ethics", icon: "🧭" },
-      { id: "news-misc", title: "Miscellaneous / Schemes", icon: "📌" },
-    ],
-  },
-  {
-    id: "quickrecall",
-    title: "Quick Recall",
-    subtitle: "Rapid revision — every UPSC subject",
-    icon: "⚡",
-    children: [
-      {
-        id: "qr-history",
-        title: "History",
-        icon: "📜",
-        children: [
-          {
-            id: "qr-ancient-india-overview",
-            title: "Ancient Indian History (Overview)",
-            subtitle: "Stone Age to Harshavardhana",
-            icon: "🏺",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/ancient-india-overview",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-buddhism",
-            title: "Buddhism (Bauddha Dharma)",
-            subtitle: "Buddha, Teachings, Councils & Schools",
-            icon: "☸",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/buddhism",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-jagir-mansab",
-            title: "Jagir & Mansab System",
-            subtitle: "Mughal Administration",
-            icon: "🏯",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/jagir-mansab",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-advent-europeans",
-            title: "Advent of Europeans & British Consolidation",
-            subtitle: "Arrival of Trading Companies to Crown Rule",
-            icon: "⛵",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/advent-europeans",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-gg-viceroys",
-            title: "Governors-General & Viceroys of India",
-            subtitle: "1773–1947 — With Major Events",
-            icon: "👑",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/gg-viceroys",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-freedom-journey",
-            title: "India's Freedom Journey (1857–1947)",
-            subtitle: "Timeline of the Freedom Struggle",
-            icon: "🇮🇳",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/history/freedom-journey",
-            hasQuiz: true,
-            qCount: 20,
-          },
-        ],
-      },
-      {
-        id: "qr-geography",
-        title: "Geography",
-        icon: "🌏",
-        children: [
-          {
-            id: "qr-state-nicknames",
-            title: "Indian States & Their Nicknames",
-            subtitle: "States & UTs — Popular Sobriquets",
-            icon: "🗺",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/state-nicknames",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-siliguri-corridor",
-            title: "Chicken's Neck (Siliguri Corridor)",
-            subtitle: "India's Strategic Lifeline to the North-East",
-            icon: "🗺",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/siliguri-corridor",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-types-of-mining",
-            title: "Types of Mining",
-            subtitle: "Surface, Underground, Placer & In-Situ",
-            icon: "⛏",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/types-of-mining",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-river-tributaries",
-            title: "Tributaries of Major Indian Rivers",
-            subtitle: "Ganga, Yamuna, Brahmaputra, Indus, Peninsular",
-            icon: "🌊",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/river-tributaries",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-brahmaputra-system",
-            title: "Brahmaputra River System",
-            subtitle: "Source, Course, Tributaries & Dams",
-            icon: "🏔",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/brahmaputra-system",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-indus-water-treaty",
-            title: "Indus Waters Treaty (1960)",
-            subtitle: "India–Pakistan Water-Sharing Agreement",
-            icon: "🌊",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/indus-waters-treaty",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-highest-peaks",
-            title: "Highest Peaks of India's 8 Key Ranges",
-            subtitle: "Peak, Height and Location at a Glance",
-            icon: "⛰",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/geography/peaks",
-            hasQuiz: true,
-            qCount: 34,
-          },
-        ],
-      },
-      {
-        id: "qr-polity",
-        title: "Polity & Governance",
-        icon: "⚖",
-        children: [
-          {
-            id: "qr-presidents",
-            title: "Presidents of India (Full List)",
-            subtitle: "1st to 15th — Order, Tenure & Firsts",
-            icon: "🏛",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/presidents",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-anti-defection",
-            title: "Anti-Defection Law",
-            subtitle: "10th Schedule — Grounds, Exceptions & Case Law",
-            icon: "⚖",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/anti-defection",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-original-constitution",
-            title: "The Original Constitution",
-            subtitle: "Calligraphy, Artwork & Preservation Facts",
-            icon: "📜",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/original-constitution",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-governance-social-justice",
-            title: "Governance & Social Justice",
-            subtitle: "Concepts, Constitutional Basis & Institutions",
-            icon: "⚖",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/governance-social-justice",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-rti-act",
-            title: "Right to Information (RTI) Act, 2005",
-            subtitle: "Objectives, Features, Time Limits & Appeals",
-            icon: "📄",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/rti-act",
-            hasQuiz: true,
-            qCount: 20,
-          },
-          {
-            id: "qr-exam-fraud-bill",
-            title:
-              "Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
-            subtitle: "Anti-Exam-Fraud Law — Governance",
-            icon: "📝",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/polity/exam-fraud-bill",
-            hasQuiz: true,
-            qCount: 20,
-          },
-        ],
-      },
-      { id: "qr-economics", title: "Economy", icon: "💰" },
-      {
-        id: "qr-society",
-        title: "Society",
-        icon: "👥",
-        children: [
-          {
-            id: "qr-important-full-forms",
-            title: "Important Full Forms",
-            subtitle: "Education & Recruitment Bodies / Exams",
-            icon: "🔤",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/society/important-full-forms",
-            hasQuiz: true,
-            qCount: 20,
-          },
-        ],
-      },
-      { id: "qr-culture", title: "Art & Culture", icon: "🎭" },
-      {
-        id: "qr-ir",
-        title: "International Relations",
-        icon: "🌐",
-        children: [
-          {
-            id: "qr-levels-of-partnership",
-            title: "Levels of Partnership (Bilateral Relations)",
-            subtitle: "The Hierarchy of Diplomatic Engagement",
-            icon: "🤝",
-            isLeaf: true,
-            hasNotes: true,
-            chunk: "quickrecall/ir/levels-of-partnership",
-            hasQuiz: true,
-            qCount: 20,
-          },
-        ],
-      },
-      { id: "qr-scitech", title: "Science & Technology", icon: "🔬" },
-      { id: "qr-environment", title: "Environment & Ecology", icon: "🌱" },
-      { id: "qr-security", title: "Internal Security", icon: "🛡" },
-      { id: "qr-disaster", title: "Disaster Management", icon: "🌪" },
-      { id: "qr-ethics", title: "Ethics (GS-4)", icon: "🧭" },
-    ],
-  },
-];
+const TREE_DATA = [{"id":"syllabus","title":"UPSC Syllabus","subtitle":"Overview & Structure","icon":"📋","isLeaf":true},{"id":"gs1","title":"GS-1","subtitle":"History, Geography, Society, Culture","icon":"🏛","children":[{"id":"gs1-history","title":"History","icon":"📜","children":[{"id":"gs1-history-ancient","title":"Ancient History","icon":"🏺"},{"id":"gs1-history-medieval","title":"Medieval History","icon":"🕌"},{"id":"gs1-history-modern","title":"Modern History","icon":"🇮🇳"}]},{"id":"gs1-geography","title":"Geography","icon":"🌍","children":[{"id":"gs1-geography-ncert","title":"NCERT","icon":"📗","children":[{"id":"gs1-geo-class6","title":"Class 6","icon":"📘","children":[{"id":"geo6-ch1","title":"The Earth in the Solar System","subtitle":"NCERT Class 6, Chapter 1","icon":"🌍","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch1/ch1","hasQuiz":true,"qCount":50},{"id":"geo6-ch2","title":"Globe: Latitudes and Longitudes","subtitle":"NCERT Class 6, Chapter 2","icon":"🌐","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch2/ch2","hasQuiz":true,"qCount":56},{"id":"geo6-ch3","title":"Motions of the Earth","subtitle":"NCERT Class 6, Chapter 3","icon":"🌍","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch3/ch3","hasQuiz":true,"qCount":32},{"id":"geo6-ch4","title":"Maps","subtitle":"NCERT Class 6, Chapter 4","icon":"🗺","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch4/ch4","hasQuiz":true,"qCount":32},{"id":"geo6-ch5","title":"Major Domains of the Earth","subtitle":"NCERT Class 6, Chapter 5","icon":"🌏","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch5/ch5","hasQuiz":true,"qCount":36},{"id":"geo6-ch6","title":"Our Country – India","subtitle":"NCERT Class 6, Chapter 6","icon":"🇮🇳","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class6/ch6/ch6","hasQuiz":true,"qCount":35}]},{"id":"gs1-geo-class7","title":"Class 7","icon":"📘","children":[{"id":"geo7-ch1","title":"Environment","subtitle":"NCERT Class 7, Chapter 1","icon":"🌿","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch1/ch1","hasQuiz":true,"qCount":30},{"id":"geo7-ch2","title":"Inside Our Earth","subtitle":"NCERT Class 7, Chapter 2","icon":"🌋","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch2/ch2","hasQuiz":true,"qCount":30},{"id":"geo7-ch3","title":"Our Changing Earth","subtitle":"NCERT Class 7, Chapter 3","icon":"🌊","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch3/ch3","hasQuiz":true,"qCount":30},{"id":"geo7-ch4","title":"Air","subtitle":"NCERT Class 7, Chapter 4","icon":"💨","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch4/ch4","hasQuiz":true,"qCount":30},{"id":"geo7-ch5","title":"Water","subtitle":"NCERT Class 7, Chapter 5","icon":"🌊","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch5/ch5","hasQuiz":true,"qCount":30},{"id":"geo7-ch6","title":"Human Environment Interactions: The Tropical and Subtropical Region","subtitle":"NCERT Class 7, Chapter 6","icon":"🌴","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch6/ch6","hasQuiz":true,"qCount":30},{"id":"geo7-ch7","title":"Life in the Deserts","subtitle":"NCERT Class 7, Chapter 7","icon":"🏜","isLeaf":true,"isChapter":true,"hasNotes":true,"chunk":"gs1/geography/ncert/class7/ch7/ch7","hasQuiz":true,"qCount":30}]},{"id":"gs1-geo-class8","title":"Class 8","icon":"📘"},{"id":"gs1-geo-class9","title":"Class 9","icon":"📘"},{"id":"gs1-geo-class10","title":"Class 10","icon":"📘"},{"id":"gs1-geo-class11","title":"Class 11","subtitle":"Physical Geography — critical","icon":"📘"},{"id":"gs1-geo-class12","title":"Class 12","icon":"📘"}]}]},{"id":"gs1-society","title":"Indian Society","icon":"👥"},{"id":"gs1-culture","title":"Art & Culture","icon":"🎭"}]},{"id":"gs2","title":"GS-2","subtitle":"Polity, Governance, IR","icon":"⚖","children":[{"id":"gs2-polity","title":"Polity","icon":"🏛","children":[{"id":"gs2-polity-ncert","title":"NCERT","icon":"📗","children":[{"id":"gs2-polity-ncert-class9","title":"Class 9","icon":"📘"},{"id":"gs2-polity-ncert-class10","title":"Class 10","icon":"📘"},{"id":"gs2-polity-ncert-class11","title":"Class 11","icon":"📘"},{"id":"gs2-polity-ncert-class12","title":"Class 12","icon":"📘"}]},{"id":"gs2-polity-laxmikanth","title":"Laxmikanth","icon":"📕","children":[{"id":"lax-part1","title":"Part I","subtitle":"Constitutional Framework","icon":"📖","children":[{"id":"ch1","title":"Chapter 1","subtitle":"Historical Background","icon":"📚","isChapter":true,"children":[{"id":"ch1-company","title":"Company Rule","subtitle":"1773 – 1858","icon":"🏛","children":[{"id":"ch1-regulating1773","title":"Regulating Act of 1773","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-regulating1773","hasQuiz":true,"qCount":30},{"id":"ch1-amending1781","title":"Amending Act of 1781","icon":"⚖","pageRef":"Act of Settlement","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-amending1781","hasQuiz":true,"qCount":30},{"id":"ch1-pitts1784","title":"Pitt's India Act of 1784","icon":"⚖","pageRef":"By PM William Pitt","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-pitts1784","hasQuiz":true,"qCount":30},{"id":"ch1-act1786","title":"Act of 1786","icon":"⚖","pageRef":"Lord Cornwallis's demands","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-act1786","hasQuiz":true,"qCount":20},{"id":"ch1-charter1793","title":"Charter Act of 1793","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-charter1793","hasQuiz":true,"qCount":23},{"id":"ch1-charter1813","title":"Charter Act of 1813","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-charter1813","hasQuiz":true,"qCount":24},{"id":"ch1-charter1833","title":"Charter Act of 1833","icon":"⚖","pageRef":"Final step to centralisation","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-charter1833","hasQuiz":true,"qCount":30},{"id":"ch1-charter1853","title":"Charter Act of 1853","icon":"⚖","pageRef":"Last of the Charter Acts","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-charter1853","hasQuiz":true,"qCount":28}]},{"id":"ch1-crown","title":"Crown Rule","subtitle":"1858 – 1947","icon":"👑","children":[{"id":"ch1-govact1858","title":"Government of India Act, 1858","icon":"⚖","pageRef":"Post Revolt of 1857","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-govact1858","hasQuiz":true,"qCount":30},{"id":"ch1-ica1861","title":"Indian Councils Act, 1861","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-ica1861","hasQuiz":true,"qCount":30},{"id":"ch1-ica1892","title":"Indian Councils Act, 1892","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-ica1892","hasQuiz":true,"qCount":25},{"id":"ch1-ica1909","title":"Indian Councils Act, 1909","subtitle":"Morley-Minto Reforms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-ica1909","hasQuiz":true,"qCount":30},{"id":"ch1-govact1919","title":"Government of India Act, 1919","subtitle":"Montagu-Chelmsford Reforms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-govact1919","hasQuiz":true,"qCount":30},{"id":"ch1-simon","title":"Simon Commission (1927)","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-simon","hasQuiz":true,"qCount":24},{"id":"ch1-communalaward","title":"Communal Award (1932)","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-communalaward","hasQuiz":true,"qCount":30},{"id":"ch1-govact1935","title":"Government of India Act, 1935","subtitle":"321 Sections, 10 Schedules","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-govact1935","hasQuiz":true,"qCount":30},{"id":"ch1-indep1947","title":"Indian Independence Act, 1947","icon":"🇮🇳","pageRef":"In force: Aug 15, 1947","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch1/ch1-indep1947","hasQuiz":true,"qCount":30}]}]},{"id":"ch2","title":"Chapter 2","subtitle":"Making of the Constitution","icon":"📚","isChapter":true,"children":[{"id":"ch2-ca-demand","title":"Demand for a Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-demand","hasQuiz":true,"qCount":37},{"id":"ch2-ca-composition","title":"Composition of the Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-composition","hasQuiz":true,"qCount":40},{"id":"ch2-ca-working","title":"Working of the Constituent Assembly","icon":"🏛","pageRef":"Making of the Constitution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/constituent-assembly-working","hasQuiz":true,"qCount":28},{"id":"ch2-obj-resolution","title":"Objectives Resolution","icon":"📜","pageRef":"Objectives Resolution","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/objectives-resolution","hasQuiz":true,"qCount":30},{"id":"ch2-changes-independence-act","title":"Changes by the Independence Act","subtitle":"Sovereignty, Dual Role & Other Functions","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/changes-independence-act","hasQuiz":true,"qCount":30},{"id":"ch2-committees-major","title":"Major Committees","subtitle":"8 Major Committees of the Constituent Assembly","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/major-committees","hasQuiz":true,"qCount":30},{"id":"ch2-committees-minor","title":"Minor Committees","subtitle":"13 Minor Committees of the Constituent Assembly","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/minor-committees","hasQuiz":true,"qCount":30},{"id":"ch2-committees-drafting","title":"Drafting Committee","subtitle":"The Most Important Committee","icon":"✍","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/drafting-committees","hasQuiz":true,"qCount":30},{"id":"ch2-criticism","title":"Criticism of the Constituent Assembly","subtitle":"6 Major Criticisms","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/criticism-constituent-assembly","hasQuiz":true,"qCount":30},{"id":"ch2-important-facts","title":"Important Facts About the Constituent Assembly","subtitle":"Symbol, Officials, Calligraphy & Hindi Text","icon":"📌","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/important-facts","hasQuiz":true,"qCount":30},{"id":"ch2-enactment","title":"Enactment of the Constitution","subtitle":"Three Readings & Ambedkar's Role","icon":"📝","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/enactment-constitution","hasQuiz":true,"qCount":25},{"id":"ch2-enforcement","title":"Enforcement of the Constitution","subtitle":"26 Nov 1949 vs 26 Jan 1950 — Key Distinctions","icon":"⚡","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/enforcement-constitution","hasQuiz":true,"qCount":22},{"id":"ch2-congress-experts","title":"Congress Experts Committee","subtitle":"The Committee That Set India on the Road to Its Constitution","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch2/congress-experts-committee","hasQuiz":true,"qCount":20}]},{"id":"ch3","title":"Chapter 3","subtitle":"Concept of the Constitution","icon":"📜","isChapter":true,"children":[{"id":"ch3-meaning","title":"Meaning of Constitution","subtitle":"Etymology, Definitions & Descriptions","icon":"📖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/meaning","hasQuiz":true,"qCount":30},{"id":"ch3-functions","title":"Functions of a Constitution","subtitle":"Elliot Bulmer's 8-Point Framework","icon":"⚙","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/functions","hasQuiz":true,"qCount":25},{"id":"ch3-qualities","title":"Qualities of a Good Constitution","subtitle":"7 Essential Characteristics","icon":"⭐","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/qualities","hasQuiz":true,"qCount":27},{"id":"ch3-classification","title":"Classification of Constitutions","subtitle":"5 Types with Examples","icon":"🗂","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/classification","hasQuiz":true,"qCount":28},{"id":"ch3-constitutionalism","title":"Constitutionalism and Constitutional Government","subtitle":"Meaning, Definitions & 8 Elements (Louis Henkin)","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch3/constitutionalism","hasQuiz":true,"qCount":30}]},{"id":"ch4","title":"Chapter 4","subtitle":"Salient Features of the Constitution","icon":"🌟","isChapter":true,"children":[{"id":"ch4-framework","title":"Size, Sources and Amendability","subtitle":"Features 1–3: Lengthiest, Borrowed, Rigid + Flexible","icon":"📜","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/framework","hasQuiz":true,"qCount":30},{"id":"ch4-government","title":"Federalism, Parliament and Judiciary","subtitle":"Features 4–7","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/government","hasQuiz":true,"qCount":30},{"id":"ch4-rights","title":"Rights, Directives, Duties and Secularism","subtitle":"Features 8–11","icon":"🕊","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/rights","hasQuiz":true,"qCount":30},{"id":"ch4-democracy","title":"Franchise, Institutions and Governance","subtitle":"Features 12–17","icon":"🗳","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/democracy","hasQuiz":true,"qCount":30},{"id":"ch4-criticism","title":"Criticism of the Constitution","subtitle":"Six Criticisms, Who Said What, Ambedkar's Reply","icon":"💬","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch4/criticism","hasQuiz":true,"qCount":24}]},{"id":"ch5","title":"Chapter 5","subtitle":"Preamble of the Constitution","icon":"📜","isChapter":true,"children":[{"id":"ch5-text","title":"Text and Ingredients of the Preamble","subtitle":"Origin, Full Text, Four Ingredients","icon":"📖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/text","hasQuiz":true,"qCount":21},{"id":"ch5-keywords","title":"Key Words in the Preamble","subtitle":"Sovereign to Fraternity: Full Detail","icon":"🔑","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/keywords","hasQuiz":true,"qCount":74},{"id":"ch5-significance","title":"Significance of the Preamble","subtitle":"Who Said What","icon":"✨","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/significance","hasQuiz":true,"qCount":15},{"id":"ch5-partOfTheConstitution","title":"Preamble as Part of the Constitution","subtitle":"Berubari to LIC","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/part-of-constitution","hasQuiz":true,"qCount":18},{"id":"ch5-amendability","title":"Amendment of the Preamble and Key Cases","subtitle":"Article 368 and Basic Structure","icon":"🛠","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch5/amendability","hasQuiz":true,"qCount":23}]},{"id":"ch6","title":"Chapter 6","subtitle":"Union and Its Territory","icon":"🗺","isChapter":true,"children":[{"id":"ch6-union","title":"Union of States","subtitle":"Article 1, Name, Territory, Special Provisions","icon":"🗺","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch6/union","hasQuiz":true,"qCount":32},{"id":"ch6-reorganise","title":"Parliament's Power to Reorganise the States","subtitle":"Articles 2, 3 and 4","icon":"✂","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch6/reorganise","hasQuiz":true,"qCount":34},{"id":"ch6-bangladesh","title":"Exchange of Territories with Bangladesh","subtitle":"100th Amendment Act, 2015","icon":"🤝","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch6/bangladesh","hasQuiz":true,"qCount":28},{"id":"ch6-evolution","title":"Evolution of States and Union Territories","subtitle":"Princely States, Dhar, JVP and Fazl Ali","icon":"🧭","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch6/evolution","hasQuiz":true,"qCount":41},{"id":"ch6-newstates","title":"New States and Union Territories Created After 1956","subtitle":"Maharashtra to Telangana, Ladakh, Names","icon":"🆕","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch6/newstates","hasQuiz":true,"qCount":56},{"id":"ch6-table64","title":"Table 6.4 — Laws Made Under Article 3","subtitle":"33 Acts in Order","icon":"📑","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch6/table64","hasQuiz":true,"qCount":42}]},{"id":"ch7","title":"Chapter 7","subtitle":"Citizenship","icon":"🪪","isChapter":true,"children":[{"id":"ch7-meaning","title":"Citizens and Aliens","subtitle":"Meaning and Significance of Citizenship","icon":"🧑‍🤝‍🧑","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/meaning","hasQuiz":true,"qCount":18},{"id":"ch7-single","title":"Single Citizenship","subtitle":"One Citizenship in a Federal Union","icon":"🪪","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/single","hasQuiz":true,"qCount":19},{"id":"ch7-commence","title":"Citizenship at Commencement of the Constitution","subtitle":"Articles 5 to 8","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/commence","hasQuiz":true,"qCount":22},{"id":"ch7-articles911","title":"Articles 9 to 11 and the Provisions at a Glance","subtitle":"Voluntary Foreign Citizenship, Continuance, Parliament's Power","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/articles9to11","hasQuiz":true,"qCount":14},{"id":"ch7-actoverview","title":"Citizenship Act, 1955 at a Glance","subtitle":"Five Ways to Acquire, Three Ways to Lose","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/actoverview","hasQuiz":true,"qCount":16},{"id":"ch7-birth","title":"Acquisition of Citizenship by Birth","subtitle":"Three Time Periods","icon":"👶","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/birth","hasQuiz":true,"qCount":24},{"id":"ch7-descent","title":"Acquisition of Citizenship by Descent","subtitle":"For Persons Born Outside India","icon":"🧬","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/descent","hasQuiz":true,"qCount":20},{"id":"ch7-registration","title":"Acquisition of Citizenship by Registration","subtitle":"Seven Categories","icon":"📝","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/registration","hasQuiz":true,"qCount":24},{"id":"ch7-naturalisation","title":"Acquisition of Citizenship by Naturalisation","subtitle":"Qualifications and Waiver","icon":"🛂","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/naturalisation","hasQuiz":true,"qCount":22},{"id":"ch7-incorporation","title":"Incorporation of Territory and the Assam Accord","subtitle":"Fifth Way and Special Provisions","icon":"🌏","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/incorporation","hasQuiz":true,"qCount":18},{"id":"ch7-caa","title":"Citizenship (Amendment) Act, 2019","subtitle":"Special Provisions for Migrants from Three Countries","icon":"📜","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/caa","hasQuiz":true,"qCount":24},{"id":"ch7-loss","title":"Loss of Citizenship","subtitle":"Renunciation, Termination, Deprivation","icon":"🚪","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/loss","hasQuiz":true,"qCount":23},{"id":"ch7-ocibg","title":"Overseas Citizenship of India: Background","subtitle":"From PIO Card to OCI Cardholder","icon":"🌍","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/ocibackground","hasQuiz":true,"qCount":18},{"id":"ch7-ocirights","title":"OCI Cardholder: Registration, Rights and Cancellation","subtitle":"What an OCI Can and Cannot Do","icon":"🎫","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/ocirights","hasQuiz":true,"qCount":22},{"id":"ch7-table71","title":"Comparing NRI, PIO and OCI Cardholder","subtitle":"Table 7.1","icon":"📊","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch7/table71","hasQuiz":true,"qCount":22}]},{"id":"ch8","title":"Chapter 8","subtitle":"Fundamental Rights","icon":"🗽","isChapter":true,"children":[{"id":"ch8-introduction","title":"Introduction","subtitle":"Meaning, origin and the original seven rights","icon":"📖","children":[{"id":"ch8-intro","title":"Meaning and Origin","subtitle":"Part III, Articles 12 to 35: the Magna Carta of India","icon":"🌟","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/introduction/intro","hasQuiz":true,"qCount":30}]},{"id":"ch8-features","title":"Features of Fundamental Rights","subtitle":"12 features: who, how far, against whom, and limits","icon":"🧩","children":[{"id":"ch8-features1","title":"Features 1 to 6","subtitle":"Who gets them, how far they go, and how to enforce","icon":"🔍","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/features/features1","hasQuiz":true,"qCount":31},{"id":"ch8-features2","title":"Features 7 to 12","subtitle":"Amendment, Emergency, armed forces and martial law","icon":"🛡","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/features/features2","hasQuiz":true,"qCount":32}]},{"id":"ch8-tables","title":"Tables","subtitle":"Table 8.1 to 8.4 for quick revision","icon":"🗂","children":[{"id":"ch8-table81","title":"Table 8.1","subtitle":"Fundamental Rights at a glance: six rights and their Articles","icon":"📊","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/tables/table81","hasQuiz":true,"qCount":32},{"id":"ch8-table82","title":"Table 8.2","subtitle":"Fundamental Rights of foreigners: citizens only vs everyone","icon":"🌐","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/tables/table82","hasQuiz":true,"qCount":32},{"id":"ch8-table83","title":"Table 8.3","subtitle":"Article 15 at a glance: 15(1) to 15(6)","icon":"📋","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/tables/table83","hasQuiz":true,"qCount":31},{"id":"ch8-table84","title":"Table 8.4","subtitle":"Article 16 at a glance: 16(1) to 16(6)","icon":"📑","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/tables/table84","hasQuiz":true,"qCount":36}]},{"id":"ch8-article12","title":"Article 12","subtitle":"Definition of State","icon":"🏛","children":[{"id":"ch8-art12","title":"Definition of State","subtitle":"Who can violate your Fundamental Rights?","icon":"🏢","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-12/art12","hasQuiz":true,"qCount":33}]},{"id":"ch8-article13","title":"Article 13","subtitle":"Laws inconsistent with Fundamental Rights","icon":"🔨","children":[{"id":"ch8-art13","title":"Laws Inconsistent with Fundamental Rights","subtitle":"Judicial review and the three doctrines","icon":"📜","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-13/art13","hasQuiz":true,"qCount":34},{"id":"ch8-art13cases","title":"Landmark Amendment Cases","subtitle":"Shankari Prasad to Kesavananda: can Parliament amend rights?","icon":"⚔","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-13/art13cases","hasQuiz":true,"qCount":34}]},{"id":"ch8-article14","title":"Article 14","subtitle":"Equality before law and equal protection of laws","icon":"🤝","children":[{"id":"ch8-art14","title":"Equality before Law and Equal Protection","subtitle":"Two concepts, twin test and arbitrariness","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-14/art14","hasQuiz":true,"qCount":34},{"id":"ch8-art14rule","title":"Rule of Law","subtitle":"A.V. Dicey's three elements and the Indian position","icon":"📏","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-14/art14rule","hasQuiz":true,"qCount":30},{"id":"ch8-art14exc","title":"Exceptions to Equality","subtitle":"Articles 361, 361-A, 105, 194 and 31C","icon":"🛑","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-14/art14exc","hasQuiz":true,"qCount":32}]},{"id":"ch8-article15","title":"Article 15","subtitle":"Prohibition of discrimination and reservation in education","icon":"🚫","children":[{"id":"ch8-art15","title":"Prohibition of Discrimination","subtitle":"15(1) to 15(6) in simple words","icon":"🏷","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-15/art15","hasQuiz":true,"qCount":34},{"id":"ch8-res15sc","title":"Reservation for SEBCs, SCs and STs","subtitle":"Article 15(4): Champakam, Balaji and the 50% rule","icon":"🎯","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-15/res15sc","hasQuiz":true,"qCount":31},{"id":"ch8-res15obc","title":"OBC Reservation in Education","subtitle":"Article 15(5): 93rd Amendment and the 27% quota","icon":"🏫","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-15/res15obc","hasQuiz":true,"qCount":30},{"id":"ch8-creamy","title":"Creamy Layer","subtitle":"Who is excluded from the OBC quota and why","icon":"🍦","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-15/creamy","hasQuiz":true,"qCount":34},{"id":"ch8-res15ews","title":"EWS Reservation in Education","subtitle":"Article 15(6): 103rd Amendment and Janhit Abhiyan","icon":"💰","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-15/res15ews","hasQuiz":true,"qCount":32}]},{"id":"ch8-article16","title":"Article 16","subtitle":"Equality of opportunity and reservation in public jobs","icon":"💼","children":[{"id":"ch8-art16","title":"Equality of Opportunity in Public Employment","subtitle":"16(1) to 16(6) in simple words","icon":"📝","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-16/art16","hasQuiz":true,"qCount":36},{"id":"ch8-art16res","title":"Reservation in Appointments","subtitle":"Article 16(4): backward classes, 50% ceiling, carry forward","icon":"📌","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-16/art16res","hasQuiz":true,"qCount":33},{"id":"ch8-mandal","title":"Mandal Commission","subtitle":"Mandal Commission and the Indra Sawhney case","icon":"📚","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-16/mandal","hasQuiz":true,"qCount":32},{"id":"ch8-art16prom","title":"Reservation in Promotions","subtitle":"Article 16(4A): 77th to 85th Amendments and the Nagaraj test","icon":"📈","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-16/art16prom","hasQuiz":true,"qCount":34},{"id":"ch8-art16ews","title":"EWS Reservation in Jobs","subtitle":"Article 16(6): 10% for Economically Weaker Sections","icon":"💵","isLeaf":true,"hasNotes":true,"chunk":"gs2/polity/laxmikanth/part1/ch8/data/article-16/art16ews","hasQuiz":true,"qCount":30}]}]}]},{"id":"lax-part2","title":"Part II","subtitle":"System of Government","icon":"📖"},{"id":"lax-part3","title":"Part III","subtitle":"Central Government","icon":"📖"},{"id":"lax-part4","title":"Part IV","subtitle":"State Government","icon":"📖"},{"id":"lax-part5","title":"Part V","subtitle":"Local Government","icon":"📖"},{"id":"lax-part6","title":"Part VI","subtitle":"UTs and Special Areas","icon":"📖"},{"id":"lax-part7","title":"Part VII","subtitle":"Constitutional Bodies","icon":"📖"},{"id":"lax-part8","title":"Part VIII","subtitle":"Non-Constitutional Bodies","icon":"📖"},{"id":"lax-part9","title":"Part IX","subtitle":"Other Constitution Dimensions","icon":"📖"},{"id":"lax-part10","title":"Part X","subtitle":"Political Dynamics","icon":"📖"},{"id":"lax-part11","title":"Part XI","subtitle":"Working of the Constitution","icon":"📖"},{"id":"lax-part12","title":"Part XII","subtitle":"Judgements and Doctrines","icon":"📖"},{"id":"lax-part13","title":"Part XIII","subtitle":"Comparison of the Constitution","icon":"📖"}]}]},{"id":"gs2-ir","title":"International Relations","icon":"🌐"}]},{"id":"gs3","title":"GS-3","subtitle":"Economy, Security, S&T, Environment","icon":"📊","children":[{"id":"gs3-economics","title":"Economics","icon":"💰","children":[{"id":"gs3-economics-budget","title":"Union Budget","subtitle":"Yearly Budget Coverage","icon":"💰","isChapter":true,"children":[{"id":"news-budget-static","title":"Budget — Static Concepts","subtitle":"FRBM, Funds, Process, Rev vs Cap Exp","icon":"📘","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-static-concepts","hasQuiz":true,"qCount":20},{"id":"news-budget-priority-groups","title":"4 Priority Groups & MSME Stats","subtitle":"Garib, Yuva, Annadata, Nari + MSME figures","icon":"👥","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/priority-groups-msme-stats","hasQuiz":true,"qCount":20},{"id":"news-budget-2025","title":"Union Budget 2025-26","subtitle":"1 Feb 2025","icon":"📰","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-2025","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-budget-2026","title":"Union Budget 2026-27","subtitle":"1 Feb 2026","icon":"📰","isLeaf":true,"hasNotes":true,"chunk":"gs3/economics/budget/budget-2026","newsType":true,"hasQuiz":true,"qCount":20}]}]},{"id":"gs3-security","title":"Internal Security & Challenges","icon":"🛡"},{"id":"gs3-scitech","title":"Science & Technology","icon":"🔬"},{"id":"gs3-environment","title":"Environment","icon":"🌱"},{"id":"gs3-disaster","title":"Disaster Management","icon":"🌊"}]},{"id":"gs4","title":"GS-4","subtitle":"Ethics, Integrity, Aptitude","icon":"🧭","children":[{"id":"gs4-ethics","title":"Ethics","icon":"⚖"},{"id":"gs4-integrity","title":"Integrity","icon":"🤝"},{"id":"gs4-attitude","title":"Attitude","icon":"🧠"}]},{"id":"essay","title":"Essay","subtitle":"Essay Paper","icon":"✍"},{"id":"newspaper","title":"Daily Newspaper","subtitle":"The Hindu — Curated for UPSC","icon":"📰","children":[{"id":"news-history","title":"History","icon":"📜"},{"id":"news-geography","title":"Geography","icon":"🌍"},{"id":"news-society","title":"Society","icon":"👥","children":[{"id":"news-2026-07-24-education-collapse","title":"An Education System's Collapse, Young India's Trauma","subtitle":"The Hindu, 24 July 2026 — Sonia Gandhi, Chairperson, Congress Parliamentary Party","icon":"🎓","isLeaf":true,"hasNotes":true,"chunk":"newspaper/society/2026-07-24/education-collapse","newsType":true,"hasQuiz":true,"qCount":20}]},{"id":"news-culture","title":"Art & Culture","icon":"🎭"},{"id":"news-polity","title":"Polity & Governance","icon":"⚖","children":[{"id":"news-2026-08-28-lok-sabha-543","title":"Why 543 Should Remain 543 (Delimitation Debate)","subtitle":"Editorial by S.Y. Quraishi, 28 Aug 2026","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-28/lok-sabha-543","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-2026-08-28-obc-creamy-layer","title":"OBC Creamy Layer Income Test — Stuck Between Ministries","subtitle":"Parliamentary panel flags inconsistency, 28 Aug 2026","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-28/obc-creamy-layer","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-2026-08-04-births-deaths","title":"Registration of Births and Deaths (Amendment) Act, 2026","subtitle":"Parliament, 4 Aug 2026 — Stricter rules for delayed registration","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-08-04/births-deaths-amendment","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-2026-07-24-rti-corruption","title":"Is Corruption the Biggest Threat to India's Future?","subtitle":"The Hindu, 24 July 2026 — Parley with Shailesh Gandhi & Anjali Bhardwaj","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-07-24/rti-corruption","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-2026-07-24-right-to-protest","title":"The Right to Protest and the Limits of Police Power","subtitle":"The Hindu, 24 July 2026","icon":"✊","isLeaf":true,"hasNotes":true,"chunk":"newspaper/polity/2026-07-24/right-to-protest","newsType":true,"hasQuiz":true,"qCount":20}]},{"id":"news-ir","title":"International Relations","icon":"🌐"},{"id":"news-economics","title":"Economics","icon":"💰","children":[{"id":"news-2026-08-28-strategic-fuel","title":"Can India Build a Strategic Fuel System?","subtitle":"Explainer on energy security, 28 Aug 2026","icon":"🛢","isLeaf":true,"hasNotes":true,"chunk":"newspaper/economics/2026-08-28/strategic-fuel-system","newsType":true,"hasQuiz":true,"qCount":20},{"id":"news-2026-08-28-sugar-allocation","title":"Government to Introduce Fortnightly Sugar Allocation","subtitle":"New quota system from September, 28 Aug 2026","icon":"💰","isLeaf":true,"hasNotes":true,"chunk":"newspaper/economics/2026-08-28/fortnightly-sugar-allocation","newsType":true,"hasQuiz":true,"qCount":20}]},{"id":"news-security","title":"Internal Security","icon":"🛡"},{"id":"news-scitech","title":"Science & Technology","icon":"🔬","children":[{"id":"news-2026-07-26-ondevice-ai","title":"Are Smartphones Becoming Smarter with On-Device AI?","subtitle":"The Hindu, 26 July 2026","icon":"📱","isLeaf":true,"hasNotes":true,"chunk":"newspaper/scitech/26_07_2026/ondevice-ai","newsType":true,"hasQuiz":true,"qCount":20}]},{"id":"news-environment","title":"Environment","icon":"🌱","children":[{"id":"news-2026-07-26-rice-methane","title":"India's Rice Fields Rank Among World's Top Methane Sources","subtitle":"The Hindu, 26 July 2026","icon":"🌾","isLeaf":true,"hasNotes":true,"chunk":"newspaper/environment/26_07_2026/rice-methane","hasQuiz":true,"qCount":20}]},{"id":"news-disaster","title":"Disaster Management","icon":"🌊"},{"id":"news-ethics","title":"Ethics","icon":"🧭"},{"id":"news-misc","title":"Miscellaneous / Schemes","icon":"📌"}]},{"id":"quickrecall","title":"Quick Recall","subtitle":"Rapid revision — every UPSC subject","icon":"⚡","children":[{"id":"qr-history","title":"History","icon":"📜","children":[{"id":"qr-ancient-india-overview","title":"Ancient Indian History (Overview)","subtitle":"Stone Age to Harshavardhana","icon":"🏺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/ancient-india-overview","hasQuiz":true,"qCount":20},{"id":"qr-buddhism","title":"Buddhism (Bauddha Dharma)","subtitle":"Buddha, Teachings, Councils & Schools","icon":"☸","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/buddhism","hasQuiz":true,"qCount":20},{"id":"qr-jagir-mansab","title":"Jagir & Mansab System","subtitle":"Mughal Administration","icon":"🏯","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/jagir-mansab","hasQuiz":true,"qCount":20},{"id":"qr-advent-europeans","title":"Advent of Europeans & British Consolidation","subtitle":"Arrival of Trading Companies to Crown Rule","icon":"⛵","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/advent-europeans","hasQuiz":true,"qCount":20},{"id":"qr-gg-viceroys","title":"Governors-General & Viceroys of India","subtitle":"1773–1947 — With Major Events","icon":"👑","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/gg-viceroys","hasQuiz":true,"qCount":20},{"id":"qr-freedom-journey","title":"India's Freedom Journey (1857–1947)","subtitle":"Timeline of the Freedom Struggle","icon":"🇮🇳","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/history/freedom-journey","hasQuiz":true,"qCount":20}]},{"id":"qr-geography","title":"Geography","icon":"🌏","children":[{"id":"qr-state-nicknames","title":"Indian States & Their Nicknames","subtitle":"States & UTs — Popular Sobriquets","icon":"🗺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/state-nicknames","hasQuiz":true,"qCount":20},{"id":"qr-siliguri-corridor","title":"Chicken's Neck (Siliguri Corridor)","subtitle":"India's Strategic Lifeline to the North-East","icon":"🗺","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/siliguri-corridor","hasQuiz":true,"qCount":20},{"id":"qr-types-of-mining","title":"Types of Mining","subtitle":"Surface, Underground, Placer & In-Situ","icon":"⛏","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/types-of-mining","hasQuiz":true,"qCount":20},{"id":"qr-river-tributaries","title":"Tributaries of Major Indian Rivers","subtitle":"Ganga, Yamuna, Brahmaputra, Indus, Peninsular","icon":"🌊","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/river-tributaries","hasQuiz":true,"qCount":20},{"id":"qr-brahmaputra-system","title":"Brahmaputra River System","subtitle":"Source, Course, Tributaries & Dams","icon":"🏔","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/brahmaputra-system","hasQuiz":true,"qCount":20},{"id":"qr-indus-water-treaty","title":"Indus Waters Treaty (1960)","subtitle":"India–Pakistan Water-Sharing Agreement","icon":"🌊","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/geography/indus-waters-treaty","hasQuiz":true,"qCount":20}]},{"id":"qr-polity","title":"Polity & Governance","icon":"⚖","children":[{"id":"qr-presidents","title":"Presidents of India (Full List)","subtitle":"1st to 15th — Order, Tenure & Firsts","icon":"🏛","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/presidents","hasQuiz":true,"qCount":20},{"id":"qr-anti-defection","title":"Anti-Defection Law","subtitle":"10th Schedule — Grounds, Exceptions & Case Law","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/anti-defection","hasQuiz":true,"qCount":20},{"id":"qr-original-constitution","title":"The Original Constitution","subtitle":"Calligraphy, Artwork & Preservation Facts","icon":"📜","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/original-constitution","hasQuiz":true,"qCount":20},{"id":"qr-governance-social-justice","title":"Governance & Social Justice","subtitle":"Concepts, Constitutional Basis & Institutions","icon":"⚖","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/governance-social-justice","hasQuiz":true,"qCount":20},{"id":"qr-rti-act","title":"Right to Information (RTI) Act, 2005","subtitle":"Objectives, Features, Time Limits & Appeals","icon":"📄","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/rti-act","hasQuiz":true,"qCount":20},{"id":"qr-exam-fraud-bill","title":"Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026","subtitle":"Anti-Exam-Fraud Law — Governance","icon":"📝","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/polity/exam-fraud-bill","hasQuiz":true,"qCount":20}]},{"id":"qr-economics","title":"Economy","icon":"💰"},{"id":"qr-society","title":"Society","icon":"👥","children":[{"id":"qr-important-full-forms","title":"Important Full Forms","subtitle":"Education & Recruitment Bodies / Exams","icon":"🔤","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/society/important-full-forms","hasQuiz":true,"qCount":20}]},{"id":"qr-culture","title":"Art & Culture","icon":"🎭"},{"id":"qr-ir","title":"International Relations","icon":"🌐","children":[{"id":"qr-levels-of-partnership","title":"Levels of Partnership (Bilateral Relations)","subtitle":"The Hierarchy of Diplomatic Engagement","icon":"🤝","isLeaf":true,"hasNotes":true,"chunk":"quickrecall/ir/levels-of-partnership","hasQuiz":true,"qCount":20}]},{"id":"qr-scitech","title":"Science & Technology","icon":"🔬"},{"id":"qr-environment","title":"Environment & Ecology","icon":"🌱"},{"id":"qr-security","title":"Internal Security","icon":"🛡"},{"id":"qr-disaster","title":"Disaster Management","icon":"🌪"},{"id":"qr-ethics","title":"Ethics (GS-4)","icon":"🧭"}]}];
 
 // ── js/engine/core.js ──
 // ╔══════════════════════════════════════════════════════════════════╗
@@ -4159,6 +2051,316 @@ function bindMistakesCta() {
   );
 }
 
+// ── js/engine/quizstatus.js ──
+// ╔══════════════════════════════════════════════════════════════════╗
+// ║  QUIZSTATUS.JS — which topic quizzes are taken and which are       ║
+// ║  still pending                                                     ║
+// ║                                                                    ║
+// ║  Every topic with a quiz is in one of these states:                ║
+// ║    ready    notes marked DONE, but the quiz not taken yet  ← the   ║
+// ║             ones people forget; shown in gold                      ║
+// ║    pending  quiz not taken yet (notes not marked done either)      ║
+// ║    weak     taken, best score below 60%                            ║
+// ║    ok       taken, best score 60–79%                               ║
+// ║    good     taken, best score 80% or more                          ║
+// ║  "Taken" means you FINISHED that topic's own quiz (quizResults).   ║
+// ║  Chapter tests / mistake retests don't count — they mix topics.    ║
+// ║                                                                    ║
+// ║  Where it shows: a badge on every topic in the syllabus tree, a    ║
+// ║  "📝 3/17" count on every folder, the quiz button on each note     ║
+// ║  page, a dashboard button, and the 📝 Quizzes tab (filterable      ║
+// ║  list with Start buttons).                                         ║
+// ╚══════════════════════════════════════════════════════════════════╝
+
+let __tqLeaves = null;
+function tqLeaves() {
+  if (__tqLeaves) return __tqLeaves;
+  const out = [];
+  (function walk(list) {
+    list.forEach((n) => {
+      if (n.isLeaf && n.hasQuiz) out.push(n);
+      if (n.children) walk(n.children);
+    });
+  })(TREE_DATA);
+  __tqLeaves = out;
+  return out;
+}
+
+function tqStatus(node) {
+  if (!node || !node.hasQuiz) return "none";
+  const r = quizResults[node.id];
+  if (!r || !r.attempts) return completed[node.id] ? "ready" : "pending";
+  const best = r.bestPct || 0;
+  return best >= 80 ? "good" : best >= 60 ? "ok" : "weak";
+}
+
+function tqSummary() {
+  const s = { total: 0, attempted: 0, pending: 0, ready: 0, weak: 0 };
+  tqLeaves().forEach((n) => {
+    const st = tqStatus(n);
+    s.total++;
+    if (st === "ready") {
+      s.ready++;
+      s.pending++;
+    } else if (st === "pending") s.pending++;
+    else {
+      s.attempted++;
+      if (st === "weak") s.weak++;
+    }
+  });
+  return s;
+}
+
+function tqDateLabel(ts) {
+  try {
+    return new Date(ts).toLocaleDateString(undefined, {
+      day: "numeric",
+      month: "short",
+    });
+  } catch (err) {
+    return "";
+  }
+}
+
+// ── syllabus tree ────────────────────────────────────────────────
+// Status chip under the topic title. Only topics that need attention or have a
+// score get one — a topic with no chip simply hasn't been quizzed (and its notes
+// aren't marked done either), which keeps the tree calm.
+function tqBadgeHtml(node) {
+  const st = tqStatus(node);
+  if (st === "none" || st === "pending") return "";
+  const r = quizResults[node.id];
+  if (st === "ready")
+    return `<div class="tree-quiz-line"><span class="tree-quiz q-ready" title="You finished the notes — the quiz is still pending" aria-label="Quiz pending">📝 Quiz pending</span></div>`;
+  const tip = `Quiz taken: best ${r.bestPct}% · last ${r.lastPct}% · ${r.attempts} attempt${r.attempts === 1 ? "" : "s"}`;
+  return `<div class="tree-quiz-line"><span class="tree-quiz q-${st}" title="${tip}" aria-label="${tip}">✓ Quiz ${r.bestPct}%</span></div>`;
+}
+
+// "📝 3/17" under the 0/13 progress of a folder
+function tqGroupMiniHtml(node) {
+  let total = 0;
+  let taken = 0;
+  collectLeaves(node).forEach((id) => {
+    const n = findNode(TREE_DATA, id);
+    if (n && n.hasQuiz) {
+      total++;
+      const r = quizResults[id];
+      if (r && r.attempts) taken++;
+    }
+  });
+  if (!total) return "";
+  return `<span class="tree-quiz-mini${taken === total ? " all" : ""}" title="${taken} of ${total} topic quizzes taken">📝 ${taken}/${total}</span>`;
+}
+
+// ── note page ────────────────────────────────────────────────────
+function tqButtonHtml(node) {
+  if (!node.hasQuiz) return "";
+  const st = tqStatus(node);
+  const r = quizResults[node.id];
+  if (st === "ready")
+    return `<button class="quiz-cta-btn quiz-ready" id="startQuizBtn">🎯 Take the quiz <span class="qb-tag">pending</span></button>`;
+  if (st === "pending")
+    return `<button class="quiz-cta-btn" id="startQuizBtn">🎯 Take the quiz</button>`;
+  return `<button class="quiz-cta-btn quiz-taken" id="startQuizBtn" title="${r.attempts} attempt${r.attempts === 1 ? "" : "s"} · last ${r.lastPct}%">🎯 Retake quiz <span class="qb-tag q-${st}">best ${r.bestPct}%</span></button>`;
+}
+
+// ── starting a topic quiz from a list ────────────────────────────
+function startTopicQuiz(id) {
+  const node = findNode(TREE_DATA, id);
+  if (!node) return;
+  if (typeof closeMobileDrawer === "function") closeMobileDrawer();
+  const go = () => openQuiz(id);
+  if (node.chunk) ensureChunkLoaded(node.chunk, go);
+  else go();
+}
+
+// ── the 📝 Quizzes tab ───────────────────────────────────────────
+let tqFilter = null; // null = pick a sensible default each time the tab opens
+
+function tqDefaultFilter(sum) {
+  return sum.ready ? "ready" : sum.pending ? "pending" : "done";
+}
+
+function tqMatches(st, f) {
+  if (f === "ready") return st === "ready";
+  if (f === "pending") return st === "ready" || st === "pending";
+  if (f === "weak") return st === "weak";
+  if (f === "done") return st === "ok" || st === "good" || st === "weak";
+  return true;
+}
+
+function tqRowHtml(n) {
+  const st = tqStatus(n);
+  const r = quizResults[n.id];
+  let sub;
+  if (st === "ready")
+    sub = `<b class="qz-flag">✓ Notes done · quiz pending</b>`;
+  else if (st === "pending") sub = "Quiz not taken yet";
+  else
+    sub = `Best <b>${r.bestPct}%</b> · last ${r.lastPct}% · ${r.attempts} attempt${r.attempts === 1 ? "" : "s"}${r.ts ? " · " + tqDateLabel(r.ts) : ""}`;
+  return `<div class="due-row qz-row q-${st}" data-id="${esc(n.id)}">
+    <div class="due-main">
+      <div class="due-title">${esc(n.title)}</div>
+      <div class="due-sub">${sub}</div>
+    </div>
+    <div class="due-actions">
+      <button class="due-btn due-ok" data-qz="start" data-id="${esc(n.id)}">${st === "pending" || st === "ready" ? "▶ Quiz" : "↻ Retake"}</button>
+      <button class="due-btn" data-qz="notes" data-id="${esc(n.id)}">Notes</button>
+    </div>
+  </div>`;
+}
+
+function renderQuizzesInto(host) {
+  if (!host) return;
+  const sum = tqSummary();
+  if (!tqFilter) tqFilter = tqDefaultFilter(sum);
+  const chips = [
+    ["ready", "Read · quiz pending", sum.ready],
+    ["pending", "Not taken", sum.pending],
+    ["weak", "Below 60%", sum.weak],
+    ["done", "Taken", sum.attempted],
+    ["all", "All", sum.total],
+  ];
+  const pct = sum.total ? Math.round((100 * sum.attempted) / sum.total) : 0;
+  const nextId = (() => {
+    const leaves = tqLeaves();
+    const n =
+      leaves.find((x) => tqStatus(x) === "ready") ||
+      leaves.find((x) => tqStatus(x) === "pending");
+    return n ? n.id : null;
+  })();
+
+  let html = `<div class="tests-panel qz-panel">
+    <div class="sync-title">📝 Topic quizzes</div>
+    <div class="qz-summary">
+      <div><b>${sum.attempted}</b> of ${sum.total} taken${sum.ready ? ` · <b class="qz-flag">${sum.ready}</b> read but not quizzed` : ""}</div>
+      <div class="qz-bar"><div class="qz-bar-fill" style="width:${pct}%"></div></div>
+    </div>
+    <div class="sync-row"><button class="sync-btn sync-primary" id="qzNext" ${nextId ? "" : "disabled"}>${nextId ? "▶ Take next pending quiz" : "All quizzes taken 🎉"}</button></div>
+    <div class="test-sizes qz-chips">${chips
+      .map(
+        ([id, label, n]) =>
+          `<button class="search-chip ${id === tqFilter ? "active" : ""}" data-qf="${id}">${label} <span class="qz-chip-n">${n}</span></button>`,
+      )
+      .join("")}</div>`;
+
+  // group by chapter, in syllabus order
+  const groups = [];
+  const byKey = {};
+  tqLeaves().forEach((n) => {
+    if (!tqMatches(tqStatus(n), tqFilter)) return;
+    const ch = findChapterNode(n.id);
+    const key = ch ? ch.id : "_";
+    if (!byKey[key]) {
+      const path = ch
+        ? (findPath(TREE_DATA, ch.id) || []).slice(-3).join(" › ")
+        : "Other";
+      byKey[key] = { label: path, items: [] };
+      groups.push(byKey[key]);
+    }
+    byKey[key].items.push(n);
+  });
+  if (!groups.length)
+    html += `<div class="due-empty">${
+      tqFilter === "ready"
+        ? "🎉 No topic is waiting for its quiz — every topic you finished reading has been quizzed."
+        : tqFilter === "weak"
+          ? "No quiz is below 60%. 👍"
+          : "Nothing here."
+    }</div>`;
+  groups.forEach((g) => {
+    html +=
+      `<div class="due-subhead">${esc(g.label)} <span class="qz-chip-n">${g.items.length}</span></div>` +
+      g.items.map(tqRowHtml).join("");
+  });
+  html += `<div class="sync-help qz-note">“Taken” means you finished that topic’s own quiz (🎯 on its notes page). Chapter tests and mistake retests don’t count — they mix topics.</div></div>`;
+  host.innerHTML = html;
+
+  host.querySelectorAll("[data-qf]").forEach((b) =>
+    b.addEventListener("click", () => {
+      tqFilter = b.getAttribute("data-qf");
+      renderQuizzesInto(host);
+    }),
+  );
+  const nx = host.querySelector("#qzNext");
+  if (nx && nextId) nx.addEventListener("click", () => startTopicQuiz(nextId));
+  host.querySelectorAll("[data-qz]").forEach((b) =>
+    b.addEventListener("click", () => {
+      const id = b.getAttribute("data-id");
+      if (b.getAttribute("data-qz") === "start") startTopicQuiz(id);
+      else openNoteFromSideList(id);
+    }),
+  );
+}
+
+// open the tab (optionally with a preset filter)
+function openQuizzesView(filter) {
+  tqFilter = filter || null;
+  sidebarView = "quizzes";
+  renderSidebarNav();
+  switchSidebarView();
+  if (typeof openSidebar === "function") openSidebar();
+}
+
+// ── dashboard button ─────────────────────────────────────────────
+function tqCtaHtml() {
+  const s = tqSummary();
+  if (!s.total) return "";
+  const title = s.pending
+    ? `📝 Pending quizzes · <b>${s.pending}</b>`
+    : "📝 Every topic quiz taken 🎉";
+  const sub = s.ready
+    ? `<b>${s.ready}</b> topic${s.ready === 1 ? "" : "s"} you finished reading but haven’t quizzed yet.`
+    : s.pending
+      ? `${s.attempted} of ${s.total} topic quizzes taken so far.`
+      : `All ${s.total} done${s.weak ? ` — ${s.weak} below 60%, worth a retake.` : "."}`;
+  return `<button class="test-cta quizzes-cta${s.ready ? " has-ready" : ""}" id="openQuizzesBtn">
+    <span class="test-cta-title">${title}</span>
+    <span class="test-cta-sub">${sub}</span>
+  </button>`;
+}
+function bindTqCta() {
+  const b = document.getElementById("openQuizzesBtn");
+  if (b) b.addEventListener("click", () => openQuizzesView(null));
+}
+
+// update the gold count on the 📝 tab without redrawing the tab strip
+// (redrawing would throw away its sideways scroll position on phones)
+function tqUpdateNavBadge() {
+  const btn = document.querySelector('.sidebar-nav-btn[data-view="quizzes"]');
+  if (!btn) return;
+  const old = btn.querySelector(".nav-badge");
+  if (old) old.remove();
+  const n = tqSummary().ready;
+  if (n > 0)
+    btn.insertAdjacentHTML(
+      "beforeend",
+      `<span class="nav-badge nav-badge-gold">${n}</span>`,
+    );
+}
+
+// ── keep every view in step after a quiz is finished ─────────────
+function refreshTqViews() {
+  try {
+    // note page behind the quiz window: update only the quiz button
+    const btn = document.getElementById("startQuizBtn");
+    const node =
+      typeof selectedId !== "undefined" && selectedId
+        ? findNode(TREE_DATA, selectedId)
+        : null;
+    if (btn && node) {
+      btn.outerHTML = tqButtonHtml(node);
+      const nb = document.getElementById("startQuizBtn");
+      if (nb) nb.addEventListener("click", () => openQuiz(node.id));
+    }
+    refreshTree();
+    tqUpdateNavBadge();
+    if (sidebarView === "quizzes")
+      renderQuizzesInto(document.getElementById("treeContainer"));
+    if (document.querySelector(".dash-hero")) renderDashboard(); // counts on the dashboard
+  } catch (err) {}
+}
+
 // ── js/engine/dialog.js ──
 // ╔══════════════════════════════════════════════════════════════════╗
 // ║  DIALOG.JS — one reusable, on-brand confirmation dialog            ║
@@ -4637,9 +2839,12 @@ function renderTree(nodes, depth, rootId) {
     if (node.subtitle)
       html += `<div class="tree-subtitle">${node.subtitle}</div>`;
     if (node.pageRef) html += `<div class="tree-pageref">${node.pageRef}</div>`;
+    // quiz status chip on its own line (a chip at the right edge squeezed the
+    // titles of deeply nested topics in the narrow sidebar)
+    if (isLeaf) html += tqBadgeHtml(node);
     html += `</div>`;
     if (prog && prog.total > 0) {
-      html += `<div class="tree-progress-mini">${prog.done}/${prog.total}</div>`;
+      html += `<div class="tree-progress-mini">${prog.done}/${prog.total}${tqGroupMiniHtml(node)}</div>`;
     }
     html += `</div>`;
 
@@ -4680,6 +2885,7 @@ function refreshTree() {
   if (focusId && rowFor(focusId))
     rowFor(focusId).focus({ preventScroll: true });
   refreshOverallProgress();
+  tqUpdateNavBadge();
 }
 
 // Keyboard support for the syllabus tree (↑ ↓ Home End, → expands / enters,
@@ -4769,6 +2975,7 @@ const SIDEBAR_VIEWS = [
   { id: "tracker", label: "Tracker", icon: "📅" },
   { id: "timeline", label: "Timeline", icon: "📈" },
   { id: "revise", label: "Revise", icon: "🔁" },
+  { id: "quizzes", label: "Quizzes", icon: "📝" },
   { id: "tests", label: "Tests", icon: "🎲" },
   { id: "sync", label: "Sync", icon: "☁" },
 ];
@@ -4777,7 +2984,7 @@ function renderSidebarNav() {
   const nav = document.getElementById("sidebarNav");
   nav.innerHTML = SIDEBAR_VIEWS.map(
     (v) => `
-    <button class="sidebar-nav-btn ${v.id === sidebarView ? "active" : ""}" data-view="${v.id}">${v.icon} ${v.label}${v.id === "revise" && srsDueCount() > 0 ? `<span class="nav-badge">${srsDueCount()}</span>` : ""}</button>
+    <button class="sidebar-nav-btn ${v.id === sidebarView ? "active" : ""}" data-view="${v.id}">${v.icon} ${v.label}${v.id === "revise" && srsDueCount() > 0 ? `<span class="nav-badge">${srsDueCount()}</span>` : ""}${v.id === "quizzes" && tqSummary().ready > 0 ? `<span class="nav-badge nav-badge-gold">${tqSummary().ready}</span>` : ""}</button>
   `,
   ).join("");
   nav.querySelectorAll(".sidebar-nav-btn").forEach((btn) => {
@@ -4818,6 +3025,10 @@ function switchSidebarView() {
   }
   if (sidebarView === "tracker") {
     renderTrackerView(container);
+    return;
+  }
+  if (sidebarView === "quizzes") {
+    renderQuizzesInto(container);
     return;
   }
   if (sidebarView === "tests") {
@@ -5237,6 +3448,7 @@ function renderDashboard() {
     </div>
     <div class="dash-section-label">Revise today</div>
     <div class="due-card" id="dueCardHost"></div>
+    ${tqCtaHtml()}
     ${mistakesCtaHtml()}
     <button class="test-cta" id="openTestsBtn"><span class="test-cta-title">🎲 Random chapter test</span><span class="test-cta-sub">10–30 random questions from any chapter’s quizzes</span></button>
     <div class="dash-section-label">Subjects</div>
@@ -5258,6 +3470,7 @@ function renderDashboard() {
   html += `</div></div>`; // .dash-grid + .dash-pane
   document.getElementById("notesContent").innerHTML = html;
   renderDueInto(document.getElementById("dueCardHost"), 6);
+  bindTqCta();
   bindMistakesCta();
   const testsBtn = document.getElementById("openTestsBtn");
   if (testsBtn) testsBtn.addEventListener("click", openTestsView);
@@ -5842,8 +4055,7 @@ function renderStandardNote(node) {
   html += `</div>`;
   html += `<div class="note-actions">`;
   html += `<button class="mark-done-btn ${isDone ? "is-done" : ""}" id="markDoneBtn">${isDone ? "✓ Completed" : "Mark as Done"}</button>`;
-  if (hasQuiz)
-    html += `<button class="quiz-cta-btn" id="startQuizBtn">🎯 Practice Hub</button>`;
+  if (hasQuiz) html += tqButtonHtml(node);
   html += chapterTestBtnHtml(node.id);
   html += `</div></div></div>`;
 
@@ -5999,7 +4211,9 @@ function renderNewsArticleNote(node) {
   html += `<div class="note-actions">`;
   html += `<button class="mark-done-btn ${isDone ? "is-done" : ""}" id="markDoneBtn">${isDone ? "✓ Reviewed" : "Mark as Reviewed"}</button>`;
   if (QUIZ_DATA[node.id])
-    html += `<button class="quiz-cta-btn" id="startQuizBtn">🎯 Practice Hub</button>`;
+    html += tqButtonHtml(
+      node.hasQuiz ? node : Object.assign({}, node, { hasQuiz: true }),
+    );
   html += chapterTestBtnHtml(node.id);
   html += `</div></div></div>`;
 
@@ -6701,6 +4915,7 @@ function renderQuizResult() {
         logRevisionEvent(node, `quiz: ${score}/${total} (${pct}%)`);
       }
     }
+    refreshTqViews(); // tree badges, note button, Quizzes tab, dashboard counts
   }
 
   const ringColor = pct >= 75 ? "#5fb3a3" : pct >= 40 ? "#C9A84C" : "#e8886b";
@@ -7101,3 +5316,4 @@ history.replaceState(currentViewState(), "");
 
 // Pull/push progress to the cloud so every browser shows the same data.
 initSync();
+

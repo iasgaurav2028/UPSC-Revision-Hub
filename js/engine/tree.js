@@ -39,9 +39,12 @@ function renderTree(nodes, depth, rootId) {
     if (node.subtitle)
       html += `<div class="tree-subtitle">${node.subtitle}</div>`;
     if (node.pageRef) html += `<div class="tree-pageref">${node.pageRef}</div>`;
+    // quiz status chip on its own line (a chip at the right edge squeezed the
+    // titles of deeply nested topics in the narrow sidebar)
+    if (isLeaf) html += tqBadgeHtml(node);
     html += `</div>`;
     if (prog && prog.total > 0) {
-      html += `<div class="tree-progress-mini">${prog.done}/${prog.total}</div>`;
+      html += `<div class="tree-progress-mini">${prog.done}/${prog.total}${tqGroupMiniHtml(node)}</div>`;
     }
     html += `</div>`;
 
@@ -82,6 +85,7 @@ function refreshTree() {
   if (focusId && rowFor(focusId))
     rowFor(focusId).focus({ preventScroll: true });
   refreshOverallProgress();
+  tqUpdateNavBadge();
 }
 
 // Keyboard support for the syllabus tree (↑ ↓ Home End, → expands / enters,
@@ -171,6 +175,7 @@ const SIDEBAR_VIEWS = [
   { id: "tracker", label: "Tracker", icon: "📅" },
   { id: "timeline", label: "Timeline", icon: "📈" },
   { id: "revise", label: "Revise", icon: "🔁" },
+  { id: "quizzes", label: "Quizzes", icon: "📝" },
   { id: "tests", label: "Tests", icon: "🎲" },
   { id: "sync", label: "Sync", icon: "☁" },
 ];
@@ -179,7 +184,7 @@ function renderSidebarNav() {
   const nav = document.getElementById("sidebarNav");
   nav.innerHTML = SIDEBAR_VIEWS.map(
     (v) => `
-    <button class="sidebar-nav-btn ${v.id === sidebarView ? "active" : ""}" data-view="${v.id}">${v.icon} ${v.label}${v.id === "revise" && srsDueCount() > 0 ? `<span class="nav-badge">${srsDueCount()}</span>` : ""}</button>
+    <button class="sidebar-nav-btn ${v.id === sidebarView ? "active" : ""}" data-view="${v.id}">${v.icon} ${v.label}${v.id === "revise" && srsDueCount() > 0 ? `<span class="nav-badge">${srsDueCount()}</span>` : ""}${v.id === "quizzes" && tqSummary().ready > 0 ? `<span class="nav-badge nav-badge-gold">${tqSummary().ready}</span>` : ""}</button>
   `,
   ).join("");
   nav.querySelectorAll(".sidebar-nav-btn").forEach((btn) => {
@@ -220,6 +225,10 @@ function switchSidebarView() {
   }
   if (sidebarView === "tracker") {
     renderTrackerView(container);
+    return;
+  }
+  if (sidebarView === "quizzes") {
+    renderQuizzesInto(container);
     return;
   }
   if (sidebarView === "tests") {
