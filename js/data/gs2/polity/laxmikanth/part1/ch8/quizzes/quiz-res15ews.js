@@ -1,6 +1,5 @@
 const QUIZ_ch8_res15ews = {
-  title:
-    "Reservation under Article 15: EWS in Educational Institutions (Article 15(6))",
+  title: "Article 15(6): EWS Reservation in Education",
   questions: [
     {
       q: "Article 15(6) was inserted by the:",

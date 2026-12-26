@@ -1,6 +1,5 @@
 const QUIZ_ch8_res15obc = {
-  title:
-    "Reservation under Article 15: OBCs in Educational Institutions (Article 15(5))",
+  title: "Article 15(5): OBC Reservation in Education",
   questions: [
     {
       q: "Article 15(5) was inserted by the:",

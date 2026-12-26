@@ -1,5 +1,5 @@
 const QUIZ_ch8_art14 = {
-  title: "Article 14 (Equality before Law and Equal Protection of Laws)",
+  title: "Article 14: Equality before Law and Equal Protection",
   questions: [
     {
       q: "Article 14 confers rights on:",

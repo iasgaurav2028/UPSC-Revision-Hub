@@ -1,5 +1,5 @@
 const QUIZ_ch8_art15 = {
-  title: "Article 15 (Prohibition of Discrimination on Certain Grounds)",
+  title: "Article 15: Prohibition of Discrimination",
   questions: [
     {
       q: "Article 15(1) prohibits discrimination by:",

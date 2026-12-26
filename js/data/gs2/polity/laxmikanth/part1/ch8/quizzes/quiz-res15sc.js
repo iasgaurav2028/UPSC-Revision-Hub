@@ -1,5 +1,5 @@
 const QUIZ_ch8_res15sc = {
-  title: "Reservation under Article 15: SEBCs, SCs and STs (Article 15(4))",
+  title: "Article 15(4): Reservation for SEBCs, SCs and STs",
   questions: [
     {
       q: "Article 15(4) was inserted after which case?",

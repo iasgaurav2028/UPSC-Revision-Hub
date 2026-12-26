@@ -1,5 +1,5 @@
 const QUIZ_ch8_art16ews = {
-  title: "Article 16(6) (EWS Reservation in Public Employment)",
+  title: "Article 16(6): EWS Reservation in Jobs",
   questions: [
     {
       q: "Article 16(6) was inserted by the:",

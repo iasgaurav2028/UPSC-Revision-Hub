@@ -1,5 +1,5 @@
 const QUIZ_ch8_art13 = {
-  title: "Article 13 (Laws Inconsistent with Fundamental Rights)",
+  title: "Article 13: Laws Inconsistent with Fundamental Rights",
   questions: [
     {
       q: "Article 13 declares that laws inconsistent with Fundamental Rights are:",

@@ -1,5 +1,5 @@
 const QUIZ_ch8_art13cases = {
-  title: "Article 13: Can Parliament Amend Fundamental Rights? Landmark Cases",
+  title: "Article 13: Landmark Amendment Cases",
   questions: [
     {
       q: "Shankari Prasad v. Union of India (1951) challenged the:",

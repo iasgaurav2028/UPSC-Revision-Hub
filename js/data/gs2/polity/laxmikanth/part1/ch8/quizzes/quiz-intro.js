@@ -1,5 +1,5 @@
 const QUIZ_ch8_intro = {
-  title: "Fundamental Rights: Meaning and Origin",
+  title: "Introduction: Meaning and Origin",
   questions: [
     {
       q: "Fundamental Rights are contained in:",

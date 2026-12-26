@@ -1,5 +1,5 @@
 const QUIZ_ch8_art16 = {
-  title: "Article 16 (Equality of Opportunity in Public Employment)",
+  title: "Article 16: Equality of Opportunity in Public Employment",
   questions: [
     {
       q: "Article 16 provides for equality of opportunity in:",

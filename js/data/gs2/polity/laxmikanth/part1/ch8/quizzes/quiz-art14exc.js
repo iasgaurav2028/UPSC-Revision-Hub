@@ -1,5 +1,5 @@
 const QUIZ_ch8_art14exc = {
-  title: "Article 14: Exceptions to Equality Before Law",
+  title: "Article 14: Exceptions to Equality",
   questions: [
     {
       q: "Immunities of the President and Governors are given in:",

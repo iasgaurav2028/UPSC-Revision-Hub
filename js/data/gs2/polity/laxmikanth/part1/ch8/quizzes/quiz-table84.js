@@ -1,5 +1,5 @@
 const QUIZ_ch8_table84 = {
-  title: "Table 8.4: Provisions of Article 16 at a Glance",
+  title: "Table 8.4: Article 16 at a Glance",
   questions: [
     {
       q: "Article 16(1) guarantees equality of opportunity in matters of:",

@@ -1,5 +1,5 @@
 const QUIZ_ch8_art16prom = {
-  title: "Article 16 (Reservation in Promotions)",
+  title: "Article 16(4A): Reservation in Promotions",
   questions: [
     {
       q: "Reservation in promotions was allowed in:",

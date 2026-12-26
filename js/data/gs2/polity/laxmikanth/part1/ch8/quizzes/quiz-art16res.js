@@ -1,5 +1,5 @@
 const QUIZ_ch8_art16res = {
-  title: "Article 16(4) (Reservation in Appointments)",
+  title: "Article 16(4): Reservation in Appointments",
   questions: [
     {
       q: "Article 16(4) is:",

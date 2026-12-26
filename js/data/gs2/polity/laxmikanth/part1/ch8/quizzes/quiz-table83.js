@@ -1,5 +1,5 @@
 const QUIZ_ch8_table83 = {
-  title: "Table 8.3: Provisions of Article 15 at a Glance",
+  title: "Table 8.3: Article 15 at a Glance",
   questions: [
     {
       q: "Article 15(1) prohibits discrimination against:",

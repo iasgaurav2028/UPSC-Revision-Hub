@@ -1,11 +1,16 @@
 // ═══════════════════════════════════════════════════════════
-// GS2 › Polity › Laxmikanth › Part I › Chapter 1 › Company Rule
-// 8 acts: Regulating Act 1773 through Charter Act 1853
+// GS2 › Polity › Laxmikanth › Part I › Chapter 8 › Tables
+// Table 8.1 to 8.3 for quick revision
 // ═══════════════════════════════════════════════════════════
-const DATA_tables = {
-  id: "Tables",
+const DATA_ch8_tables = {
+  id: "ch8-tables",
   title: "Tables",
-  subtitle: "",
-  icon: "🏛",
-  children: [DATA_ch8_table81, DATA_ch8_table82, DATA_ch8_table83],
+  subtitle: "Table 8.1 to 8.4 for quick revision",
+  icon: "🗂",
+  children: [
+    DATA_ch8_table81,
+    DATA_ch8_table82,
+    DATA_ch8_table83,
+    DATA_ch8_table84,
+  ],
 };

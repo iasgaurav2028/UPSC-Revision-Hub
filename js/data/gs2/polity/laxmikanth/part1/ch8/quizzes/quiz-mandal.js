@@ -1,5 +1,5 @@
 const QUIZ_ch8_mandal = {
-  title: "Article 16 (Mandal Commission)",
+  title: "Article 16: Mandal Commission and Indra Sawhney",
   questions: [
     {
       q: "The first Backward Classes Commission was headed by:",

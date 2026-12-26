@@ -1,5 +1,5 @@
 const QUIZ_ch8_art12 = {
-  title: "Article 12 (Definition of State)",
+  title: "Article 12: Definition of State",
   questions: [
     {
       q: "The definition of 'State' for Part III is given in:",

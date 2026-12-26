@@ -1,5 +1,5 @@
 const QUIZ_ch8_art14rule = {
-  title: "Article 14: Rule of Law (A.V. Dicey)",
+  title: "Article 14: Rule of Law",
   questions: [
     {
       q: "The concept of 'Rule of Law' was propounded by:",
