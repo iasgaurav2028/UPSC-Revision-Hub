@@ -4,4 +4,343 @@
 // by js/engine/loader.js the first time one of its topics is opened.
 // Edit the source under js/data/ and re-run: node build-bundle.js
 // ═══════════════════════════════════════════════════════════
-__registerContent("gs2/polity/laxmikanth/part1/ch6/bangladesh", {"notes":{"ch6-bangladesh":{"era":"Laxmikanth Part I, Chapter 6","significance":["Frequent current-affairs-linked static topic","Numbers (111, 51, 4096.7 km, 6.1 km) are asked directly"],"features":[{"key":"100th Amendment Act (2015)","main":"Gave effect to the acquiring and transfer of certain territories between India and Bangladesh\nIndia TRANSFERRED 111 enclaves to Bangladesh\nBangladesh TRANSFERRED 51 enclaves to India\nAlso: adverse possessions and demarcation of a 6.1 km undemarcated border stretch","note":"Modified the First Schedule territories of FOUR states: Assam, West Bengal, Meghalaya, Tripura"},{"key":"Border Background","main":"Common land boundary: approximately 4096.7 km\nIndia-East Pakistan boundary: Radcliffe Award, 1947\nDisputes: Bagge Award, 1950; Nehru-Noon Agreement, 1958","note":""},{"key":"Berubari Link","main":"Division of Berubari Union (West Bengal) challenged in the Supreme Court\n9th Amendment Act, 1960 passed to comply with the SC opinion\nCould NOT be notified for territories in former East Pakistan","note":""},{"key":"Agreement of 1974","main":"16 May 1974: Agreement between India and Bangladesh on land boundary demarcation (Land Boundary Agreement)\nNOT ratified because it involved transfer of territory requiring a Constitutional Amendment","note":"[Added] Signed by Indira Gandhi and Sheikh Mujibur Rahman"},{"key":"Protocol of 2011","main":"6 September 2011: Protocol signed to resolve undemarcated boundary, adverse possessions and exchange of enclaves\nForms an integral part of the 1974 Land Boundary Agreement\nPrepared with support of Assam, Meghalaya, Tripura and West Bengal","note":"[Added] The 100th Amendment took effect on 1 August 2015 with exchange of enclaves; the Bill had passed Parliament in May 2015"}],"traps":[{"label":"Numbers","lines":["111 to Bangladesh","51 to India","6.1 km undemarcated","4096.7 km total boundary"]},{"label":"Four States","lines":["Assam","West Bengal","Meghalaya","Tripura (NOT Mizoram)"]}],"mainsAngle":"The settlement ended decades of statelessness for enclave residents and showed that cession needs a constitutional amendment under Article 368, as laid down in Berubari. It also illustrates cooperative federalism, since border states were consulted.","mainsTheme":"Boundary settlement and enclave exchange through constitutional amendment","recall":["100th Amendment 2015","111 and 51 enclaves","4096.7 km border","1974 Agreement; 2011 Protocol","Assam, WB, Meghalaya, Tripura"]}},"quizzes":{"ch6-bangladesh":{"title":"Exchange of Territories with Bangladesh","questions":[{"q":"Which Amendment Act gave effect to the exchange of territories with Bangladesh?","options":["97th Amendment Act, 2011","100th Amendment Act, 2015","99th Amendment Act, 2014","101st Amendment Act, 2016"],"correct":1,"explain":"Passed to implement the agreement and protocol."},{"q":"Under the 2015 deal, India transferred how many enclaves to Bangladesh?","options":["162","71","111","51"],"correct":2,"explain":"111 enclaves."},{"q":"How many enclaves did Bangladesh transfer to India?","options":["111","51","71","162"],"correct":1,"explain":"51 enclaves."},{"q":"The 100th Amendment also provided for demarcation of an undemarcated border stretch of:","options":["16.1 km","61 km","600 km","6.1 km"],"correct":3,"explain":"As stated in the chapter."},{"q":"The 100th Amendment modified the First Schedule territories of how many states?","options":["Five","Three","Six","Four"],"correct":3,"explain":"Assam, West Bengal, Meghalaya and Tripura."},{"q":"Which of these states was NOT affected by the 100th Amendment?","options":["Mizoram","Assam","Tripura","Meghalaya"],"correct":0,"explain":"Mizoram was not part of the list."},{"q":"The approximate length of the India-Bangladesh common land boundary is:","options":["3323 km","4096.7 km","2000 km","5000 km"],"correct":1,"explain":"As given in the chapter."},{"q":"The India-East Pakistan land boundary was determined by the:","options":["Bagge Award, 1950","Nehru-Noon Agreement, 1958","Simon Award","Radcliffe Award, 1947"],"correct":3,"explain":"Radcliffe Award."},{"q":"Which Award of 1950 sought to resolve disputes arising from the Radcliffe Award?","options":["Mountbatten Award","Bagge Award","Communal Award","Kutch Award"],"correct":1,"explain":"Bagge Award."},{"q":"The Nehru-Noon Agreement was signed in:","options":["1950","1958","1947","1974"],"correct":1,"explain":"1958."},{"q":"The Berubari Union is a part of which state?","options":["Meghalaya","Assam","West Bengal","Tripura"],"correct":2,"explain":"As in the chapter."},{"q":"The 9th Amendment Act, 1960 was passed to:","options":["Create Gujarat","Merge Goa","Comply with the Supreme Court opinion on Berubari","Recognise Sikkim"],"correct":2,"explain":"It could not be notified for East Pakistan territories."},{"q":["Consider the following statements:","I. The 9th Amendment Act, 1960 was fully implemented for East Pakistan territories.","II. It could not be notified because of continued litigation and political developments.","Which of the statements given above is/are correct?"],"options":["I only","Both I and II","Neither I nor II","II only"],"correct":3,"explain":"It was not notified for those territories."},{"q":"The Agreement between India and Bangladesh on land boundary demarcation was signed on:","options":["1 August 2015","6 September 2011","15 August 1947","16 May 1974"],"correct":3,"explain":"Land Boundary Agreement 1974."},{"q":"Why was the 1974 Agreement not ratified?","options":["Parliament rejected it","It was struck down by the Supreme Court","Bangladesh refused","It involved transfer of territory requiring a Constitutional Amendment"],"correct":3,"explain":"Cession needs Article 368."},{"q":"The Protocol resolving undemarcated boundary, adverse possessions and exchange of enclaves was signed on:","options":["6 September 2011","16 May 1974","1 August 2015","26 January 2014"],"correct":0,"explain":"It forms an integral part of the 1974 Agreement."},{"q":"The 2011 Protocol was prepared with the concurrence of which states?","options":["West Bengal, Bihar and Odisha","Assam, Mizoram, Nagaland and Manipur","Assam, Meghalaya, Tripura and West Bengal","Tripura and Mizoram only"],"correct":2,"explain":"The four border states."},{"q":"The Bagge Award dealt with:","options":["Disputes from the Radcliffe Award","Linguistic provinces","Communal representation","Princely states"],"correct":0,"explain":"1950."},{"q":["Consider the following pairs:","I. Radcliffe Award: 1947","II. Bagge Award: 1950","III. Nehru-Noon Agreement: 1958","IV. Land Boundary Agreement: 1974","How many of the above pairs are correctly matched?"],"options":["Only two","Only three","Only one","All four"],"correct":3,"explain":"All four are correct."},{"q":"Arrange chronologically: I. Nehru-Noon Agreement II. Land Boundary Agreement III. Protocol IV. 100th Amendment","options":["I, II, III, IV","IV, III, II, I","II, I, III, IV","I, III, II, IV"],"correct":0,"explain":"1958, 1974, 2011, 2015."},{"q":"Enclaves are:","options":["Territories of one country entirely surrounded by another country","Territories on the coast","Disputed islands","Border posts"],"correct":0,"explain":"The exchange involved such areas."},{"q":"The term 'adverse possessions' in the 2015 deal refers to:","options":["Disputed seas","Territories held by one country but belonging to the other","Princely states","Acquired colonies"],"correct":1,"explain":"They were resolved through the Protocol."},{"q":["Assertion (A): Transfer of territory to Bangladesh required a constitutional amendment.","Reason (R): Article 3 permits ceding Indian territory to a foreign state.","Which one of the following is correct?"],"options":["Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true"],"correct":2,"explain":"Article 3 does not cover cession."},{"q":["Statement-I: The 1974 Land Boundary Agreement could not be implemented immediately.","Statement-II: It involved transfer of territory that requires a Constitutional Amendment.","Which one of the following is correct in respect of the above statements?"],"options":["Statement-I is incorrect, but Statement-II is correct","Statement-I is correct, but Statement-II is incorrect","Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I","Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I"],"correct":2,"explain":"The second explains the first."},{"q":"Which of the following states did NOT undergo changes in its First Schedule territory under the 100th Amendment?","options":["Bihar","West Bengal","Assam","Tripura"],"correct":0,"explain":"Only four states were affected."},{"q":"The Constitution (9th Amendment) Act, 1960 was linked to which dispute?","options":["Siachen","Rann of Kutch","Berubari Union","Kachchatheevu"],"correct":2,"explain":"It transferred the territory to Pakistan."},{"q":"Under the 2015 deal, the net gain of enclaves to India compared to those given was:","options":["No enclaves were given","India gave more enclaves than it received","India received more","Both were equal"],"correct":1,"explain":"111 transferred and 51 received."},{"q":"The land boundary with Bangladesh runs through how many Indian states?","options":["Five","Four","Six","Three"],"correct":0,"explain":"[Added] West Bengal, Assam, Meghalaya, Tripura and Mizoram."}]}}});
+__registerContent("gs2/polity/laxmikanth/part1/ch6/bangladesh", {
+  notes: {
+    "ch6-bangladesh": {
+      era: "Laxmikanth Part I, Chapter 6",
+      significance: [
+        "Frequent current-affairs-linked static topic",
+        "Numbers (111, 51, 4096.7 km, 6.1 km) are asked directly",
+      ],
+      features: [
+        {
+          key: "100th Amendment Act (2015)",
+          main: "Gave effect to the acquiring and transfer of certain territories between India and Bangladesh\nIndia TRANSFERRED 111 enclaves to Bangladesh\nBangladesh TRANSFERRED 51 enclaves to India\nAlso: adverse possessions and demarcation of a 6.1 km undemarcated border stretch",
+          note: "Modified the First Schedule territories of FOUR states: Assam, West Bengal, Meghalaya, Tripura",
+        },
+        {
+          key: "Border Background",
+          main: "Common land boundary: approximately 4096.7 km\nIndia-East Pakistan boundary: Radcliffe Award, 1947\nDisputes: Bagge Award, 1950; Nehru-Noon Agreement, 1958",
+          note: "",
+        },
+        {
+          key: "Berubari Link",
+          main: "Division of Berubari Union (West Bengal) challenged in the Supreme Court\n9th Amendment Act, 1960 passed to comply with the SC opinion\nCould NOT be notified for territories in former East Pakistan",
+          note: "",
+        },
+        {
+          key: "Agreement of 1974",
+          main: "16 May 1974: Agreement between India and Bangladesh on land boundary demarcation (Land Boundary Agreement)\nNOT ratified because it involved transfer of territory requiring a Constitutional Amendment",
+          note: "[Added] Signed by Indira Gandhi and Sheikh Mujibur Rahman",
+        },
+        {
+          key: "Protocol of 2011",
+          main: "6 September 2011: Protocol signed to resolve undemarcated boundary, adverse possessions and exchange of enclaves\nForms an integral part of the 1974 Land Boundary Agreement\nPrepared with support of Assam, Meghalaya, Tripura and West Bengal",
+          note: "[Added] The 100th Amendment took effect on 1 August 2015 with exchange of enclaves; the Bill had passed Parliament in May 2015",
+        },
+      ],
+      traps: [
+        {
+          label: "Numbers",
+          lines: [
+            "111 to Bangladesh",
+            "51 to India",
+            "6.1 km undemarcated",
+            "4096.7 km total boundary",
+          ],
+        },
+        {
+          label: "Four States",
+          lines: ["Assam", "West Bengal", "Meghalaya", "Tripura (NOT Mizoram)"],
+        },
+      ],
+      mainsAngle:
+        "The settlement ended decades of statelessness for enclave residents and showed that cession needs a constitutional amendment under Article 368, as laid down in Berubari. It also illustrates cooperative federalism, since border states were consulted.",
+      mainsTheme:
+        "Boundary settlement and enclave exchange through constitutional amendment",
+      recall: [
+        "100th Amendment 2015",
+        "111 and 51 enclaves",
+        "4096.7 km border",
+        "1974 Agreement; 2011 Protocol",
+        "Assam, WB, Meghalaya, Tripura",
+      ],
+    },
+  },
+  quizzes: {
+    "ch6-bangladesh": {
+      title: "Exchange of Territories with Bangladesh",
+      questions: [
+        {
+          q: "Which Amendment Act gave effect to the exchange of territories with Bangladesh?",
+          options: [
+            "97th Amendment Act, 2011",
+            "100th Amendment Act, 2015",
+            "99th Amendment Act, 2014",
+            "101st Amendment Act, 2016",
+          ],
+          correct: 1,
+          explain: "Passed to implement the agreement and protocol.",
+        },
+        {
+          q: "Under the 2015 deal, India transferred how many enclaves to Bangladesh?",
+          options: ["162", "71", "111", "51"],
+          correct: 2,
+          explain: "111 enclaves.",
+        },
+        {
+          q: "How many enclaves did Bangladesh transfer to India?",
+          options: ["111", "51", "71", "162"],
+          correct: 1,
+          explain: "51 enclaves.",
+        },
+        {
+          q: "The 100th Amendment also provided for demarcation of an undemarcated border stretch of:",
+          options: ["16.1 km", "61 km", "600 km", "6.1 km"],
+          correct: 3,
+          explain: "As stated in the chapter.",
+        },
+        {
+          q: "The 100th Amendment modified the First Schedule territories of how many states?",
+          options: ["Five", "Three", "Six", "Four"],
+          correct: 3,
+          explain: "Assam, West Bengal, Meghalaya and Tripura.",
+        },
+        {
+          q: "Which of these states was NOT affected by the 100th Amendment?",
+          options: ["Mizoram", "Assam", "Tripura", "Meghalaya"],
+          correct: 0,
+          explain: "Mizoram was not part of the list.",
+        },
+        {
+          q: "The approximate length of the India-Bangladesh common land boundary is:",
+          options: ["3323 km", "4096.7 km", "2000 km", "5000 km"],
+          correct: 1,
+          explain: "As given in the chapter.",
+        },
+        {
+          q: "The India-East Pakistan land boundary was determined by the:",
+          options: [
+            "Bagge Award, 1950",
+            "Nehru-Noon Agreement, 1958",
+            "Simon Award",
+            "Radcliffe Award, 1947",
+          ],
+          correct: 3,
+          explain: "Radcliffe Award.",
+        },
+        {
+          q: "Which Award of 1950 sought to resolve disputes arising from the Radcliffe Award?",
+          options: [
+            "Mountbatten Award",
+            "Bagge Award",
+            "Communal Award",
+            "Kutch Award",
+          ],
+          correct: 1,
+          explain: "Bagge Award.",
+        },
+        {
+          q: "The Nehru-Noon Agreement was signed in:",
+          options: ["1950", "1958", "1947", "1974"],
+          correct: 1,
+          explain: "1958.",
+        },
+        {
+          q: "The Berubari Union is a part of which state?",
+          options: ["Meghalaya", "Assam", "West Bengal", "Tripura"],
+          correct: 2,
+          explain: "As in the chapter.",
+        },
+        {
+          q: "The 9th Amendment Act, 1960 was passed to:",
+          options: [
+            "Create Gujarat",
+            "Merge Goa",
+            "Comply with the Supreme Court opinion on Berubari",
+            "Recognise Sikkim",
+          ],
+          correct: 2,
+          explain: "It could not be notified for East Pakistan territories.",
+        },
+        {
+          q: [
+            "Consider the following statements:",
+            "I. The 9th Amendment Act, 1960 was fully implemented for East Pakistan territories.",
+            "II. It could not be notified because of continued litigation and political developments.",
+            "Which of the statements given above is/are correct?",
+          ],
+          options: ["I only", "Both I and II", "Neither I nor II", "II only"],
+          correct: 3,
+          explain: "It was not notified for those territories.",
+        },
+        {
+          q: "The Agreement between India and Bangladesh on land boundary demarcation was signed on:",
+          options: [
+            "1 August 2015",
+            "6 September 2011",
+            "15 August 1947",
+            "16 May 1974",
+          ],
+          correct: 3,
+          explain: "Land Boundary Agreement 1974.",
+        },
+        {
+          q: "Why was the 1974 Agreement not ratified?",
+          options: [
+            "Parliament rejected it",
+            "It was struck down by the Supreme Court",
+            "Bangladesh refused",
+            "It involved transfer of territory requiring a Constitutional Amendment",
+          ],
+          correct: 3,
+          explain: "Cession needs Article 368.",
+        },
+        {
+          q: "The Protocol resolving undemarcated boundary, adverse possessions and exchange of enclaves was signed on:",
+          options: [
+            "6 September 2011",
+            "16 May 1974",
+            "1 August 2015",
+            "26 January 2014",
+          ],
+          correct: 0,
+          explain: "It forms an integral part of the 1974 Agreement.",
+        },
+        {
+          q: "The 2011 Protocol was prepared with the concurrence of which states?",
+          options: [
+            "West Bengal, Bihar and Odisha",
+            "Assam, Mizoram, Nagaland and Manipur",
+            "Assam, Meghalaya, Tripura and West Bengal",
+            "Tripura and Mizoram only",
+          ],
+          correct: 2,
+          explain: "The four border states.",
+        },
+        {
+          q: "The Bagge Award dealt with:",
+          options: [
+            "Disputes from the Radcliffe Award",
+            "Linguistic provinces",
+            "Communal representation",
+            "Princely states",
+          ],
+          correct: 0,
+          explain: "1950.",
+        },
+        {
+          q: [
+            "Consider the following pairs:",
+            "I. Radcliffe Award: 1947",
+            "II. Bagge Award: 1950",
+            "III. Nehru-Noon Agreement: 1958",
+            "IV. Land Boundary Agreement: 1974",
+            "How many of the above pairs are correctly matched?",
+          ],
+          options: ["Only two", "Only three", "Only one", "All four"],
+          correct: 3,
+          explain: "All four are correct.",
+        },
+        {
+          q: "Arrange chronologically: I. Nehru-Noon Agreement II. Land Boundary Agreement III. Protocol IV. 100th Amendment",
+          options: [
+            "I, II, III, IV",
+            "IV, III, II, I",
+            "II, I, III, IV",
+            "I, III, II, IV",
+          ],
+          correct: 0,
+          explain: "1958, 1974, 2011, 2015.",
+        },
+        {
+          q: "Enclaves are:",
+          options: [
+            "Territories of one country entirely surrounded by another country",
+            "Territories on the coast",
+            "Disputed islands",
+            "Border posts",
+          ],
+          correct: 0,
+          explain: "The exchange involved such areas.",
+        },
+        {
+          q: "The term 'adverse possessions' in the 2015 deal refers to:",
+          options: [
+            "Disputed seas",
+            "Territories held by one country but belonging to the other",
+            "Princely states",
+            "Acquired colonies",
+          ],
+          correct: 1,
+          explain: "They were resolved through the Protocol.",
+        },
+        {
+          q: [
+            "Assertion (A): Transfer of territory to Bangladesh required a constitutional amendment.",
+            "Reason (R): Article 3 permits ceding Indian territory to a foreign state.",
+            "Which one of the following is correct?",
+          ],
+          options: [
+            "Both A and R are true, and R is the correct explanation of A",
+            "Both A and R are true, but R is not the correct explanation of A",
+            "A is true, but R is false",
+            "A is false, but R is true",
+          ],
+          correct: 2,
+          explain: "Article 3 does not cover cession.",
+        },
+        {
+          q: [
+            "Statement-I: The 1974 Land Boundary Agreement could not be implemented immediately.",
+            "Statement-II: It involved transfer of territory that requires a Constitutional Amendment.",
+            "Which one of the following is correct in respect of the above statements?",
+          ],
+          options: [
+            "Statement-I is incorrect, but Statement-II is correct",
+            "Statement-I is correct, but Statement-II is incorrect",
+            "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+            "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+          ],
+          correct: 2,
+          explain: "The second explains the first.",
+        },
+        {
+          q: "Which of the following states did NOT undergo changes in its First Schedule territory under the 100th Amendment?",
+          options: ["Bihar", "West Bengal", "Assam", "Tripura"],
+          correct: 0,
+          explain: "Only four states were affected.",
+        },
+        {
+          q: "The Constitution (9th Amendment) Act, 1960 was linked to which dispute?",
+          options: [
+            "Siachen",
+            "Rann of Kutch",
+            "Berubari Union",
+            "Kachchatheevu",
+          ],
+          correct: 2,
+          explain: "It transferred the territory to Pakistan.",
+        },
+        {
+          q: "Under the 2015 deal, the net gain of enclaves to India compared to those given was:",
+          options: [
+            "No enclaves were given",
+            "India gave more enclaves than it received",
+            "India received more",
+            "Both were equal",
+          ],
+          correct: 1,
+          explain: "111 transferred and 51 received.",
+        },
+        {
+          q: "The land boundary with Bangladesh runs through how many Indian states?",
+          options: ["Five", "Four", "Six", "Three"],
+          correct: 0,
+          explain:
+            "[Added] West Bengal, Assam, Meghalaya, Tripura and Mizoram.",
+        },
+      ],
+    },
+  },
+});

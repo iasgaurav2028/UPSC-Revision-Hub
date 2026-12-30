@@ -12,5 +12,7 @@ const DATA_ch8_tables = {
     DATA_ch8_table82,
     DATA_ch8_table83,
     DATA_ch8_table84,
+    DATA_ch8_table85,
+    DATA_ch8_table86,
   ],
 };

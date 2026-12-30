@@ -4,4 +4,636 @@
 // by js/engine/loader.js the first time one of its topics is opened.
 // Edit the source under js/data/ and re-run: node build-bundle.js
 // ═══════════════════════════════════════════════════════════
-__registerContent("gs2/polity/laxmikanth/part1/ch6/newstates", {"notes":{"ch6-newstates":{"era":"Laxmikanth Part I, Chapter 6","significance":["Order of states (15th to 29th) and the Act or Amendment are asked often","Sikkim, Goa and North-East reorganisation are favourite areas"],"features":[{"key":"Effect of the 1956 Act","main":"Kerala: Travancore-Cochin + Malabar + Kasargode\nAndhra Pradesh: Telugu areas of Hyderabad + Andhra State\nMadhya Pradesh: Madhya Bharat + Vindhya Pradesh + Bhopal\nBombay: Saurashtra + Kutch\nMysore: Coorg; Punjab: PEPSU; Rajasthan: Ajmer\nNew UT: Laccadive, Minicoy and Amindivi Islands","note":""},{"key":"Maharashtra and Gujarat (1960)","main":"Bombay divided by the Bombay Reorganisation Act, 1960\nGujarat = 15th state; Maharashtra for Marathi speakers\nAhmedabad was the capital of Gujarat","note":""},{"key":"Dadra and Nagar Haveli","main":"Portuguese rule till 1954; administered by an administrator chosen by the people till 1961\nUT by the 10th Amendment Act, 1961","note":"2020: merged with Daman and Diu"},{"key":"Goa, Daman and Diu","main":"Acquired from the Portuguese by police action in 1961\nUT by the 12th Amendment Act, 1962\nGoa made a state in 1987 (Goa, Daman and Diu Reorganisation Act, 1987); Daman and Diu became a separate UT","note":""},{"key":"2020 Merger","main":"Dadra and Nagar Haveli and Daman and Diu (Merger of Union Territories) Act, 2019 formed one UT","note":""},{"key":"Puducherry","main":"Former French establishments: Puducherry, Karaikal, Mahe, Yanam\nHanded over to India in 1954; 'acquired territory' till 1962\nUT by the 14th Amendment Act, 1962","note":""},{"key":"Nagaland (1963)","main":"Naga Hills-Tuensang area taken from Assam\nState of Nagaland Act, 1962; effective 1 December 1963\n16th state; placed under the Governor of Assam in 1961 before statehood","note":""},{"key":"Haryana, Chandigarh and Himachal","main":"1966: Punjab Reorganisation Act: Haryana = 17th state; Chandigarh UT and common capital\nShah Commission (1966); Punjabi Suba demand by Akali Dal under Master Tara Singh\nHimachal Pradesh: State of HP Act, 1970; 18th state from 25 January 1971","note":""},{"key":"Manipur, Tripura, Meghalaya (1972)","main":"North-Eastern Areas (Reorganisation) Act, 1971, effective 21 January 1972\nManipur 19th, Tripura 20th, Meghalaya 21st\nMizoram and Arunachal Pradesh (NEFA) became UTs\n22nd Amendment 1969: Meghalaya as 'autonomous state' within Assam","note":""},{"key":"Sikkim","main":"Princely state under Chogyal; protectorate of India from 1947\n35th Amendment 1974: 'associate state'; Article 2A and 10th Schedule inserted\n1975 referendum abolished Chogyal; 36th Amendment 1975: full state (22nd); Article 371F added; Article 2A and 10th Schedule repealed","note":""},{"key":"Mizoram, Arunachal Pradesh, Goa (1987)","main":"23rd, 24th and 25th states\nMizoram: after the 1986 Mizoram Peace Accord with the Mizo National Front\nMizoram and Arunachal: effective 20 February 1987\nGoa: separated from UT of Goa, Daman and Diu","note":""},{"key":"Chhattisgarh, Uttarakhand, Jharkhand (2000)","main":"26th, 27th and 28th states\nFrom Madhya Pradesh, Uttar Pradesh and Bihar respectively\nActs of 2000","note":"Uttarakhand was initially Uttaranchal"},{"key":"Telangana (2014)","main":"29th state; carved from Andhra Pradesh by the Andhra Pradesh Reorganisation Act, 2014","note":""},{"key":"Jammu and Kashmir and Ladakh (2019)","main":"J&K Reorganisation Act, 2019: state bifurcated into UTs of J&K and Ladakh\nLadakh = Kargil and Leh districts","note":"States now 28; UTs 8"},{"key":"Change of Names","main":"United Provinces to Uttar Pradesh (1950)\nMadras to Tamil Nadu (1969)\nMysore to Karnataka (1973)\nLaccadive, Minicoy and Amindivi Islands to Lakshadweep (1973)\nDelhi to National Capital Territory (69th Amendment, 1991; effective 1992)\nUttaranchal to Uttarakhand (2006)\nPondicherry to Puducherry (2006)\nOrissa to Odisha (2011)","note":""}],"traps":[{"label":"State Numbers","lines":["15 Gujarat, 16 Nagaland, 17 Haryana, 18 Himachal","19 Manipur, 20 Tripura, 21 Meghalaya, 22 Sikkim","23 Mizoram, 24 Arunachal, 25 Goa","26 Chhattisgarh, 27 Uttarakhand, 28 Jharkhand, 29 Telangana"]},{"label":"Amendments for UTs","lines":["DNH: 10th (1961)","Goa, Daman and Diu: 12th (1962)","Puducherry: 14th (1962)","Sikkim: 35th (1974), 36th (1975)"]}],"mainsAngle":"Post-1956 reorganisation shows three drivers: linguistic and cultural identity, security and insurgency settlement in the North-East, and administrative efficiency. Peace accords have increasingly shaped statehood, and the 2019 downgrading of a state to UTs is a first in independent India.","mainsTheme":"Statehood shaped by identity, peace accords and administration","recall":["15 to 29 in order","Act or Amendment for each","Nagaland 1963; Haryana 1966; HP 1971","NE reorganisation 1972","Sikkim: 35th then 36th","2000: three states; 2014: Telangana","2019: J&K and Ladakh UTs"]}},"quizzes":{"ch6-newstates":{"title":"New States and Union Territories Created After 1956","questions":[{"q":"Kerala was formed under the States Reorganisation Act, 1956 by merging Travancore-Cochin with:","options":["Mysore and Coorg","Bombay and Saurashtra","Malabar district of Madras and Kasargode of South Canara","Hyderabad and Andhra"],"correct":2,"explain":"As in the chapter."},{"q":"Andhra Pradesh was created in 1956 by merging Telugu-speaking areas of Hyderabad with:","options":["Madras State","Andhra State","Mysore State","Bombay State"],"correct":1,"explain":"Andhra Pradesh state formed."},{"q":"Which three states were merged to form Madhya Pradesh in 1956?","options":["Bhopal, Hyderabad and Madhya Bharat","Madhya Bharat, Saurashtra and Kutch","Vindhya Pradesh, Ajmer and Bhopal","Madhya Bharat, Vindhya Pradesh and Bhopal"],"correct":3,"explain":"As listed."},{"q":"Saurashtra and Kutch were merged into:","options":["Rajasthan","Madhya Pradesh","Gujarat","Bombay State"],"correct":3,"explain":"In 1956."},{"q":"Coorg state was merged into:","options":["Kerala","Andhra Pradesh","Madras","Mysore"],"correct":3,"explain":"Mysore state."},{"q":"PEPSU was merged into:","options":["Punjab","Haryana","Rajasthan","Himachal Pradesh"],"correct":0,"explain":"Patiala and East Punjab States Union."},{"q":"The Ajmer state was merged into:","options":["Madhya Pradesh","Punjab","Rajasthan","Gujarat"],"correct":2,"explain":"In 1956."},{"q":"Which union territory was created in 1956 from territory detached from Madras?","options":["Delhi","Andaman and Nicobar","Laccadive, Minicoy and Amindivi Islands","Pondicherry"],"correct":2,"explain":"Later renamed Lakshadweep."},{"q":"Gujarat became the:","options":["15th state","17th state","14th state","16th state"],"correct":0,"explain":"1960."},{"q":"Bombay State was divided into Maharashtra and Gujarat in:","options":["1956","1966","1962","1960"],"correct":3,"explain":"Bombay Reorganisation Act, 1960."},{"q":"The capital of Gujarat at its formation was:","options":["Ahmedabad","Surat","Vadodara","Gandhinagar"],"correct":0,"explain":"Ahmedabad."},{"q":"The Portuguese rule over Dadra and Nagar Haveli ended in:","options":["1961","1962","1947","1954"],"correct":3,"explain":"It was administered by an administrator chosen by the people till 1961."},{"q":"Dadra and Nagar Haveli became a union territory by the:","options":["14th Amendment Act, 1962","10th Amendment Act, 1961","7th Amendment Act, 1956","12th Amendment Act, 1962"],"correct":1,"explain":"As in the chapter."},{"q":"Goa, Daman and Diu were acquired from the Portuguese in 1961 through:","options":["Treaty","Police action","Referendum","Purchase"],"correct":1,"explain":"They were made a UT by the 12th Amendment, 1962."},{"q":"Goa was conferred statehood in:","options":["1971","1987","2000","1962"],"correct":1,"explain":"Goa, Daman and Diu Reorganisation Act, 1987."},{"q":"Goa became the:","options":["26th state","25th state","23rd state","24th state"],"correct":1,"explain":"1987."},{"q":"After Goa's statehood, Daman and Diu became:","options":["A part of Maharashtra","A state","A separate union territory","A part of Gujarat"],"correct":2,"explain":"Later merged in 2020."},{"q":"The union territory of Dadra and Nagar Haveli and Daman and Diu was formed in:","options":["2014","2020","2021","2000"],"correct":1,"explain":"Act of 2019; merger in 2020."},{"q":"Which are the four former French establishments forming Puducherry?","options":["Puducherry, Karaikal, Chandernagore and Mahe","Puducherry, Karaikal, Mahe and Yanam","Mahe, Yanam, Karaikal and Diu","Puducherry, Yanam, Daman and Goa"],"correct":1,"explain":"As in the chapter."},{"q":"The French handed over Puducherry in:","options":["1947","1954","1961","1962"],"correct":1,"explain":"Administered as acquired territory till 1962."},{"q":"Puducherry became a union territory by the:","options":["10th Amendment Act, 1961","7th Amendment Act, 1956","12th Amendment Act, 1962","14th Amendment Act, 1962"],"correct":3,"explain":"1962."},{"q":"Nagaland was formed by taking which area out of Assam?","options":["Garo Hills","Khasi Hills","Naga Hills and Tuensang area","Mizo Hills"],"correct":2,"explain":"As in the chapter."},{"q":"Nagaland became the:","options":["18th state","15th state","16th state","17th state"],"correct":2,"explain":"Effective 1 December 1963."},{"q":"The State of Nagaland Act was enacted in:","options":["1962","1960","1971","1966"],"correct":0,"explain":"Effective 1 December 1963."},{"q":"Haryana became the:","options":["19th state","17th state","16th state","18th state"],"correct":1,"explain":"1966."},{"q":"The Punjabi Suba demand was raised by the:","options":["Jan Sangh","Akali Dal under Master Tara Singh","Congress under Nehru","Communist Party"],"correct":1,"explain":"Demand for a Sikh homeland."},{"q":"The Shah Commission recommended in:","options":["1971 formation of Meghalaya","1953 formation of Andhra","1987 formation of Goa","1966 the formation of a Punjabi-speaking state and Haryana"],"correct":3,"explain":"Punjab Reorganisation Act, 1966."},{"q":"Which city became a union territory and common capital of Punjab and Haryana?","options":["Ludhiana","Ambala","Chandigarh","Shimla"],"correct":2,"explain":"By the Punjab Reorganisation Act, 1966."},{"q":"Himachal Pradesh became the:","options":["18th state","19th state","17th state","20th state"],"correct":0,"explain":"From 25 January 1971."},{"q":"Himachal Pradesh became a full state by the State of Himachal Pradesh Act of:","options":["1966","1971","1954","1970"],"correct":3,"explain":"Effective 25 January 1971."},{"q":"The North-Eastern Areas (Reorganisation) Act, 1971 took effect on:","options":["20 February 1987","25 January 1971","21 January 1972","1 November 1956"],"correct":2,"explain":"As in the footnote."},{"q":"Manipur, Tripura and Meghalaya became which numbered states respectively?","options":["19th, 20th, 21st","20th, 21st, 22nd","21st, 22nd, 23rd","18th, 19th, 20th"],"correct":0,"explain":"1972."},{"q":"Meghalaya was first created as an autonomous state within Assam by the:","options":["36th Amendment Act, 1975","35th Amendment Act, 1974","22nd Amendment Act, 1969","12th Amendment Act, 1962"],"correct":2,"explain":"Sub-state with its own legislature and council of ministers."},{"q":"NEFA, originally, is the former name of:","options":["Meghalaya","Mizoram","Arunachal Pradesh","Nagaland"],"correct":2,"explain":"North-East Frontier Agency."},{"q":"Sikkim was an associate state under the:","options":["36th Amendment Act, 1975","22nd Amendment Act, 1969","42nd Amendment Act, 1976","35th Amendment Act, 1974"],"correct":3,"explain":"With a new Article 2A and 10th Schedule."},{"q":"Sikkim became a full state by the:","options":["36th Amendment Act, 1975","42nd Amendment Act, 1976","31st Amendment Act, 1973","35th Amendment Act, 1974"],"correct":0,"explain":"22nd state."},{"q":"Sikkim became the:","options":["22nd state","20th state","21st state","23rd state"],"correct":0,"explain":"1975."},{"q":"Which Article was added by the 36th Amendment for special provisions on Sikkim?","options":["Article 371F","Article 2A","Article 371A","Article 371G"],"correct":0,"explain":"Article 2A and 10th Schedule were repealed."},{"q":"The institution of Chogyal was abolished following a:","options":["Presidential order in 1974","Treaty in 1950","Police action","Referendum in 1975"],"correct":3,"explain":"Sikkim joined India."},{"q":"Mizoram, Arunachal Pradesh and Goa became states respectively as the:","options":["24th, 25th and 26th","23rd, 25th and 26th","22nd, 23rd and 24th","23rd, 24th and 25th"],"correct":3,"explain":"1987."},{"q":"Mizoram became a state after the signing of the:","options":["Assam Accord","Mizoram Peace Accord, 1986 with the Mizo National Front","Shillong Accord","Naga Accord"],"correct":1,"explain":"Ended a two-decade insurgency."},{"q":"Chhattisgarh, Uttarakhand and Jharkhand were carved out of which states respectively?","options":["Uttar Pradesh, Bihar and Madhya Pradesh","Madhya Pradesh, Bihar and Uttar Pradesh","Madhya Pradesh, Uttar Pradesh and Bihar","Bihar, Madhya Pradesh and Uttar Pradesh"],"correct":2,"explain":"In 2000."},{"q":"Chhattisgarh, Uttarakhand and Jharkhand became which numbered states?","options":["27th, 28th, 29th","26th, 28th, 29th","25th, 26th, 27th","26th, 27th, 28th"],"correct":3,"explain":"In 2000."},{"q":"Telangana became the 29th state in:","options":["2014","2019","2000","2011"],"correct":0,"explain":"Andhra Pradesh Reorganisation Act, 2014."},{"q":"Ladakh union territory includes the districts of:","options":["Leh and Doda","Jammu and Leh","Kargil and Leh","Kargil and Srinagar"],"correct":2,"explain":"As in the chapter."},{"q":["Consider the following pairs:","I. Haryana: 17th state","II. Nagaland: 16th state","III. Sikkim: 22nd state","IV. Meghalaya: 20th state","How many of the above pairs are correctly matched?"],"options":["Only two","Only one","All four","Only three"],"correct":3,"explain":"Meghalaya was the 21st state."},{"q":["Consider the following pairs:","I. Uttar Pradesh: United Provinces, 1950","II. Tamil Nadu: Madras, 1969","III. Karnataka: Mysore, 1973","IV. Odisha: Orissa, 2011","How many of the above pairs are correctly matched?"],"options":["All four","Only three","Only one","Only two"],"correct":0,"explain":"All correct."},{"q":"The first state to have a new name was:","options":["Mysore renamed Karnataka","Madras renamed Tamil Nadu","United Provinces renamed Uttar Pradesh","Orissa renamed Odisha"],"correct":2,"explain":"1950."},{"q":"Lakshadweep got its present name in:","options":["1962","1956","1973","1987"],"correct":2,"explain":"From Laccadive, Minicoy and Amindivi Islands."},{"q":"Delhi was redesignated as the National Capital Territory by the:","options":["69th Amendment Act, 1991","35th Amendment Act, 1974","61st Amendment Act, 1988","73rd Amendment Act, 1992"],"correct":0,"explain":"Without full statehood."},{"q":"Uttaranchal was renamed Uttarakhand in:","options":["2000","1973","2011","2006"],"correct":3,"explain":"Alteration of Name Act, 2006."},{"q":["Assertion (A): Statehood has often followed peace accords in North-East India.","Reason (R): Mizoram became a state after the Mizoram Peace Accord.","Which one of the following is correct?"],"options":["Both A and R are true, but R is not the correct explanation of A","Both A and R are true, and R is the correct explanation of A","A is false, but R is true","A is true, but R is false"],"correct":1,"explain":"The accord is an example."},{"q":["Statement-I: Haryana was carved out of Punjab in 1966.","Statement-II: The Shah Commission recommended a Punjabi-speaking state and a Hindi-speaking Haryana.","Which one of the following is correct in respect of the above statements?"],"options":["Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I","Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I","Statement-I is incorrect, but Statement-II is correct","Statement-I is correct, but Statement-II is incorrect"],"correct":0,"explain":"Recommendation led to the Act."},{"q":"Arrange in order of creation: I. Haryana II. Nagaland III. Gujarat IV. Himachal Pradesh","options":["III, I, II, IV","III, II, I, IV","I, II, III, IV","II, III, I, IV"],"correct":1,"explain":"Gujarat 15th, Nagaland 16th, Haryana 17th, HP 18th."},{"q":"How many states did India have after Telangana's creation and before 2019?","options":["28","29","27","30"],"correct":1,"explain":"Telangana was the 29th state."},{"q":"In 2019, India for the first time:","options":["Converted a state into two union territories","Merged two states","Created a new union territory from a union territory","Created a new state"],"correct":0,"explain":"J&K Reorganisation Act, 2019."}]}}});
+__registerContent("gs2/polity/laxmikanth/part1/ch6/newstates", {
+  notes: {
+    "ch6-newstates": {
+      era: "Laxmikanth Part I, Chapter 6",
+      significance: [
+        "Order of states (15th to 29th) and the Act or Amendment are asked often",
+        "Sikkim, Goa and North-East reorganisation are favourite areas",
+      ],
+      features: [
+        {
+          key: "Effect of the 1956 Act",
+          main: "Kerala: Travancore-Cochin + Malabar + Kasargode\nAndhra Pradesh: Telugu areas of Hyderabad + Andhra State\nMadhya Pradesh: Madhya Bharat + Vindhya Pradesh + Bhopal\nBombay: Saurashtra + Kutch\nMysore: Coorg; Punjab: PEPSU; Rajasthan: Ajmer\nNew UT: Laccadive, Minicoy and Amindivi Islands",
+          note: "",
+        },
+        {
+          key: "Maharashtra and Gujarat (1960)",
+          main: "Bombay divided by the Bombay Reorganisation Act, 1960\nGujarat = 15th state; Maharashtra for Marathi speakers\nAhmedabad was the capital of Gujarat",
+          note: "",
+        },
+        {
+          key: "Dadra and Nagar Haveli",
+          main: "Portuguese rule till 1954; administered by an administrator chosen by the people till 1961\nUT by the 10th Amendment Act, 1961",
+          note: "2020: merged with Daman and Diu",
+        },
+        {
+          key: "Goa, Daman and Diu",
+          main: "Acquired from the Portuguese by police action in 1961\nUT by the 12th Amendment Act, 1962\nGoa made a state in 1987 (Goa, Daman and Diu Reorganisation Act, 1987); Daman and Diu became a separate UT",
+          note: "",
+        },
+        {
+          key: "2020 Merger",
+          main: "Dadra and Nagar Haveli and Daman and Diu (Merger of Union Territories) Act, 2019 formed one UT",
+          note: "",
+        },
+        {
+          key: "Puducherry",
+          main: "Former French establishments: Puducherry, Karaikal, Mahe, Yanam\nHanded over to India in 1954; 'acquired territory' till 1962\nUT by the 14th Amendment Act, 1962",
+          note: "",
+        },
+        {
+          key: "Nagaland (1963)",
+          main: "Naga Hills-Tuensang area taken from Assam\nState of Nagaland Act, 1962; effective 1 December 1963\n16th state; placed under the Governor of Assam in 1961 before statehood",
+          note: "",
+        },
+        {
+          key: "Haryana, Chandigarh and Himachal",
+          main: "1966: Punjab Reorganisation Act: Haryana = 17th state; Chandigarh UT and common capital\nShah Commission (1966); Punjabi Suba demand by Akali Dal under Master Tara Singh\nHimachal Pradesh: State of HP Act, 1970; 18th state from 25 January 1971",
+          note: "",
+        },
+        {
+          key: "Manipur, Tripura, Meghalaya (1972)",
+          main: "North-Eastern Areas (Reorganisation) Act, 1971, effective 21 January 1972\nManipur 19th, Tripura 20th, Meghalaya 21st\nMizoram and Arunachal Pradesh (NEFA) became UTs\n22nd Amendment 1969: Meghalaya as 'autonomous state' within Assam",
+          note: "",
+        },
+        {
+          key: "Sikkim",
+          main: "Princely state under Chogyal; protectorate of India from 1947\n35th Amendment 1974: 'associate state'; Article 2A and 10th Schedule inserted\n1975 referendum abolished Chogyal; 36th Amendment 1975: full state (22nd); Article 371F added; Article 2A and 10th Schedule repealed",
+          note: "",
+        },
+        {
+          key: "Mizoram, Arunachal Pradesh, Goa (1987)",
+          main: "23rd, 24th and 25th states\nMizoram: after the 1986 Mizoram Peace Accord with the Mizo National Front\nMizoram and Arunachal: effective 20 February 1987\nGoa: separated from UT of Goa, Daman and Diu",
+          note: "",
+        },
+        {
+          key: "Chhattisgarh, Uttarakhand, Jharkhand (2000)",
+          main: "26th, 27th and 28th states\nFrom Madhya Pradesh, Uttar Pradesh and Bihar respectively\nActs of 2000",
+          note: "Uttarakhand was initially Uttaranchal",
+        },
+        {
+          key: "Telangana (2014)",
+          main: "29th state; carved from Andhra Pradesh by the Andhra Pradesh Reorganisation Act, 2014",
+          note: "",
+        },
+        {
+          key: "Jammu and Kashmir and Ladakh (2019)",
+          main: "J&K Reorganisation Act, 2019: state bifurcated into UTs of J&K and Ladakh\nLadakh = Kargil and Leh districts",
+          note: "States now 28; UTs 8",
+        },
+        {
+          key: "Change of Names",
+          main: "United Provinces to Uttar Pradesh (1950)\nMadras to Tamil Nadu (1969)\nMysore to Karnataka (1973)\nLaccadive, Minicoy and Amindivi Islands to Lakshadweep (1973)\nDelhi to National Capital Territory (69th Amendment, 1991; effective 1992)\nUttaranchal to Uttarakhand (2006)\nPondicherry to Puducherry (2006)\nOrissa to Odisha (2011)",
+          note: "",
+        },
+      ],
+      traps: [
+        {
+          label: "State Numbers",
+          lines: [
+            "15 Gujarat, 16 Nagaland, 17 Haryana, 18 Himachal",
+            "19 Manipur, 20 Tripura, 21 Meghalaya, 22 Sikkim",
+            "23 Mizoram, 24 Arunachal, 25 Goa",
+            "26 Chhattisgarh, 27 Uttarakhand, 28 Jharkhand, 29 Telangana",
+          ],
+        },
+        {
+          label: "Amendments for UTs",
+          lines: [
+            "DNH: 10th (1961)",
+            "Goa, Daman and Diu: 12th (1962)",
+            "Puducherry: 14th (1962)",
+            "Sikkim: 35th (1974), 36th (1975)",
+          ],
+        },
+      ],
+      mainsAngle:
+        "Post-1956 reorganisation shows three drivers: linguistic and cultural identity, security and insurgency settlement in the North-East, and administrative efficiency. Peace accords have increasingly shaped statehood, and the 2019 downgrading of a state to UTs is a first in independent India.",
+      mainsTheme:
+        "Statehood shaped by identity, peace accords and administration",
+      recall: [
+        "15 to 29 in order",
+        "Act or Amendment for each",
+        "Nagaland 1963; Haryana 1966; HP 1971",
+        "NE reorganisation 1972",
+        "Sikkim: 35th then 36th",
+        "2000: three states; 2014: Telangana",
+        "2019: J&K and Ladakh UTs",
+      ],
+    },
+  },
+  quizzes: {
+    "ch6-newstates": {
+      title: "New States and Union Territories Created After 1956",
+      questions: [
+        {
+          q: "Kerala was formed under the States Reorganisation Act, 1956 by merging Travancore-Cochin with:",
+          options: [
+            "Mysore and Coorg",
+            "Bombay and Saurashtra",
+            "Malabar district of Madras and Kasargode of South Canara",
+            "Hyderabad and Andhra",
+          ],
+          correct: 2,
+          explain: "As in the chapter.",
+        },
+        {
+          q: "Andhra Pradesh was created in 1956 by merging Telugu-speaking areas of Hyderabad with:",
+          options: [
+            "Madras State",
+            "Andhra State",
+            "Mysore State",
+            "Bombay State",
+          ],
+          correct: 1,
+          explain: "Andhra Pradesh state formed.",
+        },
+        {
+          q: "Which three states were merged to form Madhya Pradesh in 1956?",
+          options: [
+            "Bhopal, Hyderabad and Madhya Bharat",
+            "Madhya Bharat, Saurashtra and Kutch",
+            "Vindhya Pradesh, Ajmer and Bhopal",
+            "Madhya Bharat, Vindhya Pradesh and Bhopal",
+          ],
+          correct: 3,
+          explain: "As listed.",
+        },
+        {
+          q: "Saurashtra and Kutch were merged into:",
+          options: ["Rajasthan", "Madhya Pradesh", "Gujarat", "Bombay State"],
+          correct: 3,
+          explain: "In 1956.",
+        },
+        {
+          q: "Coorg state was merged into:",
+          options: ["Kerala", "Andhra Pradesh", "Madras", "Mysore"],
+          correct: 3,
+          explain: "Mysore state.",
+        },
+        {
+          q: "PEPSU was merged into:",
+          options: ["Punjab", "Haryana", "Rajasthan", "Himachal Pradesh"],
+          correct: 0,
+          explain: "Patiala and East Punjab States Union.",
+        },
+        {
+          q: "The Ajmer state was merged into:",
+          options: ["Madhya Pradesh", "Punjab", "Rajasthan", "Gujarat"],
+          correct: 2,
+          explain: "In 1956.",
+        },
+        {
+          q: "Which union territory was created in 1956 from territory detached from Madras?",
+          options: [
+            "Delhi",
+            "Andaman and Nicobar",
+            "Laccadive, Minicoy and Amindivi Islands",
+            "Pondicherry",
+          ],
+          correct: 2,
+          explain: "Later renamed Lakshadweep.",
+        },
+        {
+          q: "Gujarat became the:",
+          options: ["15th state", "17th state", "14th state", "16th state"],
+          correct: 0,
+          explain: "1960.",
+        },
+        {
+          q: "Bombay State was divided into Maharashtra and Gujarat in:",
+          options: ["1956", "1966", "1962", "1960"],
+          correct: 3,
+          explain: "Bombay Reorganisation Act, 1960.",
+        },
+        {
+          q: "The capital of Gujarat at its formation was:",
+          options: ["Ahmedabad", "Surat", "Vadodara", "Gandhinagar"],
+          correct: 0,
+          explain: "Ahmedabad.",
+        },
+        {
+          q: "The Portuguese rule over Dadra and Nagar Haveli ended in:",
+          options: ["1961", "1962", "1947", "1954"],
+          correct: 3,
+          explain:
+            "It was administered by an administrator chosen by the people till 1961.",
+        },
+        {
+          q: "Dadra and Nagar Haveli became a union territory by the:",
+          options: [
+            "14th Amendment Act, 1962",
+            "10th Amendment Act, 1961",
+            "7th Amendment Act, 1956",
+            "12th Amendment Act, 1962",
+          ],
+          correct: 1,
+          explain: "As in the chapter.",
+        },
+        {
+          q: "Goa, Daman and Diu were acquired from the Portuguese in 1961 through:",
+          options: ["Treaty", "Police action", "Referendum", "Purchase"],
+          correct: 1,
+          explain: "They were made a UT by the 12th Amendment, 1962.",
+        },
+        {
+          q: "Goa was conferred statehood in:",
+          options: ["1971", "1987", "2000", "1962"],
+          correct: 1,
+          explain: "Goa, Daman and Diu Reorganisation Act, 1987.",
+        },
+        {
+          q: "Goa became the:",
+          options: ["26th state", "25th state", "23rd state", "24th state"],
+          correct: 1,
+          explain: "1987.",
+        },
+        {
+          q: "After Goa's statehood, Daman and Diu became:",
+          options: [
+            "A part of Maharashtra",
+            "A state",
+            "A separate union territory",
+            "A part of Gujarat",
+          ],
+          correct: 2,
+          explain: "Later merged in 2020.",
+        },
+        {
+          q: "The union territory of Dadra and Nagar Haveli and Daman and Diu was formed in:",
+          options: ["2014", "2020", "2021", "2000"],
+          correct: 1,
+          explain: "Act of 2019; merger in 2020.",
+        },
+        {
+          q: "Which are the four former French establishments forming Puducherry?",
+          options: [
+            "Puducherry, Karaikal, Chandernagore and Mahe",
+            "Puducherry, Karaikal, Mahe and Yanam",
+            "Mahe, Yanam, Karaikal and Diu",
+            "Puducherry, Yanam, Daman and Goa",
+          ],
+          correct: 1,
+          explain: "As in the chapter.",
+        },
+        {
+          q: "The French handed over Puducherry in:",
+          options: ["1947", "1954", "1961", "1962"],
+          correct: 1,
+          explain: "Administered as acquired territory till 1962.",
+        },
+        {
+          q: "Puducherry became a union territory by the:",
+          options: [
+            "10th Amendment Act, 1961",
+            "7th Amendment Act, 1956",
+            "12th Amendment Act, 1962",
+            "14th Amendment Act, 1962",
+          ],
+          correct: 3,
+          explain: "1962.",
+        },
+        {
+          q: "Nagaland was formed by taking which area out of Assam?",
+          options: [
+            "Garo Hills",
+            "Khasi Hills",
+            "Naga Hills and Tuensang area",
+            "Mizo Hills",
+          ],
+          correct: 2,
+          explain: "As in the chapter.",
+        },
+        {
+          q: "Nagaland became the:",
+          options: ["18th state", "15th state", "16th state", "17th state"],
+          correct: 2,
+          explain: "Effective 1 December 1963.",
+        },
+        {
+          q: "The State of Nagaland Act was enacted in:",
+          options: ["1962", "1960", "1971", "1966"],
+          correct: 0,
+          explain: "Effective 1 December 1963.",
+        },
+        {
+          q: "Haryana became the:",
+          options: ["19th state", "17th state", "16th state", "18th state"],
+          correct: 1,
+          explain: "1966.",
+        },
+        {
+          q: "The Punjabi Suba demand was raised by the:",
+          options: [
+            "Jan Sangh",
+            "Akali Dal under Master Tara Singh",
+            "Congress under Nehru",
+            "Communist Party",
+          ],
+          correct: 1,
+          explain: "Demand for a Sikh homeland.",
+        },
+        {
+          q: "The Shah Commission recommended in:",
+          options: [
+            "1971 formation of Meghalaya",
+            "1953 formation of Andhra",
+            "1987 formation of Goa",
+            "1966 the formation of a Punjabi-speaking state and Haryana",
+          ],
+          correct: 3,
+          explain: "Punjab Reorganisation Act, 1966.",
+        },
+        {
+          q: "Which city became a union territory and common capital of Punjab and Haryana?",
+          options: ["Ludhiana", "Ambala", "Chandigarh", "Shimla"],
+          correct: 2,
+          explain: "By the Punjab Reorganisation Act, 1966.",
+        },
+        {
+          q: "Himachal Pradesh became the:",
+          options: ["18th state", "19th state", "17th state", "20th state"],
+          correct: 0,
+          explain: "From 25 January 1971.",
+        },
+        {
+          q: "Himachal Pradesh became a full state by the State of Himachal Pradesh Act of:",
+          options: ["1966", "1971", "1954", "1970"],
+          correct: 3,
+          explain: "Effective 25 January 1971.",
+        },
+        {
+          q: "The North-Eastern Areas (Reorganisation) Act, 1971 took effect on:",
+          options: [
+            "20 February 1987",
+            "25 January 1971",
+            "21 January 1972",
+            "1 November 1956",
+          ],
+          correct: 2,
+          explain: "As in the footnote.",
+        },
+        {
+          q: "Manipur, Tripura and Meghalaya became which numbered states respectively?",
+          options: [
+            "19th, 20th, 21st",
+            "20th, 21st, 22nd",
+            "21st, 22nd, 23rd",
+            "18th, 19th, 20th",
+          ],
+          correct: 0,
+          explain: "1972.",
+        },
+        {
+          q: "Meghalaya was first created as an autonomous state within Assam by the:",
+          options: [
+            "36th Amendment Act, 1975",
+            "35th Amendment Act, 1974",
+            "22nd Amendment Act, 1969",
+            "12th Amendment Act, 1962",
+          ],
+          correct: 2,
+          explain:
+            "Sub-state with its own legislature and council of ministers.",
+        },
+        {
+          q: "NEFA, originally, is the former name of:",
+          options: ["Meghalaya", "Mizoram", "Arunachal Pradesh", "Nagaland"],
+          correct: 2,
+          explain: "North-East Frontier Agency.",
+        },
+        {
+          q: "Sikkim was an associate state under the:",
+          options: [
+            "36th Amendment Act, 1975",
+            "22nd Amendment Act, 1969",
+            "42nd Amendment Act, 1976",
+            "35th Amendment Act, 1974",
+          ],
+          correct: 3,
+          explain: "With a new Article 2A and 10th Schedule.",
+        },
+        {
+          q: "Sikkim became a full state by the:",
+          options: [
+            "36th Amendment Act, 1975",
+            "42nd Amendment Act, 1976",
+            "31st Amendment Act, 1973",
+            "35th Amendment Act, 1974",
+          ],
+          correct: 0,
+          explain: "22nd state.",
+        },
+        {
+          q: "Sikkim became the:",
+          options: ["22nd state", "20th state", "21st state", "23rd state"],
+          correct: 0,
+          explain: "1975.",
+        },
+        {
+          q: "Which Article was added by the 36th Amendment for special provisions on Sikkim?",
+          options: [
+            "Article 371F",
+            "Article 2A",
+            "Article 371A",
+            "Article 371G",
+          ],
+          correct: 0,
+          explain: "Article 2A and 10th Schedule were repealed.",
+        },
+        {
+          q: "The institution of Chogyal was abolished following a:",
+          options: [
+            "Presidential order in 1974",
+            "Treaty in 1950",
+            "Police action",
+            "Referendum in 1975",
+          ],
+          correct: 3,
+          explain: "Sikkim joined India.",
+        },
+        {
+          q: "Mizoram, Arunachal Pradesh and Goa became states respectively as the:",
+          options: [
+            "24th, 25th and 26th",
+            "23rd, 25th and 26th",
+            "22nd, 23rd and 24th",
+            "23rd, 24th and 25th",
+          ],
+          correct: 3,
+          explain: "1987.",
+        },
+        {
+          q: "Mizoram became a state after the signing of the:",
+          options: [
+            "Assam Accord",
+            "Mizoram Peace Accord, 1986 with the Mizo National Front",
+            "Shillong Accord",
+            "Naga Accord",
+          ],
+          correct: 1,
+          explain: "Ended a two-decade insurgency.",
+        },
+        {
+          q: "Chhattisgarh, Uttarakhand and Jharkhand were carved out of which states respectively?",
+          options: [
+            "Uttar Pradesh, Bihar and Madhya Pradesh",
+            "Madhya Pradesh, Bihar and Uttar Pradesh",
+            "Madhya Pradesh, Uttar Pradesh and Bihar",
+            "Bihar, Madhya Pradesh and Uttar Pradesh",
+          ],
+          correct: 2,
+          explain: "In 2000.",
+        },
+        {
+          q: "Chhattisgarh, Uttarakhand and Jharkhand became which numbered states?",
+          options: [
+            "27th, 28th, 29th",
+            "26th, 28th, 29th",
+            "25th, 26th, 27th",
+            "26th, 27th, 28th",
+          ],
+          correct: 3,
+          explain: "In 2000.",
+        },
+        {
+          q: "Telangana became the 29th state in:",
+          options: ["2014", "2019", "2000", "2011"],
+          correct: 0,
+          explain: "Andhra Pradesh Reorganisation Act, 2014.",
+        },
+        {
+          q: "Ladakh union territory includes the districts of:",
+          options: [
+            "Leh and Doda",
+            "Jammu and Leh",
+            "Kargil and Leh",
+            "Kargil and Srinagar",
+          ],
+          correct: 2,
+          explain: "As in the chapter.",
+        },
+        {
+          q: [
+            "Consider the following pairs:",
+            "I. Haryana: 17th state",
+            "II. Nagaland: 16th state",
+            "III. Sikkim: 22nd state",
+            "IV. Meghalaya: 20th state",
+            "How many of the above pairs are correctly matched?",
+          ],
+          options: ["Only two", "Only one", "All four", "Only three"],
+          correct: 3,
+          explain: "Meghalaya was the 21st state.",
+        },
+        {
+          q: [
+            "Consider the following pairs:",
+            "I. Uttar Pradesh: United Provinces, 1950",
+            "II. Tamil Nadu: Madras, 1969",
+            "III. Karnataka: Mysore, 1973",
+            "IV. Odisha: Orissa, 2011",
+            "How many of the above pairs are correctly matched?",
+          ],
+          options: ["All four", "Only three", "Only one", "Only two"],
+          correct: 0,
+          explain: "All correct.",
+        },
+        {
+          q: "The first state to have a new name was:",
+          options: [
+            "Mysore renamed Karnataka",
+            "Madras renamed Tamil Nadu",
+            "United Provinces renamed Uttar Pradesh",
+            "Orissa renamed Odisha",
+          ],
+          correct: 2,
+          explain: "1950.",
+        },
+        {
+          q: "Lakshadweep got its present name in:",
+          options: ["1962", "1956", "1973", "1987"],
+          correct: 2,
+          explain: "From Laccadive, Minicoy and Amindivi Islands.",
+        },
+        {
+          q: "Delhi was redesignated as the National Capital Territory by the:",
+          options: [
+            "69th Amendment Act, 1991",
+            "35th Amendment Act, 1974",
+            "61st Amendment Act, 1988",
+            "73rd Amendment Act, 1992",
+          ],
+          correct: 0,
+          explain: "Without full statehood.",
+        },
+        {
+          q: "Uttaranchal was renamed Uttarakhand in:",
+          options: ["2000", "1973", "2011", "2006"],
+          correct: 3,
+          explain: "Alteration of Name Act, 2006.",
+        },
+        {
+          q: [
+            "Assertion (A): Statehood has often followed peace accords in North-East India.",
+            "Reason (R): Mizoram became a state after the Mizoram Peace Accord.",
+            "Which one of the following is correct?",
+          ],
+          options: [
+            "Both A and R are true, but R is not the correct explanation of A",
+            "Both A and R are true, and R is the correct explanation of A",
+            "A is false, but R is true",
+            "A is true, but R is false",
+          ],
+          correct: 1,
+          explain: "The accord is an example.",
+        },
+        {
+          q: [
+            "Statement-I: Haryana was carved out of Punjab in 1966.",
+            "Statement-II: The Shah Commission recommended a Punjabi-speaking state and a Hindi-speaking Haryana.",
+            "Which one of the following is correct in respect of the above statements?",
+          ],
+          options: [
+            "Both Statement-I and Statement-II are correct, and Statement-II explains Statement-I",
+            "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+            "Statement-I is incorrect, but Statement-II is correct",
+            "Statement-I is correct, but Statement-II is incorrect",
+          ],
+          correct: 0,
+          explain: "Recommendation led to the Act.",
+        },
+        {
+          q: "Arrange in order of creation: I. Haryana II. Nagaland III. Gujarat IV. Himachal Pradesh",
+          options: [
+            "III, I, II, IV",
+            "III, II, I, IV",
+            "I, II, III, IV",
+            "II, III, I, IV",
+          ],
+          correct: 1,
+          explain: "Gujarat 15th, Nagaland 16th, Haryana 17th, HP 18th.",
+        },
+        {
+          q: "How many states did India have after Telangana's creation and before 2019?",
+          options: ["28", "29", "27", "30"],
+          correct: 1,
+          explain: "Telangana was the 29th state.",
+        },
+        {
+          q: "In 2019, India for the first time:",
+          options: [
+            "Converted a state into two union territories",
+            "Merged two states",
+            "Created a new union territory from a union territory",
+            "Created a new state",
+          ],
+          correct: 0,
+          explain: "J&K Reorganisation Act, 2019.",
+        },
+      ],
+    },
+  },
+});

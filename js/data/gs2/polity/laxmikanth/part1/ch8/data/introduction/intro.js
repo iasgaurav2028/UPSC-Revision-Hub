@@ -8,7 +8,7 @@ const DATA_ch8_intro = {
     era: "Laxmikanth Part I, Chapter 8",
     significance: [
       "The most-loved topic of UPSC: every year several Prelims questions come from Part III",
-      "Base for all later articles: get this page clear first",
+      "Base for all later articles: get this page clear first\nSee Table 8.1",
     ],
     features: [
       {

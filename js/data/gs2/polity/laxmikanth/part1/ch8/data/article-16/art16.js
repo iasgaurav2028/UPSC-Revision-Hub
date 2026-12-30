@@ -9,6 +9,7 @@ const DATA_ch8_art16 = {
     significance: [
       "Article 16 is a Prelims and Mains favourite",
       "The difference between Articles 15 and 16 is a classic trap",
+      "The various provisions contained in this article are summarised in Table 8.4",
     ],
     features: [
       {

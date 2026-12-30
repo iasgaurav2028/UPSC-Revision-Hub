@@ -9,6 +9,7 @@ const DATA_ch8_art15 = {
     significance: [
       "Article 15 is a Prelims and Mains favourite",
       "15(1) vs 15(2) and the amendments are repeat questions",
+      "The various provisions contained in this article are summarised in Table 8.3",
     ],
     features: [
       {
