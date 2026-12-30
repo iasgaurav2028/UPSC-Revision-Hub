@@ -1,6 +1,9 @@
-# Validates notes/quizzes and rebuilds js/bundle.js + js/content/
-# Runs on your own self-hosted Kali Linux machine.
-
+# Validates your notes/quizzes and rebuilds js/bundle.js + js/content/
+# on every push, then commits the generated files back automatically.
+#
+# So you only ever edit SOURCE files (js/data/**, js/engine/**, css/**).
+# If validation fails, nothing is rebuilt and the live site keeps its last
+# good version — check the Actions tab for the error message.
 name: Validate & build
 
 on:
@@ -19,41 +22,33 @@ permissions:
   contents: write
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: build-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   build:
-    runs-on: [self-hosted, linux, x64]
-
+    runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: 24
-
-      - name: Check Node.js version
-        run: node --version
+          node-version: 20
 
       - name: Validate data
         run: node validate.js
 
-      - name: Build bundle and content
+      - name: Build bundle + content
         run: node build-bundle.js
 
       - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add js/bundle.js js/content/
-
+          git add -A
           if git diff --cached --quiet; then
-            echo "Generated files already up to date."
+          echo "Generated files already up to date."
           else
             git commit -m "Auto-build bundle & content [skip ci]"
-            git push origin HEAD:main
+            git push
           fi
