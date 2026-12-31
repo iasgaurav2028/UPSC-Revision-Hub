@@ -1509,6 +1509,27 @@ const TREE_DATA = [
                         ],
                       },
                       {
+                        id: "ch8-article17",
+                        title: "Article 17",
+                        subtitle: "Abolition of untouchability",
+                        icon: "🕊",
+                        children: [
+                          {
+                            id: "ch8-art17",
+                            title: "Abolition of Untouchability",
+                            subtitle:
+                              "Article 17: ban, the 1955 Act and the PUDR case",
+                            icon: "✋",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/article-17/art17",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                        ],
+                      },
+                      {
                         id: "ch8-article18",
                         title: "Article 18",
                         subtitle: "Abolition of titles",
@@ -1951,6 +1972,381 @@ const TREE_DATA = [
                             hasNotes: true,
                             chunk:
                               "gs2/polity/laxmikanth/part1/ch8/data/article-30/art30mal",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                        ],
+                      },
+                      {
+                        id: "ch8-article32",
+                        title: "Article 32",
+                        subtitle: "Right to constitutional remedies",
+                        icon: "⚓",
+                        children: [
+                          {
+                            id: "ch8-art32",
+                            title: "Right to Constitutional Remedies",
+                            subtitle:
+                              "Article 32: the heart and soul of the Constitution",
+                            icon: "🔱",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/article-32/art32",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                          {
+                            id: "ch8-art32jur",
+                            title: "Scope and Jurisdiction under Article 32",
+                            subtitle:
+                              "Purpose, original jurisdiction and the alternate-remedy rule",
+                            icon: "🧰",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/article-32/art32jur",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                        ],
+                      },
+                      {
+                        id: "ch8-writs",
+                        title: "Writs",
+                        subtitle: "Types and scope of the five writs",
+                        icon: "✍",
+                        children: [
+                          {
+                            id: "ch8-writsintro",
+                            title: "Writs: Types and Scope",
+                            subtitle:
+                              "Five writs, Article 32 vs 226 and prerogative writs",
+                            icon: "✒",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/writs/writsintro",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                          {
+                            id: "ch8-habeas",
+                            title: "Habeas Corpus",
+                            subtitle:
+                              "'Produce the body': bulwark against arbitrary detention",
+                            icon: "🔓",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/writs/habeas",
+                            hasQuiz: true,
+                            qCount: 30,
+                          },
+                          {
+                            id: "ch8-mandamus",
+                            title: "Mandamus",
+                            subtitle: "'We command': a duty must be performed",
+                            icon: "📣",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/writs/mandamus",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                          {
+                            id: "ch8-prohibition",
+                            title: "Prohibition",
+                            subtitle:
+                              "'To forbid': stopping a lower court from exceeding jurisdiction",
+                            icon: "⛔",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/writs/prohibition",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                          {
+                            id: "ch8-certiorari",
+                            title: "Certiorari",
+                            subtitle:
+                              "'To be certified': quashing orders of lower courts",
+                            icon: "🗑",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/writs/certiorari",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                          {
+                            id: "ch8-quowarranto",
+                            title: "Quo-Warranto",
+                            subtitle:
+                              "'By what authority': stopping illegal occupation of public office",
+                            icon: "❓",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/writs/quowarranto",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                          {
+                            id: "ch8-writstable",
+                            title: "Writs at a Glance",
+                            subtitle: "A comparison table of the five writs",
+                            icon: "🗒",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/writs/writstable",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                        ],
+                      },
+                      {
+                        id: "ch8-article33",
+                        title: "Article 33",
+                        subtitle: "Armed forces and Fundamental Rights",
+                        icon: "🪖",
+                        children: [
+                          {
+                            id: "ch8-art33",
+                            title: "Armed Forces and Fundamental Rights",
+                            subtitle:
+                              "Article 33: restrictions for forces, police and intelligence",
+                            icon: "🔰",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/article-33/art33",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                        ],
+                      },
+                      {
+                        id: "ch8-article34",
+                        title: "Article 34",
+                        subtitle: "Martial law and Fundamental Rights",
+                        icon: "🚧",
+                        children: [
+                          {
+                            id: "ch8-art34",
+                            title: "Martial Law and Fundamental Rights",
+                            subtitle: "Article 34: indemnity and military rule",
+                            icon: "💥",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/article-34/art34",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                          {
+                            id: "ch8-table87",
+                            title: "Table 8.7",
+                            subtitle: "Martial law vs National Emergency",
+                            icon: "🆚",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/article-34/table87",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                        ],
+                      },
+                      {
+                        id: "ch8-article35",
+                        title: "Article 35",
+                        subtitle:
+                          "Legislation to give effect to certain Fundamental Rights",
+                        icon: "⚙",
+                        children: [
+                          {
+                            id: "ch8-art35",
+                            title: "Effecting Certain Fundamental Rights",
+                            subtitle:
+                              "Article 35: only Parliament can make these laws",
+                            icon: "🔧",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/article-35/art35",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                        ],
+                      },
+                      {
+                        id: "ch8-property",
+                        title: "Right to Property",
+                        subtitle: "From Article 31 to Article 300A",
+                        icon: "🏠",
+                        children: [
+                          {
+                            id: "ch8-propold",
+                            title: "Right to Property: Original Position",
+                            subtitle:
+                              "Articles 19(1)(f) and 31, controversy and the amendments",
+                            icon: "🏡",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/right-to-property/propold",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                          {
+                            id: "ch8-propnow",
+                            title: "Right to Property: Present Position",
+                            subtitle:
+                              "Article 300A and the two cases of guaranteed compensation",
+                            icon: "🔑",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/right-to-property/propnow",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                        ],
+                      },
+                      {
+                        id: "ch8-exceptions",
+                        title: "Exceptions to Fundamental Rights",
+                        subtitle:
+                          "Articles 31A, 31B, 31C and the Ninth Schedule",
+                        icon: "🌾",
+                        children: [
+                          {
+                            id: "ch8-art31a",
+                            title: "Article 31A",
+                            subtitle:
+                              "Saving of laws for acquisition of estates",
+                            icon: "🌽",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/exceptions/art31a",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                          {
+                            id: "ch8-art31b",
+                            title: "Article 31B",
+                            subtitle: "Validation of Ninth Schedule laws",
+                            icon: "📕",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/exceptions/art31b",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                          {
+                            id: "ch8-ninth",
+                            title: "Ninth Schedule and Judicial Review",
+                            subtitle:
+                              "Kesavananda, Waman Rao, I.R. Coelho and the numbers",
+                            icon: "9️⃣",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/exceptions/ninth",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                          {
+                            id: "ch8-art31c",
+                            title: "Article 31C",
+                            subtitle:
+                              "Saving of laws giving effect to Directive Principles",
+                            icon: "🎚",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/exceptions/art31c",
+                            hasQuiz: true,
+                            qCount: 33,
+                          },
+                        ],
+                      },
+                      {
+                        id: "ch8-criticism",
+                        title: "Criticism and Significance",
+                        subtitle:
+                          "Eight criticisms and ten points of significance",
+                        icon: "🧱",
+                        children: [
+                          {
+                            id: "ch8-crit",
+                            title: "Criticism of Fundamental Rights",
+                            subtitle: "Eight criticisms made by critics",
+                            icon: "🔥",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/criticism/crit",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                          {
+                            id: "ch8-signif",
+                            title: "Significance of Fundamental Rights",
+                            subtitle: "Ten reasons why Part III matters",
+                            icon: "💎",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/criticism/signif",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                        ],
+                      },
+                      {
+                        id: "ch8-rightsoutside",
+                        title: "Rights Outside Part III",
+                        subtitle:
+                          "Constitutional rights that are not Fundamental Rights",
+                        icon: "🧳",
+                        children: [
+                          {
+                            id: "ch8-outside",
+                            title: "Rights Outside Part III",
+                            subtitle:
+                              "Four constitutional rights that are not Fundamental Rights",
+                            icon: "📂",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/rights-outside/outside",
+                            hasQuiz: true,
+                            qCount: 32,
+                          },
+                        ],
+                      },
+                      {
+                        id: "ch8-table88grp",
+                        title: "Table 8.8",
+                        subtitle: "Articles 12 to 35 at a glance",
+                        icon: "🔖",
+                        children: [
+                          {
+                            id: "ch8-table88",
+                            title: "Table 8.8",
+                            subtitle: "Articles 12 to 35 at a glance",
+                            icon: "📇",
+                            isLeaf: true,
+                            hasNotes: true,
+                            chunk:
+                              "gs2/polity/laxmikanth/part1/ch8/data/table-88/table88",
                             hasQuiz: true,
                             qCount: 33,
                           },
